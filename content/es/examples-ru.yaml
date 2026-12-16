@@ -640,6 +640,17 @@ es-w-0209:  # gato
 es-w-2359:  # mascota
   - { text: "¿Tienes una mascota?", translation: "У тебя есть домашнее животное?", source: "tatoeba:1239392" }
   - { text: "¿Tiene mascota?", translation: "У Вас есть домашнее животное?", source: "tatoeba:4489569" }
+es-p-6100:  # ¿Cómo es?
+  - { text: "¿Cómo es usted?", translation: "Какой Вы из себя?", source: "tatoeba:670845" }
+es-p-6105:  # Tiene los ojos azules.
+  - { text: "Tom tiene los ojos azules.", translation: "У Тома голубые глаза.", source: "tatoeba:1745713" }
+es-p-6101:  # ¿De qué color es?
+  - { text: "¿De qué color es el mar?", translation: "Какого цвета море?", source: "tatoeba:6060042" }
+es-p-6102:  # Estoy cansado.
+  - { text: "Estoy cansado de bailar.", translation: "Я устал танцевать.", source: "tatoeba:531640" }
+es-p-6103:  # ¿Qué te pasa?
+  - { text: "Tom, ¿qué te pasa?", translation: "Том, в чём дело?", source: "tatoeba:4824080" }
+  - { text: "Dime qué te pasa.", translation: "Скажи, что с тобой?", source: "tatoeba:6968841" }
 es-w-1184:  # hombre
   - { text: "Él es un hombre.", translation: "Он мужчина.", source: "tatoeba:3127548" }
   - { text: "Yo soy un hombre.", translation: "Я мужчина.", source: "tatoeba:1104143" }
@@ -661,3 +672,284 @@ es-w-2071:  # señora
   - { text: "Esa señora tiene más de ochenta años.", translation: "Этой сеньоре больше восьмидесяти лет.", source: "tatoeba:2819098" }
   - { text: "¿Quién es la señora del sombrero rojo?", translation: "Кто та женщина в красной шляпе?", source: "tatoeba:2270560" }
   - { text: "¿Conoces a esta señora?", translation: "Ты знаешь эту женщину?", source: "tatoeba:2163025" }
+es-w-2002:  # alto
+  - { text: "Tom no es alto.", translation: "Том невысокий.", source: "tatoeba:1197683" }
+  - { text: "Tu padre es alto.", translation: "Твой отец высокий.", source: "tatoeba:445794" }
+es-w-2003:  # bajo
+  - { text: "Es bajo y gordo.", translation: "Он маленький и толстый.", source: "tatoeba:2042168" }
+  - { text: "Tom es bajo.", translation: "Том низкий.", source: "tatoeba:2137823" }
+es-w-1100:  # delgado
+  - { text: "No soy delgado.", translation: "Я не тощий.", source: "tatoeba:3562817" }
+  - { text: "Él es alto y delgado.", translation: "Он высокий и худой.", source: "tatoeba:1410567" }
+es-w-0306:  # gordo
+  - { text: "Tu gato es gordo.", translation: "Твой кот толстый.", source: "tatoeba:10744226" }
+  - { text: "Es bajo y gordo.", translation: "Он маленький и толстый.", source: "tatoeba:2042168" }
+  - { text: "Soy muy gordo.", translation: "Я очень толстый.", source: "tatoeba:1317302" }
+es-w-0258:  # guapo
+  - { text: "Tom es muy guapo.", translation: "Том очень симпатичный.", source: "tatoeba:5074685" }
+  - { text: "Él es guapo.", translation: "Он привлекательный.", source: "tatoeba:6633365" }
+  - { text: "Yo soy guapo.", translation: "Я красивый.", source: "tatoeba:854588" }
+es-w-0411:  # feo
+  - { text: "No soy feo.", translation: "Я не уродлив.", source: "tatoeba:3447896" }
+  - { text: "Tú eres feo.", translation: "Ты страшный.", source: "tatoeba:5933537" }
+  - { text: "Él es viejo y feo.", translation: "Он старый и некрасивый.", source: "tatoeba:2222370" }
+es-w-0091:  # bonito
+  - { text: "Tu pelo es bonito.", translation: "У тебя красивые волосы.", source: "tatoeba:1130119" }
+  - { text: "Es un bonito libro.", translation: "Это красивая книга.", source: "tatoeba:2104043" }
+  - { text: "El perro es bonito.", translation: "Собака красивая.", source: "tatoeba:2104058" }
+es-w-1252:  # pelo
+  - { text: "Tom no tiene pelo.", translation: "У Тома нет волос.", source: "tatoeba:5643442" }
+  - { text: "Su pelo está corto.", translation: "Его волосы короткие.", source: "tatoeba:6795697" }
+  - { text: "Tiene el pelo largo.", translation: "У неё длинные волосы.", source: "tatoeba:1136114" }
+es-w-0070:  # ojo
+  - { text: "Hay algo en mi ojo.", translation: "Мне что-то в глаз попало.", source: "tatoeba:782322" }
+  - { text: "Tengo algo en el ojo.", translation: "У меня что-то в глазу.", source: "tatoeba:436688" }
+es-w-0596:  # rubio
+  - { text: "No es rubio natural.", translation: "Он не натуральный блондин.", source: "tatoeba:13943107" }
+  - { text: "Esa chica tiene el cabello rubio.", translation: "У этой девочки светлые волосы.", source: "tatoeba:398679" }
+es-w-2012:  # simpático
+  - { text: "Él es un tipo muy simpático.", translation: "Он очень славный парень.", source: "tatoeba:3238069" }
+  - { text: "Él encontró a un joven simpático.", translation: "Он встретил приятного молодого человека.", source: "tatoeba:5394298" }
+  - { text: "Su novio es un muchacho simpático.", translation: "Её парень — приятный малый.", source: "tatoeba:1291843" }
+es-w-2015:  # inteligente
+  - { text: "Él es muy inteligente.", translation: "Он очень умён.", source: "tatoeba:1410088" }
+  - { text: "Tom es muy inteligente.", translation: "Том очень умён.", source: "tatoeba:1235206" }
+  - { text: "Ella es muy inteligente.", translation: "Она очень умна.", source: "tatoeba:1127634" }
+es-w-0897:  # amable
+  - { text: "Él es muy amable.", translation: "Он очень любезен.", source: "tatoeba:945530" }
+  - { text: "Ella es una chica muy amable.", translation: "Она очень милая девушка.", source: "tatoeba:1278018" }
+es-w-2017:  # divertido
+  - { text: "Es divertido tocar guitarra.", translation: "Играть на гитаре весело.", source: "tatoeba:1351489" }
+  - { text: "Es muy divertido.", translation: "Это очень смешно.", source: "tatoeba:1753945" }
+  - { text: "Aprender es divertido.", translation: "Учиться весело.", source: "tatoeba:7760694" }
+es-w-0261:  # aburrido
+  - { text: "El juego es aburrido.", translation: "Игра скучная.", source: "tatoeba:2002634" }
+  - { text: "¿El libro es aburrido?", translation: "Книга скучная?", source: "tatoeba:3303074" }
+  - { text: "Yo estoy tan aburrido.", translation: "Мне так скучно.", source: "tatoeba:4778383" }
+es-w-1189:  # bueno
+  - { text: "¿El vino es bueno?", translation: "Вино хорошее?", source: "tatoeba:2137992" }
+  - { text: "Este vino es bueno.", translation: "Это вино хорошее.", source: "tatoeba:1318802" }
+  - { text: "Este té está bueno.", translation: "Этот чай хорош.", source: "tatoeba:1834760" }
+es-w-1190:  # malo
+  - { text: "Soy un niño malo.", translation: "Я плохой мальчик.", source: "tatoeba:10481369" }
+  - { text: "Mi inglés es malo.", translation: "Мой английский плох.", source: "tatoeba:2980201" }
+  - { text: "¡Qué día tan malo!", translation: "Какой скверный день!", source: "tatoeba:7276494" }
+es-w-1132:  # estar
+  - { text: "Está en el tren.", translation: "Он в поезде.", source: "tatoeba:1490162" }
+  - { text: "Estamos en casa.", translation: "Мы дома.", source: "tatoeba:1630760" }
+es-w-0241:  # cansado
+  - { text: "Tom está muy cansado.", translation: "Том очень устал.", source: "tatoeba:1235208" }
+  - { text: "Estoy un poco cansado.", translation: "Я немного устал.", source: "tatoeba:490274" }
+  - { text: "Hoy estoy muy cansado.", translation: "Я сегодня очень устал.", source: "tatoeba:1551528" }
+es-w-0252:  # contento
+  - { text: "Yo no estoy contento.", translation: "Я недоволен.", source: "tatoeba:6813373" }
+  - { text: "Tom está muy contento.", translation: "Том очень доволен.", source: "tatoeba:5043424" }
+  - { text: "No estoy muy contento.", translation: "Я не очень доволен.", source: "tatoeba:6813311" }
+es-w-0106:  # triste
+  - { text: "Ya no estoy triste.", translation: "Мне уже не грустно.", source: "tatoeba:4991614" }
+  - { text: "No me siento triste.", translation: "Мне не грустно.", source: "tatoeba:716105" }
+  - { text: "Tom está muy triste.", translation: "Том очень грустный.", source: "tatoeba:2498833" }
+es-w-0239:  # enfermo
+  - { text: "Él está muy enfermo.", translation: "Он очень болен.", source: "tatoeba:595821" }
+  - { text: "Yo no estoy enfermo.", translation: "Я не болен.", source: "tatoeba:4773783" }
+es-w-1260:  # nervioso
+  - { text: "Tom no está nervioso.", translation: "Том не нервничает.", source: "tatoeba:8955643" }
+  - { text: "Yo también estoy nervioso.", translation: "Я тоже нервничаю.", source: "tatoeba:4377570" }
+  - { text: "No estoy nervioso.", translation: "Я не нервничаю.", source: "tatoeba:2672971" }
+es-w-0240:  # ocupado
+  - { text: "Él está muy ocupado.", translation: "Он очень занят.", source: "tatoeba:2409119" }
+  - { text: "Tom no está ocupado.", translation: "Том не занят.", source: "tatoeba:2979931" }
+  - { text: "Hoy no estoy ocupado.", translation: "Я сегодня не занят.", source: "tatoeba:514750" }
+es-w-0182:  # color
+  - { text: "Su color es rojo.", translation: "Её цвет красный.", source: "tatoeba:1289750" }
+  - { text: "¿De qué color es?", translation: "Какого он цвета?", source: "tatoeba:2980399" }
+  - { text: "¿De qué color son?", translation: "Какого они цвета?", source: "tatoeba:10308400" }
+es-w-0244:  # rojo
+  - { text: "El libro es rojo.", translation: "Книга красная.", source: "tatoeba:957019" }
+es-w-0243:  # azul
+  - { text: "El mar es azul.", translation: "Море синее.", source: "tatoeba:3667145" }
+  - { text: "El cielo es azul.", translation: "Небо синее.", source: "tatoeba:539388" }
+  - { text: "Tengo una casa azul.", translation: "У меня синий дом.", source: "tatoeba:2717716" }
+es-w-0245:  # verde
+  - { text: "El agua es verde.", translation: "Вода зелёная.", source: "tatoeba:3523743" }
+  - { text: "La falda es verde.", translation: "Юбка зелёная.", source: "tatoeba:1160417" }
+  - { text: "El árbol es verde.", translation: "Дерево зелёное.", source: "tatoeba:2059167" }
+es-w-0617:  # amarillo
+  - { text: "Eso no es amarillo; es verde.", translation: "Это не жёлтый, а зелёный.", source: "tatoeba:2055330" }
+  - { text: "Rojo, amarillo y azul son colores.", translation: "Красный, жёлтый и синий — это цвета.", source: "tatoeba:9151496" }
+es-w-2025:  # blanco
+  - { text: "El pan es blanco.", translation: "Хлеб белый.", source: "tatoeba:13685842" }
+  - { text: "El gato es blanco.", translation: "Кот белый.", source: "tatoeba:3958307" }
+es-w-2026:  # negro
+  - { text: "El gato es negro.", translation: "Кот чёрный.", source: "tatoeba:1107288" }
+  - { text: "El café es negro.", translation: "Кофе чёрный.", source: "tatoeba:10658900" }
+  - { text: "El libro es negro.", translation: "Книга чёрная.", source: "tatoeba:5257419" }
+es-w-0635:  # gris
+  - { text: "El elefante es gris.", translation: "Слон серый.", source: "tatoeba:870435" }
+  - { text: "El cielo es color gris.", translation: "Небо серое.", source: "tatoeba:4367046" }
+es-w-1074:  # marrón
+  - { text: "El pan es marrón.", translation: "Хлеб коричневый.", source: "tatoeba:13466098" }
+  - { text: "Mi perro es marrón.", translation: "Моя собака коричневая.", source: "tatoeba:13358417" }
+  - { text: "Son de color marrón.", translation: "Они коричневого цвета.", source: "tatoeba:3339306" }
+es-p-6110:  # Vivo solo.
+  - { text: "Yo vivo solo.", translation: "Я живу один.", source: "tatoeba:3099260" }
+es-p-6107:  # ¿En qué piso vives?
+  - { text: "¿En qué piso vives ahora?", translation: "На каком этаже ты сейчас живёшь?", source: "tatoeba:5384988" }
+es-p-6108:  # ¿Hay ascensor?
+  - { text: "No hay ascensor en el edificio.", translation: "В здании нет лифта.", source: "tatoeba:959855" }
+es-p-0006:  # ¿Dónde está el baño?
+  - { text: "\"¿Dónde está el baño?\" \"A la izquierda.\"", translation: "Где туалет? Налево.", source: "tatoeba:5428278" }
+es-p-6109:  # ¿Está lejos?
+  - { text: "Está lejos de aquí.", translation: "Это далеко отсюда.", source: "tatoeba:456110" }
+es-p-2242:  # al lado de
+  - { text: "Tom vive al lado de la iglesia.", translation: "Том живёт рядом с церковью.", source: "tatoeba:13378567" }
+  - { text: "Hay una iglesia al lado de mi casa.", translation: "У меня рядом с домом церковь.", source: "tatoeba:842001" }
+  - { text: "Vivo al lado de la juguetería.", translation: "Я живу рядом с магазином игрушек.", source: "tatoeba:1084699" }
+es-w-1267:  # piso
+  - { text: "¿En qué piso vives?", translation: "На каком этаже ты живёшь?", source: "tatoeba:1408394" }
+  - { text: "¿En qué piso estamos?", translation: "На каком мы этаже?", source: "tatoeba:2181555" }
+  - { text: "¿Qué piso es?", translation: "Какой это этаж?", source: "tatoeba:1625137" }
+es-w-2153:  # edificio
+  - { text: "¿Qué es ese edificio?", translation: "Что это за здание?", source: "tatoeba:2397504" }
+  - { text: "Vivo en ese edificio.", translation: "Я живу в том здании.", source: "tatoeba:2623634" }
+  - { text: "Tom está en el edificio.", translation: "Том находится в здании.", source: "tatoeba:2733963" }
+es-w-0090:  # habitación
+  - { text: "Sal de tu habitación.", translation: "Выйди из своей комнаты.", source: "tatoeba:1865604" }
+  - { text: "¿Es esa tu habitación?", translation: "Это твоя комната?", source: "tatoeba:1081862" }
+es-w-0553:  # dormitorio
+  - { text: "Aquí está el dormitorio.", translation: "Вот спальня.", source: "tatoeba:13203382" }
+  - { text: "¿Su dormitorio es grande?", translation: "У Вас большая спальня?", source: "tatoeba:10625438" }
+  - { text: "¿Tu dormitorio es grande?", translation: "У тебя большая спальня?", source: "tatoeba:10625439" }
+es-w-1269:  # salón
+  - { text: "El sofá es para el salón.", translation: "Диван для гостиной.", source: "tatoeba:11816286" }
+  - { text: "En mi salón hay una alfombra.", translation: "У меня в гостиной есть ковёр.", source: "tatoeba:12928944" }
+es-w-0133:  # cocina
+  - { text: "Está en la cocina.", translation: "Он на кухне.", source: "tatoeba:434935" }
+  - { text: "Esta es mi cocina.", translation: "Это моя кухня.", source: "tatoeba:463315" }
+  - { text: "¡Sal de la cocina!", translation: "Выйди из кухни!", source: "tatoeba:2008773" }
+es-w-1268:  # baño
+  - { text: "El baño está por ahí.", translation: "Туалет вон там.", source: "tatoeba:1507726" }
+es-w-1531:  # balcón
+  - { text: "Hay un banco en el balcón.", translation: "На балконе есть скамейка.", source: "tatoeba:1611081" }
+  - { text: "Desayuné en el balcón.", translation: "Я позавтракал на балконе.", source: "tatoeba:7247569" }
+es-w-0253:  # jardín
+  - { text: "No en mi jardín.", translation: "Только не у меня в саду.", source: "tatoeba:5015711" }
+  - { text: "Estoy en el jardín.", translation: "Я в саду.", source: "tatoeba:1321020" }
+  - { text: "El jardín es bonito.", translation: "Сад красивый.", source: "tatoeba:1918274" }
+es-w-1270:  # puerta
+  - { text: "Llaman a la puerta.", translation: "Звонят в дверь.", source: "tatoeba:578954" }
+  - { text: "¿Puedes cerrar la puerta?", translation: "Можешь закрыть дверь?", source: "tatoeba:1415462" }
+  - { text: "¿Puede abrir esta puerta?", translation: "Вы можете открыть эту дверь?", source: "tatoeba:3564865" }
+es-w-0177:  # ventana
+  - { text: "Esto es una ventana.", translation: "Это окно.", source: "tatoeba:7694522" }
+  - { text: "¿Puede abrir la ventana?", translation: "Вы можете открыть окно?", source: "tatoeba:769473" }
+  - { text: "Puedes abrir la ventana.", translation: "Можешь открыть окно.", source: "tatoeba:1289826" }
+es-w-0215:  # pared
+  - { text: "Hay un mapa en la pared.", translation: "На стене висит карта.", source: "tatoeba:561056" }
+  - { text: "El mapa está en la pared.", translation: "Карта на стене.", source: "tatoeba:1134300" }
+  - { text: "¿De qué color es esa pared?", translation: "Какого цвета эта стена?", source: "tatoeba:10602461" }
+es-w-1271:  # suelo
+  - { text: "El suelo está frío.", translation: "Пол холодный.", source: "tatoeba:3788589" }
+  - { text: "¡Todo el mundo al suelo!", translation: "Все на пол!", source: "tatoeba:5115719" }
+es-w-0378:  # escalera
+  - { text: "La escalera está lista para usar.", translation: "Лестница готова к использованию.", source: "tatoeba:4646638" }
+  - { text: "Ya es hora de comprar una escalera.", translation: "Пора покупать лестницу.", source: "tatoeba:13346126" }
+  - { text: "Cuidado con la escalera.", translation: "Осторожно с лестницей.", source: "tatoeba:6589714" }
+es-w-0562:  # ascensor
+  - { text: "¿Hay un ascensor?", translation: "Лифт есть?", source: "tatoeba:5130088" }
+  - { text: "No puede fumar en un ascensor.", translation: "В лифте нельзя курить.", source: "tatoeba:2052078" }
+es-w-0374:  # vecino
+  - { text: "Él es mi vecino.", translation: "Он мой сосед.", source: "tatoeba:784550" }
+  - { text: "Tom es mi vecino.", translation: "Том — мой сосед.", source: "tatoeba:2382895" }
+  - { text: "Yo soy tu vecino.", translation: "Я твой сосед.", source: "tatoeba:5364097" }
+es-w-0127:  # mesa
+  - { text: "Esta es mi mesa.", translation: "Это мой стол.", source: "tatoeba:2684536" }
+  - { text: "Esta es una mesa.", translation: "Это стол.", source: "tatoeba:1284268" }
+  - { text: "¿Dónde está la mesa?", translation: "Где стол?", source: "tatoeba:5227687" }
+es-w-0214:  # silla
+  - { text: "Estás en mi silla.", translation: "Ты сидишь на моём месте.", source: "tatoeba:3037426" }
+  - { text: "¿Está libre esta silla?", translation: "Этот стул свободен?", source: "tatoeba:12140617" }
+  - { text: "Es una silla.", translation: "Это стул.", source: "tatoeba:3203242" }
+es-w-0108:  # cama
+  - { text: "¡Sal de la cama!", translation: "Вставай с постели.", source: "tatoeba:1289070" }
+  - { text: "Estoy en la cama.", translation: "Я в кровати.", source: "tatoeba:2110673" }
+  - { text: "Tom está en cama.", translation: "Том в постели.", source: "tatoeba:3116952" }
+es-w-0466:  # sofá
+  - { text: "¿Cuánto cuesta este sofá?", translation: "Сколько стоит этот диван?", source: "tatoeba:491168" }
+  - { text: "Yo no tengo sofá en casa.", translation: "У меня дома нет дивана.", source: "tatoeba:6816402" }
+  - { text: "Dormí en el sofá.", translation: "Я спал на диване.", source: "tatoeba:4388836" }
+es-w-0380:  # armario
+  - { text: "El armario está lleno.", translation: "Этот шкаф полон.", source: "tatoeba:6814525" }
+  - { text: "Hay un armario en cada habitación.", translation: "В каждом номере есть шкаф.", source: "tatoeba:6816308" }
+  - { text: "Tom tiene un armario grande en su dormitorio.", translation: "У Тома в спальне есть большой шкаф.", source: "tatoeba:1703189" }
+es-w-2195:  # estantería
+  - { text: "Tengo la estantería llena de libros.", translation: "У меня полный стеллаж книг.", source: "tatoeba:6816378" }
+  - { text: "Tienes demasiados libros en la estantería.", translation: "У тебя чересчур много книг на полке.", source: "tatoeba:1171961" }
+  - { text: "Él puso el libro en la estantería.", translation: "Он положил книгу на полку.", source: "tatoeba:1418692" }
+es-w-0886:  # lámpara
+  - { text: "La lámpara está quemada.", translation: "Лампа перегорела.", source: "tatoeba:1054122" }
+  - { text: "Yo necesito una lámpara.", translation: "Мне нужна лампа.", source: "tatoeba:4612906" }
+es-w-0383:  # espejo
+  - { text: "¿Dónde está el espejo?", translation: "Где зеркало?", source: "tatoeba:4355415" }
+  - { text: "El espejo está muy sucio.", translation: "Зеркало очень грязное.", source: "tatoeba:6816414" }
+es-w-1334:  # nevera
+  - { text: "No tengo nada en la nevera.", translation: "У меня в холодильнике ничего нет.", source: "tatoeba:3295544" }
+  - { text: "¿Hay algo de beber en la nevera?", translation: "В холодильнике есть что-нибудь выпить?", source: "tatoeba:2431168" }
+  - { text: "La nevera está sucia.", translation: "Холодильник грязный.", source: "tatoeba:740579" }
+es-w-0471:  # ducha
+  - { text: "La ducha está libre.", translation: "Душ свободен.", source: "tatoeba:6674875" }
+  - { text: "Ellas están en la ducha.", translation: "Они в душе.", source: "tatoeba:1690722" }
+es-w-0176:  # llave
+  - { text: "Esa es la llave.", translation: "Это ключ.", source: "tatoeba:4767324" }
+  - { text: "Esta es su llave.", translation: "Это его ключ.", source: "tatoeba:2230045" }
+  - { text: "No tengo la llave.", translation: "У меня нет ключа.", source: "tatoeba:2379191" }
+es-w-1284:  # encima
+  - { text: "Tu taza está encima de la mesa.", translation: "Твоя чашка на столе.", source: "tatoeba:1580331" }
+  - { text: "Hay un gato encima de la silla.", translation: "На стуле кот.", source: "tatoeba:1689429" }
+es-w-1285:  # debajo
+  - { text: "Estoy debajo del árbol.", translation: "Я под деревом.", source: "tatoeba:2717713" }
+  - { text: "Está debajo de la mesa.", translation: "Он под столом.", source: "tatoeba:3147754" }
+  - { text: "Está debajo de la silla.", translation: "Он под стулом.", source: "tatoeba:2105162" }
+es-w-1282:  # delante
+  - { text: "El jardín está delante de la casa.", translation: "Сад находится перед домом.", source: "tatoeba:2187908" }
+es-w-1283:  # detrás
+  - { text: "Hay un parque detrás del cine.", translation: "За кинотеатром парк.", source: "tatoeba:1097323" }
+  - { text: "Detrás del cine hay un parque.", translation: "За кинотеатром есть парк.", source: "tatoeba:1923492" }
+es-w-1213:  # entre
+  - { text: "Nagoya está entre Tokio y Osaka.", translation: "Нагоя находится между Токио и Осакой.", source: "tatoeba:1068515" }
+  - { text: "Usted está entre amigos.", translation: "Вы среди друзей.", source: "tatoeba:2773405" }
+es-w-0034:  # cerca
+  - { text: "Vive cerca de aquí.", translation: "Он живёт недалеко отсюда.", source: "tatoeba:575544" }
+  - { text: "Vivo cerca del mar.", translation: "Я живу рядом с морем.", source: "tatoeba:1912566" }
+es-w-0088:  # lejos
+  - { text: "Él vino de lejos.", translation: "Он приехал издалека.", source: "tatoeba:1250888" }
+  - { text: "No está tan lejos.", translation: "Это не так далеко.", source: "tatoeba:499618" }
+  - { text: "No viven muy lejos.", translation: "Они живут неподалёку.", source: "tatoeba:2017018" }
+es-w-1222:  # allí
+  - { text: "Allí no hay nada.", translation: "Там ничего нет.", source: "tatoeba:691079" }
+  - { text: "Tom ya está allí.", translation: "Том уже там.", source: "tatoeba:9706718" }
+  - { text: "Él vive allí solo.", translation: "Он живёт там один.", source: "tatoeba:539891" }
+es-w-1168:  # primero
+  - { text: "Usted es el primero.", translation: "Вы первый.", source: "tatoeba:13414671" }
+  - { text: "Vivo en el primer piso.", translation: "Я живу на первом этаже.", source: "tatoeba:1707917" }
+es-w-1169:  # segundo
+  - { text: "Soy el segundo de tres hijos.", translation: "Я второй из троих детей.", source: "tatoeba:1857104" }
+  - { text: "Hoy es el segundo día del mes.", translation: "Сегодня второе число месяца.", source: "tatoeba:4096585" }
+  - { text: "Febrero es el segundo mes del año.", translation: "Февраль - второй месяц года.", source: "tatoeba:10091847" }
+es-w-1170:  # tercero
+  - { text: "Era el tercero de la cola.", translation: "Я был третьим в очереди.", source: "tatoeba:5864189" }
+  - { text: "Estamos en el tercer piso.", translation: "Мы на третьем этаже.", source: "tatoeba:7745768" }
+es-w-2311:  # cuarto
+  - { text: "Este es mi cuarto.", translation: "Это моя комната.", source: "tatoeba:3001345" }
+  - { text: "¿Es este tu cuarto?", translation: "Это твоя комната?", source: "tatoeba:5029046" }
+  - { text: "Mi habitación está en el cuarto piso.", translation: "Моя комната на четвёртом этаже.", source: "tatoeba:1643993" }
+es-w-2312:  # quinto
+  - { text: "Vivo en el quinto piso.", translation: "Я живу на пятом этаже.", source: "tatoeba:1184059" }
+  - { text: "Mayo es el quinto mes del año.", translation: "Май — пятый месяц года.", source: "tatoeba:6024109" }
+  - { text: "El quinto mes del año es mayo.", translation: "Пятый месяц года — май.", source: "tatoeba:14065844" }
+es-w-2360:  # planta
+  - { text: "Es una planta.", translation: "Это растение.", source: "tatoeba:3027641" }
+  - { text: "Estamos en la tercera planta.", translation: "Мы на третьем этаже.", source: "tatoeba:7726605" }
+  - { text: "En la tercera planta no hay oficinas.", translation: "На третьем этаже нет офисов.", source: "tatoeba:6766731" }
+es-w-6112:  # esto
+  - { text: "Esto no es caro.", translation: "Это не дорого.", source: "tatoeba:1216399" }

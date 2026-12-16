@@ -1,0 +1,83 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2011"
+cefr: "A1"
+order: 2011
+title: "Alto, alta, altos: прилагательные; muy и mucho"
+explanation:
+  ru: |
+    Прилагательное согласуется с существительным в **роде** и **числе** и обычно стоит **после** него:
+    *un chico alto, una chica alta, unos chicos altos, unas chicas altas*.
+
+    - на **-o** — четыре формы: *alto, alta, altos, altas*; *rojo, roja, rojos, rojas*
+    - на **-e** или на согласную — одна форма для обоих родов, во мн. ч. + **-s** / **-es**:
+      *un hombre inteligente, una mujer inteligente*; *azul → azules, gris → grises*
+    - исключения — национальности и слова на **-or**: *español → española* (юнит 2), *trabajador → trabajadora*
+    - если в группе есть мужчина — мужской род: *Ana y Pedro son altos.*
+
+    Цвета — тоже прилагательные: *el coche rojo, la casa roja, los ojos azules*.
+
+    **muy** = «очень» перед прилагательным или наречием, не меняется: *muy alto, muy simpática, muy bien*.
+    **mucho** = «много» или «очень сильно»:
+    - после глагола не меняется: *Trabajo mucho.* — Я много работаю.
+    - перед существительным согласуется: *mucho trabajo, muchos amigos, muchas hermanas*.
+comparison:
+  ru: |
+    В русском прилагательное тоже меняется (высокий, высокая, высокие), но в испанском оно чаще стоит **после** существительного: *una casa grande* — большой дом.
+    Русское «очень» переводится двумя словами: «очень высокий» — *muy alto*, а «очень люблю» — *quiero mucho*. *muy* с глаголом не ставят.
+examples:
+- text: "Ella es muy guapa."
+  translation: "Она очень красивая."
+  source: "tatoeba:488851"
+- text: "Tengo una casa roja."
+  translation: "У меня красный дом."
+  source: "tatoeba:2717715"
+- text: "Mary es una chica muy simpática."
+  translation: "Мэри очень милая девушка."
+  source: "tatoeba:5714773"
+- text: "Trabajo mucho."
+  translation: "Я много работаю."
+  source: "tatoeba:1836360"
+exercises:
+- type: "cloze"
+  text: "Mi hermana es ___."
+  answer: "alta"
+  hint: "alto"
+  translation: "Моя сестра высокая."
+- type: "cloze"
+  text: "Tengo dos perros ___."
+  answer: "negros"
+  hint: "negro"
+  translation: "У меня две чёрные собаки."
+- type: "cloze"
+  text: "Mis padres son muy ___."
+  answer: "simpáticos"
+  hint: "simpático"
+  translation: "Мои родители очень приятные люди."
+- type: "cloze"
+  text: "Tengo dos coches ___."
+  answer: "grises"
+  hint: "gris"
+  translation: "У меня две серые машины."
+- type: "cloze"
+  text: "Ana y Pedro son ___."
+  answer: "altos"
+  hint: "alto"
+  translation: "Ана и Педро высокие."
+- type: "cloze"
+  text: "Ella es ___ inteligente."
+  answer: "muy"
+  hint: "muy / mucho"
+  translation: "Она очень умная."
+- type: "cloze"
+  text: "Mi padre trabaja ___."
+  answer: "mucho"
+  hint: "muy / mucho"
+  translation: "Мой отец много работает."
+- type: "cloze"
+  text: "Tengo ___ amigos en Madrid."
+  answer: "muchos"
+  hint: "mucho"
+  translation: "У меня много друзей в Мадриде."
