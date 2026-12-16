@@ -5,6 +5,7 @@ import type { Db } from "./db";
 import type { BotContext } from "./feature";
 import type { Telegram } from "./telegram";
 import { learnerItems, timezone } from "./profile";
+import { syncEsParking } from "./es-course";
 
 const MORNING_WINDOW_MIN = 180; // if the morning cron is missed, still send until 3 h later
 const EVENING_WINDOW_MIN = 120;
@@ -107,6 +108,7 @@ export async function sendMorning(db: Db, tg: Telegram, chatId: string, webAppUr
   const [introduced, prefs] = await Promise.all([db.introducedItemIds(), getPrefs(db)]);
   const fresh = pickNewItems(learnerItems(), introduced, prefs.new_per_day);
   await ensureCards(db, now);
+  await syncEsParking(db, db.raw, now.getTime());
   const due = await db.dueCards(now.getTime(), prefs.max_review_polls, "recog"); // polls test meanings only
   const dueTotal = await db.countDue(now.getTime());
 

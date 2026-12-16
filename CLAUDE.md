@@ -30,6 +30,11 @@ sentences are written, not from Tatoeba (exception for `content/uk/` only); chec
 `uk` is **not** in `LANGS`: own tables (`uk_*`, migrations 0014–0015), own Worker feature (`features/ukrainian.ts`, API only) —
 never write to `card_state` / `activity_day` from it.
 
+## Spanish from the basics (since Dec 2026)
+Spanish is now the priority; the learner rates their level as ~0. Plan, decisions and status: **`docs/ES-PLAN.md`** (A0 → A2
+course `es-basics` on the «Курс» machinery, old Spanish cards parked, course explanations and meanings in **Russian**,
+~20 min/day + one «➕ Ещё» button). Default behaviour is unchanged until the `es.course: basics` switch is on.
+
 ## Conventions that matter
 - **Explanation language:** Lithuanian → **Russian**; Spanish/French → **English**. **Bot and Mini App UI strings: Russian.**
 - **Accuracy over volume** for all learning content. Every form, translation and rule is learned as correct by a real person.

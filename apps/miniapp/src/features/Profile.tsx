@@ -1,6 +1,6 @@
 // Streak on the home screen; stats (30-day calendar, retention) and settings (new words, reminders, reverse cards).
 import { useEffect, useState } from "react";
-import { activeLangs, getSettings, getStats, saveSettings, type Lang, type Prefs, type Stats } from "../api";
+import { activeLangs, getEsCourse, getSettings, getStats, saveSettings, setEsCourse, type Lang, type Prefs, type Stats } from "../api";
 import type { MiniFeature } from "../features";
 import { FLAG } from "../flags";
 import { haptic } from "../telegram";
@@ -29,11 +29,26 @@ function Screen({ close }: { close: () => void }) {
   const [stats, setStats] = useState<Stats | null>(null);
   const [prefs, setPrefs] = useState<Prefs | null>(null);
   const [saved, setSaved] = useState<string | null>(null);
+  const [esCourse, setEsCourseOn] = useState<boolean | null>(null);
 
   useEffect(() => {
     getStats().then(setStats, () => undefined);
     getSettings().then((r) => setPrefs(r.prefs), () => undefined);
+    getEsCourse().then((r) => setEsCourseOn(r.on), () => undefined);
   }, []);
+
+  /** Spanish from the basics on/off: also changes new words per day (ES 8 / LT 0, or back), so the settings reload. */
+  const switchEsCourse = async (on: boolean) => {
+    haptic("tap");
+    try {
+      setEsCourseOn((await setEsCourse(on)).on);
+      setPrefs((await getSettings()).prefs);
+      setSaved(on ? "Курс испанского включён ✓" : "Курс выключен, старые карточки вернулись ✓");
+    } catch (e) {
+      setSaved(`Не сохранилось: ${String(e)}`);
+    }
+    setTimeout(() => setSaved(null), 2000);
+  };
 
   const save = async (patch: Partial<Prefs>) => {
     haptic("tap");
@@ -98,6 +113,14 @@ function Screen({ close }: { close: () => void }) {
               <Stepper value={prefs.new_per_day[l] ?? 0} min={0} max={30} onChange={(v) => void save({ new_per_day: { [l]: v } })} />
             </div>
           ))}
+          {esCourse !== null && activeLangs().includes("es") && (
+            <label className="setting">
+              <span>
+                🇪🇸 Испанский: курс с нуля <span className="hint small">(старые испанские карточки отложены до своего юнита)</span>
+              </span>
+              <input type="checkbox" checked={esCourse} onChange={(e) => void switchEsCourse(e.target.checked)} />
+            </label>
+          )}
           {activeLangs().map((l) => (
             <label className="setting" key={`r-${l}`}>
               <span>

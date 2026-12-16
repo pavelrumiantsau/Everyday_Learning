@@ -1,0 +1,82 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2008"
+cefr: "A1"
+order: 2008
+title: "Tener: «у меня есть», возраст и множественное число"
+explanation:
+  ru: |
+    **tener** (иметь) — неправильный глагол, его стоит выучить целиком:
+    - **tengo**, **tienes**, **tiene**
+    - **tenemos**, **tenéis**, **tienen**
+
+    «У меня есть» = *tengo*: *Tengo un hermano.* — У меня есть брат.
+    **Возраст** тоже с *tener*: *Tengo treinta años.* — Мне тридцать лет. *¿Cuántos años tienes?* — Сколько тебе лет?
+
+    **Множественное число существительных:**
+    - после гласной **+s**: hermano → hermano**s**, casa → casa**s**
+    - после согласной **+es**: móvil → móvil**es**, ciudad → ciudad**es**, profesor → profesor**es**
+    - **-z → -ces**: vez → ve**ces**
+    - знак ударения может появиться или пропасть: joven → j**ó**venes, alemán → aleman**es**
+comparison:
+  ru: |
+    В русском «у меня есть», а в испанском — «я имею», как в английском *I have*. И возраст: не «мне 30 лет», а «я имею 30 лет» — *tengo 30 años*, никогда не *soy 30*.
+examples:
+- text: "Tengo dieciocho años."
+  translation: "Мне 18 лет."
+  source: "tatoeba:631763"
+- text: "¿Cuántos años tienes?"
+  translation: "Сколько тебе лет?"
+  source: "tatoeba:2851"
+- text: "Tengo un hermano."
+  translation: "У меня есть брат."
+  source: "tatoeba:508421"
+- text: "Tenemos dos hijos."
+  translation: "У нас два сына."
+  source: "tatoeba:1055460"
+- text: "Tenemos dos gatos."
+  translation: "У нас два кота."
+  source: "tatoeba:13495973"
+exercises:
+- type: "cloze"
+  text: "Yo ___ treinta años."
+  answer: "tengo"
+  hint: "tener"
+  translation: "Мне тридцать лет."
+- type: "cloze"
+  text: "¿Cuántos años ___?"
+  answer: "tienes"
+  hint: "tener (tú)"
+  translation: "Сколько тебе лет?"
+- type: "cloze"
+  text: "Mi hermano ___ un gato."
+  answer: "tiene"
+  hint: "tener"
+  translation: "У моего брата есть кот."
+- type: "cloze"
+  text: "Nosotros ___ dos hijos."
+  answer: "tenemos"
+  hint: "tener"
+  translation: "У нас двое детей."
+- type: "cloze"
+  text: "Ellos ___ tres perros."
+  answer: "tienen"
+  hint: "tener"
+  translation: "У них три собаки."
+- type: "cloze"
+  text: "Tengo dos ___."
+  answer: "teléfonos"
+  hint: "teléfono"
+  translation: "У меня два телефона."
+- type: "cloze"
+  text: "Madrid y Barcelona son ___ grandes."
+  answer: "ciudades"
+  hint: "ciudad"
+  translation: "Мадрид и Барселона — большие города."
+- type: "cloze"
+  text: "Mis hermanos son ___."
+  answer: "profesores"
+  hint: "profesor"
+  translation: "Мои братья — учителя."

@@ -4,7 +4,7 @@ import { tg } from "./telegram";
 export type Lang = "lt" | "es" | "fr";
 /** `learning`: new words not learned yet («Учить новые слова»); they are not part of `due`. */
 /** `langs`: the languages this learner studies; `needsSetup`: a personal copy whose setup wizard isn't answered yet. */
-export interface Session { day: string; reviewsToday: number; newToday: number; due: number; learning: number; known: Partial<Record<Lang, number>>; langs: Lang[]; needsSetup: boolean; course: boolean; strictLetters: boolean }
+export interface Session { day: string; reviewsToday: number; newToday: number; due: number; learning: number; known: Partial<Record<Lang, number>>; langs: Lang[]; needsSetup: boolean; course: boolean; esCourse?: boolean; strictLetters: boolean }
 export interface WordCard { cardId: string; kind: "recog" | "forms" | "prod"; lang: Lang; item: Item }
 /** Grammar exercise card (lt-g-0001:cloze1), created when a lesson is marked done. */
 export interface ClozeCard { cardId: string; kind: "cloze"; lang: Lang; lessonId: string; lessonTitle: string; exercise: Exercise }
@@ -255,7 +255,8 @@ export const getProfile = () => call<ProfileState>("/profile");
 export const saveProfile = (answers: { profile: LearnerProfile; morning: string; evening: string; min_day_answers: number }) =>
   call<{ ok: true }>("/profile", { method: "POST", body: JSON.stringify(answers) });
 
-// --- Lithuanian foundation course (personal copies) ---
+// --- «Курс»: Lithuanian foundation course (personal copies) and Spanish from the basics (docs/ES-PLAN.md) ---
+export type CourseLang = "lt" | "es";
 export interface UnitProgress {
   id: string;
   words: { total: number; learned: number; introduced: number };
@@ -267,7 +268,7 @@ export interface UnitProgress {
   complete: boolean;
 }
 export interface CourseUnitSummary { id: string; stage: "sounds" | "A1" | "A2" | "exam"; title: string; topic: number | null; can_do: string[]; progress: UnitProgress }
-export interface CourseOverview { units: CourseUnitSummary[]; current: string | null; passPercent: number; checkSize: number }
+export interface CourseOverview { lang: CourseLang; units: CourseUnitSummary[]; current: string | null; passPercent: number; checkSize: number }
 export interface UnitDetail {
   unit: { id: string; stage: string; title: string; can_do: string[] };
   words: { id: string; text: string; stress: string | null; meaning: string; introduced: boolean; learned: boolean }[];
@@ -288,7 +289,10 @@ export interface ListeningItem {
   questions: { q: string; options: string[]; answer: number }[];
 }
 export const getListening = (id: string) => call<ListeningItem>(`/course/listening/${id}`);
-export const getCourse = () => call<CourseOverview>("/course");
+export const getCourse = (lang: CourseLang) => call<CourseOverview>(`/course?lang=${lang}`);
+/** Spanish from the basics: the switch. Off → parked Spanish cards come back and new words per day are restored. */
+export const getEsCourse = () => call<{ on: boolean; since: number | null }>("/es-course");
+export const setEsCourse = (on: boolean) => call<{ on: boolean; since: number | null }>("/es-course", { method: "PUT", body: JSON.stringify({ on }) });
 export const getUnit = (id: string) => call<UnitDetail>(`/course/units/${id}`);
 export const saveUnitCheck = (id: string, correct: number, total: number) =>
   call<{ score: number; passed: boolean }>(`/course/units/${id}/check`, { method: "POST", body: JSON.stringify({ correct, total }) });

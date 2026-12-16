@@ -1,60 +1,63 @@
-// Lithuanian foundation course (docs/EXTENSION-PLAN.md §6.3): the Mini App's «Курс» screen. Only for learners on the
-// foundation course of a personal copy; everyone else gets 404 (the original bot never sees the course).
+// «Курс» in the Mini App: the Lithuanian foundation course (docs/EXTENSION-PLAN.md §6.3, learners on it in a personal
+// copy) and Spanish from the basics (docs/ES-PLAN.md, the `es_course` switch). `?lang=lt|es` picks one; a course the
+// learner doesn't follow gets 404.
+//   GET/PUT /api/es-course               the Spanish switch: {on} → {on, since}
 //   GET  /api/course                     units with progress and the current unit
 //   GET  /api/course/units/:id           one unit: words, lessons, texts with their state
 //   POST /api/course/units/:id/check     {correct, total} → unit-check score (best is kept)
 //   GET  /api/course/listening/:id       a listening dialogue or announcement (audio /audio/lt/<id>.mp3)
 //   POST /api/course/units/:id/known     «Я это знаю»: words marked known (as in placement), lessons done without cards,
 //                                        the unit counted as passed
-import { currentUnit, PASS_PERCENT, UNIT_CHECK_SIZE, unitProgress, type CourseUnit, type UnitState } from "@el/core";
-import { Hono } from "hono";
-import { COURSE, EXAM_BY_ID, ITEM_BY_ID, LESSON_BY_ID, LISTENING_BY_ID, TASK_BY_ID, TEXT_BY_ID } from "../content";
+import { currentUnit, PASS_PERCENT, UNIT_CHECK_SIZE, unitProgress, type Course, type CourseLang } from "@el/core";
+import { Hono, type Context } from "hono";
+import { EXAM_BY_ID, ITEM_BY_ID, LESSON_BY_ID, LISTENING_BY_ID, TASK_BY_ID, TEXT_BY_ID } from "../content";
 import { Db } from "../db";
+import { courseFor, esCourseSince, onEsBasics, switchEsCourse, syncEsParking, unitState } from "../es-course";
 import type { Feature } from "../feature";
 import { onFoundation } from "../profile";
 import { savePlacement } from "./placement";
-import { examsPassed } from "./exams";
 import { bestScores } from "./tasks";
 
-async function unitState(db: Db, d1: D1Database): Promise<UnitState> {
-  const [introduced, learned, lessons, texts, checks, passed] = await Promise.all([
-    db.introducedItemIds(),
-    db.learnedItemIds(),
-    d1.prepare("SELECT lesson_id FROM grammar_done").all<{ lesson_id: string }>(),
-    d1.prepare("SELECT DISTINCT text_id FROM reading_done").all<{ text_id: string }>(),
-    d1.prepare("SELECT unit_id, best FROM course_check").all<{ unit_id: string; best: number }>(),
-    examsPassed(d1),
-  ]);
-  return {
-    introduced,
-    learned,
-    lessonsDone: new Set(lessons.results.map((r) => r.lesson_id)),
-    textsRead: new Set(texts.results.map((r) => r.text_id)),
-    checks: new Map(checks.results.map((r) => [r.unit_id, r.best])),
-    examsPassed: passed,
-  };
-}
-
-const unitOf = (id: string): CourseUnit | undefined => COURSE?.units.find((u) => u.id === id);
+/** A unit id names its course (es-u01 → Spanish); else `?lang=lt|es`; else the Lithuanian foundation course if on, else Spanish. */
+const langOf = (c: Context): CourseLang => {
+  const unit = /\/course\/units\/([^/]+)/.exec(c.req.path)?.[1];
+  if (unit) return unit.startsWith("es-") ? "es" : "lt";
+  const q = c.req.query("lang");
+  return q === "lt" || q === "es" ? q : onFoundation() ? "lt" : "es";
+};
+const courseOf = (c: Context): Course => courseFor(langOf(c), onFoundation())!;
 
 const api = new Hono<{ Bindings: Env }>();
 
-api.use("/course/*", async (c, next) => (onFoundation() ? next() : c.json({ error: "no course" }, 404)));
-api.use("/course", async (c, next) => (onFoundation() ? next() : c.json({ error: "no course" }, 404)));
+api.use("/course/*", async (c, next) => (courseFor(langOf(c), onFoundation()) ? next() : c.json({ error: "no course" }, 404)));
+api.use("/course", async (c, next) => (courseFor(langOf(c), onFoundation()) ? next() : c.json({ error: "no course" }, 404)));
+
+/** Spanish from the basics: the switch (Mini App ⚙️). Off → parked Spanish cards are back, new words per day restored. */
+api.get("/es-course", (c) => c.json({ on: onEsBasics(), since: esCourseSince() }));
+api.put("/es-course", async (c) => {
+  const body = await c.req.json<{ on?: unknown }>().catch(() => ({}) as { on?: unknown });
+  if (typeof body.on !== "boolean") return c.json({ error: "on must be true or false" }, 400);
+  const db = new Db(c.env.DB);
+  await switchEsCourse(db, body.on);
+  await syncEsParking(db, c.env.DB);
+  return c.json({ on: onEsBasics(), since: esCourseSince() });
+});
 
 api.get("/course", async (c) => {
-  const state = await unitState(new Db(c.env.DB), c.env.DB);
-  const units = COURSE!.units.map((u) => ({ id: u.id, stage: u.stage, title: u.title, topic: u.topic ?? null, can_do: u.can_do, progress: unitProgress(u, state) }));
-  return c.json({ units, current: currentUnit(units.map((u) => u.progress)), passPercent: PASS_PERCENT, checkSize: UNIT_CHECK_SIZE });
+  const course = courseOf(c);
+  const state = await unitState(new Db(c.env.DB), c.env.DB, course);
+  const units = course.units.map((u) => ({ id: u.id, stage: u.stage, title: u.title, topic: u.topic ?? null, can_do: u.can_do, progress: unitProgress(u, state) }));
+  return c.json({ lang: langOf(c), units, current: currentUnit(units.map((u) => u.progress)), passPercent: PASS_PERCENT, checkSize: UNIT_CHECK_SIZE });
 });
 
 api.get("/course/units/:id", async (c) => {
-  const u = unitOf(c.req.param("id"));
+  const course = courseOf(c);
+  const u = course.units.find((x) => x.id === c.req.param("id"));
   if (!u) return c.json({ error: "unknown unit" }, 404);
-  const state = await unitState(new Db(c.env.DB), c.env.DB);
+  const state = await unitState(new Db(c.env.DB), c.env.DB, course);
   const words = [...u.phrases, ...u.words].flatMap((id) => {
     const it = ITEM_BY_ID.get(id);
-    return it ? [{ id, text: it.text, stress: it.stress ?? null, meaning: it.meaning.ru ?? "", introduced: state.introduced.has(id), learned: state.learned.has(id) }] : [];
+    return it ? [{ id, text: it.text, stress: it.stress ?? null, meaning: it.meaning.ru ?? it.meaning.en ?? "", introduced: state.introduced.has(id), learned: state.learned.has(id) }] : [];
   });
   const lessons = u.lessons.map((id) => ({ id, title: LESSON_BY_ID.get(id)?.title ?? id, done: state.lessonsDone.has(id) }));
   const texts = u.texts.map((id) => ({ id, title: TEXT_BY_ID.get(id)?.title ?? id, read: state.textsRead.has(id) }));
@@ -81,7 +84,7 @@ api.get("/course/listening/:id", (c) => {
 });
 
 api.post("/course/units/:id/check", async (c) => {
-  const u = unitOf(c.req.param("id"));
+  const u = courseOf(c).units.find((x) => x.id === c.req.param("id"));
   if (!u) return c.json({ error: "unknown unit" }, 404);
   const body = await c.req.json<{ correct?: number; total?: number }>().catch(() => ({}) as { correct?: number; total?: number });
   const total = Number(body.total), correct = Number(body.correct);
@@ -98,7 +101,8 @@ api.post("/course/units/:id/check", async (c) => {
 });
 
 api.post("/course/units/:id/known", async (c) => {
-  const u = unitOf(c.req.param("id"));
+  const course = courseOf(c);
+  const u = course.units.find((x) => x.id === c.req.param("id"));
   if (!u) return c.json({ error: "unknown unit" }, 404);
   const db = new Db(c.env.DB);
   const now = new Date();
@@ -112,7 +116,7 @@ api.post("/course/units/:id/known", async (c) => {
   )
     .bind(u.id, now.getTime())
     .run();
-  return c.json({ progress: unitProgress(u, await unitState(db, c.env.DB)) });
+  return c.json({ progress: unitProgress(u, await unitState(db, c.env.DB, course)) });
 });
 
 export const course: Feature = { id: "course", api };

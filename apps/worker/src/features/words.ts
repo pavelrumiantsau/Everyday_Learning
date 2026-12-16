@@ -35,7 +35,7 @@ api.get("/words", async (c) => {
       id: r.item_id,
       text: item.text,
       stress: item.stress ?? null,
-      meaning: item.meaning[expl] ?? "",
+      meaning: item.meaning.ru ?? item.meaning[expl] ?? "", // Russian first, as on the cards (Spanish course words have it)
       learned: r.learned === 1,
       due: r.due >= RETIRED_FROM ? null : r.due,
       fromReading: ownById.has(r.item_id),

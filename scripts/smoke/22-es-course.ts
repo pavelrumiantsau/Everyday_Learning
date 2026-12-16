@@ -1,0 +1,57 @@
+import type { Smoke } from "./context.ts";
+
+// Spanish from the basics (docs/ES-PLAN.md) on the owner's Worker. smoke.ts switches the course off before the other
+// checks (the owner's deployment switches it on by itself); here it is switched on: new words ES 8 / LT 0, Spanish cards
+// outside the reached units parked («отложено»), new Spanish words only from the course, Lithuanian rule days → Spanish.
+// Switching off brings everything back.
+export default async function (t: Smoke) {
+  const { check, api, me } = t;
+  const put = (path: string, body: object) => api(path, me, { method: "PUT", body: JSON.stringify(body) });
+  const post = (path: string, body: object) => api(path, me, { method: "POST", body: JSON.stringify(body) });
+  const get = async <T>(path: string) => (await (await api(path, me)).json()) as T;
+  type Words = { words: { id: string; due: number | null }[] };
+  type Prefs = { prefs: { new_per_day: Record<string, number> } };
+
+  const before = await get<Words>("/words?lang=es");
+  const perDay = (await get<Prefs>("/settings")).prefs.new_per_day;
+  check(before.words.length > 0 && before.words.every((w) => w.due !== null), `earlier checks left ${before.words.length} Spanish cards, none parked`);
+  check((await get<{ on: boolean }>("/es-course")).on === false, "the course is off for the earlier checks");
+  check((await api("/course?lang=es", me)).status === 404, "course off → GET /api/course?lang=es is 404");
+  check((await put("/es-course", { on: "yes" })).status === 400, "PUT /api/es-course needs on: true|false");
+
+  const on = (await (await put("/es-course", { on: true })).json()) as { on: boolean; since: number };
+  check(on.on && on.since > 0, "PUT /api/es-course {on: true} switches the course on");
+  const prefs = (await get<Prefs>("/settings")).prefs.new_per_day;
+  check(prefs.es === 8 && prefs.lt === 0, `new words per day while the course runs: ES 8, LT 0 (got ES ${prefs.es}, LT ${prefs.lt})`);
+  check((await get<{ esCourse: boolean }>("/session")).esCourse, "session: esCourse");
+
+  const course = await get<{ lang: string; units: { id: string; stage: string }[]; current: string }>("/course?lang=es");
+  check(course.lang === "es" && course.units[0]!.id === "es-s01" && course.units.every((u) => u.id.startsWith("es-")), `GET /api/course?lang=es: ${course.units.length} units, sounds first`);
+  check((await api("/course?lang=lt", me)).status === 404, "the owner has no Lithuanian course (404)");
+  const firstUnit = await get<{ words: { id: string; meaning: string }[] }>(`/course/units/${course.current}`);
+  check(firstUnit.words.every((w) => /[а-яё]/i.test(w.meaning)), `unit ${course.current}: every word has a Russian meaning`);
+
+  // Old Spanish cards outside the course are parked; the review queue has no Spanish word outside the reached units.
+  const parked = (await get<Words>("/words?lang=es")).words;
+  const courseIds = new Set<string>();
+  for (const u of course.units) for (const w of (await get<{ words: { id: string }[] }>(`/course/units/${u.id}`)).words) courseIds.add(w.id);
+  const outside = parked.filter((w) => !courseIds.has(w.id));
+  check(outside.length > 0 && outside.every((w) => w.due === null), `${outside.length} Spanish cards outside the course are «отложено»`);
+  const queue = await get<{ cards: { cardId: string; lang?: string }[] }>("/queue?limit=200");
+  check(!queue.cards.some((c) => c.cardId.startsWith("es-") && !courseIds.has(c.cardId.split(":")[0]!) && !c.cardId.startsWith("es-g-")), "no parked Spanish card in the review queue");
+
+  // New Spanish words come from the course, in unit order.
+  const more = (await (await post("/more", { lang: "es", n: 3 })).json()) as { items: { id: string }[] };
+  check(more.items.length === 3 && more.items.every((i) => courseIds.has(i.id)), `POST /api/more es → course words: ${more.items.map((i) => i.id).join(", ")}`);
+  const learn = await get<{ cards: { cardId: string }[] }>("/learn?limit=100");
+  check(more.items.every((i) => learn.cards.some((c) => c.cardId === `${i.id}:recog`)), "the new course words are in «Учить новые слова»");
+  check(!learn.cards.some((c) => c.cardId.startsWith("es-") && !courseIds.has(c.cardId.split(":")[0]!)), "«Учить новые слова» has no parked Spanish word");
+
+  // Off: everything back as it was.
+  const off = (await (await put("/es-course", { on: false })).json()) as { on: boolean };
+  const back = (await get<Words>("/words?lang=es")).words;
+  const restored = (await get<Prefs>("/settings")).prefs.new_per_day;
+  check(!off.on && back.every((w) => w.due !== null), "switching off puts every parked card back into reviews");
+  check(restored.es === perDay.es && restored.lt === perDay.lt, `switching off restores new words per day (ES ${restored.es}, LT ${restored.lt})`);
+  check((await api("/course?lang=es", me)).status === 404, "course off again → 404");
+}

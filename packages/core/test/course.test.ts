@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { checkAnswer, Course, courseItemOrder, courseLessonOrder, currentUnit, Task, unitProgress, type UnitState } from "../src";
+import { checkAnswer, Course, courseItemOrder, courseLessonOrder, courseOnlyItems, currentUnit, reachedUnits, Task, unitContentIds, unitProgress, type UnitState } from "../src";
 
 const course = (units: object[]) => Course.parse({ id: "lt-foundation", units });
 const u1 = { id: "u01", stage: "A1", title: "Знакомство", words: ["lt-w-0003", "lt-w-0001"], phrases: ["lt-p-0009"], lessons: ["lt-g-0205"], texts: ["lt-r-0201"] };
@@ -73,5 +73,32 @@ describe("tasks", () => {
     expect(() => Task.parse(task({ id: "lt-s-0001" }))).toThrow(/lt-t/);
     expect(() => Task.parse(task({ words: undefined }))).toThrow(/word range/);
     expect(() => Task.parse(task({ checklist: ["Одно"] }))).toThrow();
+  });
+});
+
+describe("Spanish course (es-basics)", () => {
+  const es = (units: object[]) => Course.parse({ id: "es-basics", units });
+  const e1 = { id: "es-u01", stage: "A1", title: "Привет", words: ["es-w-1131", "es-w-1129"], lessons: ["es-g-2001"] };
+  const e2 = { id: "es-u02", stage: "A1", title: "Страны", words: ["es-w-1200"], lessons: ["es-g-2002"] };
+  const c = es([{ id: "es-s01", stage: "sounds", title: "Звуки", lessons: ["es-g-2000"] }, e1, e2]);
+
+  it("needs es- unit ids and Spanish content only", () => {
+    expect(() => es([{ ...e1, id: "u01" }])).toThrow(/start with es-/);
+    expect(() => course([{ ...u1, id: "es-u01" }])).toThrow(/don't start with es-/);
+    expect(() => es([{ ...e1, words: ["lt-w-0001"] }])).toThrow(/not es content/);
+  });
+  it("gives new Spanish words only from the course, other languages unchanged", () => {
+    const items = ["lt-w-0001", "es-w-0585", "es-w-1129", "es-w-1200", "es-w-1131", "fr-w-0001"].map((id) => ({ id }));
+    expect(courseOnlyItems(items, c).map((i) => i.id)).toEqual(["es-w-1131", "es-w-1129", "es-w-1200", "lt-w-0001", "fr-w-0001"]);
+  });
+  it("orders Spanish lessons by unit, other Spanish lessons after, Lithuanian unchanged", () => {
+    const lessons = [{ id: "es-g-0001", order: 1 }, { id: "es-g-2002", order: 2002 }, { id: "es-g-2000", order: 2000 }, { id: "lt-g-0005", order: 5 }];
+    expect(courseLessonOrder(lessons, c).map((l) => l.order)).toEqual([10_001, 3, 1, 5]);
+  });
+  it("reaches units up to the current one, and up to any unit with a word met since the start", () => {
+    const progress = (learned: string[]) => c.units.map((u) => unitProgress(u, state({ learned: new Set(learned), lessonsDone: new Set(["es-g-2000"]) })));
+    expect(reachedUnits(c, progress([]), new Set()).map((u) => u.id)).toEqual(["es-s01", "es-u01"]);
+    expect(reachedUnits(c, progress([]), new Set(["es-w-1200"])).map((u) => u.id)).toEqual(["es-s01", "es-u01", "es-u02"]);
+    expect(unitContentIds(reachedUnits(c, progress([]), new Set()))).toEqual(["es-g-2000", "es-w-1131", "es-w-1129", "es-g-2001"]);
   });
 });
