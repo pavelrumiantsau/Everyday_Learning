@@ -47,10 +47,11 @@ const STRESS_FILE = "content/lt/stress.yaml";
 /** Russian meanings and notes for Spanish course words (docs/ES-PLAN.md §2), merged like the stress marks. */
 const ES_RU_FILE = "content/es/ru.yaml";
 const ES_CONJ_FILE = "content/es/conjugations.yaml";
+const ES_EXAMPLES_FILE = "content/es/examples-ru.yaml";
 
 for (const file of yamlFiles(join(root, "content")).sort()) {
   const rel = relative(root, file);
-  if (isGrammar(rel) || isReading(rel) || isCourse(rel) || isTasks(rel) || isListening(rel) || isExam(rel) || isUk(rel) || rel === STRESS_FILE || rel === ES_RU_FILE || rel === ES_CONJ_FILE) continue; // see below
+  if (isGrammar(rel) || isReading(rel) || isCourse(rel) || isTasks(rel) || isListening(rel) || isExam(rel) || isUk(rel) || rel === STRESS_FILE || rel === ES_RU_FILE || rel === ES_CONJ_FILE || rel === ES_EXAMPLES_FILE) continue; // see below
   const result = ItemFile.safeParse(parse(readFileSync(file, "utf8")));
   if (!result.success) {
     for (const issue of result.error.issues) errors.push(`${rel}: [${issue.path.join(".")}] ${issue.message}`);
@@ -310,6 +311,31 @@ if (esCourse) {
       else if (!Array.isArray(forms) || forms.length !== 6 || !forms.every((f) => typeof f === "string" && f.trim())) errors.push(`${ES_CONJ_FILE}: ${id}.${tense} needs 6 forms`);
       else (item.conj ??= {})[tense] = forms.map((f: string) => f.normalize("NFC"));
     }
+  }
+}
+
+// More examples for Spanish course words, translated into Russian (content/es/examples-ru.yaml, scripts/es-examples.py):
+// they come first, then the item's own Russian-translated ones; English-translated examples are dropped for these words.
+if (esCourse) {
+  const byId = new Map(items.map((i) => [i.id, i]));
+  const inCourse = new Set(courseItemIds(esCourse));
+  const cyr = /[а-яё]/i;
+  const extra = (parse(readFileSync(join(root, ES_EXAMPLES_FILE), "utf8")) ?? {}) as Record<string, unknown>;
+  for (const [id, list] of Object.entries(extra)) {
+    const item = byId.get(id);
+    if (!item || !inCourse.has(id)) {
+      errors.push(`${ES_EXAMPLES_FILE}: ${id} is not a word of the Spanish course`);
+      continue;
+    }
+    const ok = Array.isArray(list) && list.every((e) => e && typeof e.text === "string" && e.text.trim() && typeof e.translation === "string" && cyr.test(e.translation) && /^tatoeba:\d+$/.test(e.source ?? ""));
+    if (!ok) {
+      errors.push(`${ES_EXAMPLES_FILE}: ${id}: each example needs text, a Russian translation and source: tatoeba:<id>`);
+      continue;
+    }
+    const seen = new Set<string>();
+    const first = item.examples[0]?.text;
+    item.examples = [...(list as Item["examples"]), ...item.examples.filter((e) => cyr.test(e.translation))].filter((e) => !seen.has(e.source ?? e.text) && !!seen.add(e.source ?? e.text));
+    if (first !== undefined && item.examples[0]?.text !== first) item.ex_audio = false; // the "ex" mp3 says the old sentence
   }
 }
 

@@ -53,7 +53,7 @@ course `es-basics` on the «Курс» machinery, old Spanish cards parked, cour
   onPollAnswer, api, onTick) and one line in `src/features/index.ts` (**`tutor` must stay last**: it takes plain text). Migrations in
   `migrations/` (next: **0016**). Settings at runtime: `src/prefs.ts` (config/schedule.yaml defaults + D1 overrides).
 - `apps/miniapp` — React 19 + Vite. Features in `src/features/*.tsx` (`HomeEntry` + `Screen`), listed in `src/features.tsx`;
-  review screen `src/screens/Review.tsx` (card kinds: recog, forms, prod, cloze, fix, conj-<tense>). Telegram theme CSS variables in `styles.css`.
+  review screen `src/screens/Review.tsx` (card kinds: recog, forms, prod, cloze, fix, conj-<tense>, ctx). Telegram theme CSS variables in `styles.css`.
 - `content/<lang>/{vocab,phrasebook,grammar,reading}/*.yaml`, `config/*.yaml` (schedule, llm, milestones, sources), `prompts/**`.
 - `scripts/` — content build/validate, sources, candidates, batches (`scripts/batches/*.py`), audio (`tts.py`), smoke test
   (`scripts/smoke.ts` + `scripts/smoke/NN-*.ts`, next: **22**), setup scripts.

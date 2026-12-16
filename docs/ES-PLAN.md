@@ -97,7 +97,7 @@ Owner's default behaviour stays as it is until the switch is turned on, so `lega
 | 2a | Independent review (accuracy + coverage, 2026-12-16): fixes in lessons/notes; u01–u04 + 18 items `es-*-6024…6041` (de/en/a, *¿Cómo estás?*, survival phrases, questions about the other person), workplaces and question words; map u05–u20 reordered (verbs earlier, comparatives, imperative, invitations, past contrasts); rules limited to reached units | ✅ 2026-12-16 |
 | 3 | E4 Russian meanings ✅ (step 1); E5 picture before the answer on «Обратная» cards ✅; E6 device voice ✅ (🔊 speaks Spanish words, examples, lesson sentences and conjugation answers with speechSynthesis es-ES when there is no mp3; hidden if the device has no Spanish voice); E7 «Есть ещё время?» on the home screen while the course is on: «➕ Ещё 5 слов курса», «🔁 Спряжение», «📘 Следующее правило» ✅ | ✅ 2026-12-16 |
 | 3a | **P3 conjugation drill before u05**: `conj-presente` review cards for the 9 course verbs of u01–u04 (once the meaning card is past the learning steps) + «🔁 Спряжение» free practice in «Курс»; stress underline on course words | ✅ 2026-12-16 |
-| 4 | P1 + P2 (examples, word-in-context card) | ⏳ |
+| 4 | P1: 471 Russian-translated Tatoeba examples for 188 course words (`content/es/examples-ru.yaml`, picked by `scripts/es-examples.py`, ~40 wrong-sense/odd picks removed by hand); learning shows up to 3, each review one at random. P2: «🧩 Слово в предложении» card (`ctx`) | ✅ 2026-12-16 |
 | 5 | Units u05–u12 (A1 complete) + P3 conjugation drill | ⏳ |
 | 6 | P4–P6 | ⏳ |
 | 7 | Units u13–u20 (A2) + reading texts | ⏳ |
@@ -125,6 +125,12 @@ Owner's default behaviour stays as it is until the switch is turned on, so `lega
   `unit` = the unit that unlocks a later tense — wire it in when u16+ get tables), persons, `conjExercise`. Card
   `es-w-0014:conj-presente` (`ensureCards`, course on, meaning card in state 2/3); review asks one random person, then the
   table (`ConjReview.tsx`). `GET /api/es-course/conj` → «🔁 Спряжение» in «Курс»: 10 questions on met verbs, not scheduled.
+- Examples (P1): `examples-ru.yaml` entries come first, the item's own Russian-translated examples after, English ones are
+  dropped for course words; `ex_audio: false` when the first example changed (its mp3 says the old one → device voice).
+  Mini App `Examples.tsx`: Learn shows up to 3 (Spanish only), reviews rotate (`exampleIndex`, Spanish only).
+- Context card (P2): `packages/core/src/ctx.ts` (`ctxExercise`, `ctxExamples`: whole-word match of the word or any
+  conjugated form, Russian translation, not phrases). Card `<id>:ctx` for course words once the meaning is known (like
+  «Обратная»), `CtxReview.tsx`; a random usable example each time.
 - Stress: course words get `stress` with the stressed vowel underlined (U+0332, `es-stress.ts`, RAE rules), not ´.
 - Rule of the day: Lithuanian days become Spanish days while on; only lessons of the reached units (`esRuleLessonIds`), so
   rules keep pace with the words and never fall into the old English lessons; no lesson left → a review day.

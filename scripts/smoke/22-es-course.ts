@@ -66,6 +66,12 @@ export default async function (t: Smoke) {
   const conj = (await get<ConjQueue>("/queue?limit=200")).cards.find((c) => c.cardId === "es-w-1131:conj-presente");
   check(conj?.kind === "conj-presente" && conj.item?.conj?.presente?.join(" ") === "soy eres es somos sois son", `ser (known) → conjugation card in reviews (${conj?.cardId ?? "none"})`);
 
+  // «Слово в предложении»: a second right answer makes the meaning known (2 answers, as for «Обратная») → a ctx card.
+  await post("/reviews", { reviews: [{ id: `smoke-ctx-${Date.now()}`, cardId: "es-w-1131:recog", rating: 4, reviewedAt: Date.now() }] });
+  const ctx = (await get<ConjQueue>("/queue?limit=200")).cards.find((c) => c.cardId === "es-w-1131:ctx");
+  const serCards = (await get<ConjQueue>("/queue?limit=200")).cards.filter((c) => c.cardId.startsWith("es-w-1131")).map((c) => c.cardId);
+  check(ctx?.kind === "ctx", `ser (meaning known) → «Слово в предложении» card (${ctx?.cardId ?? "none"}; ser cards: ${serCards.join(", ")})`);
+
   const drill = await get<{ verbs: { id: string; conj: Record<string, string[]> }[] }>("/es-course/conj");
   check(drill.verbs.some((v) => v.id === "es-w-1131") && drill.verbs.every((v) => v.conj.presente?.length === 6), `«🔁 Спряжение» verbs: ${drill.verbs.map((v) => v.id).join(", ")}`);
 

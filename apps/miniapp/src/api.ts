@@ -5,7 +5,7 @@ export type Lang = "lt" | "es" | "fr";
 /** `learning`: new words not learned yet («Учить новые слова»); they are not part of `due`. */
 /** `langs`: the languages this learner studies; `needsSetup`: a personal copy whose setup wizard isn't answered yet. */
 export interface Session { day: string; reviewsToday: number; newToday: number; due: number; learning: number; known: Partial<Record<Lang, number>>; langs: Lang[]; needsSetup: boolean; course: boolean; esCourse?: boolean; strictLetters: boolean }
-export interface WordCard { cardId: string; kind: "recog" | "forms" | "prod" | `conj-${string}`; lang: Lang; item: Item }
+export interface WordCard { cardId: string; kind: "recog" | "forms" | "prod" | "ctx" | `conj-${string}`; lang: Lang; item: Item }
 /** Grammar exercise card (lt-g-0001:cloze1), created when a lesson is marked done. */
 export interface ClozeCard { cardId: string; kind: "cloze"; lang: Lang; lessonId: string; lessonTitle: string; exercise: Exercise }
 /** A learner's own mistake (saved by the AI tutor/feedback), reviewed as "how is it right?". */
