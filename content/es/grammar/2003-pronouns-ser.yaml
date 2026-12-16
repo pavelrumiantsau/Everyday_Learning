@@ -81,3 +81,15 @@ exercises:
   answer: "somos"
   hint: "ser"
   translation: "Мы с Аной из Литвы."
+- type: "cloze"
+  text: "___"
+  answer: "Somos estudiantes."
+  also:
+  - "Nosotros somos estudiantes."
+  translation: "Мы студенты."
+- type: "cloze"
+  text: "___"
+  answer: "Yo soy Ana y ella es Marta."
+  also:
+  - "Soy Ana y ella es Marta."
+  translation: "Я Ана, а она Марта."

@@ -76,3 +76,17 @@ exercises:
   answer: "eso"
   hint: "это (рядом с тобой)"
   translation: "Что это (у тебя)? — Это? Это мой мобильный."
+- type: "cloze"
+  text: "___"
+  answer: "Vivimos en el cuarto piso."
+  also:
+  - "Vivimos en la cuarta planta."
+  - "Nosotros vivimos en el cuarto piso."
+  - "Nosotros vivimos en la cuarta planta."
+  translation: "Мы живём на четвёртом этаже."
+- type: "cloze"
+  text: "___"
+  answer: "La segunda puerta es el baño."
+  also:
+  - "El baño es la segunda puerta."
+  translation: "Вторая дверь — это ванная."

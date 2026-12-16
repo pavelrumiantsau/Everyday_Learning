@@ -86,3 +86,15 @@ exercises:
   answer: "está"
   hint: "ser / estar"
   translation: "Хуану грустно: его собака болеет."
+- type: "cloze"
+  text: "___"
+  answer: "Mi hermano es médico, está en el hospital."
+  also:
+  - "Mi hermano es médico y está en el hospital."
+  translation: "Мой брат врач, он в больнице."
+- type: "cloze"
+  text: "___"
+  answer: "¿Cómo está tu madre?"
+  also:
+  - "¿Cómo está tu mamá?"
+  translation: "Как твоя мама?"
