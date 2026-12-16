@@ -660,3 +660,37 @@ es-w-0154: { meaning: "ходить пешком; гулять", note: "Caminamo
 es-w-0666: { meaning: "тратить (деньги); расходовать", note: "Gasté mucho dinero. — Я потратил много денег. Проводить время — pasar, не gastar" }
 es-w-0251: { meaning: "получать; принимать (гостей)", note: "recibir un mensaje — получить сообщение; recibir un regalo — получить подарок" }
 es-w-1219: { meaning: "один (без других); только", note: "Fui solo al cine. — Я ходил в кино один (женщина — sola). «Только» — тоже solo (раньше часто писали sólo): Solo tengo diez euros" }
+
+# --- es-u18 История жизни ---
+es-w-0946: { meaning: "родиться", note: "обычный глагол: «я родился» — nací (не «был рождён»): nací, naciste, nació… Nací en 1990. — Я родился в 1990 году. Настоящее: nazco (-zco)" }
+es-w-0419: { meaning: "расти; вырасти", note: "Crecí en un pueblo. — Я вырос в деревне. Настоящее: crezco, creces, crece…" }
+es-w-2060: { meaning: "жениться; выйти замуж; пожениться", note: "одно слово для мужчин и женщин: Me casé en 2010. — Я женился (вышла замуж) в 2010 году. На ком — con: Se casó con Ana. — Он женился на Ане. Быть женатым — estar casado" }
+es-w-2061: { meaning: "развестись", note: "Se divorciaron hace dos años. — Они развелись два года назад. С кем — de. Быть разведённым — estar divorciado" }
+es-w-1713: { meaning: "переехать (в другую квартиру, город)", note: "куда — a: Me mudé a Madrid en 2015. — Я переехал в Мадрид в 2015 году" }
+es-w-2266: { meaning: "выйти на пенсию", note: "Mi padre se jubiló a los 65 años. — Мой отец вышел на пенсию в 65 лет. Пенсионер, на пенсии — jubilado" }
+es-w-1314: { meaning: "умереть, умирать", note: "o → ue: muero, mueres… В прошедшем у él и ellos o → u: murió, murieron (yo morí). Murió en 1960. — Он умер в 1960 году. Причастие — muerto" }
+es-w-1223: { meaning: "жизнь", note: "женский род: la vida. toda mi vida — всю жизнь" }
+es-w-1242: { meaning: "история (рассказ; прошлое и наука)", note: "женский род: la historia. contar una historia — рассказать историю; la historia de España — история Испании" }
+es-w-0704: { meaning: "детство", note: "en mi infancia — в детстве. Проще: cuando era niño (niña) — когда я был ребёнком" }
+es-w-0581: { meaning: "молодость, юность; молодёжь", note: "женский род: la juventud. en mi juventud — в молодости" }
+es-w-0210: { meaning: "школа", note: "в Испании школа — обычно el colegio: ir al colegio — ходить в школу. Ложный друг: не «колледж»; университет — la universidad" }
+es-w-2149: { meaning: "деревня, посёлок, городок; народ", note: "mi pueblo — моя родная деревня (городок): Nací en un pueblo pequeño. Сельская местность, природа — el campo" }
+es-w-1211: { meaning: "с, от (о времени и месте)", note: "desde 2015 — с 2015 года; desde aquí — отсюда; desde… hasta… — с … до …. С настоящим: Vivo aquí desde hace diez años. — Я живу здесь уже десять лет" }
+es-w-1961: { meaning: "во время; в течение", note: "durante la cena — во время ужина; Viví en Madrid durante dos años. — Я жил в Мадриде два года" }
+es-w-1210: { meaning: "до (о времени и месте)", note: "hasta las ocho — до восьми; desde las nueve hasta las cinco — с девяти до пяти; hasta mañana — до завтра" }
+es-w-1941: { meaning: "раньше, прежде", note: "antes de + инфинитив или существительное — перед: antes de comer — перед едой. «Раньше — теперь» (antes / ahora) — в теме «Когда я был ребёнком»" }
+es-w-0357: { meaning: "век, столетие", note: "века пишут римскими цифрами: el siglo XXI (veintiuno) — двадцать первый век; en el siglo XIX (diecinueve) — в девятнадцатом веке" }
+es-w-0571: { meaning: "писатель", note: "женщина — escritora" }
+es-w-1457: { meaning: "художник; маляр", note: "женщина — pintora. pintar — рисовать (красками); красить" }
+es-w-0107: { meaning: "давать; дарить", note: "настоящее: doy, das, da, damos, dais, dan. Прошедшее: di, diste, dio, dimos, disteis, dieron (без знаков ударения). dar un paseo — прогуляться" }
+es-w-0146: { meaning: "просить; заказывать (в кафе)", note: "e → i: pido, pides, pide, pedimos, pedís, piden. В прошедшем у él и ellos тоже i: pidió, pidieron (yo pedí). Спросить, задать вопрос — preguntar, не pedir" }
+es-w-0523: { meaning: "рождение", note: "fecha de nacimiento — дата рождения; lugar de nacimiento — место рождения (в анкетах)" }
+es-w-0744: { meaning: "пара; партнёр, партнёрша (в паре)", note: "всегда женского рода, даже о мужчине: mi pareja — мой партнёр (моя партнёрша)" }
+es-w-2322: { meaning: "влюбиться", note: "в кого — de (не con): Me enamoré de ella. — Я в неё влюбился. Быть влюблённым — estar enamorado" }
+es-w-0112: { meaning: "менять; меняться", note: "cambiar de trabajo — сменить работу. Mi vida cambió. — Моя жизнь изменилась" }
+es-w-0060: { meaning: "находить, найти", note: "o → ue: encuentro, encuentras, encuentra, encontramos, encontráis, encuentran. Encontré trabajo. — Я нашёл работу" }
+es-w-0158: { meaning: "помнить; вспоминать", note: "o → ue: recuerdo, recuerdas… No recuerdo. — Не помню" }
+es-w-0257: { meaning: "забывать, забыть", note: "No lo olvidé. — Я этого не забыл. Часто olvidarse de: Me olvidé de llamar. — Я забыл позвонить" }
+es-w-0160: { meaning: "рассказывать; считать", note: "o → ue: cuento, cuentas… Cuéntame. — Расскажи мне. contar una historia — рассказать историю. contar con — рассчитывать на: Cuento contigo. — Я на тебя рассчитываю" }
+es-w-1303: { meaning: "случаться, происходить", note: "Ocurrió hace dos años. — Это случилось два года назад. В разговоре чаще pasar: ¿Qué pasó? — Что случилось?" }
+es-w-1942: { meaning: "пока, в то время как", note: "Mientras como, veo la tele. — Пока я ем, смотрю телевизор. mientras tanto — тем временем" }

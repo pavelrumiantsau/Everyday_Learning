@@ -187,6 +187,15 @@ units:
       - "Рассказываю, что делал: ayer trabajé, comí, fui, hice"
       - "Различаю hoy he comido и ayer comí"
       - "Спрашиваю и рассказываю о выходных: ¿Qué tal el fin de semana? ¿Qué hiciste? Lo pasé muy bien"
-  - { id: es-u18, stage: A2, title: "История жизни", can_do: ["Рассказываю биографию: nací, estuve, tuve, pude", "Говорю, как давно: hace dos años"] }
+  - id: es-u18
+    stage: A2
+    title: "История жизни"
+    lessons: [es-g-2037, es-g-2038]
+    phrases: [es-p-6750, es-p-6751, es-p-6752, es-p-6753, es-p-6754, es-p-6755, es-p-6756, es-p-6757]
+    words: [es-w-0946, es-w-0419, es-w-2060, es-w-2061, es-w-1713, es-w-2266, es-w-6751, es-w-1314, es-w-1223, es-w-1242, es-w-0704, es-w-0581, es-w-0210, es-w-2149, es-w-0523, es-w-0744, es-w-2322, es-w-6750, es-w-1211, es-w-1210, es-w-1961, es-w-1941, es-w-1942, es-w-0357, es-w-0571, es-w-1457, es-w-0107, es-w-0146, es-w-0112, es-w-0060, es-w-0158, es-w-0257, es-w-0160, es-w-1303]
+    can_do:
+      - "Рассказываю биографию: nací, crecí, me casé, me mudé, empecé a trabajar"
+      - "Говорю, как давно: hace dos años; и сколько уже: vivo aquí desde hace cinco años"
+      - "Использую частые неправильные формы: pude, vine, dije, vi, di; pidió, durmió"
   - { id: es-u19, stage: A2, title: "Когда я был ребёнком", can_do: ["Описываю прошлое и привычки: cuando era niño, vivía…", "Сравниваю antes и ahora"] }
   - { id: es-u20, stage: A2, title: "Услуги, звонки, проблемы", can_do: ["Вежливо прошу: ¿podría…?, quería…; le / les", "Рассказываю, что случилось: фон (imperfecto) и событие (indefinido)"] }

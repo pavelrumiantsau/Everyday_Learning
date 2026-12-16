@@ -2331,6 +2331,9 @@ es-w-2030:  # especial
 es-w-2064:  # divertirse
   - { text: "Tom no sabe divertirse.", translation: "Том не умеет развлекаться.", source: "tatoeba:1530596" }
   - { text: "Ella solo quiere divertirse.", translation: "Она всего лишь хочет развлечься.", source: "tatoeba:1894292" }
+es-w-2065:  # aburrirse
+  - { text: "Me aburro en casa.", translation: "Мне скучно дома.", source: "tatoeba:1801442" }
+  - { text: "¿Te aburres aquí?", translation: "Ты скучаешь здесь?", source: "tatoeba:1213553" }
 es-w-2164:  # copa
   - { text: "El champán burbujeaba en la copa.", translation: "Шампанское играло в бокале.", source: "tatoeba:8825658" }
 es-w-2158:  # campo
@@ -2408,3 +2411,117 @@ es-w-0052:  # demasiado
 es-w-0238:  # lleno
   - { text: "Mi vaso está lleno.", translation: "Мой стакан полон.", source: "tatoeba:2589642" }
   - { text: "No gracias. Estoy lleno.", translation: "Нет, спасибо. Я сыт.", source: "tatoeba:1387024" }
+es-p-6750:  # ¿Dónde naciste?
+  - { text: "Dime dónde naciste.", translation: "Скажи мне, где ты родился.", source: "tatoeba:4551432" }
+es-w-0946:  # nacer
+  - { text: "Nací en Rusia.", translation: "Я родился в России.", source: "tatoeba:2416362" }
+  - { text: "Ella nació en 1960.", translation: "Она родилась в 1960 году.", source: "tatoeba:1818453" }
+  - { text: "Nació en América y creció en Japón.", translation: "Он родился в Америке, а вырос в Японии.", source: "tatoeba:2278549" }
+es-w-0419:  # crecer
+  - { text: "Crecí en Australia.", translation: "Я вырос в Австралии.", source: "tatoeba:5755711" }
+  - { text: "Ella creció en Italia.", translation: "Она выросла в Италии.", source: "tatoeba:14087059" }
+  - { text: "Los niños crecen tan rápido.", translation: "Дети так быстро растут.", source: "tatoeba:579842" }
+es-w-2060:  # casarse
+  - { text: "Se casó el año pasado.", translation: "Она вышла замуж в прошлом году.", source: "tatoeba:1349525" }
+  - { text: "Se casaron en mayo.", translation: "Они поженились в мае.", source: "tatoeba:5959888" }
+  - { text: "Se casan mañana.", translation: "Они завтра женятся.", source: "tatoeba:10146466" }
+es-w-2061:  # divorciarse
+  - { text: "Por esa razón nos divorciamos.", translation: "По этой причине мы развелись.", source: "tatoeba:5036410" }
+  - { text: "Los padres de Tom se divorcian.", translation: "Родители Тома разводятся.", source: "tatoeba:13118660" }
+es-w-1713:  # mudarse
+  - { text: "Me mudé aquí ayer.", translation: "Я переехал сюда вчера.", source: "tatoeba:1236614" }
+  - { text: "Hace cinco años que nos mudamos aquí.", translation: "Мы переехали сюда пять лет назад.", source: "tatoeba:853337" }
+  - { text: "Me mudo el mes que viene.", translation: "В следующем месяце я переезжаю.", source: "tatoeba:626063" }
+es-w-2266:  # jubilarse
+  - { text: "¿Cuándo te jubilaste?", translation: "Когда ты вышел на пенсию?", source: "tatoeba:3280845" }
+  - { text: "Se jubiló a los sesenta.", translation: "Он вышел на пенсию в шестьдесят лет.", source: "tatoeba:5117007" }
+  - { text: "Espero jubilarme a los 60.", translation: "Я надеюсь выйти на пенсию в 60 лет.", source: "tatoeba:969978" }
+es-w-1314:  # morir
+  - { text: "Él murió la semana pasada.", translation: "Он умер на прошлой неделе.", source: "tatoeba:2334836" }
+  - { text: "¡Me muero de hambre!", translation: "Умираю с голоду!", source: "tatoeba:2900" }
+  - { text: "Todo el mundo muere.", translation: "Все умирают.", source: "tatoeba:611156" }
+es-w-1223:  # vida
+  - { text: "La vida es así.", translation: "Такова жизнь.", source: "tatoeba:639349" }
+es-w-1242:  # historia
+  - { text: "Tu historia es triste.", translation: "Твоя история грустная.", source: "tatoeba:2108484" }
+  - { text: "Su historia es verdad.", translation: "Их история — правда.", source: "tatoeba:4132109" }
+es-w-0704:  # infancia
+  - { text: "Me recuerda a mi infancia.", translation: "Это напоминает мне о моём детстве.", source: "tatoeba:1535499" }
+  - { text: "La conozco desde mi infancia.", translation: "Я знаю её с детства.", source: "tatoeba:623468" }
+  - { text: "Nos conocemos desde la infancia.", translation: "Мы знакомы с детства.", source: "tatoeba:2119243" }
+es-w-0581:  # juventud
+  - { text: "Esto me recuerda la juventud.", translation: "Это напоминает мне молодость.", source: "tatoeba:3899960" }
+  - { text: "La juventud solo viene una vez.", translation: "Молодость бывает один раз.", source: "tatoeba:4638337" }
+  - { text: "¿Qué piensas sobre la juventud de hoy?", translation: "Что ты думаешь о сегодняшней молодёжи?", source: "tatoeba:917021" }
+es-w-0210:  # colegio
+  - { text: "Ese es mi colegio.", translation: "Это моя школа.", source: "tatoeba:743340" }
+  - { text: "Va al colegio a pie.", translation: "Он ходит в школу пешком.", source: "tatoeba:5047063" }
+  - { text: "Voy al colegio en metro.", translation: "Я езжу в школу на метро.", source: "tatoeba:1045232" }
+es-w-2149:  # pueblo
+  - { text: "Este pueblo es aburrido.", translation: "Эта деревня скучная.", source: "tatoeba:7966014" }
+  - { text: "Quiere volver al pueblo.", translation: "Он хочет вернуться в деревню.", source: "tatoeba:13293037" }
+es-w-0523:  # nacimiento
+  - { text: "Es italiano de nacimiento.", translation: "Он итальянец по происхождению.", source: "tatoeba:1157985" }
+  - { text: "¿Cuál es tu fecha de nacimiento?", translation: "Какая у тебя дата рождения?", source: "tatoeba:656175" }
+es-w-0744:  # pareja
+  - { text: "No somos una pareja.", translation: "Мы не пара.", source: "tatoeba:3523372" }
+es-w-2322:  # enamorarse
+  - { text: "Él se enamora a menudo.", translation: "Он часто влюбляется.", source: "tatoeba:767062" }
+  - { text: "Todos los muchachos se enamoran de Julia.", translation: "Все парни влюбляются в Хулию.", source: "tatoeba:348568" }
+es-w-1211:  # desde
+  - { text: "Espero desde hace horas.", translation: "Я жду несколько часов.", source: "tatoeba:866270" }
+es-w-1210:  # hasta
+  - { text: "Sé contar hasta cien.", translation: "Я умею считать до ста.", source: "tatoeba:2697484" }
+  - { text: "Espera hasta las seis.", translation: "Подожди до шести.", source: "tatoeba:1246295" }
+es-w-1961:  # durante
+  - { text: "Trabaja durante horas.", translation: "Он работает часами.", source: "tatoeba:5391434" }
+  - { text: "Hace mucho calor durante el verano.", translation: "Летом очень жарко.", source: "tatoeba:1443650" }
+es-w-1941:  # antes
+  - { text: "Piensa antes de hablar.", translation: "Думай, прежде чем говорить.", source: "tatoeba:346411" }
+  - { text: "Ya no soy como antes.", translation: "Я уже не та, что прежде.", source: "tatoeba:5054244" }
+  - { text: "Te voy a llamar antes.", translation: "Я позвоню тебе раньше.", source: "tatoeba:1469749" }
+es-w-1942:  # mientras
+  - { text: "Hablo mientras duermo.", translation: "Я разговариваю во сне.", source: "tatoeba:5054042" }
+  - { text: "Canto mientras cocino.", translation: "Я пою, когда готовлю.", source: "tatoeba:13335703" }
+  - { text: "Leo un periódico mientras como.", translation: "Я читаю газету во время еды.", source: "tatoeba:3395380" }
+es-w-0357:  # siglo
+  - { text: "Un siglo es cien años.", translation: "Век — это сто лет.", source: "tatoeba:615980" }
+  - { text: "¡Eso es ya el siglo pasado!", translation: "Это уже прошлый век!", source: "tatoeba:8135573" }
+es-w-0571:  # escritor
+  - { text: "Tom es escritor.", translation: "Том — писатель.", source: "tatoeba:2383115" }
+  - { text: "Él es un buen escritor.", translation: "Он хороший писатель.", source: "tatoeba:454571" }
+es-w-1457:  # pintor
+  - { text: "Conozco a este pintor.", translation: "Я знаю этого художника.", source: "tatoeba:3371987" }
+  - { text: "Tom es pintor.", translation: "Том художник.", source: "tatoeba:2383127" }
+  - { text: "Tomás es un buen pintor.", translation: "Том - хороший художник.", source: "tatoeba:5046370" }
+es-w-0107:  # dar
+  - { text: "Te doy un libro.", translation: "Я дам тебе книгу.", source: "tatoeba:2220605" }
+  - { text: "Me dio un reloj.", translation: "Он дал мне часы.", source: "tatoeba:767195" }
+  - { text: "¿Qué le diste?", translation: "Что ты дал ей?", source: "tatoeba:4224999" }
+es-w-0146:  # pedir
+  - { text: "No te pido nada.", translation: "Я ничего у тебя не прошу.", source: "tatoeba:1187459" }
+  - { text: "Tom pidió más café.", translation: "Том попросил ещё кофе.", source: "tatoeba:1292087" }
+  - { text: "Pido tu perdón.", translation: "Я прошу у тебя прощения.", source: "tatoeba:6031429" }
+es-w-0112:  # cambiar
+  - { text: "Esto cambia las cosas.", translation: "Это меняет дело.", source: "tatoeba:2413953" }
+  - { text: "El mundo cambia mucho.", translation: "Мир сильно меняется.", source: "tatoeba:2793551" }
+  - { text: "Cambia la foto.", translation: "Смени фотографию.", source: "tatoeba:6858003" }
+es-w-0060:  # encontrar
+  - { text: "No encuentro mi bolsa.", translation: "Я не могу найти свою сумку.", source: "tatoeba:436780" }
+  - { text: "No encuentro mi llave.", translation: "Я не могу найти свой ключ.", source: "tatoeba:797078" }
+  - { text: "El que busca encuentra.", translation: "Кто ищет, тот находит.", source: "tatoeba:5018974" }
+es-w-0158:  # recordar
+  - { text: "Tom no me recuerda.", translation: "Том меня не помнит.", source: "tatoeba:2656793" }
+  - { text: "Eso no lo recuerdo.", translation: "Этого я не помню.", source: "tatoeba:3277408" }
+  - { text: "No lo recuerdo ahora.", translation: "Я сейчас уже не помню.", source: "tatoeba:1197647" }
+es-w-0257:  # olvidar
+  - { text: "Siempre se me olvida.", translation: "Я всегда забываю.", source: "tatoeba:4371808" }
+  - { text: "No olvido nada.", translation: "Я ничего не забываю.", source: "tatoeba:2879320" }
+  - { text: "Casi lo olvido.", translation: "Я чуть не забыл.", source: "tatoeba:4954675" }
+es-w-0160:  # contar
+  - { text: "Cuento con tu ayuda.", translation: "Я рассчитываю на твою помощь.", source: "tatoeba:358479" }
+  - { text: "Nunca me cuentas nada.", translation: "Ты никогда ничего мне не рассказываешь.", source: "tatoeba:1862046" }
+es-w-1303:  # ocurrir
+  - { text: "¿Qué va a ocurrir mañana?", translation: "Что будет завтра?", source: "tatoeba:12136895" }
+  - { text: "No podemos saber lo que va a ocurrir.", translation: "Мы не можем знать, что будет.", source: "tatoeba:338539" }
+  - { text: "¿Cómo pudo ocurrir eso?", translation: "Как это могло случиться?", source: "tatoeba:1606381" }
