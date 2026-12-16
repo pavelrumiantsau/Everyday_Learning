@@ -88,3 +88,88 @@
       answer: 0
       translation: "Моей подруге плохо."
       why: "mal — всегда с estar"
+- id: "es-c-02"
+  title: "Hay или está?"
+  unit: "es-u06"
+  rule: "hay — что-то есть (это новое для собеседника): после hay — un / una, число, mucho или слово без артикля. está / están — где находится известный предмет: el / la, mi, tu, имя + está."
+  items:
+    - text: "En el salón ___ un sofá grande."
+      options: ["hay", "está"]
+      answer: 0
+      translation: "В гостиной большой диван."
+      why: "un sofá — новое: что есть → hay"
+    - text: "El sofá ___ delante de la ventana."
+      options: ["hay", "está"]
+      answer: 1
+      translation: "Диван стоит перед окном."
+      why: "el sofá — известный предмет, где он → está"
+    - text: "¿Dónde ___ mis llaves?"
+      options: ["están", "hay"]
+      answer: 0
+      translation: "Где мои ключи?"
+      why: "mis llaves — известные, где они → están"
+    - text: "En la cocina no ___ nevera."
+      options: ["está", "hay"]
+      answer: 1
+      translation: "На кухне нет холодильника."
+      why: "есть или нет (слово без артикля) → hay"
+    - text: "Mi casa ___ cerca de la escuela."
+      options: ["hay", "está"]
+      answer: 1
+      translation: "Мой дом недалеко от школы."
+      why: "mi casa — известная, где она → está"
+    - text: "___ dos camas en el dormitorio."
+      options: ["Hay", "Están"]
+      answer: 0
+      translation: "В спальне две кровати."
+      why: "число + что есть → hay"
+    - text: "La lámpara ___ encima de la mesa."
+      options: ["está", "hay"]
+      answer: 0
+      translation: "Лампа стоит на столе."
+      why: "la lámpara — известный предмет, где он → está"
+    - text: "Al lado de mi edificio ___ una tienda."
+      options: ["está", "hay"]
+      answer: 1
+      translation: "Рядом с моим домом есть магазин."
+      why: "una tienda — новое: что есть → hay"
+    - text: "En el piso de Ana ___ dos baños."
+      options: ["están", "hay"]
+      answer: 1
+      translation: "В квартире Аны две ванные комнаты."
+      why: "число + что есть → hay"
+    - text: "Los libros ___ en la estantería."
+      options: ["están", "hay"]
+      answer: 0
+      translation: "Книги стоят на полке."
+      why: "los libros — известные, где они → están"
+    - text: "Detrás de la puerta ___ un espejo."
+      options: ["hay", "está"]
+      answer: 0
+      translation: "За дверью зеркало."
+      why: "un espejo — новое: что есть → hay"
+    - text: "Tu móvil ___ en el sofá."
+      options: ["hay", "está"]
+      answer: 1
+      translation: "Твой телефон на диване."
+      why: "tu móvil — известный, где он → está"
+    - text: "¿Dónde ___ la cocina? — Al lado del salón."
+      options: ["está", "hay"]
+      answer: 0
+      translation: "Где кухня? — Рядом с гостиной."
+      why: "la cocina — известная, где она → está"
+    - text: "En mi calle ___ un restaurante muy bueno."
+      options: ["está", "hay"]
+      answer: 1
+      translation: "На моей улице есть очень хороший ресторан."
+      why: "un restaurante — новое: что есть → hay"
+    - text: "La habitación de mi hijo ___ al lado del baño."
+      options: ["está", "hay"]
+      answer: 0
+      translation: "Комната моего сына рядом с ванной."
+      why: "la habitación — известная, где она → está"
+    - text: "En el balcón ___ dos sillas y una mesa."
+      options: ["hay", "están"]
+      answer: 0
+      translation: "На балконе два стула и стол."
+      why: "что есть (число, una) → hay"
