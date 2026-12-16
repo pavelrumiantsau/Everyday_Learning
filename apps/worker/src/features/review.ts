@@ -4,6 +4,7 @@ import { Hono } from "hono";
 import { ITEM_BY_ID } from "../content";
 import { ensureCards } from "../daily";
 import { Db, type CardRow } from "../db";
+import { onEsBasics, syncEsParking } from "../es-course";
 import type { Feature } from "../feature";
 import { grammarQueueCard } from "./grammar";
 import { ensureMistakeCards, mistakeQueueCards } from "./mistakes";
@@ -16,12 +17,13 @@ api.get("/session", async (c) => {
   const db = new Db(c.env.DB);
   const now = new Date();
   const { day } = localClock(now, timezone());
+  await syncEsParking(db, c.env.DB);
   const [today, due, learning, known] = await Promise.all([db.getDay(day), db.countDue(now.getTime()), db.countLearning(), db.countCards()]);
   const p = currentProfile();
   // langs: the languages this learner studies (all three in the original plan); needsSetup: a copy before the wizard.
   return c.json({ day, reviewsToday: today.reviews, newToday: today.new_cards, due, learning, known, langs: p ? chosenLangs(p) : LANGS, needsSetup: needsSetup(c.env),
     // course: the Lithuanian foundation course is on; strictLetters: exam practice (a for ą is wrong), with an A2 exam goal.
-    course: onFoundation(), strictLetters: onFoundation() && !!p?.languages.lt?.exam });
+    course: onFoundation(), esCourse: onEsBasics(), strictLetters: onFoundation() && !!p?.languages.lt?.exam });
 });
 
 const QUEUE_MAX = 200;
@@ -31,6 +33,7 @@ api.get("/queue", async (c) => {
   const limit = Math.min(Number(c.req.query("limit") ?? 100) || 100, QUEUE_MAX);
   await ensureCards(db);
   await ensureMistakeCards(db, c.env.DB);
+  await syncEsParking(db, c.env.DB); // after ensureCards: new reverse cards of parked words are parked too
   const rows = await db.dueCards(Date.now(), limit);
   return c.json({ cards: await queueCards(c.env.DB, rows) });
 });
@@ -41,6 +44,7 @@ const LEARN_MAX = 100;
 api.get("/learn", async (c) => {
   const db = new Db(c.env.DB);
   const limit = Math.min(Number(c.req.query("limit") ?? 5) || 5, LEARN_MAX);
+  await syncEsParking(db, c.env.DB);
   const [rows, total] = await Promise.all([db.learningCards(limit), db.countLearning()]);
   return c.json({ cards: await queueCards(c.env.DB, rows), total });
 });

@@ -40,7 +40,7 @@ app.post("/tg/webhook", async (c) => {
       }
       owner = (await resolveOwner(c.env, db))!;
     }
-    await loadProfile(db);
+    await loadProfile(db, c.env);
     await handleUpdate(update, botContext(c.env, owner, (p) => c.executionCtx.waitUntil(p)));
   } catch (err) {
     // Log and still return 200, otherwise Telegram retries the same update over and over.
@@ -55,7 +55,7 @@ export default {
     const db = new Db(env.DB);
     const owner = await resolveOwner(env, db);
     if (!owner) return console.log("tick: no owner yet (copy not claimed)");
-    await loadProfile(db);
+    await loadProfile(db, env);
     if (needsSetup(env)) return console.log("tick: waiting for the setup wizard");
     ctx.waitUntil(tick(botContext(env, owner, (p) => ctx.waitUntil(p))).then((r) => console.log("tick:", r)));
   },

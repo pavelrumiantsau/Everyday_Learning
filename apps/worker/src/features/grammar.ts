@@ -6,6 +6,13 @@ import { Db } from "../db";
 import type { BotContext, Feature } from "../feature";
 import { getPrefs } from "../prefs";
 import { currentProfile, learnerLessons, timezone } from "../profile";
+import { onEsBasics } from "../es-course";
+
+/** Rule-of-the-day languages; with the Spanish course on, Lithuanian days become Spanish days (LT on reviews only). */
+function ruleLangs(day: string, p: ReturnType<typeof currentProfile>): Lang[] {
+  const langs = ruleLangsForDay(day, p);
+  return onEsBasics() ? [...new Set(langs.map((l) => (l === "lt" ? "es" : l)))] : langs;
+}
 
 const MORNING_WINDOW_MIN = 180; // same window as the morning lesson (daily.ts)
 const FLAG: Record<string, string> = { lt: "🇱🇹", es: "🇪🇸", fr: "🇫🇷" };
@@ -43,7 +50,7 @@ export async function todayLesson(d1: D1Database, now: Date, anyDay = false): Pr
   const stored = await dayLessonId(d1, day);
   if (stored) return { day, lesson: LESSON_BY_ID.get(stored) ?? null };
   const p = currentProfile();
-  const langs = ruleLangsForDay(day, p);
+  const langs = ruleLangs(day, p);
   if (!langs.length && anyDay) langs.push(p?.main ?? "lt");
   if (!langs.length) return { day, lesson: null };
   const done = await doneLessonIds(d1);
@@ -64,7 +71,8 @@ export async function nextLesson(d1: D1Database, now: Date, lang?: Lang): Promis
   const [done, today] = await Promise.all([doneLessonIds(d1), dayLessonId(d1, day)]);
   if (today) done.add(today); // today's rule has its own entry
   const p = currentProfile();
-  const langs = lang ? [lang] : [...new Set<Lang>([...ruleLangsForDay(day, p), ...(p ? chosenLangs(p) : (["lt", "es", "fr"] as const))])];
+  const order: readonly Lang[] = p ? chosenLangs(p) : onEsBasics() ? ["es", "lt", "fr"] : ["lt", "es", "fr"];
+  const langs = lang ? [lang] : [...new Set<Lang>([...ruleLangs(day, p), ...order])];
   const lessons = learnerLessons();
   return langs.map((l) => pickLesson(lessons, l, done, holdsFrenchGrammar(p) ? day : undefined)).find((l) => l) ?? null;
 }

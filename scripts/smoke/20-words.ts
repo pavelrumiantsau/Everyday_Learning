@@ -33,6 +33,7 @@ export default async function (t: Smoke) {
   check((await post({ id: "x", mode: "later" })).status === 400, "my words: an unknown mode → 400");
 
   const es = (await (await api("/words?lang=es", me)).json()) as { words: { meaning: string }[] };
-  check(es.words.length > 0 && es.words.every((w) => /[a-z]/i.test(w.meaning)), "my words: Spanish words with English meanings");
+  // Russian for the words of the Spanish course (content/es/ru.yaml, docs/ES-PLAN.md), English for the others.
+  check(es.words.length > 0 && es.words.every((w) => /[a-zа-яё]/i.test(w.meaning)), "my words: Spanish words with meanings (Russian for course words)");
   check((await api("/words?lang=xx", me)).status === 400, "my words: an unknown language → 400");
 }

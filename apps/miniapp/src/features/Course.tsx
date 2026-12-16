@@ -1,28 +1,40 @@
-// «Курс»: the Lithuanian foundation course of a personal copy (docs/EXTENSION-PLAN.md §6.3) — units with progress,
-// a unit page (can-do list, words, lessons, texts, listening, tasks, mock exams), a 10-question unit check and «Я это знаю».
-// Hidden when the learner isn't on the foundation course (GET /api/course → 404), e.g. on the original bot.
+// «Курс»: the Lithuanian foundation course of a personal copy (docs/EXTENSION-PLAN.md §6.3) and Spanish from the basics
+// (docs/ES-PLAN.md) — units with progress, a unit page (can-do list, words, lessons, texts, listening, tasks, mock exams),
+// a 10-question unit check and «Я это знаю». A course the learner doesn't follow is hidden (GET /api/course → 404).
 import { useEffect, useMemo, useState } from "react";
-import { getCourse, getListening, getUnit, markUnitKnown, saveUnitCheck, startTask, type CourseOverview, type ListeningItem, type UnitDetail } from "../api";
+import { getCourse, getListening, type CourseLang, getUnit, markUnitKnown, saveUnitCheck, startTask, type CourseOverview, type ListeningItem, type UnitDetail } from "../api";
 import type { MiniFeature } from "../features";
 import { haptic, tg } from "../telegram";
 import { ExamScreen } from "./Exam";
 
 const STAGE: Record<string, string> = { sounds: "Звуки и буквы", A1: "Уровень A1", A2: "Уровень A2", exam: "Экзамен" };
 
+const TITLE: Record<CourseLang, string> = { lt: "Курс литовского", es: "Курс испанского" };
+const ABOUT: Record<CourseLang, string> = { lt: "С нуля до экзамена A2.", es: "С нуля до A2: звуки, базовая грамматика, слова по темам." };
+const ICON: Record<CourseLang, string> = { lt: "📚", es: "🇪🇸" };
+/** The course the screen opens with: set by the home button that was tapped. */
+let openLang: CourseLang = "lt";
+
 function HomeEntry({ open }: { open: () => void }) {
-  const [course, setCourse] = useState<CourseOverview | null>(null);
+  const [courses, setCourses] = useState<CourseOverview[]>([]);
   useEffect(() => {
-    getCourse().then(setCourse, () => setCourse(null));
+    // Spanish first: it is the priority while its course is on.
+    void Promise.all((["es", "lt"] as const).map((l) => getCourse(l).catch(() => null))).then((cs) => setCourses(cs.filter((c): c is CourseOverview => !!c)));
   }, []);
-  if (!course) return null;
-  const units = course.units.filter((u) => u.stage === "A1" || u.stage === "A2");
-  const done = units.filter((u) => u.progress.complete).length;
-  const current = course.units.find((u) => u.id === course.current);
   return (
-    <button className="secondary row" onClick={open}>
-      <span>📚 Курс: {current ? current.title : "готов"}</span>
-      <span className="hint small">пройдено юнитов: {done} из {units.length} ›</span>
-    </button>
+    <>
+      {courses.map((course) => {
+        const units = course.units.filter((u) => u.stage === "A1" || u.stage === "A2");
+        const done = units.filter((u) => u.progress.complete).length;
+        const current = course.units.find((u) => u.id === course.current);
+        return (
+          <button key={course.lang} className="secondary row" onClick={() => { openLang = course.lang; open(); }}>
+            <span>{ICON[course.lang]} {TITLE[course.lang]}: {current ? current.title : "готов"}</span>
+            <span className="hint small">пройдено юнитов: {done} из {units.length} ›</span>
+          </button>
+        );
+      })}
+    </>
   );
 }
 
@@ -30,7 +42,8 @@ function Screen({ close }: { close: () => void }) {
   const [course, setCourse] = useState<CourseOverview | null>(null);
   const [unitId, setUnitId] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const reload = () => getCourse().then(setCourse, (e) => setError(String(e)));
+  const [lang] = useState<CourseLang>(openLang);
+  const reload = () => getCourse(lang).then(setCourse, (e) => setError(String(e)));
   useEffect(() => void reload(), []);
 
   if (unitId) return <UnitScreen id={unitId} passPercent={course?.passPercent ?? 80} checkSize={course?.checkSize ?? 10} back={() => { setUnitId(null); void reload(); }} />;
@@ -41,10 +54,10 @@ function Screen({ close }: { close: () => void }) {
   return (
     <main className="screen">
       <div className="top-line">
-        <h1>Курс литовского</h1>
+        <h1>{TITLE[lang]}</h1>
         <button className="link" onClick={close}>Закрыть</button>
       </div>
-      <p className="hint small">С нуля до экзамена A2. Юнит засчитан, когда всё выучено — или проверка юнита на {course.passPercent}%+.</p>
+      <p className="hint small">{ABOUT[lang]} Юнит засчитан, когда всё выучено — или проверка юнита на {course.passPercent}%+.</p>
       {stages.map((stage) => (
         <section key={stage} className="settings-block">
           <h2>{STAGE[stage] ?? stage}</h2>

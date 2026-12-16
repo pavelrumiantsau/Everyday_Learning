@@ -1,0 +1,80 @@
+# Spanish from the basics: A0 → A2 (docs/ES-PLAN.md §3). Format: packages/core/src/course.ts → Course.
+# Unit ids start with es- (progress and unit checks are stored by them, apart from the Lithuanian course). Units point to
+# existing ids; a word may appear in one unit only; phrases come before words when introduced. Every word and phrase
+# needs a Russian meaning (content/es/ru.yaml, or meaning.ru of the es-*-6001+ items). Units without content yet are
+# shown as «материалы готовятся» and skipped.
+id: es-basics
+units:
+  # --- Звуки ---
+  - id: es-s01
+    stage: sounds
+    title: "Буквы и звуки"
+    lessons: [es-g-2001]
+    can_do: ["Читаю испанские слова вслух: h, ll, ñ, j, g, c, z, qu, r/rr", "Слышу разницу между pero и perro"]
+  - id: es-s02
+    stage: sounds
+    title: "Ударение и знаки ¿ ¡"
+    lessons: [es-g-2002]
+    can_do: ["Знаю, где ударение в слове, и когда пишется знак ´", "Пишу вопрос и восклицание с ¿ ¡"]
+
+  # --- A1 ---
+  - id: es-u01
+    stage: A1
+    title: "Привет! Знакомство"
+    lessons: [es-g-2003, es-g-2004]
+    phrases: [es-p-1152, es-p-6010, es-p-1151, es-p-2300, es-p-2299, es-p-6007, es-p-6008, es-p-2298, es-p-6011, es-p-6012, es-p-2295, es-p-2296, es-p-2297, es-p-2301, es-p-6022, es-p-2302]
+    words: [es-w-6001, es-w-6002, es-w-1129, es-w-1130, es-w-1133, es-w-1134, es-w-1131, es-w-6006, es-w-1135, es-w-1136, es-w-6003, es-w-1137, es-w-6004, es-w-6005, es-w-1214, es-w-1215, es-w-1191, es-w-1147, es-w-1138, es-w-1142, es-w-1139, es-w-6009, es-w-1233, es-w-0552, es-w-0048, es-w-1184, es-w-1180, es-w-1187, es-w-1188, es-w-2070, es-w-2071, es-w-2119]
+    can_do:
+      - "Здороваюсь, прощаюсь, благодарю и извиняюсь"
+      - "Спрашиваю, как зовут, и называю себя: ¿Cómo te llamas? — Me llamo…"
+      - "Говорю, кто я: Soy Pablo. Soy estudiante."
+      - "Отвечаю «да» и «нет», говорю «не»: No soy médico."
+  - id: es-u02
+    stage: A1
+    title: "Страны, языки, профессии"
+    lessons: [es-g-2005, es-g-2006]
+    phrases: [es-p-6013]
+    words: [es-w-1140, es-w-0063, es-w-0038, es-w-0074, es-w-0266, es-w-2090, es-w-0042, es-w-0012, es-w-0111, es-w-0781, es-w-0529, es-w-6014, es-w-6015, es-w-0201, es-w-0343, es-w-0391, es-w-0018, es-w-1290, es-w-0134, es-w-0354, es-w-0792, es-w-0734, es-w-1292, es-w-1291, es-w-1293, es-w-1113, es-w-0561, es-w-0105, es-w-0202, es-w-0141, es-w-0140, es-w-1221, es-w-1192, es-w-1149]
+    can_do:
+      - "Говорю, откуда я и где живу: Soy de Lituania. Vivo en Vilna."
+      - "Называю свою профессию и место работы"
+      - "Говорю, на каких языках говорю: Hablo ruso y un poco de español."
+      - "Спрашиваю собеседника о том же"
+  - id: es-u03
+    stage: A1
+    title: "Числа, возраст, телефон"
+    lessons: [es-g-2007, es-g-2008]
+    phrases: [es-p-6023]
+    words: [es-w-6016, es-w-1153, es-w-1154, es-w-1155, es-w-1156, es-w-1157, es-w-1158, es-w-1159, es-w-1160, es-w-1161, es-w-1162, es-w-1163, es-w-1164, es-w-1601, es-w-1743, es-w-1165, es-w-6017, es-w-6018, es-w-6019, es-w-6020, es-w-1166, es-w-6021, es-w-0532, es-w-2305, es-w-0679, es-w-2306, es-w-2307, es-w-2308, es-w-2309, es-w-0315, es-w-0014, es-w-0033, es-w-0124, es-w-1143, es-w-0102, es-w-0081, es-w-0353, es-w-0321, es-w-0125, es-w-0129]
+    can_do:
+      - "Считаю от 0 до 100"
+      - "Говорю и спрашиваю возраст: Tengo 35 años. ¿Cuántos años tienes?"
+      - "Диктую номер телефона и понимаю его на слух"
+      - "Говорю, что у меня есть: Tengo un hermano."
+  - id: es-u04
+    stage: A1
+    title: "Семья"
+    lessons: [es-g-2009, es-g-2010]
+    words: [es-w-0045, es-w-1171, es-w-0096, es-w-1172, es-w-1173, es-w-0099, es-w-0093, es-w-1174, es-w-1175, es-w-1176, es-w-1177, es-w-1178, es-w-0328, es-w-1179, es-w-2072, es-w-1181, es-w-1182, es-w-1183, es-w-1186, es-w-2073, es-w-0761, es-w-0575, es-w-1185, es-w-0242, es-w-0648, es-w-2034, es-w-2035, es-w-0079, es-w-0082, es-w-0117, es-w-0209, es-w-2359]
+    can_do:
+      - "Рассказываю о своей семье: Tengo dos hermanos. Mi madre se llama…"
+      - "Говорю, женат ли я, есть ли дети"
+      - "Ставлю el / la / un / una и mi / tu / su"
+  - { id: es-u05, stage: A1, title: "Какой он? Внешность и характер", can_do: ["Описываю человека: alto, simpático, joven", "Различаю ser и estar в простых случаях", "Называю цвета"] }
+  - { id: es-u06, stage: A1, title: "Дом и квартира", can_do: ["Описываю свою квартиру и комнаты", "Говорю, что где находится: hay / está", "Использую предлоги места: en, encima de, al lado de"] }
+  - { id: es-u07, stage: A1, title: "Еда и кафе", can_do: ["Заказываю в кафе: Quiero un café, por favor.", "Говорю, что люблю: Me gusta el pan. Me gustan las manzanas.", "Прошу счёт"] }
+  - { id: es-u08, stage: A1, title: "Мой день и время", can_do: ["Называю время и дни недели", "Рассказываю о своём дне: me levanto, desayuno, trabajo…"] }
+  - { id: es-u09, stage: A1, title: "Свободное время", can_do: ["Говорю о хобби и спорте", "Говорю, как часто что-то делаю", "Спрягаю глаголы на -er / -ir"] }
+  - { id: es-u10, stage: A1, title: "Город и дорога", can_do: ["Спрашиваю дорогу и понимаю ответ", "Говорю, куда иду: voy al centro", "Задаю вопросы со всеми вопросительными словами"] }
+  - { id: es-u11, stage: A1, title: "Покупки и одежда", can_do: ["Спрашиваю цену и размер", "Покупаю одежду и продукты", "Использую este / ese / aquel"] }
+  - { id: es-u12, stage: A1, title: "Погода, месяцы, даты", can_do: ["Говорю о погоде: hace frío, llueve", "Называю месяцы и даты, дни рождения"] }
+
+  # --- A2 ---
+  - { id: es-u13, stage: A2, title: "Планы", can_do: ["Говорю о планах: voy a + инфинитив", "Спрягаю глаголы с чередованием: quiero, puedo, prefiero"] }
+  - { id: es-u14, stage: A2, title: "Что я делаю сейчас", can_do: ["Говорю, что происходит сейчас: estoy comiendo", "Знаю неправильные формы yo: hago, pongo, salgo"] }
+  - { id: es-u15, stage: A2, title: "Здоровье и тело", can_do: ["Говорю, что болит: me duele la cabeza", "Даю простой совет: tienes que…"] }
+  - { id: es-u16, stage: A2, title: "Путешествия и транспорт", can_do: ["Рассказываю, что уже сделал: he visitado…", "Покупаю билет, спрашиваю о транспорте"] }
+  - { id: es-u17, stage: A2, title: "Прошлые выходные", can_do: ["Рассказываю, что делал: ayer trabajé, comí, salí"] }
+  - { id: es-u18, stage: A2, title: "История жизни", can_do: ["Рассказываю биографию: nací, fui, tuve, estuve"] }
+  - { id: es-u19, stage: A2, title: "Когда я был ребёнком", can_do: ["Описываю прошлое и привычки: cuando era niño, vivía…"] }
+  - { id: es-u20, stage: A2, title: "Услуги, звонки, проблемы", can_do: ["Вежливо прошу: ¿podría…?, quería…", "Использую lo, la, le вместо названия предмета"] }

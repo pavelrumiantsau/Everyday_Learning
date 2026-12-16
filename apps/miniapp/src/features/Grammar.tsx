@@ -483,8 +483,9 @@ function Screen({ close, startWithList = false }: { close: () => void; startWith
   }
 
   const lang = langOf(lesson);
-  const explanation = lang === "lt" ? lesson.explanation.ru : lesson.explanation.en;
-  const comparison = lang === "lt" ? lesson.comparison?.ru : lesson.comparison?.en;
+  // Russian first: Lithuanian lessons and the Spanish course lessons (es-g-2001+, docs/ES-PLAN.md) are in Russian.
+  const explanation = lesson.explanation.ru ?? lesson.explanation.en;
+  const comparison = lesson.comparison?.ru ?? lesson.comparison?.en;
   const label = today.repeat ? "повторение" : today.extra ? "дополнительное правило" : "правило дня";
   return (
     <main className="screen lesson">

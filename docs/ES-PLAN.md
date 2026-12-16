@@ -35,12 +35,12 @@ Pronunciation first, then 12 A1 and 8 A2 topic units. Each unit: 40–60 words (
 | p01 | Буквы и звуки | vowels; c/z, ll/y, j/g, r/rr, ñ, silent h, qu/gu |
 | p02 | Ударение и знаки | stress rules, written accent, ¿ ¡ |
 | u01 | Привет! Знакомство | subject pronouns; *ser* (soy, eres…); *me llamo* |
-| u02 | Страны, языки, профессии | *ser de*; adjective gender; *tú* / *usted* |
+| u02 | Страны, языки, профессии | *ser de*; nationality/job gender; present of -ar verbs + *vivir* |
 | u03 | Числа 0–100, возраст, телефон | *tener* (tengo … años); plural of nouns |
 | u04 | Семья | el/la/un/una; noun gender; *mi/tu/su* |
 | u05 | Какой он? Внешность и характер | adjective agreement; *ser* vs *estar* (basic); colours |
 | u06 | Дом и квартира | *hay* vs *está*; *estar* for place; prepositions of place |
-| u07 | Еда и кафе | present of -ar verbs; *quiero*; *me gusta(n)* |
+| u07 | Еда и кафе | *quiero*; *me gusta(n)* |
 | u08 | Мой день, время | reflexive verbs; telling the time; days of the week |
 | u09 | Свободное время | present of -er/-ir verbs; *gustar* + infinitive; how often |
 | u10 | Город и дорога | *ir*, *a/al*, question words; asking the way |
@@ -92,14 +92,29 @@ Owner's default behaviour stays as it is until the switch is turned on, so `lega
 | Step | What | Status |
 |---|---|---|
 | 0 | Analysis + this plan | ✅ 2026-12-16 |
-| 1 | E1–E3 course per language, switch, parking (+ smoke `22-es-course.ts`) | ⏳ |
-| 2 | Course map p01–u04 + content (meanings ru, examples, pictures, lessons `es-g-2001+`) | ⏳ |
+| 1 | E1–E3 course per language, switch, parking (+ smoke `22-es-course.ts`) | ✅ 2026-12-17 (branch `feat/es-basics`) |
+| 2 | Course map + content of es-s01, es-s02, es-u01…u04: 138 words (23 new `es-*-6001…6023`), Russian meanings in `content/es/ru.yaml`, 10 lessons `es-g-2001…2010`; units u05–u20 have titles and «Я могу…» only | ✅ 2026-12-17 |
 | 3 | E4–E7 (Russian meanings, picture first, device voice, «Ещё») | ⏳ |
 | 4 | P1 + P2 (examples, word-in-context card) | ⏳ |
 | 5 | Units u05–u12 (A1 complete) + P3 conjugation drill | ⏳ |
 | 6 | P4–P6 | ⏳ |
 | 7 | Units u13–u20 (A2) + reading texts | ⏳ |
 | 8 | After the course: unpark, B1 path (old lessons, tuned FSRS) | ⏳ |
+
+**As built (2026-12-17):**
+- Switch: setting `es_course` {on, since, prev} — `apps/worker/src/es-course.ts`. The owner's deployment switches itself on at
+  its first request (since 2026-12-17 00:00 Vilnius); new words ES 8 / LT 0; off restores `prev`. Mini App ⚙️ «🇪🇸 Испанский:
+  курс с нуля»; `GET/PUT /api/es-course`. Smoke switches it off first and tests it in `22-es-course.ts`.
+- Parking: due = 2101-01-01 (`ES_PARKED`) for Spanish word/phrase/lesson cards outside the reached units (`reachedUnits`:
+  up to the current unit, or further if a word of a later unit was introduced since the start); reached → due now (a check
+  of words met before); off → back to the FSRS due date. Runs before /queue, /learn, /session and the morning message.
+- A unit counts a word as learned only if it was answered since the course start (`learnedSince`).
+- Rule of the day: Lithuanian days become Spanish days while on; course lessons first (`courseLessonOrder`).
+- Russian everywhere for course content: `meaningOf` and cards prefer `meaning.ru`; quizzes take distractors with the same
+  meaning language; grammar screen shows `explanation.ru` first; ids es-g/r-2001+ and es-w/p-6001+ are validated as Russian
+  (`explanationLangOf`). Tatoeba Spanish–Russian pairs: `python3 scripts/tatoeba.py es-ru 'regex'`.
+- Pictures: 233 more hand-drawn SVGs for A1 words (sub-agent, 2026-12-17); 80 A1 words skipped on purpose (function words,
+  abstract). A2 words in progress.
 
 Pictures: run `python3 scripts/images.py` once `CLOUDFLARE_API_TOKEN` (Workers AI) is in `apps/worker/.dev.vars`; write
 scenes for each unit's concrete words; abstract words get `~`.

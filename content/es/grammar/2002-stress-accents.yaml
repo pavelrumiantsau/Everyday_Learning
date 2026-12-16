@@ -1,0 +1,66 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2002"
+cefr: "A1"
+order: 2002
+title: "Ударение, знак ударения и ¿ ¡"
+explanation:
+  ru: |
+    Где ударение, почти всегда видно по слову:
+    - слово кончается на **гласную, n или s** → ударение на **предпоследний** слог: *ca*sa, *ha*blan, a*mi*gos.
+    - кончается на **другую согласную** → на **последний** слог: ha*blar*, ciu*dad*, espa*ñol*.
+    - если ударение не по правилу, его пишут знаком **´**: ca*fé*, *mó*vil, te*lé*fono, in*glés*.
+
+    Знак ударения ставится только над гласной (á é í ó ú). Он ещё различает слова: *sí* (да) — *si* (если), *tú* (ты) — *tu* (твой), *él* (он) — *el* (артикль).
+
+    Вопросительные слова всегда пишутся с ударением: **qué, quién, cómo, dónde, cuándo, cuánto**.
+
+    Вопрос и восклицание в испанском открываются перевёрнутым знаком: **¿**Cómo te llamas**?**, **¡**Hola**!**
+examples:
+- text: "¿Hablas inglés?"
+  translation: "Ты говоришь по-английски?"
+  source: "tatoeba:1388480"
+- text: "¿Dónde vives?"
+  translation: "Где ты живёшь?"
+  source: "tatoeba:6144"
+- text: "El café es negro."
+  translation: "Кофе чёрный."
+  source: "tatoeba:10658900"
+exercises:
+- type: "cloze"
+  text: "Me gusta el ___."
+  answer: "café"
+  hint: "кофе: ударение на последнем слоге"
+  translation: "Я люблю кофе."
+- type: "cloze"
+  text: "¿___ te llamas?"
+  answer: "Cómo"
+  hint: "как"
+  translation: "Как тебя зовут?"
+- type: "cloze"
+  text: "¿___ vives?"
+  answer: "Dónde"
+  hint: "где"
+  translation: "Где ты живёшь?"
+- type: "cloze"
+  text: "Hablo ___."
+  answer: "inglés"
+  hint: "английский"
+  translation: "Я говорю по-английски."
+- type: "cloze"
+  text: "___, soy Ana."
+  answer: "Sí"
+  hint: "да"
+  translation: "Да, я Ана."
+- type: "cloze"
+  text: "¿Cuál es tu número de ___?"
+  answer: "teléfono"
+  hint: "телефон"
+  translation: "Какой у тебя номер телефона?"
+- type: "cloze"
+  text: "¿Y ___? — Bien, gracias."
+  answer: "tú"
+  hint: "ты"
+  translation: "А ты? — Хорошо, спасибо."

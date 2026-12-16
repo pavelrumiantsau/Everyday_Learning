@@ -20,6 +20,9 @@ import courseJson from "./generated/course.json";
 import type { Course } from "@el/core";
 /** Lithuanian foundation course map (content/lt/course/foundation.yaml), or null before it exists. */
 export const COURSE = courseJson as unknown as Course | null;
+import esCourseJson from "./generated/es-course.json";
+/** Spanish from the basics (content/es/course/basics.yaml, docs/ES-PLAN.md), or null before it exists. */
+export const ES_COURSE = esCourseJson as unknown as Course | null;
 import tasksJson from "./generated/tasks.json";
 import type { Task } from "@el/core";
 /** Writing tasks and speaking situations of the foundation course (content/lt/tasks). */

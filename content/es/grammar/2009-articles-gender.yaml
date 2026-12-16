@@ -1,0 +1,79 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2009"
+cefr: "A1"
+order: 2009
+title: "El, la, un, una: род и артикли"
+explanation:
+  ru: |
+    У каждого существительного есть род — **мужской** или **женский** (среднего нет).
+    - на **-o** — обычно мужской: *el hermano, el perro*
+    - на **-a**, **-ción**, **-dad** — обычно женский: *la casa, la dirección, la ciudad*
+    - исключения учим вместе с артиклем: *el día, el idioma, el mapa*; *la mano, la foto*
+    - о людях — по полу: *el padre, la madre*
+
+    **Определённый артикль** («тот самый, известный»): **el** (м. р.), **la** (ж. р.), **los** (м. р. мн. ч.), **las** (ж. р. мн. ч.).
+    **Неопределённый** («какой-то, один»): **un**, **una**, мн. ч. **unos**, **unas** («несколько»).
+
+    *Tengo un perro. El perro se llama Max.* — У меня есть собака. Собаку зовут Макс.
+
+    **a + el = al**, **de + el = del**: *el padre del niño* — отец мальчика.
+comparison:
+  ru: |
+    В русском артиклей нет, но смысл похож на английские *a / the*: **un** = *a*, **el** = *the*. Новое слово лучше учить сразу с артиклем: *la casa*, *el idioma* — так запоминается и род.
+examples:
+- text: "Es un perro."
+  translation: "Это собака."
+  source: "tatoeba:2075065"
+- text: "Tengo un gato."
+  translation: "У меня есть кошка."
+  source: "tatoeba:4587632"
+- text: "La familia es importante."
+  translation: "Семья - это важно."
+  source: "tatoeba:6538823"
+- text: "El café está frío."
+  translation: "Кофе холодный."
+  source: "tatoeba:462655"
+exercises:
+- type: "cloze"
+  text: "___ padre de Ana es médico."
+  answer: "El"
+  hint: "артикль"
+  translation: "Отец Аны — врач."
+- type: "cloze"
+  text: "___ familia de Pedro es grande."
+  answer: "La"
+  hint: "артикль"
+  translation: "Семья Педро большая."
+- type: "cloze"
+  text: "Tengo ___ hermana."
+  answer: "una"
+  hint: "un / una"
+  translation: "У меня есть сестра."
+- type: "cloze"
+  text: "Tengo ___ perro y dos gatos."
+  answer: "un"
+  hint: "un / una"
+  translation: "У меня есть собака и два кота."
+- type: "cloze"
+  text: "___ abuelos de Marta viven en Madrid."
+  answer: "Los"
+  hint: "артикль"
+  translation: "Бабушка и дедушка Марты живут в Мадриде."
+- type: "cloze"
+  text: "___ hermanas de Juan son estudiantes."
+  answer: "Las"
+  hint: "артикль"
+  translation: "Сёстры Хуана — студентки."
+- type: "cloze"
+  text: "El español es ___ idioma muy bonito."
+  answer: "un"
+  hint: "idioma — м. р."
+  translation: "Испанский — очень красивый язык."
+- type: "cloze"
+  text: "Es el coche ___ profesor."
+  answer: "del"
+  hint: "de + el"
+  translation: "Это машина учителя."

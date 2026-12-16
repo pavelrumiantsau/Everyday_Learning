@@ -8,6 +8,22 @@ export type Lang = (typeof LANGS)[number];
 /** Explanation language per target language (PLAN §6.1). */
 export const EXPLANATION_LANG = { lt: "ru", es: "en", fr: "en" } as const satisfies Record<Lang, "ru" | "en">;
 
+/**
+ * Explanation language of one content id. Spanish course content (docs/ES-PLAN.md §2) is explained in Russian: lessons and
+ * texts es-g-/es-r-2001…5999, new words and phrases es-w-/es-p-6001+. Older Spanish content stays English (course words
+ * among it get `meaning.ru` next to `en`).
+ */
+export function explanationLangOf(id: string): "ru" | "en" {
+  const lang = id.slice(0, 2) as Lang;
+  const m = /^es-([gr]|[wp])-(\d{4})$/.exec(id);
+  if (m) {
+    const n = Number(m[2]);
+    if ((m[1] === "g" || m[1] === "r") && n >= 2001 && n <= 5999) return "ru";
+    if ((m[1] === "w" || m[1] === "p") && n >= 6001) return "ru";
+  }
+  return EXPLANATION_LANG[lang];
+}
+
 const Example = z.object({
   text: z.string().min(1),
   translation: z.string().min(1),
@@ -43,7 +59,7 @@ export const Item = z
   })
   .superRefine((item, ctx) => {
     const lang = item.id.slice(0, 2) as Lang;
-    const expl = EXPLANATION_LANG[lang];
+    const expl = explanationLangOf(item.id);
     if (!item.meaning[expl]) {
       ctx.addIssue({ code: "custom", path: ["meaning", expl], message: `${lang} items need meaning.${expl}` });
     }
@@ -105,7 +121,7 @@ export const Lesson = z
   })
   .superRefine((lesson, ctx) => {
     const lang = lesson.id.slice(0, 2) as Lang;
-    const expl = EXPLANATION_LANG[lang];
+    const expl = explanationLangOf(lesson.id);
     if (!lesson.explanation[expl]) {
       ctx.addIssue({ code: "custom", path: ["explanation", expl], message: `${lang} lessons need explanation.${expl}` });
     }
@@ -198,10 +214,10 @@ export const ReadingText = z
       if (!inText.has(key)) ctx.addIssue({ code: "custom", path: ["glossary", i, "word"], message: `"${g.word}" is not a word of the text` });
       if (seen.has(key)) ctx.addIssue({ code: "custom", path: ["glossary", i, "word"], message: `"${g.word}" is in the glossary twice` });
       seen.add(key);
-      if (EXPLANATION_LANG[lang] === "ru" && !CYRILLIC.test(g.meaning)) {
+      if (explanationLangOf(t.id) === "ru" && !CYRILLIC.test(g.meaning)) {
         ctx.addIssue({ code: "custom", path: ["glossary", i, "meaning"], message: `${lang} glossary meanings must be in Russian` });
       }
-      if (EXPLANATION_LANG[lang] === "en" && CYRILLIC.test(g.meaning)) {
+      if (explanationLangOf(t.id) === "en" && CYRILLIC.test(g.meaning)) {
         ctx.addIssue({ code: "custom", path: ["glossary", i, "meaning"], message: `${lang} glossary meanings must be in English` });
       }
       if (g.item && !g.item.startsWith(`${lang}-`)) {
@@ -244,8 +260,9 @@ export function principalForms(item: Pick<Item, "text" | "stress" | "forms" | "g
   return principalFormsLine(item);
 }
 
+/** The meaning shown to the learner: Russian when the item has it (Lithuanian, Spanish course words), else English. */
 export function meaningOf(item: Item): string {
-  return item.meaning[EXPLANATION_LANG[langOf(item)]]!;
+  return item.meaning.ru ?? item.meaning[explanationLangOf(item.id)]!;
 }
 
 const CanDo = z.array(z.string().min(3).max(100)).max(10);

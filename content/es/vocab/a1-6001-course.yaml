@@ -1,0 +1,209 @@
+# Spanish from the basics (docs/ES-PLAN.md): A1 words and phrases the frequency batches never had (sí, no, cero, …).
+# Ids es-w-/es-p-6001+ are explained in Russian (packages/core/src/schema.ts → explanationLangOf).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id
+# (scripts/tatoeba.py es-ru). Meanings and notes: written with Claude Code.
+- id: es-w-6001
+  type: word
+  cefr: A1
+  text: "sí"
+  pos: adv
+  meaning: { ru: "да" }
+  note: { ru: "с ударением: sí = «да»; si без ударения = «если»" }
+  examples:
+    - { text: "Sí, soy Tom.", translation: "Да, я Том.", source: "tatoeba:10028347" }
+- id: es-w-6002
+  type: word
+  cefr: A1
+  text: "no"
+  pos: adv
+  meaning: { ru: "нет; не" }
+  note: { ru: "«не» всегда перед глаголом: No soy Tom. — Я не Том." }
+  examples:
+    - { text: "No, gracias.", translation: "Нет, спасибо.", source: "tatoeba:465492" }
+    - { text: "No soy Tom.", translation: "Я не Том.", source: "tatoeba:3364540" }
+- id: es-w-6003
+  type: word
+  cefr: A1
+  text: "vosotros"
+  pos: pron
+  meaning: { ru: "вы (неофициально, несколько человек)" }
+  note: { ru: "так говорят в Испании; о группе женщин — vosotras. В Латинской Америке вместо него ustedes" }
+  examples:
+    - { text: "¿Y vosotros?", translation: "А вы?", source: "tatoeba:1642425" }
+- id: es-w-6004
+  type: word
+  cefr: A1
+  text: "ellas"
+  pos: pron
+  meaning: { ru: "они (только женщины)" }
+  note: { ru: "если в группе есть хоть один мужчина — ellos" }
+  examples:
+    - { text: "Ellas son rusas.", translation: "Они русские.", source: "tatoeba:1529477" }
+- id: es-w-6005
+  type: word
+  cefr: A1
+  text: "ustedes"
+  pos: pron
+  meaning: { ru: "вы (вежливо, несколько человек)" }
+  note: { ru: "глагол как с ellos: ustedes son, ustedes hablan" }
+  examples:
+    - { text: "¿Y ustedes?", translation: "А вы?", source: "tatoeba:4621017" }
+    - { text: "Estoy con ustedes.", translation: "Я с вами.", source: "tatoeba:5083771" }
+- id: es-w-6006
+  type: word
+  cefr: A1
+  text: "llamarse"
+  pos: verb
+  meaning: { ru: "называться; меня зовут = me llamo" }
+  note: { ru: "me llamo, te llamas, se llama — дословно «я себя называю»" }
+  examples:
+    - { text: "Hola, me llamo Tina.", translation: "Привет, меня зовут Тина.", source: "tatoeba:2405679" }
+- id: es-p-6007
+  type: phrase
+  cefr: A1
+  text: "¿Cómo te llamas?"
+  pos: phrase
+  meaning: { ru: "Как тебя зовут?" }
+  note: { ru: "вежливо: ¿Cómo se llama usted?" }
+  examples:
+    - { text: "¿Cómo te llamas?", translation: "Как тебя зовут?", source: "tatoeba:449153" }
+- id: es-p-6008
+  type: phrase
+  cefr: A1
+  text: "mucho gusto"
+  pos: phrase
+  meaning: { ru: "очень приятно (при знакомстве)" }
+  examples:
+    - { text: "Mucho gusto.", translation: "Очень приятно.", source: "tatoeba:600457" }
+- id: es-w-6009
+  type: word
+  cefr: A1
+  text: "encantado"
+  pos: adj
+  meaning: { ru: "приятно познакомиться; очарованный" }
+  note: { ru: "женщина говорит encantada" }
+  examples:
+    - { text: "Encantado.", translation: "Приятно познакомиться.", source: "tatoeba:456636" }
+- id: es-p-6010
+  type: phrase
+  cefr: A1
+  text: "¿Qué tal?"
+  pos: phrase
+  meaning: { ru: "Как дела?" }
+  note: { ru: "ответ: Bien, gracias. ¿Y tú?" }
+  examples:
+    - { text: "¿Qué tal?", translation: "Как дела?", source: "tatoeba:436132" }
+- id: es-p-6011
+  type: phrase
+  cefr: A1
+  text: "hasta luego"
+  pos: phrase
+  meaning: { ru: "пока; до встречи" }
+  examples:
+    - { text: "¡Hasta luego!", translation: "Пока!", source: "tatoeba:427036" }
+- id: es-p-6012
+  type: phrase
+  cefr: A1
+  text: "hasta mañana"
+  pos: phrase
+  meaning: { ru: "до завтра" }
+  examples:
+    - { text: "Hasta mañana.", translation: "До завтра.", source: "tatoeba:497587" }
+- id: es-p-6013
+  type: phrase
+  cefr: A1
+  text: "¿De dónde eres?"
+  pos: phrase
+  meaning: { ru: "Откуда ты?" }
+  note: { ru: "ответ: Soy de Lituania. — Я из Литвы. Вежливо: ¿De dónde es usted?" }
+  examples:
+    - { text: "¿De dónde eres, Karen?", translation: "Откуда ты, Карен?", source: "tatoeba:541867" }
+    - { text: "Soy de Rusia.", translation: "Я из России.", source: "tatoeba:436346" }
+- id: es-w-6014
+  type: word
+  cefr: A1
+  text: "ruso"
+  pos: noun
+  gender: m
+  meaning: { ru: "русский язык; русский (человек)" }
+  note: { ru: "рус(ская) женщина — rusa; языки и национальности пишутся с маленькой буквы" }
+  examples:
+    - { text: "Hablo ruso.", translation: "Я говорю по-русски.", source: "tatoeba:3265698" }
+- id: es-w-6015
+  type: word
+  cefr: A1
+  text: "lituano"
+  pos: noun
+  gender: m
+  meaning: { ru: "литовский язык; литовец" }
+  note: { ru: "литовка — lituana; Литва — Lituania" }
+  examples:
+    - { text: "Hablo lituano.", translation: "Я говорю по-литовски.", source: "tatoeba:4525487" }
+- id: es-w-6016
+  type: word
+  cefr: A1
+  text: "cero"
+  pos: num
+  meaning: { ru: "ноль" }
+  examples:
+    - { text: "Empecemos desde cero.", translation: "Начнём с нуля.", source: "tatoeba:1455074" }
+- id: es-w-6017
+  type: word
+  cefr: A1
+  text: "dieciséis"
+  pos: num
+  meaning: { ru: "шестнадцать" }
+  note: { ru: "16–19 пишутся одним словом: diez y seis → dieciséis" }
+  examples:
+    - { text: "Tengo dieciséis años.", translation: "Мне шестнадцать лет.", source: "tatoeba:536304" }
+- id: es-w-6018
+  type: word
+  cefr: A1
+  text: "diecisiete"
+  pos: num
+  meaning: { ru: "семнадцать" }
+  examples:
+    - { text: "Tiene diecisiete años.", translation: "Ей семнадцать.", source: "tatoeba:3100064" }
+- id: es-w-6019
+  type: word
+  cefr: A1
+  text: "dieciocho"
+  pos: num
+  meaning: { ru: "восемнадцать" }
+  examples:
+    - { text: "Tengo dieciocho años.", translation: "Мне 18 лет.", source: "tatoeba:631763" }
+- id: es-w-6020
+  type: word
+  cefr: A1
+  text: "diecinueve"
+  pos: num
+  meaning: { ru: "девятнадцать" }
+  examples:
+    - { text: "Tengo diecinueve años.", translation: "Мне девятнадцать лет.", source: "tatoeba:2149081" }
+- id: es-w-6021
+  type: word
+  cefr: A1
+  text: "veintiuno"
+  pos: num
+  meaning: { ru: "двадцать один" }
+  note: { ru: "21–29 одним словом: veintidós, veintitrés…; перед существительным veintiún: veintiún años" }
+  examples:
+    - { text: "Siete veces tres es veintiuno.", translation: "Семью три — двадцать один.", source: "tatoeba:2061422" }
+- id: es-p-6022
+  type: phrase
+  cefr: A1
+  text: "disculpe"
+  pos: phrase
+  meaning: { ru: "извините (вежливо, чтобы обратиться)" }
+  note: { ru: "к другу: disculpa или perdona" }
+  examples:
+    - { text: "Disculpe, ¿tiene fuego?", translation: "Извините, огоньку не найдётся?", source: "tatoeba:869911" }
+- id: es-p-6023
+  type: phrase
+  cefr: A1
+  text: "¿Cuántos años tienes?"
+  pos: phrase
+  meaning: { ru: "Сколько тебе лет?" }
+  note: { ru: "дословно «сколько лет ты имеешь»; ответ: Tengo treinta años." }
+  examples:
+    - { text: "¿Cuántos años tienes?", translation: "Сколько тебе лет?", source: "tatoeba:2851" }

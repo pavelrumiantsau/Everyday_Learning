@@ -19,7 +19,7 @@ api.use("*", async (c, next) => {
   const owner = await resolveOwner(c.env, db);
   if (!owner) return c.json({ error: "bot not set up yet" }, 403);
   if (result.userId !== owner) return c.json({ error: "not your bot" }, 403);
-  await loadProfile(db);
+  await loadProfile(db, c.env);
   await next();
 });
 

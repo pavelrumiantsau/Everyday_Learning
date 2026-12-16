@@ -13,7 +13,8 @@ const OPTION_COUNT = 4;
 export function buildQuiz(item: Item, pool: readonly Item[], rng: () => number = Math.random): Quiz {
   const answer = meaningOf(item);
   const distractors = shuffle(
-    [...new Set(pool.filter((p) => p.id !== item.id && langOf(p) === langOf(item)).map(meaningOf))].filter(
+    // Same language, and meanings in the same language (Spanish course words have Russian ones, other Spanish words English).
+    [...new Set(pool.filter((p) => p.id !== item.id && langOf(p) === langOf(item) && !p.meaning.ru === !item.meaning.ru).map(meaningOf))].filter(
       (m) => m !== answer,
     ),
     rng,

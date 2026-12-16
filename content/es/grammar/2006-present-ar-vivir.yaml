@@ -1,0 +1,80 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2006"
+cefr: "A1"
+order: 2006
+title: "Hablo, trabajo, vivo: настоящее время"
+explanation:
+  ru: |
+    Глагол в словаре кончается на **-ar**, **-er** или **-ir**. Для настоящего времени окончание словаря заменяют личным окончанием.
+
+    **hablar** (говорить) — все глаголы на **-ar** так же: trabajar, estudiar, llamar…
+    - habl**o**, habl**as**, habl**a**
+    - habl**amos**, habl**áis**, habl**an**
+
+    **vivir** (жить) — глаголы на **-ir** (escribir…):
+    - viv**o**, viv**es**, viv**e**
+    - viv**imos**, viv**ís**, viv**en**
+
+    Глаголы на **-er** (comer, leer) — как vivir, кроме «мы» и «вы»: *comemos, coméis*. Подробно — в юните «Свободное время».
+
+    Языки после *hablar* — без артикля: *Hablo ruso. ¿Hablas español?*
+examples:
+- text: "Hablo ruso."
+  translation: "Я говорю по-русски."
+  source: "tatoeba:3265698"
+- text: "¿Hablas español?"
+  translation: "Ты говоришь по-испански?"
+  source: "tatoeba:1550980"
+- text: "¿Dónde vives?"
+  translation: "Где ты живёшь?"
+  source: "tatoeba:6144"
+- text: "Trabajo aquí."
+  translation: "Я здесь работаю."
+  source: "tatoeba:825569"
+- text: "Vivo en Roma."
+  translation: "Я живу в Риме."
+  source: "tatoeba:4685021"
+exercises:
+- type: "cloze"
+  text: "Yo ___ ruso."
+  answer: "hablo"
+  hint: "hablar"
+  translation: "Я говорю по-русски."
+- type: "cloze"
+  text: "¿Dónde ___ tú?"
+  answer: "vives"
+  hint: "vivir"
+  translation: "Где ты живёшь?"
+- type: "cloze"
+  text: "Ella ___ en un hospital."
+  answer: "trabaja"
+  hint: "trabajar"
+  translation: "Она работает в больнице."
+- type: "cloze"
+  text: "Nosotros ___ español."
+  answer: "estudiamos"
+  hint: "estudiar"
+  translation: "Мы учим испанский."
+- type: "cloze"
+  text: "Ellos ___ en Madrid."
+  answer: "viven"
+  hint: "vivir"
+  translation: "Они живут в Мадриде."
+- type: "cloze"
+  text: "¿___ usted inglés?"
+  answer: "Habla"
+  hint: "hablar (usted)"
+  translation: "Вы говорите по-английски?"
+- type: "cloze"
+  text: "Vosotros ___ mucho."
+  answer: "trabajáis"
+  hint: "trabajar"
+  translation: "Вы много работаете."
+- type: "cloze"
+  text: "Yo ___ en Vilna."
+  answer: "vivo"
+  hint: "vivir"
+  translation: "Я живу в Вильнюсе."

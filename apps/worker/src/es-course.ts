@@ -1,0 +1,129 @@
+// Spanish from the basics (docs/ES-PLAN.md): the switch, course progress and parking of Spanish cards.
+//
+// Switch: setting `es_course` = {on, since, prev}. The owner's deployment (no stored setting, not a copy) is switched on at
+// its first request (learner, 2026-12-16: "enable it right away"): new words become ES 8 / LT 0 per day, and the previous
+// numbers are kept in `prev`, so switching off restores them. A personal copy stays off unless it switches it on.
+//
+// Parking (learner's decision, ES-PLAN §2): while on, Spanish cards outside the units reached so far get due = ES_PARKED
+// (FSRS JSON untouched, «отложено» in «Мои слова»). When their unit is reached they come back due now — a check of a word
+// met before the course. Switching off puts every parked card back to its FSRS due date.
+import { courseLang, reachedUnits, unitContentIds, unitProgress, type Course, type CourseLang, type UnitState } from "@el/core";
+import { COURSE, ES_COURSE } from "./content";
+import type { Db } from "./db";
+import { examsPassed } from "./features/exams";
+import { getPrefs, updatePrefs } from "./prefs";
+
+const KEY = "es_course";
+/** Start of the owner's course: 2026-12-17 00:00 in Vilnius. */
+const DEFAULT_SINCE = Date.UTC(2026, 11, 16, 22);
+/** Due date of a parked card: 2101-01-01, above words.ts RETIRED_FROM (2100), never equal to a real due date. */
+export const ES_PARKED = Date.UTC(2101, 0, 1);
+/** New words per day while the course is on (≈ 20 minutes a day with reviews and one step). */
+const COURSE_NEW_PER_DAY = { es: 8, lt: 0 };
+
+interface Saved { on: boolean; since?: number; prev?: { es?: number; lt?: number } }
+
+let since: number | null = null;
+
+/** Loads the switch for this request; the owner's deployment is switched on the first time. */
+export async function loadEsCourse(db: Db, copy: boolean): Promise<void> {
+  if (!ES_COURSE) {
+    since = null;
+    return;
+  }
+  let saved = await db.getSetting<Saved>(KEY);
+  if (!saved && !copy) saved = await switchEsCourse(db, true, DEFAULT_SINCE);
+  since = saved?.on ? (saved.since ?? DEFAULT_SINCE) : null;
+}
+
+/** Turns the course on or off (Mini App ⚙️, smoke). Returns the saved setting. */
+export async function switchEsCourse(db: Db, on: boolean, at = Date.now()): Promise<Saved> {
+  const old = await db.getSetting<Saved>(KEY);
+  if (on && old?.on) return old;
+  if (!on && old && !old.on) return old;
+  const prefs = await getPrefs(db);
+  let saved: Saved;
+  if (on) {
+    saved = { on: true, since: at, prev: { es: prefs.new_per_day.es, lt: prefs.new_per_day.lt } };
+    await updatePrefs(db, { new_per_day: COURSE_NEW_PER_DAY });
+  } else {
+    saved = { on: false };
+    if (old?.prev) await updatePrefs(db, { new_per_day: old.prev });
+  }
+  await db.setSetting(KEY, saved).run();
+  since = on && ES_COURSE ? saved.since! : null;
+  return saved;
+}
+
+/** The Spanish course is on (and its map exists). */
+export const onEsBasics = () => since !== null;
+/** When the Spanish course started (epoch ms), or null. */
+export const esCourseSince = () => since;
+
+/** The course of a language, if this learner follows it. LT: the foundation course of a copy; ES: the switch above. */
+export function courseFor(lang: CourseLang, onFoundation: boolean): Course | null {
+  if (lang === "lt") return onFoundation ? COURSE : null;
+  return onEsBasics() ? ES_COURSE : null;
+}
+
+/**
+ * Progress state of a course. Spanish counts a word as learned only when it was answered since the course started, so
+ * words met in the old flow (the learner rates their level as ~0) don't complete a unit on their own.
+ */
+export async function unitState(db: Db, d1: D1Database, course: Course): Promise<UnitState> {
+  const es = courseLang(course) === "es" && since !== null;
+  const [introduced, learned, lessons, texts, checks, passed] = await Promise.all([
+    db.introducedItemIds(),
+    es ? learnedSince(d1, since!) : db.learnedItemIds(),
+    d1.prepare("SELECT lesson_id FROM grammar_done").all<{ lesson_id: string }>(),
+    d1.prepare("SELECT DISTINCT text_id FROM reading_done").all<{ text_id: string }>(),
+    d1.prepare("SELECT unit_id, best FROM course_check").all<{ unit_id: string; best: number }>(),
+    examsPassed(d1),
+  ]);
+  return {
+    introduced,
+    learned,
+    lessonsDone: new Set(lessons.results.map((r) => r.lesson_id)),
+    textsRead: new Set(texts.results.map((r) => r.text_id)),
+    checks: new Map(checks.results.map((r) => [r.unit_id, r.best])),
+    examsPassed: passed,
+  };
+}
+
+/** Spanish items whose meaning card is learned and was answered at or after `from`. */
+async function learnedSince(d1: D1Database, from: number): Promise<Set<string>> {
+  const { results } = await d1
+    .prepare("SELECT item_id FROM card_state WHERE card_id LIKE 'es-%:recog' AND json_extract(fsrs, '$.state') IN (2, 3) AND json_extract(fsrs, '$.last_review') >= ?")
+    .bind(new Date(from).toISOString())
+    .all<{ item_id: string }>();
+  return new Set(results.map((r) => r.item_id));
+}
+
+/** Spanish course content: words, phrases and lessons (their cloze cards). Mistake cards and own words are never parked. */
+const PARKABLE = "(item_id LIKE 'es-w-%' OR item_id LIKE 'es-p-%' OR item_id LIKE 'es-g-%')";
+
+/**
+ * Brings card due dates in line with the switch: on → cards outside the reached units parked, cards of reached units that
+ * were parked due now; off → every parked card back to its FSRS due date. Run before reading due cards.
+ */
+export async function syncEsParking(db: Db, d1: D1Database, now = Date.now()): Promise<void> {
+  if (!onEsBasics()) {
+    await d1
+      .prepare("UPDATE card_state SET due = CAST(strftime('%s', json_extract(fsrs, '$.due')) AS INTEGER) * 1000 WHERE due = ?")
+      .bind(ES_PARKED)
+      .run();
+    return;
+  }
+  const course = ES_COURSE!;
+  const state = await unitState(db, d1, course);
+  const progress = course.units.map((u) => unitProgress(u, state));
+  const { results } = await d1
+    .prepare("SELECT DISTINCT item_id FROM card_state WHERE lang = 'es' AND introduced_at >= ?")
+    .bind(since)
+    .all<{ item_id: string }>();
+  const active = JSON.stringify(unitContentIds(reachedUnits(course, progress, new Set(results.map((r) => r.item_id)))));
+  await d1.batch([
+    d1.prepare(`UPDATE card_state SET due = ? WHERE lang = 'es' AND due < ? AND ${PARKABLE} AND item_id NOT IN (SELECT value FROM json_each(?))`).bind(ES_PARKED, ES_PARKED, active),
+    d1.prepare("UPDATE card_state SET due = ? WHERE due = ? AND item_id IN (SELECT value FROM json_each(?))").bind(now, ES_PARKED, active),
+  ]);
+}

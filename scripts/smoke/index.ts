@@ -20,6 +20,7 @@ import listeningChecks, { ownerSide as listeningOwnerSide } from "./18-listening
 import examChecks, { ownerSide as examOwnerSide } from "./19-exams.ts";
 import myWords from "./20-words.ts";
 import ukrainian, { copySide as ukrainianCopySide } from "./21-ukrainian.ts";
+import esCourse from "./22-es-course.ts";
 import type { Smoke } from "./context.ts";
 
 export const CHECKS: { name: string; run: (t: Smoke) => Promise<void> }[] = [
@@ -38,6 +39,7 @@ export const CHECKS: { name: string; run: (t: Smoke) => Promise<void> }[] = [
   { name: "more", run: more },
   { name: "my words", run: myWords },
   { name: "ukrainian grammar", run: ukrainian },
+  { name: "spanish course", run: esCourse },
   { name: "setup wizard: original bot unchanged", run: setupOwnerSide },
   { name: "course: original bot unchanged", run: courseOwnerSide },
   { name: "tasks: original bot unchanged", run: taskOwnerSide },
