@@ -139,7 +139,7 @@
   text: "hace dos años"
   pos: phrase
   meaning: { ru: "два года назад" }
-  note: { ru: "hace + время = «… назад», hace стоит ПЕРЕД временем: hace tres días — три дня назад, hace una semana — неделю назад, hace un rato — только что. Me casé hace ocho años. — Я женился восемь лет назад. ¿Cuánto tiempo hace? — Как давно?" }
+  note: { ru: "hace + время = «… назад», hace стоит ПЕРЕД временем: hace tres días — три дня назад, hace una semana — неделю назад, hace un rato — недавно. Me casé hace ocho años. — Я женился восемь лет назад. ¿Cuánto tiempo hace? — Как давно?" }
   examples:
     - { text: "Ocurrió hace dos años.", translation: "Это случилось два года назад.", source: "tatoeba:1715956" }
     - { text: "Se casaron hace dos años.", translation: "Они поженились два года назад.", source: "tatoeba:6686378" }
