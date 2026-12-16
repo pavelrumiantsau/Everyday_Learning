@@ -105,7 +105,16 @@ units:
       - "Говорю о хобби и спорте, как часто что-то делаю: a veces, nunca, una vez a la semana"
       - "Знаю неправильные формы yo: hago, salgo, pongo, traigo, veo"
       - "Говорю, что могу и умею: puedo / sé + инфинитив"
-  - { id: es-u10, stage: A1, title: "Город и дорога", can_do: ["Говорю, куда иду: voy al centro", "Понимаю, как пройти: siga, gire a la derecha", "Сравниваю места: más grande que, tan bonito como"] }
+  - id: es-u10
+    stage: A1
+    title: "Город и дорога"
+    lessons: [es-g-2021, es-g-2022]
+    phrases: [es-p-6310, es-p-6311, es-p-6312, es-p-2240, es-p-6313, es-p-6314, es-p-6315]
+    words: [es-w-0041, es-w-2120, es-w-0559, es-w-0172, es-w-1274, es-w-0867, es-w-0250, es-w-0513, es-w-0179, es-w-1276, es-w-1277, es-w-0217, es-w-0490, es-w-0358, es-w-2235, es-w-0221, es-w-0527, es-w-0205, es-w-0542, es-w-2229, es-w-0345, es-w-2160, es-w-1779, es-w-1280, es-w-0165, es-w-1240, es-w-0948, es-w-0430, es-w-2241, es-w-1194, es-w-1195, es-w-1220, es-w-1229, es-w-0043, es-w-0297, es-w-0961, es-w-0279, es-w-0100, es-w-0228]
+    can_do:
+      - "Говорю, куда иду и на чём: voy al centro en autobús, voy a pie"
+      - "Спрашиваю дорогу и понимаю ответ: ¿Cómo se va a…? Siga todo recto, gire a la derecha"
+      - "Сравниваю места: más grande que, tan bonito como, la plaza más bonita"
   - { id: es-u11, stage: A1, title: "Покупки и одежда", can_do: ["Спрашиваю цену и размер; числа до 1000", "Использую este / ese и lo, la: ¿Lo tiene en azul? Me lo llevo.", "Сравниваю: más barato que, mejor, peor"] }
   - { id: es-u12, stage: A1, title: "Погода, месяцы, даты", can_do: ["Говорю о погоде: hace frío, llueve, está nublado", "Называю месяцы, даты и годы: mil novecientos noventa"] }
 

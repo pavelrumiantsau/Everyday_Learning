@@ -90,3 +90,11 @@ es-w-0670:  # pasear
   presente: [paseo, paseas, pasea, paseamos, paseáis, pasean]
 es-w-1979:  # viajar
   presente: [viajo, viajas, viaja, viajamos, viajáis, viajan]
+es-w-0041:  # ir
+  presente: [voy, vas, va, vamos, vais, van]
+es-w-1240:  # seguir
+  presente: [sigo, sigues, sigue, seguimos, seguís, siguen]
+es-w-0948:  # girar
+  presente: [giro, giras, gira, giramos, giráis, giran]
+es-w-0430:  # cruzar
+  presente: [cruzo, cruzas, cruza, cruzamos, cruzáis, cruzan]

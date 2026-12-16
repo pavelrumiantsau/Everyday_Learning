@@ -365,3 +365,45 @@ es-w-0097: { meaning: "свободный", note: "tiempo libre — свобод
 es-w-0015: { meaning: "время; погода", note: "время вообще (по часам — la hora): No tengo tiempo. — У меня нет времени. О погоде: hace buen tiempo" }
 es-w-0103: "интересный"
 es-w-1054: { meaning: "любимый", note: "mi deporte favorito — мой любимый вид спорта; mi película favorita — мой любимый фильм" }
+
+# --- es-u10 Город и дорога ---
+es-p-2240: { meaning: "прямо (никуда не сворачивая)", note: "Siga todo recto. — Идите прямо." }
+es-w-0041: { meaning: "идти, ехать; ходить, ездить", note: "неправильный: voy, vas, va, vamos, vais, van. Куда — с a: voy a Madrid, voy al centro (a + el = al). На чём — en: en autobús; но пешком — a pie" }
+es-w-2120: { meaning: "центр; центр города", note: "ir al centro — идти (ехать) в центр" }
+es-w-0559: { meaning: "площадь", note: "ещё — место (в транспорте, на курсе)" }
+es-w-0172: { meaning: "банк; скамейка", note: "в обоих значениях мужской род: el banco" }
+es-w-1274: "аптека"
+es-w-0513: "музей"
+es-w-0179: { meaning: "вокзал, станция; время года", note: "la estación de tren — вокзал; la estación de metro — станция метро" }
+es-w-0867: "супермаркет"
+es-w-0250: "рынок"
+es-w-1276: "церковь"
+es-w-1277: "гостиница, отель"
+es-w-0217: "парк"
+es-w-0490: { meaning: "библиотека", note: "книжный магазин — la librería" }
+es-w-0358: "район, квартал (города)"
+es-w-2235: "булочная, пекарня"
+es-w-0345: { meaning: "угол (улицы)", note: "en la esquina — на углу" }
+es-w-2160: "светофор"
+es-w-1779: "река"
+es-w-2229: { meaning: "остановка", note: "la parada de autobús — автобусная остановка" }
+es-w-0221: { meaning: "автобус", note: "en autobús — на автобусе; так же en metro, en taxi, en coche, en bicicleta. Но пешком — a pie" }
+es-w-0527: { meaning: "метро; метр", note: "en metro — на метро" }
+es-w-0205: "такси"
+es-w-0542: { meaning: "велосипед", note: "разговорно — la bici; en bicicleta — на велосипеде" }
+es-w-1280: { meaning: "правая сторона; право", note: "a la derecha — направо, справа; a la derecha de — справа от: a la derecha del banco" }
+es-w-0165: { meaning: "левая сторона", note: "a la izquierda — налево, слева; a la izquierda de — слева от" }
+es-w-1240: { meaning: "продолжать; следовать, идти дальше", note: "e → i: sigo, sigues, sigue, seguimos, seguís, siguen. Siga todo recto. — Идите прямо." }
+es-w-0948: { meaning: "поворачивать; вращать(ся)", note: "Gire a la derecha. — Поверните направо (вежливо, usted); на «ты» — gira" }
+es-w-0430: { meaning: "переходить, пересекать", note: "cruzar la calle — перейти улицу. Cruce la calle. — Перейдите улицу (usted)" }
+es-w-2241: { meaning: "напротив", note: "enfrente de — напротив чего-то: enfrente del banco" }
+es-w-1194: { meaning: "больше; более", note: "más … que — более …, чем: más grande que — больше, чем. el más grande — самый большой" }
+es-w-1195: { meaning: "меньше; менее", note: "menos … que — менее …, чем. О времени: las tres menos cuarto" }
+es-w-1220: { meaning: "так, такой", note: "tan … como — такой же …, как: tan grande como — такой же большой, как" }
+es-w-1229: { meaning: "место", note: "мужской род: un lugar bonito — красивое место" }
+es-w-0043: { meaning: "новый", note: "nueva, nuevos, nuevas" }
+es-w-0297: { meaning: "старинный, древний; бывший", note: "о зданиях и городах — antiguo, о людях — viejo, mayor" }
+es-w-0961: "современный"
+es-w-0279: "известный, знаменитый"
+es-w-0100: { meaning: "тихий, спокойный", note: "un barrio tranquilo — тихий район" }
+es-w-0228: { meaning: "люди", note: "единственное число, женский род: la gente es simpática; hay mucha gente — много народу" }

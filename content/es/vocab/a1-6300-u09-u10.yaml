@@ -64,3 +64,63 @@
   examples:
     - { text: "No sé.", translation: "Не знаю.", source: "tatoeba:376608" }
     - { text: "No sé. ¿Tú qué piensas?", translation: "Не знаю. Ты как думаешь?", source: "tatoeba:1551067" }
+
+# --- es-u10 Город и дорога ---
+- id: es-p-6310
+  type: phrase
+  cefr: A1
+  text: "¿Adónde vas?"
+  pos: phrase
+  meaning: { ru: "Куда ты идёшь (едешь)?" }
+  note: { ru: "adónde — «куда» (a + dónde), dónde — «где». Ответ: Voy al centro. Вежливо: ¿Adónde va (usted)?" }
+  examples:
+    - { text: "¿Adónde vas?", translation: "Куда идёшь?", source: "tatoeba:2999" }
+    - { text: "¿Adónde vas ahora?", translation: "Куда ты сейчас идёшь?", source: "tatoeba:4622154" }
+- id: es-p-6311
+  type: phrase
+  cefr: A1
+  text: "Perdone, ¿hay un banco por aquí?"
+  pos: phrase
+  meaning: { ru: "Извините, здесь поблизости есть банк?" }
+  note: { ru: "perdone — вежливое «извините» незнакомому (на «вы»); вместо banco — любое место: ¿Hay una farmacia por aquí?" }
+  examples:
+    - { text: "¿Hay un banco por aquí?", translation: "Здесь есть банк?", source: "tatoeba:2494184" }
+    - { text: "Perdón, ¿hay un hotel por aquí?", translation: "Извините, здесь поблизости есть отель?", source: "tatoeba:434703" }
+- id: es-p-6312
+  type: phrase
+  cefr: A1
+  text: "¿Cómo se va a…?"
+  pos: phrase
+  meaning: { ru: "Как пройти (доехать) до…?" }
+  note: { ru: "se va — «идут, добираются» (вообще, без лица); a + el = al: ¿Cómo se va al centro?" }
+  examples:
+    - { text: "¿Cómo se va a la estación?", translation: "Как добраться до вокзала?", source: "tatoeba:6686549" }
+- id: es-p-6313
+  type: phrase
+  cefr: A1
+  text: "Siga todo recto."
+  pos: phrase
+  meaning: { ru: "Идите прямо." }
+  note: { ru: "siga — вежливая просьба (usted) от seguir — продолжать; на «ты» — sigue. Так объясняют дорогу" }
+  examples:
+    - { text: "Siga usted todo recto.", translation: "Продолжайте двигаться прямо.", source: "tatoeba:434465" }
+- id: es-p-6314
+  type: phrase
+  cefr: A1
+  text: "Gire a la derecha."
+  pos: phrase
+  meaning: { ru: "Поверните направо." }
+  note: { ru: "налево — a la izquierda; gire — вежливая просьба (usted) от girar; на «ты» — gira" }
+  examples:
+    - { text: "Después del semáforo, gire a la derecha.", translation: "После светофора поверните направо.", source: "tatoeba:1194052" }
+    - { text: "Gire a la izquierda en la próxima esquina.", translation: "На следующем углу поверните налево.", source: "tatoeba:1751771" }
+- id: es-p-6315
+  type: phrase
+  cefr: A1
+  text: "a pie"
+  pos: phrase
+  meaning: { ru: "пешком" }
+  note: { ru: "на транспорте — en: en autobús, en metro, en coche; но пешком — a pie: Voy a pie." }
+  examples:
+    - { text: "Voy a pie.", translation: "Я иду пешком.", source: "tatoeba:3077602" }
+    - { text: "¿Vamos a pie?", translation: "Идём пешком?", source: "tatoeba:1222617" }
