@@ -6,6 +6,7 @@ import { grammarLabel } from "@el/core/labels";
 import { useEffect, useState } from "react";
 import { flushReviews, getLearn, recordReview, type WordCard } from "../api";
 import { Play } from "../Audio";
+import { ExampleLine, shownExamples } from "../Examples";
 import { FLAG } from "../flags";
 import { Picture } from "../Picture";
 import { ReportButton } from "../ReportButton";
@@ -210,18 +211,13 @@ function WordDetails({ card, hideMeaning }: { card: WordCard; hideMeaning?: bool
   const { item } = card;
   const meaning = item.meaning.ru ?? item.meaning.en;
   const note = item.note?.ru ?? item.note?.en;
-  const example = item.examples[0];
   return (
     <span className="answer">
       <Picture id={item.id} />
       {!hideMeaning && <span className="meaning">{meaning}</span>}
       {note && <span className="note">💡 {note}</span>}
-      {example && (
-        <span className="example">
-          <i>{example.text} <Play id={item.id} kind="ex" text={example.text} /></i>
-          <span className="hint">{example.translation}</span>
-        </span>
-      )}
+      {/* a new word: up to 3 sentences at once (ES-PLAN P1); reviews then show one at a time */}
+      {Array.from({ length: shownExamples(item) }, (_, i) => <ExampleLine key={i} item={item} index={i} />)}
     </span>
   );
 }

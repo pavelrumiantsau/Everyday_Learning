@@ -71,9 +71,13 @@ function useVoices(): number {
   return n;
 }
 
-/** `text`: what the device voice says when there is no file (Spanish only). */
-export function Play({ id, kind, small, text }: { id: string; kind: AudioKind; small?: boolean; text?: string }) {
-  const [hasFile, setHasFile] = useState(() => !!manifest?.[id]?.[kind]);
+/**
+ * `text`: what the device voice says when there is no file (Spanish only). `speechOnly`: the file says something else
+ * (another example of the word is shown), so the device voice is used.
+ */
+export function Play({ id, kind, small, text, speechOnly }: { id: string; kind: AudioKind; small?: boolean; text?: string; speechOnly?: boolean }) {
+  const [fileListed, setHasFile] = useState(() => !!manifest?.[id]?.[kind]);
+  const hasFile = fileListed && !speechOnly;
   useVoices();
   useEffect(() => {
     let live = true;

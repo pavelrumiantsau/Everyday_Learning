@@ -54,6 +54,8 @@ export const Item = z
     plural_only: z.boolean().optional(),
     /** Spanish course verbs: conjugation tables, tense → [yo, tú, él, nosotros, vosotros, ellos] (content/es/conjugations.yaml, merged at build). */
     conj: z.record(z.string(), z.array(z.string().min(1)).length(6)).optional(),
+    /** false: the first example changed after its audio was made (content/es/examples-ru.yaml), so its mp3 is not used. */
+    ex_audio: z.literal(false).optional(),
     meaning: Localized,
     note: Localized.optional(),
     examples: z.array(Example).default([]),

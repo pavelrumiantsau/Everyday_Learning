@@ -1,0 +1,663 @@
+# More examples for Spanish course words (docs/ES-PLAN.md P1): id → Tatoeba pairs with Russian translations.
+# Tatoeba (tatoeba.org), CC-BY 2.0 FR — copied verbatim by sentence id; picked by scripts/es-examples.py, checked by eye.
+# Merged at build: they come first, then the item's own examples with a Russian translation (English ones are dropped
+# for these words, so every example of a course word is translated into Russian).
+es-p-1152:  # hola
+  - { text: "Hola, soy yo, Tom.", translation: "Привет, это я, Том.", source: "tatoeba:12134553" }
+  - { text: "Hola, ¿cómo te llamas?", translation: "Привет, как тебя зовут?", source: "tatoeba:435081" }
+  - { text: "¡Hola! ¿Qué tal estás?", translation: "Привет! Как дела?", source: "tatoeba:535238" }
+es-p-6010:  # ¿Qué tal?
+  - { text: "¿Y qué tal ahí?", translation: "И как там дела?", source: "tatoeba:3069630" }
+es-p-6027:  # ¿Cómo estás?
+  - { text: "Y tú, ¿cómo estás?", translation: "А ты, как у тебя дела?", source: "tatoeba:6990155" }
+es-p-6028:  # Estoy bien, ¿y tú?
+  - { text: "«¿Estás bien?» «Sí, estoy bien. ¿Y tú?»", translation: "\"Ты как, в порядке?\" - \"В порядке. А ты?\"", source: "tatoeba:10680653" }
+es-p-1151:  # gracias
+  - { text: "Gracias por la cena.", translation: "Спасибо за ужин.", source: "tatoeba:1901467" }
+  - { text: "Eso es todo, gracias.", translation: "Это всё, спасибо.", source: "tatoeba:462541" }
+es-p-6030:  # Muchas gracias.
+  - { text: "¡Muchas gracias por venir!", translation: "Большое спасибо, что пришёл!", source: "tatoeba:5971871" }
+es-p-2300:  # de nada
+  - { text: "\"Gracias.\" \"De nada.\"", translation: "«Спасибо». — «Не за что».", source: "tatoeba:2965" }
+  - { text: "''¡Gracias!'' - ''¡De nada!''", translation: "«Спасибо!» — «Пожалуйста!»", source: "tatoeba:5169908" }
+es-p-2299:  # por favor
+  - { text: "Un té, por favor.", translation: "Чаю, пожалуйста.", source: "tatoeba:775647" }
+  - { text: "Un café, por favor.", translation: "Один кофе, пожалуйста.", source: "tatoeba:343881" }
+  - { text: "Para ya, por favor.", translation: "Остановись уже, пожалуйста.", source: "tatoeba:6541999" }
+es-p-6007:  # ¿Cómo te llamas?
+  - { text: "Hola, ¿cómo te llamas?", translation: "Привет, как тебя зовут?", source: "tatoeba:435081" }
+es-p-6008:  # mucho gusto
+  - { text: "¡Mucho gusto!", translation: "Очень приятно!", source: "tatoeba:2732593" }
+es-p-2298:  # adiós
+  - { text: "Tengo que decir adiós.", translation: "Мне надо попрощаться.", source: "tatoeba:4282451" }
+  - { text: "Adiós. Hasta mañana.", translation: "Пока. До завтра.", source: "tatoeba:1604571" }
+es-p-6011:  # hasta luego
+  - { text: "¡Nos vemos esta tarde! ¡Hasta luego!", translation: "Вечером увидимся! Пока!", source: "tatoeba:627842" }
+es-p-6012:  # hasta mañana
+  - { text: "¿Puede esperar hasta mañana?", translation: "Это может подождать до завтра?", source: "tatoeba:3674961" }
+es-p-2295:  # buenos días
+  - { text: "¡Buenos días a todos!", translation: "Всем доброе утро!", source: "tatoeba:5020939" }
+  - { text: "¡Buenos días amigos!", translation: "Доброе утро, друзья!", source: "tatoeba:3753146" }
+  - { text: "¡Buenos días abuelo!", translation: "Доброе утро, дедушка!", source: "tatoeba:5020967" }
+es-p-2296:  # buenas tardes
+  - { text: "Buenas tardes.", translation: "Добрый вечер.", source: "tatoeba:872348" }
+  - { text: "¡Buenas tardes!", translation: "Добрый день!", source: "tatoeba:778583" }
+  - { text: "¿Cómo se dice buenas tardes en alemán?", translation: "Как сказать \"добрый день\" по-немецки?", source: "tatoeba:1563585" }
+es-p-2297:  # buenas noches
+  - { text: "¡Buenas noches a todos!", translation: "Всем спокойной ночи!", source: "tatoeba:749912" }
+  - { text: "¡Gracias y buenas noches!", translation: "Спасибо и спокойной ночи!", source: "tatoeba:2714049" }
+  - { text: "¡Buenas noches!", translation: "Спокойной ночи.", source: "tatoeba:528431" }
+es-p-2301:  # lo siento
+  - { text: "Lo siento, no entiendo.", translation: "Извините, я не понимаю.", source: "tatoeba:4300188" }
+  - { text: "Lo siento mucho.", translation: "Мне очень жаль.", source: "tatoeba:831645" }
+  - { text: "Lo siento, todo está ocupado.", translation: "Извините, всё занято.", source: "tatoeba:4245669" }
+es-p-6022:  # disculpe
+  - { text: "Disculpe, ¿quién es usted?", translation: "Простите, Вы кто?", source: "tatoeba:1726384" }
+  - { text: "Disculpe, pero no entiendo.", translation: "Простите, но я не понимаю.", source: "tatoeba:5344104" }
+es-p-2302:  # vale
+  - { text: "Vale, tienes razón.", translation: "Ладно, ты прав.", source: "tatoeba:10770939" }
+es-p-0007:  # No entiendo.
+  - { text: "Yo no entiendo esto.", translation: "Этого я не понимаю.", source: "tatoeba:1202222" }
+  - { text: "No entiendo su idea.", translation: "Мне непонятна его идея.", source: "tatoeba:3119695" }
+  - { text: "No entiendo el alemán.", translation: "Я по-немецки не понимаю.", source: "tatoeba:181221" }
+es-p-6031:  # Más despacio, por favor.
+  - { text: "Habla más despacio, por favor.", translation: "Говори помедленнее, пожалуйста.", source: "tatoeba:1315421" }
+es-p-6032:  # ¿Cómo se dice…?
+  - { text: "¿Cómo se dice eso?", translation: "Как это сказать?", source: "tatoeba:1429403" }
+es-p-6033:  # ¿Qué significa…?
+  - { text: "¿Qué significa \"a veces\"?", translation: "Что значит \"иногда\"?", source: "tatoeba:4948349" }
+  - { text: "¿Qué significa tu nombre?", translation: "Что означает твоё имя?", source: "tatoeba:12133590" }
+es-w-6001:  # sí
+  - { text: "Sí, es un perro.", translation: "Да, это пёс.", source: "tatoeba:5227204" }
+  - { text: "Sí, está en casa.", translation: "Да, он дома.", source: "tatoeba:1785057" }
+es-w-6002:  # no
+  - { text: "Él no es así.", translation: "Он не такой.", source: "tatoeba:2947607" }
+es-w-1129:  # yo
+  - { text: "Es él o yo.", translation: "Или он, или я.", source: "tatoeba:2741770" }
+  - { text: "Yo no, ¿y tú?", translation: "Я нет, а ты?", source: "tatoeba:10067206" }
+  - { text: "Yo no soy tú.", translation: "Я не ты.", source: "tatoeba:13915897" }
+es-w-1130:  # tú
+  - { text: "¡Yo no soy tú!", translation: "Я не ты!", source: "tatoeba:13593585" }
+  - { text: "Tú no eres yo.", translation: "Ты не я.", source: "tatoeba:13915871" }
+  - { text: "Yo bien, ¿y tú?", translation: "Я хорошо, а ты?", source: "tatoeba:858170" }
+es-w-1133:  # él
+  - { text: "Él es mi tío.", translation: "Он мой дядя.", source: "tatoeba:1249591" }
+  - { text: "Él es mi jefe.", translation: "Он мой шеф.", source: "tatoeba:1190129" }
+es-w-1134:  # ella
+  - { text: "Ella es mi hija.", translation: "Она моя дочь.", source: "tatoeba:1566031" }
+  - { text: "Ella es mi novia.", translation: "Она моя подруга.", source: "tatoeba:451714" }
+  - { text: "Ella vive con él.", translation: "Она живёт с ним.", source: "tatoeba:1112459" }
+es-w-1131:  # ser
+  - { text: "Somos amigos.", translation: "Мы друзья.", source: "tatoeba:4910834" }
+  - { text: "Eres mi amigo.", translation: "Ты мой друг.", source: "tatoeba:585066" }
+  - { text: "Son de Suecia.", translation: "Они из Швеции.", source: "tatoeba:1329967" }
+es-w-6006:  # llamarse
+  - { text: "No me llamo Tom.", translation: "Меня не Томом зовут.", source: "tatoeba:4989232" }
+  - { text: "Él se llama Tom.", translation: "Его зовут Том.", source: "tatoeba:6618597" }
+es-w-1135:  # usted
+  - { text: "Usted es mi madre.", translation: "Вы моя мать.", source: "tatoeba:1344950" }
+  - { text: "Usted es la mejor.", translation: "Вы лучшая.", source: "tatoeba:5058613" }
+es-w-1136:  # nosotros
+  - { text: "Tom está con nosotros.", translation: "Том с нами.", source: "tatoeba:2498822" }
+  - { text: "Es mejor que nosotros.", translation: "Он лучше нас.", source: "tatoeba:5550001" }
+  - { text: "Nosotros no somos rusos.", translation: "Мы не русские.", source: "tatoeba:9238281" }
+es-w-6003:  # vosotros
+  - { text: "Esto es para vosotros.", translation: "Это для вас.", source: "tatoeba:1249588" }
+  - { text: "Es fácil para vosotros.", translation: "Для вас это легко.", source: "tatoeba:2223677" }
+es-w-1137:  # ellos
+  - { text: "Esto es de ellos.", translation: "Это их.", source: "tatoeba:6168559" }
+  - { text: "Tom está con ellos.", translation: "Том с ними.", source: "tatoeba:2498823" }
+  - { text: "Ellos no son ricos.", translation: "Они небогаты.", source: "tatoeba:3421136" }
+es-w-6004:  # ellas
+  - { text: "Es fácil para ellas.", translation: "Для них это легко.", source: "tatoeba:13316603" }
+  - { text: "Ellas tienen la llave.", translation: "Ключ у них.", source: "tatoeba:12200087" }
+es-w-6005:  # ustedes
+  - { text: "¿De dónde son ustedes?", translation: "Откуда вы?", source: "tatoeba:2121116" }
+es-w-1214:  # bien
+  - { text: "Estoy bien, ¿y tú?", translation: "У меня всё хорошо, а у тебя?", source: "tatoeba:560757" }
+  - { text: "Ella lee muy bien.", translation: "Она очень хорошо читает.", source: "tatoeba:4377962" }
+  - { text: "Ya todo está bien.", translation: "Уже всё в порядке.", source: "tatoeba:5002221" }
+es-w-1215:  # mal
+  - { text: "Esto no está mal.", translation: "Это неплохо.", source: "tatoeba:2626544" }
+  - { text: "Me siento muy mal.", translation: "Я чувствую себя очень плохо.", source: "tatoeba:1059963" }
+  - { text: "Eres un mal padre.", translation: "Ты плохой отец.", source: "tatoeba:2693691" }
+es-w-1191:  # muy
+  - { text: "Él es muy alto.", translation: "Он очень высокий.", source: "tatoeba:1129861" }
+  - { text: "Tom es muy alto.", translation: "Том очень высокий.", source: "tatoeba:1137338" }
+  - { text: "Él es muy joven.", translation: "Он очень молод.", source: "tatoeba:1433837" }
+es-w-1147:  # y
+  - { text: "¿Y por qué no?", translation: "А почему нет?", source: "tatoeba:1039350" }
+  - { text: "¿Y esto qué es?", translation: "А это что?", source: "tatoeba:5126303" }
+  - { text: "Soy Tom, ¿y tú?", translation: "Я Том, а ты?", source: "tatoeba:10008339" }
+es-w-1138:  # qué
+  - { text: "No hay de qué.", translation: "Не за что.", source: "tatoeba:602098" }
+  - { text: "No hay por qué.", translation: "Не за что.", source: "tatoeba:1090711" }
+  - { text: "¡Qué alto es él!", translation: "Какой он высокий!", source: "tatoeba:342737" }
+es-w-1142:  # cómo
+  - { text: "¿Cómo está mi hijo?", translation: "Как мой сын?", source: "tatoeba:436264" }
+  - { text: "¿Cómo se llama eso?", translation: "Как это называется?", source: "tatoeba:1367752" }
+  - { text: "¿Cómo de grande es?", translation: "Насколько он большой?", source: "tatoeba:2002093" }
+es-w-1139:  # quién
+  - { text: "¿Y tú quién eres?", translation: "А ты кто?", source: "tatoeba:745681" }
+  - { text: "¿De quién es esto?", translation: "Чьё это?", source: "tatoeba:1276049" }
+  - { text: "¿Quién es tu novio?", translation: "Кто твой парень?", source: "tatoeba:2246829" }
+es-w-6009:  # encantado
+  - { text: "Encantado de verte.", translation: "Рад тебя видеть.", source: "tatoeba:852990" }
+  - { text: "Encantado de conocerlo.", translation: "Я рад с вами познакомиться.", source: "tatoeba:456640" }
+es-w-6029:  # igualmente
+  - { text: "\"¡Feliz Año Nuevo, Rodrigo!\" \"¡Igualmente, Gabriel!\"", translation: "«С Новым годом, Родриго!» — «И тебя, Габриэль».", source: "tatoeba:987349" }
+es-w-1233:  # nombre
+  - { text: "Mi nombre es Tom.", translation: "Меня зовут Том.", source: "tatoeba:1307074" }
+  - { text: "Tom es un nombre.", translation: "Том — это имя.", source: "tatoeba:13930332" }
+  - { text: "Esto es un nombre.", translation: "Это имя.", source: "tatoeba:5229490" }
+es-w-0552:  # apellido
+  - { text: "¿Cuál es su apellido?", translation: "Какая у вас фамилия?", source: "tatoeba:687377" }
+  - { text: "¿Puede repetir su apellido?", translation: "Вы можете повторить свою фамилию?", source: "tatoeba:3028028" }
+  - { text: "¿Puede escribir su apellido?", translation: "Вы можете написать свою фамилию?", source: "tatoeba:3028031" }
+es-w-0048:  # amigo
+  - { text: "Él es mi amigo.", translation: "Он мой друг.", source: "tatoeba:453876" }
+  - { text: "Él es su amigo.", translation: "Он её друг.", source: "tatoeba:506053" }
+  - { text: "Él es tu amigo.", translation: "Он твой друг.", source: "tatoeba:2035820" }
+es-w-2119:  # perdón
+  - { text: "Perdón, ¿cuál es su nombre?", translation: "Простите, как ваше имя?", source: "tatoeba:10115505" }
+  - { text: "Perdón, ¿hay un hotel por aquí?", translation: "Извините, здесь поблизости есть отель?", source: "tatoeba:434703" }
+es-p-6013:  # ¿De dónde eres?
+  - { text: "\"¿De dónde eres?\" \"De Brasil.\"", translation: "«Откуда ты?» — «Из Бразилии».", source: "tatoeba:13851720" }
+es-p-6034:  # ¿Dónde vives?
+  - { text: "No sé dónde vives.", translation: "Я не знаю, где ты живёшь.", source: "tatoeba:10195407" }
+es-p-6035:  # ¿Dónde trabajas?
+  - { text: "¿Puedo preguntarte dónde trabajas?", translation: "Могу я спросить тебя, где ты работаешь?", source: "tatoeba:2304909" }
+es-p-6036:  # ¿Hablas español?
+  - { text: "Hablas español muy bien.", translation: "Ты говоришь по-испански очень хорошо.", source: "tatoeba:856125" }
+es-p-6037:  # un poco
+  - { text: "¿Un poco de café?", translation: "Немного кофе?", source: "tatoeba:1249630" }
+  - { text: "Está un poco frío.", translation: "Немного прохладно.", source: "tatoeba:1644381" }
+es-w-6026:  # de
+  - { text: "Esto es de él.", translation: "Это его.", source: "tatoeba:6600072" }
+es-w-6025:  # en
+  - { text: "No está en casa.", translation: "Он не дома.", source: "tatoeba:1309159" }
+es-w-6024:  # a
+  - { text: "Voy a la playa.", translation: "Я иду на пляж.", source: "tatoeba:2110643" }
+  - { text: "Vamos a casa.", translation: "Мы идём домой.", source: "tatoeba:748478" }
+es-w-1206:  # con
+  - { text: "Vivo con mi tío.", translation: "Я живу с дядей.", source: "tatoeba:867054" }
+  - { text: "Tom está con él.", translation: "Том с ним.", source: "tatoeba:2498827" }
+  - { text: "Soy feliz con él.", translation: "Я с ним счастлива.", source: "tatoeba:2201472" }
+es-w-1140:  # dónde
+  - { text: "¿Dónde está mi té?", translation: "Где мой чай?", source: "tatoeba:2008094" }
+  - { text: "¿De dónde es ella?", translation: "Откуда она?", source: "tatoeba:3516108" }
+  - { text: "¿Esta vez a dónde?", translation: "В этот раз куда?", source: "tatoeba:8205667" }
+es-w-0063:  # vivir
+  - { text: "Ya no vive aquí.", translation: "Он здесь уже не живёт.", source: "tatoeba:1285171" }
+  - { text: "Vivo en la casa.", translation: "Я живу в доме.", source: "tatoeba:1463308" }
+es-w-0038:  # hablar
+  - { text: "Ella no me habla.", translation: "Она со мной не разговаривает.", source: "tatoeba:1209789" }
+  - { text: "No hablo con Tom.", translation: "Я не говорю с Томом.", source: "tatoeba:4009248" }
+  - { text: "Hablo de mi amigo.", translation: "Я говорю о своём друге.", source: "tatoeba:1200495" }
+es-w-0074:  # trabajar
+  - { text: "No trabajo con él.", translation: "Я с ним не работаю.", source: "tatoeba:2143077" }
+  - { text: "Tom ya no trabaja.", translation: "Том уже не работает.", source: "tatoeba:2486037" }
+es-w-0266:  # estudiar
+  - { text: "No estudio en casa.", translation: "Я дома не занимаюсь.", source: "tatoeba:14152124" }
+  - { text: "Estudio inglés en casa.", translation: "Я изучаю английский дома.", source: "tatoeba:1758132" }
+  - { text: "Tom estudia los sábados", translation: "Том учится по субботам.", source: "tatoeba:5583533" }
+es-w-2090:  # país
+  - { text: "¿De qué país eres?", translation: "Из какой ты страны?", source: "tatoeba:2966" }
+  - { text: "¿En qué país vives?", translation: "В какой стране ты живёшь?", source: "tatoeba:13838771" }
+  - { text: "Es un país muy caro.", translation: "Это очень дорогая страна.", source: "tatoeba:3678407" }
+es-w-0042:  # ciudad
+  - { text: "Soy de la ciudad.", translation: "Я из города.", source: "tatoeba:3182203" }
+  - { text: "Vivo en la ciudad.", translation: "Я живу в городе.", source: "tatoeba:850463" }
+  - { text: "Es de esta ciudad.", translation: "Он из этого города.", source: "tatoeba:2238333" }
+es-w-0012:  # casa
+  - { text: "Sal de la casa.", translation: "Выйди из дома.", source: "tatoeba:12783664" }
+  - { text: "Esta es mi casa.", translation: "Это мой дом.", source: "tatoeba:955676" }
+  - { text: "¿Esa es tu casa?", translation: "Это твой дом?", source: "tatoeba:1419079" }
+es-w-0111:  # calle
+  - { text: "Camino por la calle.", translation: "Я иду по улице.", source: "tatoeba:3626738" }
+  - { text: "¿En qué calle vives?", translation: "На какой улице ты живёшь?", source: "tatoeba:10681125" }
+es-w-0781:  # idioma
+  - { text: "Es un idioma difícil.", translation: "Это трудный язык.", source: "tatoeba:4825488" }
+  - { text: "¿Su idioma es difícil?", translation: "У них сложный язык?", source: "tatoeba:12361438" }
+  - { text: "No entiendo tu idioma.", translation: "Я не понимаю твой язык.", source: "tatoeba:14016072" }
+es-w-0529:  # español
+  - { text: "Esto no es español.", translation: "Это не испанский.", source: "tatoeba:463331" }
+  - { text: "El español es fácil.", translation: "Испанский лёгкий.", source: "tatoeba:875820" }
+  - { text: "Yo hablo en español.", translation: "Я говорю по-испански.", source: "tatoeba:1755332" }
+es-w-6014:  # ruso
+  - { text: "Ella puede hablar ruso.", translation: "Она может говорить на русском языке.", source: "tatoeba:1200450" }
+  - { text: "¿Hablas ucraniano o ruso?", translation: "Ты говоришь по-украински или по-русски?", source: "tatoeba:10696473" }
+es-w-6015:  # lituano
+  - { text: "Yo hablo lituano.", translation: "Я говорю по-литовски.", source: "tatoeba:4525489" }
+es-w-6041:  # ucraniano
+  - { text: "¿Hablas ucraniano o ruso?", translation: "Ты говоришь по-украински или по-русски?", source: "tatoeba:10696473" }
+es-w-0201:  # inglés
+  - { text: "Mi inglés es malo.", translation: "Мой английский плох.", source: "tatoeba:2980201" }
+  - { text: "No, yo soy inglés.", translation: "Нет, я англичанин.", source: "tatoeba:5075315" }
+  - { text: "Yo no hablo inglés.", translation: "Я не говорю по-английски.", source: "tatoeba:2342006" }
+es-w-0343:  # francés
+  - { text: "Eso no es francés.", translation: "Это не французский.", source: "tatoeba:5755802" }
+  - { text: "Esto no es francés.", translation: "Это не французский.", source: "tatoeba:2451694" }
+  - { text: "Mi francés es malo.", translation: "Я слаб во французском.", source: "tatoeba:7814378" }
+es-w-0391:  # alemán
+  - { text: "Mi coche es alemán.", translation: "У меня немецкая машина.", source: "tatoeba:748408" }
+  - { text: "Yo no hablo alemán.", translation: "Я не говорю по-немецки.", source: "tatoeba:1991576" }
+  - { text: "Mi amigo es alemán.", translation: "Мой друг — немец.", source: "tatoeba:6612790" }
+es-w-0018:  # trabajo
+  - { text: "Este es mi trabajo.", translation: "Это моя работа.", source: "tatoeba:2817611" }
+  - { text: "¿Qué tal el trabajo?", translation: "Как работа?", source: "tatoeba:1013531" }
+es-w-1290:  # profesor
+  - { text: "Tom es tu profesor.", translation: "Том - твой учитель.", source: "tatoeba:2498813" }
+  - { text: "Tom no es profesor.", translation: "Том не учитель.", source: "tatoeba:13010032" }
+  - { text: "Mi padre es profesor.", translation: "Мой отец - учитель.", source: "tatoeba:1284971" }
+es-w-0134:  # médico
+  - { text: "Él no es médico.", translation: "Он не врач.", source: "tatoeba:857794" }
+  - { text: "Yo no soy médico.", translation: "Я не врач.", source: "tatoeba:1196236" }
+  - { text: "Mi padre es médico.", translation: "Отец у меня врач.", source: "tatoeba:483521" }
+es-w-0354:  # estudiante
+  - { text: "No es un estudiante.", translation: "Он не студент.", source: "tatoeba:2374530" }
+  - { text: "No soy un estudiante.", translation: "Я не студент.", source: "tatoeba:509629" }
+  - { text: "Tom es un estudiante.", translation: "Том — студент.", source: "tatoeba:922593" }
+es-w-0792:  # ingeniero
+  - { text: "Soy un ingeniero.", translation: "Я инженер.", source: "tatoeba:3562567" }
+  - { text: "Tom es ingeniero.", translation: "Том — инженер.", source: "tatoeba:10028999" }
+  - { text: "Soy ingeniero.", translation: "Я инженер.", source: "tatoeba:506042" }
+es-w-0734:  # camarero
+  - { text: "Camarero, la cuenta por favor.", translation: "Официант, счёт, пожалуйста.", source: "tatoeba:3045188" }
+  - { text: "Soy camarero.", translation: "Я официант.", source: "tatoeba:5840560" }
+  - { text: "Disculpe, camarero. Hay un pelo en mi sopa.", translation: "Простите, официант. В моём супе волос.", source: "tatoeba:1225944" }
+es-w-1292:  # abogado
+  - { text: "Tom es mi abogado.", translation: "Том - мой адвокат.", source: "tatoeba:2343133" }
+  - { text: "Yo soy su abogado.", translation: "Я её адвокат.", source: "tatoeba:8197896" }
+  - { text: "Mi tío es abogado.", translation: "Мой дядя - адвокат.", source: "tatoeba:11038178" }
+es-w-1291:  # enfermero
+  - { text: "Soy enfermero.", translation: "Я медбрат.", source: "tatoeba:630736" }
+  - { text: "Él no es médico, pero es enfermero.", translation: "Он не врач, а медбрат.", source: "tatoeba:1125392" }
+  - { text: "Él no es doctor, sino enfermero.", translation: "Он не врач, а медбрат.", source: "tatoeba:1258328" }
+es-w-1293:  # policía
+  - { text: "Tom es un policía.", translation: "Том - полицейский.", source: "tatoeba:6116123" }
+  - { text: "Llamo a la policía.", translation: "Я звоню в полицию.", source: "tatoeba:2090154" }
+  - { text: "¡Llama a la policía!", translation: "Вызовите полицию!", source: "tatoeba:2884" }
+es-w-1113:  # cocinero
+  - { text: "Eres el cocinero.", translation: "Ты повар.", source: "tatoeba:2469216" }
+  - { text: "Es un cocinero muy bueno.", translation: "Он очень хороший повар.", source: "tatoeba:2729727" }
+  - { text: "Soy cocinero.", translation: "Я повар.", source: "tatoeba:1237314" }
+es-w-0561:  # periodista
+  - { text: "Es un periodista.", translation: "Он журналист.", source: "tatoeba:2216672" }
+  - { text: "Tom es periodista.", translation: "Том - журналист.", source: "tatoeba:2383135" }
+  - { text: "Quisiera ser periodista.", translation: "Я хотел бы стать журналистом.", source: "tatoeba:345814" }
+es-w-0105:  # oficina
+  - { text: "Está en la oficina.", translation: "Он в офисе.", source: "tatoeba:975946" }
+  - { text: "Trabajo en la oficina.", translation: "Я работаю в офисе.", source: "tatoeba:1563595" }
+  - { text: "Tom está en su oficina.", translation: "Том у себя в офисе.", source: "tatoeba:1167634" }
+es-w-0202:  # empresa
+  - { text: "Este es un coche de empresa.", translation: "Это служебный автомобиль.", source: "tatoeba:4487685" }
+  - { text: "En esta empresa hay más mujeres que hombres.", translation: "В этой компании больше женщин, чем мужчин.", source: "tatoeba:1728944" }
+  - { text: "Mi empresa tiene éxito.", translation: "Моя компания успешна.", source: "tatoeba:1443667" }
+es-w-0141:  # escribir
+  - { text: "Yo leo, tú escribes.", translation: "Я читаю, ты пишешь.", source: "tatoeba:5016063" }
+  - { text: "Él escribe una carta.", translation: "Он пишет письмо.", source: "tatoeba:1509390" }
+  - { text: "Tom escribe muy bien.", translation: "Том очень хорошо пишет.", source: "tatoeba:6160373" }
+es-w-0140:  # leer
+  - { text: "Eres lo que lees.", translation: "Ты — то, что ты читаешь.", source: "tatoeba:1691550" }
+  - { text: "Ya no lee libros.", translation: "Он уже не читает книг.", source: "tatoeba:2998463" }
+  - { text: "Ellos leen un libro.", translation: "Они читают книгу.", source: "tatoeba:6618573" }
+es-w-1221:  # aquí
+  - { text: "Él no está aquí.", translation: "Его здесь нет.", source: "tatoeba:5980069" }
+  - { text: "Él no vive aquí.", translation: "Он тут не живёт.", source: "tatoeba:11250991" }
+  - { text: "Aquí no hay luz.", translation: "Тут нет света.", source: "tatoeba:13437880" }
+es-w-1192:  # también
+  - { text: "Yo también soy joven.", translation: "Я тоже молодой.", source: "tatoeba:3270316" }
+  - { text: "Yo también estoy bien.", translation: "У меня тоже всё хорошо.", source: "tatoeba:449930" }
+  - { text: "Yo también soy maestro.", translation: "Я тоже учитель.", source: "tatoeba:1284886" }
+es-w-1149:  # pero
+  - { text: "Pero ¡no otra vez!", translation: "Только не снова!", source: "tatoeba:6161038" }
+  - { text: "Pero no tengo miedo.", translation: "А я не боюсь.", source: "tatoeba:13265100" }
+es-w-1273:  # hospital
+  - { text: "Está en el hospital.", translation: "Он в больнице.", source: "tatoeba:2628737" }
+  - { text: "Estoy en el hospital.", translation: "Я в больнице.", source: "tatoeba:2711406" }
+  - { text: "Aquí está el hospital.", translation: "Вот больница.", source: "tatoeba:6730158" }
+es-w-0084:  # escuela
+  - { text: "Esa es mi escuela.", translation: "Это моя школа.", source: "tatoeba:1258450" }
+  - { text: "Esta es mi escuela.", translation: "Это моя школа.", source: "tatoeba:1258453" }
+  - { text: "¿Qué tal la escuela?", translation: "Как школа?", source: "tatoeba:5108478" }
+es-w-0126:  # tienda
+  - { text: "¿Hay una tienda ahí?", translation: "Там есть магазин?", source: "tatoeba:2707068" }
+  - { text: "Tengo que abrir mi tienda.", translation: "Мне надо открыть свой магазин.", source: "tatoeba:5018832" }
+  - { text: "¿Hay bolsas en esta tienda?", translation: "В этом магазине есть сумки?", source: "tatoeba:13913749" }
+es-w-0204:  # restaurante
+  - { text: "Hay un restaurante aquí.", translation: "Тут есть ресторан.", source: "tatoeba:956997" }
+  - { text: "Estoy en el restaurante.", translation: "Я в ресторане.", source: "tatoeba:3519931" }
+  - { text: "Es un restaurante barato.", translation: "Это дешёвый ресторан.", source: "tatoeba:3978781" }
+es-w-1275:  # universidad
+  - { text: "Trabaja en la universidad.", translation: "Он работает в университете.", source: "tatoeba:3988534" }
+  - { text: "Trabajo en la universidad.", translation: "Я работаю в университете.", source: "tatoeba:5026837" }
+  - { text: "Él está en la universidad.", translation: "Он в университете.", source: "tatoeba:709306" }
+es-w-1196:  # mucho
+  - { text: "Él no habla mucho.", translation: "Он неразговорчив.", source: "tatoeba:2698821" }
+  - { text: "Él me habla mucho.", translation: "Он много со мной разговаривает.", source: "tatoeba:4333355" }
+  - { text: "Eso no ayuda mucho.", translation: "Это не очень-то помогает.", source: "tatoeba:2414111" }
+es-p-6023:  # ¿Cuántos años tienes?
+  - { text: "¿Ahora cuántos años tienes?", translation: "Сколько тебе сейчас?", source: "tatoeba:4695588" }
+  - { text: "\"¿Cuántos años tienes?\" - \"Tengo dieciséis años.\"", translation: "\"Сколько тебе лет?\" - \"Мне 16 лет\".", source: "tatoeba:1285350" }
+es-p-1145:  # por qué
+  - { text: "¿Por qué es así?", translation: "Почему так?", source: "tatoeba:6992408" }
+  - { text: "¿Por qué lo dices?", translation: "Почему ты это говоришь?", source: "tatoeba:2495503" }
+  - { text: "¿Por qué no sales?", translation: "Почему ты не выходишь?", source: "tatoeba:3491792" }
+es-w-6016:  # cero
+  - { text: "Hay diez grados bajo cero.", translation: "Сейчас десять градусов ниже нуля.", source: "tatoeba:1449666" }
+es-w-1153:  # uno
+  - { text: "¿Y tú tienes uno?", translation: "А у тебя есть?", source: "tatoeba:4482047" }
+  - { text: "Tiene treinta y uno.", translation: "Ей тридцать один год.", source: "tatoeba:4638361" }
+  - { text: "Uno es poco.", translation: "Одного мало.", source: "tatoeba:1909619" }
+es-w-1154:  # dos
+  - { text: "¿Cuál de los dos?", translation: "Который из двух?", source: "tatoeba:2106027" }
+  - { text: "Él tiene dos gatos.", translation: "У него два кота.", source: "tatoeba:329889" }
+  - { text: "Él tiene dos hijas.", translation: "У него две дочери.", source: "tatoeba:1000025" }
+es-w-1155:  # tres
+  - { text: "Son casi las tres.", translation: "Уже почти три.", source: "tatoeba:1289868" }
+  - { text: "Él tiene tres hijas.", translation: "У него три дочери.", source: "tatoeba:383299" }
+  - { text: "Él tiene tres hijos.", translation: "У него три сына.", source: "tatoeba:668227" }
+es-w-1156:  # cuatro
+  - { text: "¡Ya son las cuatro!", translation: "Уже четыре часа!", source: "tatoeba:7998658" }
+  - { text: "Cinco por cuatro, veinte.", translation: "Пятью четыре — двадцать.", source: "tatoeba:3677301" }
+es-w-1157:  # cinco
+  - { text: "Ella tiene cinco años.", translation: "Ей пять лет.", source: "tatoeba:571819" }
+  - { text: "Ella tiene cinco gatos.", translation: "У неё пять кошек.", source: "tatoeba:13001625" }
+  - { text: "Cinco por cuatro, veinte.", translation: "Пятью четыре — двадцать.", source: "tatoeba:3677301" }
+es-w-1158:  # seis
+  - { text: "Son casi las seis.", translation: "Сейчас почти шесть.", source: "tatoeba:875943" }
+  - { text: "Son las seis.", translation: "Сейчас шесть часов.", source: "tatoeba:2717723" }
+  - { text: "Tenemos seis huevos.", translation: "У нас шесть яиц.", source: "tatoeba:3623432" }
+es-w-1159:  # siete
+  - { text: "Cenas a las siete.", translation: "Ты ужинаешь в семь.", source: "tatoeba:2170563" }
+  - { text: "Son casi las siete.", translation: "Уже почти семь.", source: "tatoeba:797073" }
+  - { text: "Desayuno a las siete.", translation: "Завтракаю я в семь.", source: "tatoeba:859797" }
+es-w-1160:  # ocho
+  - { text: "Él tiene ocho años.", translation: "Ему восемь.", source: "tatoeba:596273" }
+  - { text: "Son las ocho.", translation: "Сейчас восемь часов.", source: "tatoeba:2717722" }
+  - { text: "Tengo ocho hermanos.", translation: "У меня восемь братьев.", source: "tatoeba:1266464" }
+es-w-1161:  # nueve
+  - { text: "Son las nueve.", translation: "Сейчас девять часов.", source: "tatoeba:2717721" }
+  - { text: "¿Qué tal a las nueve?", translation: "Как насчёт девяти?", source: "tatoeba:3196726" }
+es-w-1162:  # diez
+  - { text: "Son casi las diez.", translation: "Уже почти десять.", source: "tatoeba:1615488" }
+  - { text: "Él tiene diez vacas.", translation: "У него десять коров.", source: "tatoeba:493010" }
+  - { text: "Él tiene diez niños.", translation: "У него десять детей.", source: "tatoeba:1344952" }
+es-w-1163:  # once
+  - { text: "Ya son las once.", translation: "Уже одиннадцать.", source: "tatoeba:2798" }
+  - { text: "Él tiene once hijos.", translation: "У него одиннадцать детей.", source: "tatoeba:1392531" }
+  - { text: "Son las once.", translation: "Сейчас одиннадцать часов.", source: "tatoeba:2717719" }
+es-w-1164:  # doce
+  - { text: "Son casi las doce.", translation: "Сейчас почти двенадцать.", source: "tatoeba:776403" }
+  - { text: "Él tiene doce hijos.", translation: "У него двенадцать детей.", source: "tatoeba:360378" }
+  - { text: "Ellos tienen doce hijos.", translation: "У них двенадцать детей.", source: "tatoeba:1675545" }
+es-w-1601:  # trece
+  - { text: "Feliz dos mil trece.", translation: "Счастливого 2013 года!", source: "tatoeba:2082411" }
+  - { text: "Yo tengo trece gatos.", translation: "У меня тринадцать кошек.", source: "tatoeba:1213953" }
+  - { text: "Tom tiene trece años.", translation: "Тому тринадцать лет.", source: "tatoeba:7862129" }
+es-w-1743:  # catorce
+  - { text: "Tengo catorce años.", translation: "Мне четырнадцать лет.", source: "tatoeba:12895582" }
+  - { text: "Dos por siete es catorce.", translation: "Дважды семь — четырнадцать.", source: "tatoeba:1279177" }
+es-w-1165:  # quince
+  - { text: "Tengo menos de quince.", translation: "Мне меньше пятнадцати лет.", source: "tatoeba:2266999" }
+  - { text: "Quince minutos más.", translation: "Ещё пятнадцать минут.", source: "tatoeba:2070560" }
+  - { text: "Tengo quince años. ¿Por qué preguntas?", translation: "Мне пятнадцать лет. А почему ты спрашиваешь?", source: "tatoeba:1624456" }
+es-w-6017:  # dieciséis
+  - { text: "Adiós a dos mil dieciséis.", translation: "Прощай, две тысячи шестнадцатый.", source: "tatoeba:5723233" }
+  - { text: "Ella tiene casi dieciséis años.", translation: "Ей почти шестнадцать лет.", source: "tatoeba:2062152" }
+es-w-6018:  # diecisiete
+  - { text: "Ella tiene diecisiete años.", translation: "Ей семнадцать лет.", source: "tatoeba:4180028" }
+  - { text: "Bienvenido dos mil diecisiete.", translation: "Добро пожаловать, 2017!", source: "tatoeba:5723235" }
+es-w-6019:  # dieciocho
+  - { text: "Él tiene dieciocho semanas.", translation: "Ему восемнадцать недель.", source: "tatoeba:434929" }
+es-w-6020:  # diecinueve
+  - { text: "Tengo diecinueve.", translation: "Мне девятнадцать лет.", source: "tatoeba:5769211" }
+  - { text: "El año maya tiene diecinueve meses.", translation: "В календаре майя девятнадцать месяцев.", source: "tatoeba:3373855" }
+es-w-1166:  # veinte
+  - { text: "Él tiene veinte niños.", translation: "У него двадцать детей.", source: "tatoeba:5614665" }
+  - { text: "Tú tienes veinte años.", translation: "Тебе двадцать лет.", source: "tatoeba:7251959" }
+  - { text: "Veinte familias viven aquí.", translation: "Здесь живёт двадцать семей.", source: "tatoeba:1152379" }
+es-w-6021:  # veintiuno
+  - { text: "El siglo veintiuno comienza en 2001.", translation: "Двадцать первый век начинается в 2001 году.", source: "tatoeba:958347" }
+es-w-0532:  # treinta
+  - { text: "Tom tiene treinta años.", translation: "Тому тридцать лет.", source: "tatoeba:2115787" }
+  - { text: "Casi tengo treinta años.", translation: "Мне почти тридцать.", source: "tatoeba:4558789" }
+  - { text: "Ahora tengo treinta años.", translation: "Сейчас мне 30 лет.", source: "tatoeba:771832" }
+es-w-2305:  # cuarenta
+  - { text: "Él tiene cuarenta años.", translation: "Ему сорок лет.", source: "tatoeba:4566563" }
+  - { text: "Ella tiene cuarenta años.", translation: "Ей сорок лет.", source: "tatoeba:1517214" }
+  - { text: "Ella tiene unos cuarenta.", translation: "Ей около сорока.", source: "tatoeba:4566646" }
+es-w-0679:  # cincuenta
+  - { text: "Tengo cincuenta años.", translation: "Мне пятьдесят лет.", source: "tatoeba:13509540" }
+  - { text: "Mi padre tiene cincuenta años.", translation: "Моему отцу пятьдесят лет.", source: "tatoeba:543369" }
+  - { text: "En este pueblo hay cincuenta familias.", translation: "В этой деревне пятьдесят семей.", source: "tatoeba:1820096" }
+es-w-2306:  # sesenta
+  - { text: "Tiene sesenta años.", translation: "Ей шестьдесят лет.", source: "tatoeba:9054648" }
+  - { text: "Ella tiene casi sesenta años.", translation: "Ей почти шестьдесят лет.", source: "tatoeba:1250927" }
+  - { text: "Un minuto son sesenta segundos.", translation: "В минуте шестьдесят секунд.", source: "tatoeba:6730061" }
+es-w-2307:  # setenta
+  - { text: "Tengo setenta y nueve años.", translation: "Мне семьдесят девять.", source: "tatoeba:2194408" }
+  - { text: "Es verdad que tiene más de setenta.", translation: "Это правда, что ему за семьдесят.", source: "tatoeba:1248378" }
+  - { text: "Pesa setenta kilos.", translation: "Он весит семьдесят килограмм.", source: "tatoeba:435041" }
+es-w-2308:  # ochenta
+  - { text: "Ella tiene ochenta años.", translation: "Ей восемьдесят лет.", source: "tatoeba:13658050" }
+  - { text: "Ahora tiene ochenta y un años.", translation: "Ей сейчас восемьдесят один год.", source: "tatoeba:1415540" }
+  - { text: "Nueve por nueve es ochenta y uno.", translation: "Девятью девять - восемьдесят один.", source: "tatoeba:10292436" }
+es-w-2309:  # noventa
+  - { text: "Cien menos noventa es diez.", translation: "Сто минус девяносто будет десять.", source: "tatoeba:5497439" }
+  - { text: "Noventa entre tres son treinta.", translation: "Девяносто разделить на три будет тридцать.", source: "tatoeba:4451893" }
+  - { text: "Mi abuela tiene noventa y un años.", translation: "Моей бабушке девяносто один год.", source: "tatoeba:8962309" }
+es-w-0315:  # cien
+  - { text: "Tiene cien años.", translation: "Ей сто лет.", source: "tatoeba:4431480" }
+  - { text: "Cuenta hasta cien.", translation: "Посчитай до ста.", source: "tatoeba:1624728" }
+  - { text: "Tengo cien manzanas.", translation: "У меня сто яблок.", source: "tatoeba:1234276" }
+es-w-0014:  # tener
+  - { text: "Tom no tiene té.", translation: "У Тома нет чая.", source: "tatoeba:1785396" }
+  - { text: "Yo no tengo gato.", translation: "У меня нет кошки.", source: "tatoeba:1195939" }
+es-w-0033:  # año
+  - { text: "¡Abierto todo el año!", translation: "Открыто круглый год!", source: "tatoeba:11786999" }
+  - { text: "\"¡Feliz año nuevo!\" \"¡Igualmente!\"", translation: "\"Счастливого Нового года!\" - \"И тебе тоже!\"", source: "tatoeba:1015136" }
+  - { text: "Un año es mucho tiempo.", translation: "Год - это долго.", source: "tatoeba:10139822" }
+es-w-0124:  # edad
+  - { text: "Yo siento mi edad.", translation: "Я чувствую свой возраст.", source: "tatoeba:4590266" }
+  - { text: "¿Qué edad tiene usted?", translation: "Сколько Вам лет?", source: "tatoeba:436246" }
+  - { text: "¿Qué edad tiene ahora?", translation: "Сколько ей сейчас?", source: "tatoeba:2471416" }
+es-w-1143:  # cuánto
+  - { text: "¿Cuánto cuesta el pan?", translation: "Сколько стоит хлеб?", source: "tatoeba:3936024" }
+  - { text: "¿Cuánto cuesta por día?", translation: "Сколько это стоит в день?", source: "tatoeba:464597" }
+es-w-0102:  # número
+  - { text: "Este es su número.", translation: "Это её номер.", source: "tatoeba:10200763" }
+  - { text: "¿Cuál es tu número?", translation: "Какой у тебя номер?", source: "tatoeba:1406135" }
+  - { text: "¡Qué número más largo!", translation: "Какое длинное число!", source: "tatoeba:1105961" }
+es-w-0081:  # teléfono
+  - { text: "Este es mi teléfono.", translation: "Это мой телефон.", source: "tatoeba:1901152" }
+  - { text: "Tom está al teléfono.", translation: "Том у телефона.", source: "tatoeba:2216653" }
+  - { text: "¿Este es tu teléfono?", translation: "Это твой телефон?", source: "tatoeba:14130135" }
+es-w-0353:  # móvil
+  - { text: "Él no tiene móvil.", translation: "У него нет мобильного телефона.", source: "tatoeba:1835152" }
+  - { text: "Ya no tengo móvil.", translation: "У меня больше нет мобильника.", source: "tatoeba:2679744" }
+  - { text: "¿Dónde está mi móvil?", translation: "Где мой мобильный?", source: "tatoeba:1835156" }
+es-w-0321:  # correo
+  - { text: "¿Dónde está el correo?", translation: "Где почта?", source: "tatoeba:1588909" }
+  - { text: "Hay que ir al correo.", translation: "Надо идти на почту.", source: "tatoeba:2991698" }
+  - { text: "El correo tiene que llegar hoy.", translation: "Почта должна прийти сегодня.", source: "tatoeba:1131083" }
+es-w-0125:  # dirección
+  - { text: "¿Cuál es tu dirección?", translation: "Какой у тебя адрес?", source: "tatoeba:1355653" }
+  - { text: "¿Cuál es su dirección?", translation: "Какой у неё адрес?", source: "tatoeba:2161815" }
+  - { text: "Aquí está mi dirección.", translation: "Вот мой адрес.", source: "tatoeba:5130420" }
+es-w-0129:  # cumpleaños
+  - { text: "Hoy es mi cumpleaños.", translation: "Сегодня — мой день рождения.", source: "tatoeba:985107" }
+  - { text: "¿Hoy es tu cumpleaños?", translation: "У тебя сегодня день рождения?", source: "tatoeba:3030920" }
+  - { text: "¿Es hoy su cumpleaños?", translation: "Ваш день рождения сегодня?", source: "tatoeba:3870710" }
+es-w-1144:  # cuál
+  - { text: "¿Cuál es tu gato?", translation: "Который кот твой?", source: "tatoeba:2097504" }
+  - { text: "¿Cuál es el mejor?", translation: "Который лучше?", source: "tatoeba:3739700" }
+es-w-1141:  # cuándo
+  - { text: "¿Cuándo es la cena?", translation: "Когда ужин?", source: "tatoeba:1812355" }
+  - { text: "¿Cuándo es la fiesta?", translation: "Когда праздник?", source: "tatoeba:1523906" }
+  - { text: "¿Desde cuándo vive aquí?", translation: "Как давно вы здесь живёте?", source: "tatoeba:8807705" }
+es-w-1146:  # porque
+  - { text: "Eso es porque eres una chica.", translation: "Это потому, что ты девушка.", source: "tatoeba:2554" }
+  - { text: "Él no vino porque está enfermo.", translation: "Он не пришёл, потому что болен.", source: "tatoeba:2994134" }
+es-w-0069:  # grande
+  - { text: "Tu casa es grande.", translation: "Твой дом большой.", source: "tatoeba:602554" }
+  - { text: "Mi casa es grande.", translation: "Мой дом большой.", source: "tatoeba:1035632" }
+es-w-0065:  # pequeño
+  - { text: "Su pie es pequeño.", translation: "У неё маленькая нога.", source: "tatoeba:6797784" }
+  - { text: "Soy un niño pequeño.", translation: "Я маленький ребёнок.", source: "tatoeba:773899" }
+  - { text: "El mundo es pequeño.", translation: "Мир тесен.", source: "tatoeba:1466237" }
+es-w-0068:  # coche
+  - { text: "Sal de mi coche.", translation: "Выйди из моей машины.", source: "tatoeba:5008740" }
+  - { text: "Esto es un coche.", translation: "Это машина.", source: "tatoeba:1070691" }
+  - { text: "Este es mi coche.", translation: "Это мой автомобиль.", source: "tatoeba:2346792" }
+es-w-0024:  # día
+  - { text: "¿Qué tal tu día?", translation: "Как прошёл день?", source: "tatoeba:12886112" }
+  - { text: "¡Qué día tan malo!", translation: "Какой скверный день!", source: "tatoeba:7276494" }
+es-p-6039:  # ¿Tienes hermanos?
+  - { text: "¿Tienes hermanos y hermanas?", translation: "У тебя есть братья и сёстры?", source: "tatoeba:434567" }
+es-w-0045:  # familia
+  - { text: "Es para mi familia.", translation: "Это для моей семьи.", source: "tatoeba:430903" }
+  - { text: "¿Esta es tu familia?", translation: "Это твоя семья?", source: "tatoeba:2059646" }
+  - { text: "¿Qué tal la familia?", translation: "Как семья?", source: "tatoeba:5175271" }
+es-w-1171:  # madre
+  - { text: "No soy tu madre.", translation: "Я не твоя мать.", source: "tatoeba:1943937" }
+  - { text: "Esa es su madre.", translation: "Это её мать.", source: "tatoeba:8637006" }
+  - { text: "Tú eres mi madre.", translation: "Ты моя мама.", source: "tatoeba:1178632" }
+es-w-0096:  # padre
+  - { text: "Él es mi padre.", translation: "Он мой отец.", source: "tatoeba:521900" }
+  - { text: "Él es tu padre.", translation: "Он твой отец.", source: "tatoeba:1503348" }
+  - { text: "No soy tu padre.", translation: "Я не твой отец.", source: "tatoeba:1973451" }
+es-w-1172:  # padres
+  - { text: "Vivo con mis padres.", translation: "Я живу с родителями.", source: "tatoeba:712062" }
+  - { text: "¿Vives con tus padres?", translation: "Ты живёшь с родителями?", source: "tatoeba:581200" }
+  - { text: "¿Quiénes son tus padres?", translation: "Кто твои родители?", source: "tatoeba:2749205" }
+es-w-1173:  # hermano
+  - { text: "Tom es tu hermano.", translation: "Том - твой брат.", source: "tatoeba:2498816" }
+  - { text: "Tom es mi hermano.", translation: "Том - мой брат.", source: "tatoeba:2782010" }
+es-w-0099:  # hermana
+  - { text: "No es mi hermana.", translation: "Это не моя сестра.", source: "tatoeba:2068333" }
+  - { text: "Yo soy tu hermana.", translation: "Я твоя сестра.", source: "tatoeba:1982877" }
+  - { text: "Es mi hermana mayor.", translation: "Это моя старшая сестра.", source: "tatoeba:742426" }
+es-w-0093:  # hijo
+  - { text: "Él es mi hijo.", translation: "Он мой сын.", source: "tatoeba:1901527" }
+  - { text: "Él es tu hijo.", translation: "Он твой сын.", source: "tatoeba:1953340" }
+  - { text: "Ese es mi hijo.", translation: "Это мой сын.", source: "tatoeba:1970583" }
+es-w-1174:  # hija
+  - { text: "Esta es mi hija.", translation: "Это моя дочь.", source: "tatoeba:853816" }
+  - { text: "Mary es mi hija.", translation: "Мэри - моя дочь.", source: "tatoeba:8005582" }
+  - { text: "Tú eres mi hija.", translation: "Ты моя дочь.", source: "tatoeba:13594574" }
+es-w-1175:  # abuelo
+  - { text: "Él es mi abuelo.", translation: "Он мой дед.", source: "tatoeba:1901526" }
+  - { text: "Tom es mi abuelo.", translation: "Том - мой дед.", source: "tatoeba:1496981" }
+  - { text: "Mi abuelo es viejo.", translation: "Мой дедушка старый.", source: "tatoeba:13210293" }
+es-w-1176:  # abuela
+  - { text: "Esta es mi abuela.", translation: "Это моя бабушка.", source: "tatoeba:1744492" }
+  - { text: "Mary es mi abuela.", translation: "Мэри - моя бабушка.", source: "tatoeba:8005632" }
+  - { text: "¿Dónde vive tu abuela?", translation: "Где живёт твоя бабушка?", source: "tatoeba:687621" }
+es-w-1177:  # tío
+  - { text: "Tom es tu tío.", translation: "Том - твой дядя.", source: "tatoeba:2498812" }
+  - { text: "Mi tío es rico.", translation: "Мой дядя богат.", source: "tatoeba:995310" }
+  - { text: "¿Dónde vive tu tío?", translation: "Где живет твой дядя?", source: "tatoeba:574576" }
+es-w-1178:  # tía
+  - { text: "¿Qué edad tiene tu tía?", translation: "Сколько лет твоей тёте?", source: "tatoeba:13649582" }
+  - { text: "Mi tía tiene tres hijos.", translation: "У моей тёти трое детей.", source: "tatoeba:120055" }
+  - { text: "Habla con su tía por teléfono.", translation: "Он говорит с тётей по телефону.", source: "tatoeba:4492788" }
+es-w-0328:  # primo
+  - { text: "No es mi primo.", translation: "Он не мой кузен.", source: "tatoeba:399804" }
+  - { text: "Tom es mi primo.", translation: "Том - мой двоюродный брат.", source: "tatoeba:2343139" }
+  - { text: "Eres mi primo.", translation: "Ты мой двоюродный брат.", source: "tatoeba:10501221" }
+es-w-1179:  # marido
+  - { text: "No soy tu marido.", translation: "Я не твой муж.", source: "tatoeba:13414108" }
+  - { text: "Mi marido es alemán.", translation: "Мой муж - немец.", source: "tatoeba:12327469" }
+  - { text: "Somos marido y mujer.", translation: "Мы муж и жена.", source: "tatoeba:1506773" }
+es-w-2072:  # esposo
+  - { text: "Él es su esposo.", translation: "Он её муж.", source: "tatoeba:13198776" }
+  - { text: "Su esposo es rico.", translation: "Её муж богат.", source: "tatoeba:3037538" }
+  - { text: "¡Llama a mi esposo!", translation: "Позови моего мужа.", source: "tatoeba:1731010" }
+es-w-1181:  # esposa
+  - { text: "No soy tu esposa.", translation: "Я тебе не жена.", source: "tatoeba:3156733" }
+  - { text: "Ella es mi esposa.", translation: "Она моя жена.", source: "tatoeba:1325799" }
+  - { text: "No eres mi esposa.", translation: "Ты мне не жена.", source: "tatoeba:10738891" }
+es-w-1182:  # novio
+  - { text: "No es mi novio.", translation: "Он не мой парень.", source: "tatoeba:5543497" }
+  - { text: "Tom es mi novio.", translation: "Том - мой жених.", source: "tatoeba:4388738" }
+  - { text: "Estoy con mi novio.", translation: "Я с парнем.", source: "tatoeba:13888542" }
+es-w-1183:  # novia
+  - { text: "Él no tiene novia.", translation: "У него нет девушки.", source: "tatoeba:1072750" }
+  - { text: "Vivo con mi novia.", translation: "Я живу со своей девушкой.", source: "tatoeba:7791493" }
+  - { text: "¿Quién es tu novia?", translation: "Кто твоя девушка?", source: "tatoeba:13683023" }
+es-w-1186:  # niño
+  - { text: "No es un niño.", translation: "Он не ребёнок.", source: "tatoeba:2036360" }
+  - { text: "No soy un niño.", translation: "Я не ребёнок.", source: "tatoeba:2351492" }
+  - { text: "Este es el niño.", translation: "Это мальчик.", source: "tatoeba:3517854" }
+es-w-2073:  # bebé
+  - { text: "Tom es un bebé.", translation: "Том — ребёнок.", source: "tatoeba:6590108" }
+  - { text: "El bebé está aquí.", translation: "Малыш здесь.", source: "tatoeba:6466342" }
+  - { text: "¿Dónde está tu bebé?", translation: "Где твой ребёнок?", source: "tatoeba:2857699" }
+es-w-0761:  # nieto
+  - { text: "¿Dónde está tu nieto?", translation: "Где твой внук?", source: "tatoeba:9726494" }
+  - { text: "Mi nieto tiene ocho años.", translation: "Моему внуку восемь лет.", source: "tatoeba:11031614" }
+  - { text: "¿Tienes algún nieto?", translation: "У тебя есть внуки?", source: "tatoeba:1707737" }
+es-w-0575:  # sobrino
+  - { text: "¿Tom es tu sobrino?", translation: "Том твой племянник?", source: "tatoeba:2909259" }
+  - { text: "Tom no es mi sobrino.", translation: "Том не мой племянник.", source: "tatoeba:8955646" }
+  - { text: "Su sobrino es mi amigo.", translation: "Её племянник - мой друг.", source: "tatoeba:12987956" }
+es-w-1185:  # persona
+  - { text: "La persona no vino.", translation: "Человек не пришёл.", source: "tatoeba:7591199" }
+  - { text: "Yo soy una persona.", translation: "Я человек.", source: "tatoeba:12250420" }
+  - { text: "¿Qué es una persona?", translation: "Что такое человек?", source: "tatoeba:11762885" }
+es-w-0242:  # casado
+  - { text: "Él ya está casado.", translation: "Он уже женат.", source: "tatoeba:3104073" }
+  - { text: "No, no estoy casado.", translation: "Нет, я не женат.", source: "tatoeba:1550978" }
+  - { text: "Es un hombre casado.", translation: "Он женатый мужчина.", source: "tatoeba:2246812" }
+es-w-0648:  # soltero
+  - { text: "¿Es casado o soltero?", translation: "Он женат или холост?", source: "tatoeba:5020721" }
+  - { text: "Yo soy soltero.", translation: "Я холост.", source: "tatoeba:1315999" }
+  - { text: "Tom es soltero.", translation: "Том холост.", source: "tatoeba:1324741" }
+es-w-2034:  # mayor
+  - { text: "Soy mayor que tú.", translation: "Я старше тебя.", source: "tatoeba:1950211" }
+  - { text: "¿Eres mayor que Tom?", translation: "Ты старше Тома?", source: "tatoeba:4927009" }
+  - { text: "Su hermano es mayor.", translation: "Брат её старше.", source: "tatoeba:11250801" }
+es-w-2035:  # menor
+  - { text: "Yo soy menor que él.", translation: "Я моложе его.", source: "tatoeba:2112139" }
+  - { text: "De dos males el menor.", translation: "Из двух зол надо выбирать меньшее.", source: "tatoeba:3471220" }
+  - { text: "Él es mi hermano menor.", translation: "Он мой младший брат.", source: "tatoeba:989465" }
+es-w-0079:  # joven
+  - { text: "Él no es joven.", translation: "Он немолод.", source: "tatoeba:1237094" }
+  - { text: "Ya no eres joven.", translation: "Ты уже не молод.", source: "tatoeba:1516023" }
+es-w-0082:  # viejo
+  - { text: "Tom es muy viejo.", translation: "Том очень старый.", source: "tatoeba:1284308" }
+  - { text: "Soy el más viejo.", translation: "Я самый старший.", source: "tatoeba:2711464" }
+  - { text: "Es mi viejo amigo.", translation: "Это мой старый друг.", source: "tatoeba:1441341" }
+es-w-0117:  # perro
+  - { text: "Ese es mi perro.", translation: "Это моя собака.", source: "tatoeba:1551463" }
+  - { text: "Eso es un perro.", translation: "Это собака.", source: "tatoeba:2075064" }
+  - { text: "No soy un perro.", translation: "Я не собака.", source: "tatoeba:9740673" }
+es-w-0209:  # gato
+  - { text: "No, no es gato.", translation: "Нет, это не кот.", source: "tatoeba:5227197" }
+  - { text: "No soy un gato.", translation: "Я не кот.", source: "tatoeba:9740663" }
+es-w-2359:  # mascota
+  - { text: "¿Tienes una mascota?", translation: "У тебя есть домашнее животное?", source: "tatoeba:1239392" }
+  - { text: "¿Tiene mascota?", translation: "У Вас есть домашнее животное?", source: "tatoeba:4489569" }
+es-w-1184:  # hombre
+  - { text: "Él es un hombre.", translation: "Он мужчина.", source: "tatoeba:3127548" }
+  - { text: "Yo soy un hombre.", translation: "Я мужчина.", source: "tatoeba:1104143" }
+es-w-1180:  # mujer
+  - { text: "Yo soy una mujer.", translation: "Я женщина.", source: "tatoeba:1104145" }
+  - { text: "Ya eres una mujer.", translation: "Теперь ты женщина.", source: "tatoeba:2217488" }
+  - { text: "No eres una mujer.", translation: "Ты не женщина.", source: "tatoeba:3191635" }
+es-w-1187:  # chico
+  - { text: "El chico está solo.", translation: "Ребёнок один.", source: "tatoeba:920711" }
+  - { text: "¿Quién es este chico?", translation: "Кто этот мальчик?", source: "tatoeba:2009172" }
+es-w-1188:  # chica
+  - { text: "¿Quién es esa chica?", translation: "Кто эта девушка?", source: "tatoeba:854874" }
+  - { text: "Soy una chica normal.", translation: "Я нормальная девушка.", source: "tatoeba:2969032" }
+es-w-2070:  # señor
+  - { text: "Por aquí, señor.", translation: "Сюда, сеньор.", source: "tatoeba:4531521" }
+  - { text: "¿Cuál es su nombre, señor?", translation: "Как вас зовут, сеньор?", source: "tatoeba:1713586" }
+  - { text: "A su servicio, señor.", translation: "К вашим услугам, господин.", source: "tatoeba:2944705" }
+es-w-2071:  # señora
+  - { text: "Esa señora tiene más de ochenta años.", translation: "Этой сеньоре больше восьмидесяти лет.", source: "tatoeba:2819098" }
+  - { text: "¿Quién es la señora del sombrero rojo?", translation: "Кто та женщина в красной шляпе?", source: "tatoeba:2270560" }
+  - { text: "¿Conoces a esta señora?", translation: "Ты знаешь эту женщину?", source: "tatoeba:2163025" }
