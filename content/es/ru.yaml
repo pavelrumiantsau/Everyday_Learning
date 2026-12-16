@@ -694,3 +694,76 @@ es-w-0257: { meaning: "забывать, забыть", note: "No lo olvidé. �
 es-w-0160: { meaning: "рассказывать; считать", note: "o → ue: cuento, cuentas… Cuéntame. — Расскажи мне. contar una historia — рассказать историю. contar con — рассчитывать на: Cuento contigo. — Я на тебя рассчитываю" }
 es-w-1303: { meaning: "случаться, происходить", note: "Ocurrió hace dos años. — Это случилось два года назад. В разговоре чаще pasar: ¿Qué pasó? — Что случилось?" }
 es-w-1942: { meaning: "пока, в то время как", note: "Mientras como, veo la tele. — Пока я ем, смотрю телевизор. mientras tanto — тем временем" }
+
+# --- es-u19 Когда я был ребёнком ---
+es-w-2315: { meaning: "обычно (делать что-то), иметь обыкновение", note: "o → ue: suelo, sueles, suele, solemos, soléis, suelen + инфинитив: Suelo levantarme a las siete. — Обычно я встаю в семь. В прошлом — solía: Solía ir al colegio a pie. — Обычно я ходил в школу пешком" }
+es-w-0741: { meaning: "игрушка", note: "мужской род: el juguete" }
+es-w-0469: { meaning: "кукла; запястье", note: "jugar con muñecas — играть в куклы" }
+es-w-0372: { meaning: "мяч", note: "jugar a la pelota — играть в мяч. Футбольный мяч — также el balón" }
+es-w-2082: { meaning: "игра", note: "jugar al escondite — играть в прятки; el videojuego — видеоигра. Ещё juego — «я играю» (от jugar)" }
+es-w-0206: { meaning: "дерево (растение)", note: "мужской род: el árbol. Древесина — la madera. subir a un árbol — залезть на дерево" }
+es-w-2138: { meaning: "учитель (в начальной школе)", note: "женщина — maestra. В средней школе и в вузе — profesor, profesora" }
+es-w-0812: { meaning: "ученик", note: "девочка — alumna. Студент вуза — estudiante" }
+es-w-1258: { meaning: "счастливый", note: "одна форма для м. и ж. р., мн. ч. felices: Era un niño feliz. — Я был счастливым ребёнком. ¡Feliz cumpleaños! — С днём рождения!" }
+es-w-1070: { meaning: "застенчивый, робкий", note: "о девочке — tímida" }
+es-w-1245: { meaning: "страх", note: "tener miedo de — бояться: De niño tenía miedo de los perros. — В детстве я боялся собак. dar miedo — пугать: Me da miedo. — Мне страшно" }
+es-w-1298: { meaning: "серьёзный", note: "en serio — серьёзно, всерьёз: ¿En serio? — Правда? Серьёзно?" }
+es-w-0163: { meaning: "подниматься; садиться (в транспорт); залезать", note: "subir al autobús — сесть в автобус; subir a un árbol — залезть на дерево; subir la escalera — подняться по лестнице" }
+es-w-0197: { meaning: "лес" }
+es-w-0226: { meaning: "животное", note: "мужской род: el animal, мн. ч. animales" }
+es-w-0227: { meaning: "лошадь, конь", note: "montar a caballo — ездить верхом" }
+es-w-0551: { meaning: "корова" }
+es-w-0359: { meaning: "ферма" }
+es-w-0470: { meaning: "птица (небольшая)", note: "мужской род: el pájaro" }
+es-w-2063: { meaning: "смеяться", note: "me río, te ríes, se ríe, nos reímos, os reís, se ríen. Над кем — de: No te rías de mí. — Не смейся надо мной" }
+es-w-2313: { meaning: "плакать" }
+es-w-0287: { meaning: "прыгать" }
+es-w-0433: { meaning: "учить (кого-то), преподавать; показывать", note: "научить кого-то что-то делать — enseñar a + инфинитив: Mi abuelo me enseñó a nadar. — Дедушка научил меня плавать. Учиться самому — aprender" }
+es-w-0446: { meaning: "весёлый, радостный", note: "одна форма для м. и ж. р." }
+es-w-0573: { meaning: "очки", note: "всегда мн. ч.: las gafas. llevar gafas — носить очки" }
+es-w-1643: { meaning: "рисовать (карандашом, ручкой)", note: "рисунок — el dibujo. Красками — pintar" }
+es-w-0668: { meaning: "рисовать красками; красить", note: "художник — pintor" }
+es-w-0869: { meaning: "рюкзак; школьный ранец" }
+es-w-0872: { meaning: "карандаш", note: "мн. ч. lápices" }
+es-w-0349: { meaning: "озеро" }
+es-w-2277: { meaning: "Рождество", note: "¡Feliz Navidad! — С Рождеством! 24 декабря — la Nochebuena. Подарки детям в Испании часто дарят 6 января — el Día de Reyes" }
+es-w-0438: { meaning: "рыба (живая)", note: "мн. ч. peces. Рыба как еда — el pescado" }
+
+# --- es-u20 Услуги, звонки, проблемы ---
+es-w-0114: { meaning: "помогать, помочь", note: "¿Me puede ayudar? — Вы можете мне помочь? Помочь сделать — ayudar a + инфинитив: Te ayudo a limpiar. — Я помогу тебе убраться" }
+es-w-0054: { meaning: "помощь", note: "женский род: la ayuda. pedir ayuda — просить о помощи. Крик «Помогите!» — ¡Socorro! или ¡Ayuda!" }
+es-w-0051: { meaning: "проблема", note: "мужской род, хотя на -a: el problema, un problema. No hay problema. — Без проблем" }
+es-w-2326: { meaning: "работать (о технике), действовать", note: "No funciona. — Не работает. О человеке «работать» — trabajar" }
+es-w-2345: { meaning: "сломанный; разбитый; порванный", note: "причастие от romper: estar roto: La ventana está rota. — Окно разбито. Сломалось (только что) — Se ha roto" }
+es-w-1984: { meaning: "чинить, починить; улаживать; приводить в порядок", note: "¿Puede arreglar la ducha? — Вы можете починить душ? arreglarse — собираться, приводить себя в порядок" }
+es-w-1121: { meaning: "техник, мастер (по ремонту)", note: "женщина — técnica. el servicio técnico — сервисный центр, ремонт техники" }
+es-w-2103: { meaning: "услуга; обслуживание; туалет (в общественном месте)", note: "el servicio técnico — сервис, ремонт; ¿Dónde están los servicios? — Где туалет?" }
+es-w-0293: { meaning: "красть, украсть; грабить", note: "у кого — le / a: Le robaron la cartera a Ana. — У Аны украли кошелёк" }
+es-w-0335: { meaning: "вор", note: "женщина — ladrona, мн. ч. ladrones" }
+es-w-0560: { meaning: "бумажник, кошелёк; портфель", note: "Me han robado la cartera. — У меня украли кошелёк. Женская сумка — el bolso" }
+es-w-0362: { meaning: "сумка (женская)", note: "мужской род: el bolso. Пакет — la bolsa" }
+es-w-2101: { meaning: "авария; несчастный случай", note: "мужской род: el accidente. tener un accidente — попасть в аварию" }
+es-w-2086: { meaning: "свет; электричество", note: "женский род: la luz, мн. ч. luces. No hay luz. — Нет света. la factura de la luz — счёт за электричество" }
+es-w-2201: { meaning: "отопление", note: "женский род: la calefacción. La calefacción no funciona. — Отопление не работает" }
+es-w-2166: { meaning: "кран (водопроводный)", note: "abrir / cerrar el grifo — открыть / закрыть кран" }
+es-w-2010: { meaning: "горячий", note: "одна форма для м. и ж. р.: el agua caliente — горячая вода. О погоде — hace calor, не caliente" }
+es-w-0264: { meaning: "грязный" }
+es-w-0248: { meaning: "закрытый", note: "estar cerrado: El banco está cerrado. — Банк закрыт" }
+es-w-2008: { meaning: "открытый", note: "estar abierto: ¿Está abierto? — Открыто?" }
+es-w-1437: { meaning: "шум", note: "hacer ruido — шуметь. Hay mucho ruido. — Очень шумно" }
+es-w-0713: { meaning: "стойка регистрации, ресепшен (в гостинице); приём", note: "en recepción — на ресепшене. Администратор — el / la recepcionista" }
+es-w-0697: { meaning: "батарея, аккумулятор (телефона, машины); ударная установка", note: "Me he quedado sin batería. — У меня сел телефон" }
+es-w-1026: { meaning: "пароль", note: "женский род: la contraseña. ¿Cuál es la contraseña del wifi? — Какой пароль от вайфая?" }
+es-w-0365: { meaning: "посылка; пакет, пачка", note: "mandar un paquete — отправить посылку" }
+es-w-1716: { meaning: "бланк, анкета", note: "rellenar un formulario — заполнить бланк" }
+es-w-0395: { meaning: "подписывать, подписать", note: "Firme aquí, por favor. — Подпишите здесь, пожалуйста. Подпись — la firma" }
+es-w-0444: { meaning: "документ", note: "мужской род: el documento. Документ, удостоверяющий личность в Испании, — el DNI" }
+es-w-1862: { meaning: "кассир; банкомат", note: "женщина — cajera. Банкомат — el cajero (automático): El cajero no funciona. — Банкомат не работает" }
+es-w-1008: { meaning: "счёт (за услуги), счёт-фактура", note: "la factura de la luz — счёт за электричество. Счёт в кафе — la cuenta" }
+es-w-0881: { meaning: "брать деньги (за что-то); получать (зарплату)", note: "¿Me cobra, por favor? — Рассчитайте меня, пожалуйста (в кафе, магазине). Me han cobrado dos veces. — С меня взяли деньги два раза" }
+es-w-0586: { meaning: "возвращать, вернуть (вещь, деньги)", note: "o → ue: devuelvo, devuelves, devuelve, devolvemos, devolvéis, devuelven. ¿Me devuelve el dinero? — Вы вернёте мне деньги? Самому вернуться — volver" }
+es-w-2062: { meaning: "жаловаться", note: "me quejo, te quejas… На что — de: Se queja de todo. — Он на всё жалуется. Официальная жалоба — la reclamación" }
+es-w-0457: { meaning: "срочный", note: "одна форма для м. и ж. р.: Es urgente. — Это срочно" }
+es-w-1041: { meaning: "ошибаться, ошибиться", note: "me equivoco, te equivocas… Ошибиться номером — equivocarse de número: Se ha equivocado de número. — Вы ошиблись номером" }
+es-w-1043: { meaning: "волноваться, беспокоиться", note: "о ком, о чём — por: No te preocupes. — Не волнуйся. На «вы» — No se preocupe" }
+es-w-1997: { meaning: "быть важным; возражать (быть против); импортировать", note: "как gustar: No me importa. — Мне всё равно. ¿Le importa + инфинитив? — Вы не против…?: ¿Le importa cerrar la ventana? — Вам не трудно закрыть окно?" }

@@ -1,0 +1,90 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2041"
+cefr: "A2"
+order: 2041
+title: "Le doy el libro: le / les; вежливые просьбы (¿podría…?, quería…)"
+explanation:
+  ru: |
+    **Кому? — me, te, le, nos, os, les.** Вы их уже знаете по *me gusta, te duele*:
+    - *me* — мне, *te* — тебе, **le — ему, ей, вам** (*usted*)
+    - *nos* — нам, *os* — вам (вы все), **les — им, вам** (*ustedes*)
+
+    Ставятся **перед глаголом**:
+    - *Le doy el libro.* — Я даю ему (ей) книгу.
+    - *Les escribo un mensaje.* — Я пишу им сообщение.
+
+    Часто вместе с **a** + кому — по-испански так говорят обычно, хотя по-русски выходит «дважды»:
+    - *Le doy el libro a Ana.* — Я даю книгу Ане.
+    - *Les compro un regalo a mis padres.* — Я покупаю подарок родителям.
+
+    С инфинитивом местоимение можно поставить и в конец, слитно: *¿Me puede ayudar?* = *¿Puede ayudarme?*
+
+    **Вежливые просьбы:**
+    - *¿Me puede ayudar?* — Вы можете мне помочь?
+    - **¿Podría…?** — Не могли бы вы…? *¿Me podría decir dónde está la estación?* — Не подскажете, где вокзал? (*podría* — «мог бы», запомните как готовую форму; на «ты» — *¿Podrías…?*)
+    - **Quería…** — Я хотел(а) бы…: *Quería una habitación para dos noches.* — Мне нужен номер на две ночи. Это imperfecto от *querer*, но здесь не прошлое, а вежливость. Так же *Quisiera un café.*
+    - **¿Le importa + инфинитив?** — Вы не против…? *¿Le importa cerrar la ventana?* — Вам не трудно закрыть окно? Ответ: *No, no me importa.* — Нет, не против.
+comparison:
+  ru: |
+    *lo / la* — кого? что? (*Lo compro.* — Я это покупаю), *le / les* — кому? (*Le compro un regalo.* — Я покупаю ему подарок). В Испании о мужчине часто говорят *le* и вместо *lo*: *Le vi ayer.* = *Lo vi ayer.* — Я видел его вчера. Это тоже правильно.
+    «Я хочу» в магазине — *Quiero…* — звучит прямо; вежливее *Quería…* или *Quisiera…*, как русское «я хотел бы».
+examples:
+- text: "Le doy la manzana a John."
+  translation: "Я даю яблоко Джону."
+  source: "tatoeba:2114295"
+- text: "Le escribo a mi madre una vez al mes."
+  translation: "Я пишу моей матери раз в месяц."
+  source: "tatoeba:1359867"
+- text: "Les conté todo."
+  translation: "Я всё им рассказал."
+  source: "tatoeba:2100106"
+- text: "¿Me podría decir la hora?"
+  translation: "Вы не подскажете, который час?"
+  source: "tatoeba:1211601"
+- text: "¿Me podría dar ese libro?"
+  translation: "Вы не могли бы дать мне ту книгу?"
+  source: "tatoeba:1446506"
+exercises:
+- type: "cloze"
+  text: "___ doy el libro a Ana."
+  answer: "Le"
+  hint: "ей"
+  translation: "Я даю книгу Ане."
+- type: "cloze"
+  text: "Mañana ___ escribo un mensaje a mis padres."
+  answer: "les"
+  hint: "им"
+  translation: "Завтра я напишу сообщение родителям."
+- type: "cloze"
+  text: "¿___ puede ayudar, por favor?"
+  answer: "Me"
+  hint: "мне"
+  translation: "Вы можете мне помочь, пожалуйста?"
+- type: "cloze"
+  text: "¿___ decirme dónde está la estación?"
+  answer: "Podría"
+  hint: "poder, вежливо (usted)"
+  translation: "Не могли бы вы сказать мне, где вокзал?"
+- type: "cloze"
+  text: "___ una habitación para dos noches."
+  answer: "Quería"
+  hint: "querer, вежливо"
+  translation: "Я хотел бы номер на две ночи."
+- type: "cloze"
+  text: "¿Qué ___ pasa a tu hermano?"
+  answer: "le"
+  hint: "ему"
+  translation: "Что с твоим братом?"
+- type: "cloze"
+  text: "¿Le ___ cerrar la ventana?"
+  answer: "importa"
+  hint: "вы не против…?"
+  translation: "Вам не трудно закрыть окно?"
+- type: "cloze"
+  text: "El camarero ___ trae la cuenta."
+  answer: "nos"
+  hint: "нам"
+  translation: "Официант приносит нам счёт."
