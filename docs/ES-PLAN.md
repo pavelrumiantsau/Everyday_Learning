@@ -106,7 +106,7 @@ Owner's default behaviour stays as it is until the switch is turned on, so `lega
 **From the coverage review (to do with the steps above):**
 - Listening: «🎧 Напиши, что слышишь» ✅ 2026-12-16 — review card `dict` for course phrases (≤ 8 words, no «…» templates) once their meaning is known; device voice, normal and 🐢 slow, checked like a cloze (`dictable` in core/ctx.ts, `DictReview.tsx`). Still to do: numbers / phone numbers, read-aloud step per unit.
 - Every lesson gets 1–2 sentence-building exercises from Russian (*Я из Литвы* → *Soy de Lituania*), not only one-word cloze.
-- Recycling: later units' exercises and texts reuse earlier words; a mixed check every 4 units; contrast drills (ser/estar,
+- Recycling: later units' exercises and texts reuse earlier words; a mixed check every 4 units (✅ 2026-12-16: «🔀 Смешанная проверка» after u04/u08/…/u20 in «Курс», 20 questions on words met in those 4 units, both directions, practice only, missed words listed); contrast drills (ser/estar,
   hay/está, perfecto/indefinido).
 - Pace: ~90 hours at 20 min/day until Sep 2027 vs ~180–200 for a solid A2 (estimate) → plan 1 unit per 1.5–2 weeks with a
   review day; 10–15 min of outside listening a few times a week adds the missing hours.
