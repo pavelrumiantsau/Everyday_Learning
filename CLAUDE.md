@@ -56,7 +56,7 @@ course `es-basics` on the «Курс» machinery, old Spanish cards parked, cour
   review screen `src/screens/Review.tsx` (card kinds: recog, forms, prod, cloze, fix, conj-<tense>, ctx). Telegram theme CSS variables in `styles.css`.
 - `content/<lang>/{vocab,phrasebook,grammar,reading}/*.yaml`, `config/*.yaml` (schedule, llm, milestones, sources), `prompts/**`.
 - `scripts/` — content build/validate, sources, candidates, batches (`scripts/batches/*.py`), audio (`tts.py`), smoke test
-  (`scripts/smoke.ts` + `scripts/smoke/NN-*.ts`, next: **22**), setup scripts.
+  (`scripts/smoke.ts` + `scripts/smoke/NN-*.ts`, next: **24**), setup scripts.
 
 ## Commands
 ```bash

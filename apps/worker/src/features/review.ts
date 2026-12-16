@@ -50,7 +50,7 @@ api.get("/learn", async (c) => {
 });
 
 /** Card rows → what the Mini App shows: course words, the learner's own words, grammar cloze and mistake cards. */
-async function queueCards(d1: D1Database, rows: CardRow[]): Promise<object[]> {
+export async function queueCards(d1: D1Database, rows: CardRow[]): Promise<object[]> {
   const fixes = await mistakeQueueCards(d1, rows.map((r) => r.item_id)); // "✏️ Как правильно?" cards from the learner's mistakes
   const mine = await learnerItems(d1, rows.map((r) => r.item_id)); // words added from reading
   return rows.flatMap((r): object[] => {

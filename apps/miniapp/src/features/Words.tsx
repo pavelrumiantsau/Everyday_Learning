@@ -1,11 +1,12 @@
 // «Мои слова»: every word you have as cards, per language — search, learning / learned, next review, pronunciation.
 import { useEffect, useMemo, useState } from "react";
-import { activeLangs, getWords, wordAgain, type Lang, type MyWord } from "../api";
+import { activeLangs, getWords, HARD_LAPSES, wordAgain, type Lang, type MyWord } from "../api";
 import { haptic } from "../telegram";
 import { Play } from "../Audio";
 import type { MiniFeature } from "../features";
 import { FLAG } from "../flags";
 import { Picture, Thumb, usePictures } from "../Picture";
+import { LearnNew } from "../screens/Learn";
 
 function HomeEntry({ open }: { open: () => void }) {
   return (
@@ -16,12 +17,13 @@ function HomeEntry({ open }: { open: () => void }) {
   );
 }
 
-type Filter = "all" | "learning" | "learned";
+type Filter = "all" | "learning" | "learned" | "hard";
 const FILTERS: { id: Filter; label: string }[] = [
   { id: "all", label: "Все" },
   { id: "learning", label: "🆕 Учу" },
   { id: "learned", label: "✅ Выучено" },
 ];
+const isHard = (w: MyWord) => w.lapses >= HARD_LAPSES;
 const PAGE = 200;
 const DAY = 24 * 60 * 60 * 1000;
 
@@ -48,6 +50,7 @@ function Screen({ close }: { close: () => void }) {
   const pictures = usePictures();
   const [open, setOpen] = useState<string | null>(null); // the learned word whose actions are shown
   const [busy, setBusy] = useState(false);
+  const [drill, setDrill] = useState(false); // «Трудные слова» practice
 
   useEffect(() => {
     setWords(null);
@@ -76,12 +79,15 @@ function Screen({ close }: { close: () => void }) {
     const q = plain(query.trim());
     return (words ?? []).filter(
       (w) =>
-        (filter === "all" || (filter === "learned") === w.learned) &&
+        (filter === "all" || (filter === "hard" ? isHard(w) : (filter === "learned") === w.learned)) &&
         (!onlyPictures || !!pictures?.[w.id]) &&
         (!q || plain(w.text).includes(q) || w.meaning.toLowerCase().includes(q)),
     );
   }, [words, query, filter, onlyPictures, pictures]);
   const learned = words?.filter((w) => w.learned).length ?? 0;
+  const hard = words?.filter(isHard).length ?? 0;
+
+  if (drill) return <LearnNew hard={lang} onDone={() => { setDrill(false); getWords(lang).then(setWords, () => setError(true)); }} />;
 
   return (
     <main className="screen">
@@ -98,6 +104,9 @@ function Screen({ close }: { close: () => void }) {
         {FILTERS.map((f) => (
           <button key={f.id} className={`chip ${filter === f.id ? "on" : ""}`} onClick={() => setFilter(f.id)}>{f.label}</button>
         ))}
+        {hard > 0 && (
+          <button className={`chip ${filter === "hard" ? "on" : ""}`} onClick={() => setFilter("hard")}>😣 Трудные ({hard})</button>
+        )}
         <button className={`chip ${onlyPictures ? "on" : ""}`} onClick={() => setOnlyPictures((v) => !v)}>🖼 С картинкой</button>
       </div>
       {error ? (
@@ -109,6 +118,12 @@ function Screen({ close }: { close: () => void }) {
           <p className="hint small">
             Всего {words.length} · выучено {learned} · найдено {list.length}. Новые сверху; ✅ — выучено, 🆕 — учится сейчас, 📖 — из текста. Нажми на выученное слово, чтобы вернуть его в повторение.
           </p>
+          {filter === "hard" && hard > 0 && (
+            <>
+              <p className="hint small">Слова, которые ты забыл {HARD_LAPSES} раза и больше. Тренировка показывает все примеры; расписание повторов она не меняет.</p>
+              <button className="button" onClick={() => { haptic("tap"); setDrill(true); }}>💪 Потренировать трудные слова</button>
+            </>
+          )}
           <ul className="word-list">
             {list.slice(0, shown).map((w) => (
               <li key={w.id} className="word-row">
@@ -118,7 +133,7 @@ function Screen({ close }: { close: () => void }) {
                 }}>
                   <Thumb id={w.id} onOpen={setZoom} />
                   <span className="grow">
-                    {w.learned ? "✅" : "🆕"} <b>{w.stress ?? w.text}</b> {w.fromReading && "📖"} <Play id={w.id} kind="word" small text={w.text} />
+                    {w.learned ? "✅" : "🆕"} <b>{w.stress ?? w.text}</b> {w.fromReading && "📖"} {isHard(w) && "😣"} <Play id={w.id} kind="word" small text={w.text} />
                   </span>
                   <span className="hint">
                     {w.meaning}

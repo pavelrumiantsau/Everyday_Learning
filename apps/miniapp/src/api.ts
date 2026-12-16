@@ -341,8 +341,12 @@ export const markUnitKnown = (id: string) => call<{ progress: UnitProgress }>(`/
 
 // --- «Мои слова» ---
 /** `due`: next review (epoch ms), null = moved out of reviews; `fromReading`: added from a text. */
-export interface MyWord { id: string; text: string; stress: string | null; meaning: string; learned: boolean; due: number | null; fromReading: boolean }
+/** lapses: how many times a learned word was forgotten (FSRS); HARD_LAPSES or more = «😣 трудное». */
+export interface MyWord { id: string; text: string; stress: string | null; meaning: string; learned: boolean; due: number | null; fromReading: boolean; lapses: number }
+export const HARD_LAPSES = 3;
 export const getWords = (lang: Lang) => call<{ words: MyWord[] }>(`/words?lang=${lang}`).then((r) => r.words);
+/** «Трудные слова»: meaning cards of the most forgotten words, for a practice drill (answers don't go to FSRS). */
+export const getHardWords = (lang: Lang) => call<{ cards: WordCard[] }>(`/words/hard?lang=${lang}`).then((r) => r.cards);
 /** A learned word back into «Повторить»: "relearn" = «Плохо помню» (intervals start again), "now" = due now, schedule kept. */
 export const wordAgain = (id: string, mode: "relearn" | "now") =>
   call<{ updated: number }>("/words/again", { method: "POST", body: JSON.stringify({ id, mode }) });
