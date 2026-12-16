@@ -77,7 +77,16 @@ units:
       - "Спрягаю глаголы на -er / -ir: como, bebo, vivo"
       - "Заказываю: Quiero un café, por favor. Прошу счёт"
       - "Говорю, что люблю: Me gusta el pan. Me gustan las manzanas. A mí también / tampoco"
-  - { id: es-u08, stage: A1, title: "Мой день и время", can_do: ["Называю время и дни недели", "Рассказываю о своём дне: me levanto, me ducho…", "Спрягаю глаголы с чередованием: empiezo, quiero, puedo, juego"] }
+  - id: es-u08
+    stage: A1
+    title: "Мой день и время"
+    lessons: [es-g-2017, es-g-2018]
+    phrases: [es-p-6206, es-p-6207, es-p-6210, es-p-6211, es-p-6212, es-p-2283, es-p-6208, es-p-6209, es-p-2280]
+    words: [es-w-0036, es-w-1247, es-w-0208, es-w-0016, es-w-0031, es-w-0027, es-w-0706, es-w-0013, es-w-0019, es-w-0333, es-w-0484, es-w-0570, es-w-0479, es-w-0224, es-w-0332, es-w-0331, es-w-0030, es-w-2334, es-w-2068, es-w-1037, es-w-0095, es-w-0116, es-w-0062, es-w-0056, es-w-0071, es-w-0017, es-w-1989, es-w-0098, es-w-0249, es-w-0311, es-w-1940, es-w-1939]
+    can_do:
+      - "Называю время и дни недели"
+      - "Рассказываю о своём дне: me levanto, me ducho…"
+      - "Спрягаю глаголы с чередованием: empiezo, quiero, puedo, juego"
   - { id: es-u09, stage: A1, title: "Свободное время", can_do: ["Говорю о хобби и спорте, как часто что-то делаю", "Знаю неправильные формы yo: hago, salgo, pongo", "Говорю, что могу и умею: puedo / sé + инфинитив"] }
   - { id: es-u10, stage: A1, title: "Город и дорога", can_do: ["Говорю, куда иду: voy al centro", "Понимаю, как пройти: siga, gire a la derecha", "Сравниваю места: más grande que, tan bonito como"] }
   - { id: es-u11, stage: A1, title: "Покупки и одежда", can_do: ["Спрашиваю цену и размер; числа до 1000", "Использую este / ese и lo, la: ¿Lo tiene en azul? Me lo llevo.", "Сравниваю: más barato que, mejor, peor"] }

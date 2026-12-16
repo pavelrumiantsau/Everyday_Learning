@@ -835,3 +835,146 @@ es-w-1200:  # algo
   - { text: "Quiero comer algo.", translation: "Я хочу чего-нибудь поесть.", source: "tatoeba:989343" }
   - { text: "Tengo algo para Tom.", translation: "У меня кое-что есть для Тома.", source: "tatoeba:2062985" }
   - { text: "¡Hay que hacer algo!", translation: "Надо что-то сделать!", source: "tatoeba:865396" }
+es-p-6206:  # ¿Qué hora es?
+  - { text: "¿Qué hora es allí?", translation: "Сколько там времени?", source: "tatoeba:1169545" }
+es-p-6207:  # ¿A qué hora…?
+  - { text: "¿A qué hora cenáis?", translation: "Во сколько вы ужинаете?", source: "tatoeba:1456959" }
+es-p-6210:  # y media
+  - { text: "Son las dos y media.", translation: "Сейчас полтретьего.", source: "tatoeba:1391527" }
+es-p-6211:  # y cuarto
+  - { text: "Son las seis y cuarto.", translation: "Сейчас шесть пятнадцать.", source: "tatoeba:3791526" }
+es-p-6212:  # menos cuarto
+  - { text: "Es la una menos cuarto.", translation: "Сейчас без пятнадцати час.", source: "tatoeba:12656268" }
+es-p-2283:  # por la mañana
+  - { text: "Él trabaja por la mañana.", translation: "Он работает по утрам.", source: "tatoeba:435051" }
+  - { text: "Prefiero tomar una ducha por la mañana.", translation: "Я предпочитаю принимать душ утром.", source: "tatoeba:436926" }
+  - { text: "¿No podemos hablar de eso por la mañana?", translation: "Мы не можем поговорить об этом утром?", source: "tatoeba:2419329" }
+es-p-2280:  # fin de semana
+  - { text: "¡Buen fin de semana!", translation: "Хороших выходных!", source: "tatoeba:863427" }
+  - { text: "Hasta el fin de semana.", translation: "До выходных!", source: "tatoeba:3100705" }
+  - { text: "¿Qué tal tu fin de semana?", translation: "Как твои выходные?", source: "tatoeba:4627056" }
+es-w-0036:  # hora
+  - { text: "Es hora de irse.", translation: "Пора идти.", source: "tatoeba:521913" }
+  - { text: "Ya casi es hora.", translation: "Уже почти пора.", source: "tatoeba:1353008" }
+  - { text: "Es la hora de la cena.", translation: "Время ужинать.", source: "tatoeba:5170142" }
+es-w-1247:  # minuto
+  - { text: "Solo tengo un minuto.", translation: "У меня всего минута.", source: "tatoeba:3257194" }
+  - { text: "Un minuto, por favor.", translation: "Одну минуту, пожалуйста.", source: "tatoeba:4489593" }
+  - { text: "Tienes un minuto.", translation: "У тебя одна минута.", source: "tatoeba:2783043" }
+es-w-0208:  # reloj
+  - { text: "No es un reloj.", translation: "Это не часы.", source: "tatoeba:710678" }
+  - { text: "Tú tienes un reloj.", translation: "У тебя есть часы.", source: "tatoeba:3353664" }
+  - { text: "¿Cuánto cuesta este reloj?", translation: "Сколько стоят эти часы?", source: "tatoeba:330686" }
+es-w-0016:  # mañana
+  - { text: "Hoy no, mañana sí.", translation: "Сегодня нет, завтра - да.", source: "tatoeba:477942" }
+  - { text: "¿Por qué no mañana?", translation: "Почему не завтра?", source: "tatoeba:2755398" }
+  - { text: "Iré mañana por la mañana.", translation: "Я пойду завтра утром.", source: "tatoeba:13401098" }
+es-w-0031:  # tarde
+  - { text: "Ahora ya es tarde.", translation: "Теперь уже поздно.", source: "tatoeba:3874743" }
+  - { text: "Mi tren llega tarde.", translation: "Мой поезд опаздывает.", source: "tatoeba:13014787" }
+  - { text: "Son las ocho de la tarde.", translation: "Восемь часов вечера.", source: "tatoeba:685375" }
+es-w-0027:  # noche
+  - { text: "Yo trabajo de noche.", translation: "Я работаю ночью.", source: "tatoeba:1383775" }
+  - { text: "Estoy libre esta noche.", translation: "Я свободен сегодня вечером.", source: "tatoeba:2176875" }
+  - { text: "Son las ocho de la noche.", translation: "Восемь часов вечера.", source: "tatoeba:727077" }
+es-w-0706:  # mediodía
+  - { text: "Es casi mediodía.", translation: "Сейчас почти полдень.", source: "tatoeba:776402" }
+  - { text: "Yo no bebo antes de mediodía.", translation: "Я не пью до полудня.", source: "tatoeba:2410370" }
+es-w-0013:  # hoy
+  - { text: "Hoy es mi día.", translation: "Сегодня мой день.", source: "tatoeba:358477" }
+  - { text: "Hoy no es lunes.", translation: "Сегодня не понедельник.", source: "tatoeba:5769367" }
+  - { text: "Hoy no hay clase.", translation: "Сегодня нет занятий.", source: "tatoeba:1321504" }
+es-w-0019:  # ahora
+  - { text: "Es ahora o nunca.", translation: "Сейчас или никогда!", source: "tatoeba:564601" }
+  - { text: "¿Qué hora es ahora?", translation: "Сколько сейчас времени?", source: "tatoeba:455666" }
+  - { text: "Ahora no está aquí.", translation: "Он сейчас не здесь.", source: "tatoeba:768635" }
+es-w-0333:  # lunes
+  - { text: "Hoy es lunes, ¿no?", translation: "Сегодня понедельник, да?", source: "tatoeba:5769400" }
+  - { text: "Tom vuelve el lunes.", translation: "Том возвращается в понедельник.", source: "tatoeba:5970749" }
+  - { text: "¡Hasta el lunes!", translation: "До понедельника!", source: "tatoeba:9820915" }
+es-w-0484:  # martes
+  - { text: "¿Estás libre el martes?", translation: "Ты свободен во вторник?", source: "tatoeba:637022" }
+  - { text: "¿Ya es martes?", translation: "Уже вторник?", source: "tatoeba:1270588" }
+  - { text: "¿No es martes?", translation: "Сегодня не вторник?", source: "tatoeba:1691161" }
+es-w-0570:  # miércoles
+  - { text: "Hoy es miércoles, ¿sí?", translation: "Сегодня же среда?", source: "tatoeba:3697952" }
+  - { text: "¿Estás libre el miércoles?", translation: "Ты в среду свободен?", source: "tatoeba:1600544" }
+  - { text: "Tengo trabajo el miércoles.", translation: "У меня в среду есть работа.", source: "tatoeba:1600595" }
+es-w-0479:  # jueves
+  - { text: "El jueves estoy aquí.", translation: "В четверг я здесь.", source: "tatoeba:8688995" }
+  - { text: "Hoy es jueves.", translation: "Сегодня четверг.", source: "tatoeba:1715746" }
+  - { text: "¡Hasta el jueves!", translation: "До четверга!", source: "tatoeba:2356581" }
+es-w-0224:  # viernes
+  - { text: "Por fin es viernes.", translation: "Наконец-то пятница.", source: "tatoeba:1286025" }
+  - { text: "Sí, hoy es viernes.", translation: "Да, сегодня пятница.", source: "tatoeba:2673405" }
+  - { text: "¿Tenemos clase este viernes?", translation: "В эту пятницу у нас есть занятие?", source: "tatoeba:5130089" }
+es-w-0332:  # sábado
+  - { text: "Hoy es sábado.", translation: "Сегодня суббота.", source: "tatoeba:661607" }
+  - { text: "No puedo ir el sábado.", translation: "Я не могу пойти в субботу.", source: "tatoeba:2051637" }
+  - { text: "Estoy aquí desde el sábado.", translation: "Я здесь с субботы.", source: "tatoeba:11821180" }
+es-w-0331:  # domingo
+  - { text: "Os llamo el domingo.", translation: "Я позвоню вам в воскресенье.", source: "tatoeba:9624319" }
+  - { text: "El domingo no trabajo.", translation: "В воскресенье я не работаю.", source: "tatoeba:803825" }
+  - { text: "No trabajo los domingos.", translation: "Я не работаю по воскресеньям.", source: "tatoeba:2209166" }
+es-w-0030:  # semana
+  - { text: "Vuelve en una semana.", translation: "Возвращайся через неделю.", source: "tatoeba:3187547" }
+  - { text: "Necesito una semana.", translation: "Мне нужна неделя.", source: "tatoeba:2856560" }
+es-w-2334:  # levantarse
+  - { text: "No se levanta temprano.", translation: "Он не встаёт рано.", source: "tatoeba:336409" }
+  - { text: "Yo me levanto temprano.", translation: "Я встаю рано.", source: "tatoeba:2266969" }
+  - { text: "Me levanto muy temprano.", translation: "Я очень рано встаю.", source: "tatoeba:1915047" }
+es-w-2068:  # ducharse
+  - { text: "Ella se ducha.", translation: "Она в душе.", source: "tatoeba:6963153" }
+  - { text: "Nos duchamos juntos.", translation: "Мы вместе принимаем душ.", source: "tatoeba:5578663" }
+  - { text: "Me gusta ducharme por la noche.", translation: "Я люблю принимать душ ночью.", source: "tatoeba:3253358" }
+es-w-1037:  # acostarse
+  - { text: "Me acuesto muy temprano.", translation: "Я очень рано ложусь.", source: "tatoeba:1419587" }
+  - { text: "Me acuesto a las once.", translation: "Я ложусь в одиннадцать.", source: "tatoeba:13267951" }
+  - { text: "Me acuesto a las diez y media.", translation: "Я ложусь спать в десять тридцать.", source: "tatoeba:436616" }
+es-w-0095:  # empezar
+  - { text: "Empieza a hacer frío.", translation: "Начинает холодать.", source: "tatoeba:1006280" }
+  - { text: "¿Con qué cosa empiezo?", translation: "С чего мне начать?", source: "tatoeba:962417" }
+  - { text: "Tu viaje empieza aquí.", translation: "Твоё путешествие начинается здесь.", source: "tatoeba:1228062" }
+es-w-0116:  # terminar
+  - { text: "El verano termina hoy.", translation: "Сегодня кончается лето.", source: "tatoeba:13965513" }
+  - { text: "¿Cuándo terminan las clases?", translation: "Когда заканчиваются занятия?", source: "tatoeba:5207981" }
+  - { text: "Ahora lo termino.", translation: "Сейчас закончу.", source: "tatoeba:7797433" }
+es-w-0062:  # llegar
+  - { text: "¿Cómo llego al hotel?", translation: "Как мне добраться до отеля?", source: "tatoeba:6703428" }
+  - { text: "Tom llega hoy.", translation: "Том сегодня приезжает.", source: "tatoeba:2625367" }
+  - { text: "¿Cuándo llegamos?", translation: "Когда мы приедем?", source: "tatoeba:1246462" }
+es-w-0056:  # volver
+  - { text: "Me vuelvo a casa.", translation: "Я возвращаюсь домой.", source: "tatoeba:1976350" }
+  - { text: "Tom no vuelve a casa hoy.", translation: "Том сегодня домой не придёт.", source: "tatoeba:13389664" }
+  - { text: "Vuelve a la cama.", translation: "Возвращайся в постель.", source: "tatoeba:2351637" }
+es-w-0071:  # dormir
+  - { text: "El perro no duerme.", translation: "Пёс не спит.", source: "tatoeba:9660771" }
+  - { text: "No duermo bien.", translation: "Я сплю плохо.", source: "tatoeba:436518" }
+  - { text: "La niña duerme.", translation: "Девочка спит.", source: "tatoeba:3127526" }
+es-w-0017:  # poder
+  - { text: "Ya no puedo más.", translation: "Я больше не могу.", source: "tatoeba:6682086" }
+  - { text: "¿Puedo ir con él?", translation: "Я могу пойти с ним?", source: "tatoeba:343568" }
+  - { text: "Yo tampoco puedo.", translation: "Я тоже не могу.", source: "tatoeba:683887" }
+es-w-1989:  # preferir
+  - { text: "Preferimos ir a pie.", translation: "Мы предпочитаем ходить пешком.", source: "tatoeba:3441214" }
+  - { text: "Yo prefiero un café.", translation: "Я предпочитаю кофе.", source: "tatoeba:7468946" }
+  - { text: "Preferimos té o café.", translation: "Мы предпочитаем чай или кофе.", source: "tatoeba:4752320" }
+es-w-0098:  # jugar
+  - { text: "Así no juego más.", translation: "Я так больше не играю.", source: "tatoeba:1100791" }
+  - { text: "Tom juega al tenis.", translation: "Том играет в теннис.", source: "tatoeba:9443848" }
+  - { text: "Juegas bien al tenis.", translation: "Ты хорошо играешь в теннис.", source: "tatoeba:2405220" }
+es-w-0249:  # temprano
+  - { text: "Vuelve a casa temprano.", translation: "Возвращайся домой рано.", source: "tatoeba:669491" }
+  - { text: "Ella se levanta temprano.", translation: "Она встаёт рано.", source: "tatoeba:1038999" }
+  - { text: "Él siempre llega temprano.", translation: "Он всегда приходит рано.", source: "tatoeba:2440853" }
+es-w-0311:  # normalmente
+  - { text: "Normalmente no tomo café.", translation: "Обычно я не пью кофе.", source: "tatoeba:1453637" }
+  - { text: "Normalmente como en casa.", translation: "Я обычно ем дома.", source: "tatoeba:11488298" }
+  - { text: "Ellos normalmente no escriben.", translation: "Они обычно не пишут.", source: "tatoeba:13405628" }
+es-w-1940:  # después
+  - { text: "Tomo café después de cenar.", translation: "Я пью кофе после ужина.", source: "tatoeba:436570" }
+  - { text: "¿Estás libre después de clase?", translation: "Ты свободен после занятия?", source: "tatoeba:2191938" }
+es-w-1939:  # luego
+  - { text: "Te llamo luego.", translation: "Я тебе потом позвоню.", source: "tatoeba:445691" }
+  - { text: "Te veo luego.", translation: "Увидимся позже.", source: "tatoeba:877691" }
+  - { text: "Llámame luego.", translation: "Позвони мне позже.", source: "tatoeba:7726708" }

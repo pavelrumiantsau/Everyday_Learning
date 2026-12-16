@@ -1,0 +1,84 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2018"
+cefr: "A1"
+order: 2018
+title: "Me levanto, empiezo, vuelvo: мой день"
+explanation:
+  ru: |
+    **Возвратные глаголы** кончаются на **-se**: *levantarse* (вставать), *ducharse* (принимать душ), *acostarse* (ложиться спать), *llamarse*.
+    В спряжении **-se** уходит вперёд и меняется по лицам:
+    - **me** levanto, **te** levantas, **se** levanta
+    - **nos** levantamos, **os** levantáis, **se** levantan
+
+    «Не» ставится перед ним: *No me levanto temprano.*
+
+    **Глаголы с чередованием.** Под ударением гласная корня меняется; в «мы» и «вы» ударение на окончании — корень как в словаре:
+    - **e → ie**: emp**ie**zo, pref**ie**ro, qu**ie**ro — но empezamos, preferimos
+    - **o → ue**: p**ue**do, d**ue**rmo, v**ue**lvo, me ac**ue**sto — но podemos, dormimos
+    - **u → ue** (только *jugar*): j**ue**go, j**ue**gas, j**ue**ga, jugamos, jugáis, j**ue**gan; во что — с *a*: *Juego al tenis.*
+
+    Окончания обычные: *poder* — p**ue**do, p**ue**des, p**ue**de, podemos, podéis, p**ue**den.
+    Есть ли чередование, по словарной форме не видно — запоминаем с формой *yo*: *volver — vuelvo*.
+comparison:
+  ru: |
+    Возвратное *-se* похоже на русское «-ся» (*me llamo* — «я называюсь»), но совпадает не всегда: *me levanto* — «я встаю», *me ducho* — «я принимаю душ».
+examples:
+- text: "¿A qué hora te levantas?"
+  translation: "Во сколько ты встаёшь?"
+  source: "tatoeba:616193"
+- text: "Me acuesto temprano."
+  translation: "Я рано ложусь."
+  source: "tatoeba:5864153"
+- text: "Duermo poco."
+  translation: "Я сплю мало."
+  source: "tatoeba:3672657"
+- text: "Vuelvo luego."
+  translation: "Я вернусь позже."
+  source: "tatoeba:6588092"
+- text: "Juego al tenis."
+  translation: "Я играю в теннис."
+  source: "tatoeba:795848"
+exercises:
+- type: "cloze"
+  text: "Yo me ___ a las siete."
+  answer: "levanto"
+  hint: "levantarse"
+  translation: "Я встаю в семь."
+- type: "cloze"
+  text: "¿A qué hora ___ acuestas?"
+  answer: "te"
+  hint: "ты (возвратное)"
+  translation: "Во сколько ты ложишься спать?"
+- type: "cloze"
+  text: "Ella se ___ por la mañana."
+  answer: "ducha"
+  hint: "ducharse"
+  translation: "Она принимает душ утром."
+- type: "cloze"
+  text: "El trabajo ___ a las nueve."
+  answer: "empieza"
+  hint: "empezar"
+  translation: "Работа начинается в девять."
+- type: "cloze"
+  text: "¿___ repetir, por favor?"
+  answer: "Puede"
+  hint: "poder (usted)"
+  translation: "Повторите, пожалуйста."
+- type: "cloze"
+  text: "¿___ té o café?"
+  answer: "Prefieres"
+  hint: "preferir (tú)"
+  translation: "Ты предпочитаешь чай или кофе?"
+- type: "cloze"
+  text: "Nosotros ___ a casa a las seis."
+  answer: "volvemos"
+  hint: "volver"
+  translation: "Мы возвращаемся домой в шесть."
+- type: "cloze"
+  text: "Los niños ___ en casa."
+  answer: "juegan"
+  hint: "jugar"
+  translation: "Дети играют дома."
