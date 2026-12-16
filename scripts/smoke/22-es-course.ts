@@ -84,6 +84,12 @@ export default async function (t: Smoke) {
   check(/Распознано \d+ из \d+ слов/.test(aloud) && !!stt && /name="language"\r\n\r\nes/.test(stt.body), `a voice message → Spanish transcription compared with the text (${aloud.split("\n").find((l) => l.includes("Распознано")) ?? "no answer"})`);
   delete t.fakeResults.getFile;
 
+  // «⚖️ Трудные пары»: only contrasts of reached units (ser/estar comes with es-u05).
+  const contrasts = await api("/es-course/contrasts", me);
+  const cs = contrasts.ok ? ((await contrasts.json()) as { contrasts: { id: string; unit: string }[] }).contrasts : null;
+  const reachedNow = new Set(course.units.slice(0, course.units.findIndex((u) => u.id === course.current) + 1).map((u) => u.id));
+  check(!!cs && cs.every((x) => x.unit.startsWith("es-u")) && !cs.some((x) => x.unit === "es-u20" && !reachedNow.has("es-u20")), `GET /api/es-course/contrasts: ${cs?.map((x) => x.id).join(", ") || "none unlocked yet"}`);
+
   // Rules keep pace with the units: the next Spanish rule is a lesson of a reached unit, never an old (English) one.
   const reachedLessons = new Set<string>();
   for (const u of course.units) {
@@ -135,4 +141,5 @@ export default async function (t: Smoke) {
   check(!off.on && back.every((w) => w.due !== null), "switching off puts every parked card back into reviews");
   check(restored.es === perDay.es && restored.lt === perDay.lt, `switching off restores new words per day (ES ${restored.es}, LT ${restored.lt})`);
   check((await api("/course?lang=es", me)).status === 404, "course off again → 404");
+  check((await api("/es-course/contrasts", me)).status === 404, "course off → no «⚖️ Трудные пары»");
 }
