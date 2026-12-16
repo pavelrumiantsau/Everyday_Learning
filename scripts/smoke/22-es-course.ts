@@ -47,6 +47,18 @@ export default async function (t: Smoke) {
   check(more.items.every((i) => learn.cards.some((c) => c.cardId === `${i.id}:recog`)), "the new course words are in «Учить новые слова»");
   check(!learn.cards.some((c) => c.cardId.startsWith("es-") && !courseIds.has(c.cardId.split(":")[0]!)), "«Учить новые слова» has no parked Spanish word");
 
+  // Rules keep pace with the units: the next Spanish rule is a lesson of a reached unit, never an old (English) one.
+  const reachedLessons = new Set<string>();
+  for (const u of course.units) {
+    reachedLessons.add(u.id);
+    if (u.id === course.current) break;
+  }
+  const unitLessons = new Map<string, string[]>();
+  for (const id of reachedLessons) unitLessons.set(id, (await get<{ lessons: { id: string }[] }>(`/course/units/${id}`)).lessons.map((l) => l.id));
+  const allowed = new Set([...unitLessons.values()].flat());
+  const next = (await get<{ lesson: { id: string } | null }>("/grammar/next?lang=es")).lesson;
+  check(next === null || allowed.has(next.id), `next Spanish rule is from a reached unit (${next?.id ?? "none"}; allowed: ${[...allowed].join(", ")})`);
+
   // Off: everything back as it was.
   const off = (await (await put("/es-course", { on: false })).json()) as { on: boolean };
   const back = (await get<Words>("/words?lang=es")).words;

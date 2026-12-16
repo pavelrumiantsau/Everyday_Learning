@@ -32,28 +32,28 @@ Pronunciation first, then 12 A1 and 8 A2 topic units. Each unit: 40–60 words (
 
 | Unit | Topic | Grammar steps |
 |---|---|---|
-| p01 | Буквы и звуки | vowels; c/z, ll/y, j/g, r/rr, ñ, silent h, qu/gu |
+| p01 | Буквы и звуки | vowels; c/z, ll/y, j/g, r/rr, ñ, silent h, qu/gu, ch, soft d, s ≠ «з» |
 | p02 | Ударение и знаки | stress rules, written accent, ¿ ¡ |
-| u01 | Привет! Знакомство | subject pronouns; *ser* (soy, eres…); *me llamo* |
-| u02 | Страны, языки, профессии | *ser de*; nationality/job gender; present of -ar verbs + *vivir* |
-| u03 | Числа 0–100, возраст, телефон | *tener* (tengo … años); plural of nouns |
-| u04 | Семья | el/la/un/una; noun gender; *mi/tu/su* |
-| u05 | Какой он? Внешность и характер | adjective agreement; *ser* vs *estar* (basic); colours |
-| u06 | Дом и квартира | *hay* vs *está*; *estar* for place; prepositions of place |
-| u07 | Еда и кафе | *quiero*; *me gusta(n)* |
-| u08 | Мой день, время | reflexive verbs; telling the time; days of the week |
-| u09 | Свободное время | present of -er/-ir verbs; *gustar* + infinitive; how often |
-| u10 | Город и дорога | *ir*, *a/al*, question words; asking the way |
-| u11 | Покупки и одежда | demonstratives; *¿cuánto cuesta?*; numbers to 1,000 |
-| u12 | Погода, месяцы, даты | *hace / está / hay*; dates |
-| u13 | Планы | *ir a* + infinitive; stem-changing verbs |
-| u14 | Что я делаю сейчас | *estar* + gerund; irregular *yo* forms |
-| u15 | Здоровье и тело | *doler*; *tener que* |
-| u16 | Путешествия, транспорт | *pretérito perfecto* |
-| u17 | Прошлые выходные | *pretérito indefinido* (regular) |
-| u18 | История жизни | irregular *indefinido* |
-| u19 | Когда я был ребёнком | *imperfecto* |
-| u20 | Услуги, звонки, проблемы | object pronouns; polite requests (*quería, podría*) |
+| u01 | Привет! Знакомство | subject pronouns; *ser*; *me llamo*; chunks *¿Cómo estás?*, *no entiendo*, *más despacio* |
+| u02 | Страны, языки, профессии | *ser de*; *de / en / a*; nationality/job gender; present of -ar verbs + *vivir* |
+| u03 | Числа 0–100, возраст, телефон | *tener* + plural of nouns; question words (*cuál, cuándo, por qué*) |
+| u04 | Семья | el/la/un/una; noun gender; *mi/tu/su*; chunks *¿Tienes hermanos?*, *Estoy casado* |
+| u05 | Люди, внешность, характер | adjective agreement; *ser* vs *estar* (basic); *muy / mucho*; colours |
+| u06 | Дом и квартира | *hay* vs *está*; prepositions of place; ordinals (floors); *esto / eso* |
+| u07 | Еда и кафе | present of -er/-ir verbs; *querer*; *me gusta(n)*, *también / tampoco* |
+| u08 | Мой день, время | reflexive verbs; stem-changing e→ie, o→ue, u→ue; time; days |
+| u09 | Свободное время | irregular *yo* (hago, salgo, pongo); *poder / saber* + infinitive; how often |
+| u10 | Город и дорога | *ir*, *a/al*; *usted* imperative (understand: *siga, gire*); comparing places |
+| u11 | Покупки и одежда | demonstratives; *lo/la/los/las*; comparatives (*más … que, mejor*); numbers to 1,000 |
+| u12 | Погода, месяцы, даты | *hace / está / hay*; dates and years |
+| u13 | Планы и приглашения | *ir a* + infinitive; inviting, accepting, refusing (*¿Te apetece…?*) |
+| u14 | Работа и учёба сейчас | *estar* + gerund; work and studies; phone basics |
+| u15 | Здоровье и тело | *doler*; *tener que / hay que*; *tú* imperative for advice |
+| u16 | Путешествия | *pretérito perfecto*; *ya / todavía no*; postcard / short email |
+| u17 | Прошлые выходные | *indefinido* regular + *fui, hice, estuve, tuve*; *hoy he comido* vs *ayer comí* |
+| u18 | История жизни | other irregular *indefinido*; *hace* + time |
+| u19 | Когда я был ребёнком | *imperfecto*; *antes / ahora* |
+| u20 | Услуги, звонки, проблемы | *le/les*; polite requests (*quería, podría*); *imperfecto* vs *indefinido* (basic) |
 
 Words come first from existing items (A1 core `a1-0000-core-1129`, topic batches `a2-0000-basics-*`, A1 frequency files);
 gaps become new items `es-w-6001+` / `es-p-6001+` (same rules: Tatoeba examples only, verified meanings).
@@ -94,12 +94,23 @@ Owner's default behaviour stays as it is until the switch is turned on, so `lega
 | 0 | Analysis + this plan | ✅ 2026-12-16 |
 | 1 | E1–E3 course per language, switch, parking (+ smoke `22-es-course.ts`) | ✅ 2026-12-17 (branch `feat/es-basics`) |
 | 2 | Course map + content of es-s01, es-s02, es-u01…u04: 138 words (23 new `es-*-6001…6023`), Russian meanings in `content/es/ru.yaml`, 10 lessons `es-g-2001…2010`; units u05–u20 have titles and «Я могу…» only | ✅ 2026-12-17 |
-| 3 | E4–E7 (Russian meanings, picture first, device voice, «Ещё») | ⏳ |
+| 2a | Independent review (accuracy + coverage, 2026-12-16): fixes in lessons/notes; u01–u04 + 18 items `es-*-6024…6041` (de/en/a, *¿Cómo estás?*, survival phrases, questions about the other person), workplaces and question words; map u05–u20 reordered (verbs earlier, comparatives, imperative, invitations, past contrasts); rules limited to reached units | ✅ 2026-12-16 |
+| 3 | E4–E7 (Russian meanings, picture first, **device voice first** — needed for listening and r/rr, «Ещё») | ⏳ |
+| 3a | **P3 conjugation drill before u05** (ser, tener, -ar verbs are already in u01–u03; verb forms are the main gap) | ⏳ |
 | 4 | P1 + P2 (examples, word-in-context card) | ⏳ |
 | 5 | Units u05–u12 (A1 complete) + P3 conjugation drill | ⏳ |
 | 6 | P4–P6 | ⏳ |
 | 7 | Units u13–u20 (A2) + reading texts | ⏳ |
 | 8 | After the course: unpark, B1 path (old lessons, tuned FSRS) | ⏳ |
+
+**From the coverage review (to do with the steps above):**
+- Listening is missing: after E6, a «listen and type» card (numbers, phone numbers, the unit's phrases); read-aloud step per unit.
+- Every lesson gets 1–2 sentence-building exercises from Russian (*Я из Литвы* → *Soy de Lituania*), not only one-word cloze.
+- Recycling: later units' exercises and texts reuse earlier words; a mixed check every 4 units; contrast drills (ser/estar,
+  hay/está, perfecto/indefinido).
+- Pace: ~90 hours at 20 min/day until Sep 2027 vs ~180–200 for a solid A2 (estimate) → plan 1 unit per 1.5–2 weeks with a
+  review day; 10–15 min of outside listening a few times a week adds the missing hours.
+- Duplicates: old phrasebook `es-p-0001/0003/0010` repeat course phrases; they stay parked while the course is on.
 
 **As built (2026-12-17):**
 - Switch: setting `es_course` {on, since, prev} — `apps/worker/src/es-course.ts`. The owner's deployment switches itself on at
@@ -109,7 +120,8 @@ Owner's default behaviour stays as it is until the switch is turned on, so `lega
   up to the current unit, or further if a word of a later unit was introduced since the start); reached → due now (a check
   of words met before); off → back to the FSRS due date. Runs before /queue, /learn, /session and the morning message.
 - A unit counts a word as learned only if it was answered since the course start (`learnedSince`).
-- Rule of the day: Lithuanian days become Spanish days while on; course lessons first (`courseLessonOrder`).
+- Rule of the day: Lithuanian days become Spanish days while on; only lessons of the reached units (`esRuleLessonIds`), so
+  rules keep pace with the words and never fall into the old English lessons; no lesson left → a review day.
 - Russian everywhere for course content: `meaningOf` and cards prefer `meaning.ru`; quizzes take distractors with the same
   meaning language; grammar screen shows `explanation.ru` first; ids es-g/r-2001+ and es-w/p-6001+ are validated as Russian
   (`explanationLangOf`). Tatoeba Spanish–Russian pairs: `python3 scripts/tatoeba.py es-ru 'regex'`.

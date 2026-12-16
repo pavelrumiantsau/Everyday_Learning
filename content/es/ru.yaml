@@ -3,6 +3,8 @@
 # batch files. Every word in content/es/course/basics.yaml needs an entry (or its own meaning.ru, ids es-*-6001+).
 
 # --- es-u01 Привет! Знакомство ---
+es-p-0007: "Не понимаю."
+es-p-0008: "Повторите, пожалуйста."
 es-p-1152: "привет, здравствуйте"
 es-p-2298: { meaning: "до свидания, пока", note: "попрощаться = decir adiós; проще: hasta luego, chao" }
 es-p-1151: { meaning: "спасибо", note: "muchas gracias = большое спасибо" }
@@ -40,6 +42,15 @@ es-w-1139: { meaning: "кто", note: "¿de quién es? = чьё это?; мн. �
 es-w-2119: { meaning: "извините, простите; прощение", note: "¡Perdón! = извините!; pedir perdón = просить прощения" }
 
 # --- es-u02 Страны, языки, профессии ---
+es-w-1206: { meaning: "с", note: "со мной — conmigo, с тобой — contigo" }
+es-w-1273: "больница"
+es-w-0084: "школа"
+es-w-0126: "магазин"
+es-w-0204: "ресторан"
+es-w-1275: "университет"
+es-w-1196: { meaning: "много; очень (с глаголом)", note: "mucho trabajo — много работы; me gusta mucho — очень нравится. «Очень» перед словом — muy" }
+es-w-0069: { meaning: "большой", note: "одна форма для мужского и женского рода: una casa grande" }
+es-w-0065: "маленький"
 es-w-2090: "страна"
 es-w-0042: "город"
 es-w-1140: { meaning: "где", note: "¿adónde? = куда; ¿de dónde? = откуда" }
@@ -74,6 +85,12 @@ es-w-1192: { meaning: "тоже, также", note: "yo también = я тоже" 
 es-w-1149: "но"
 
 # --- es-u03 Числа, возраст, телефон ---
+es-w-1144: { meaning: "какой? который?", note: "выбор из нескольких: ¿Cuál es tu número? Перед существительным обычно qué" }
+es-w-1141: "когда?"
+es-p-1145: { meaning: "почему?", note: "два слова с ударением; ответ: porque…" }
+es-w-1146: { meaning: "потому что", note: "одно слово без ударения" }
+es-w-0068: { meaning: "машина, автомобиль", note: "мужской род: el coche. В Латинской Америке — el carro, el auto" }
+es-w-0024: { meaning: "день", note: "мужской род, хотя на -a: el día, buenos días" }
 es-w-1153: { meaning: "один", note: "перед существительным м. р. — un (un libro), ж. р. — una (una casa)" }
 es-w-1154: "два"
 es-w-1155: { meaning: "три", note: "son las tres = сейчас три часа" }
