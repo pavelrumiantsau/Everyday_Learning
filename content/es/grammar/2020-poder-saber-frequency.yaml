@@ -87,3 +87,17 @@ exercises:
   answer: "veces"
   hint: "иногда = a …"
   translation: "Иногда я ем в ресторане."
+- type: "cloze"
+  text: "___"
+  answer: "No sé bailar."
+  also:
+  - "Yo no sé bailar."
+  translation: "Я не умею танцевать."
+- type: "cloze"
+  text: "___"
+  answer: "Hoy no puedo jugar al tenis."
+  also:
+  - "No puedo jugar al tenis hoy."
+  - "Hoy yo no puedo jugar al tenis."
+  - "Yo hoy no puedo jugar al tenis."
+  translation: "Сегодня я не могу играть в теннис."

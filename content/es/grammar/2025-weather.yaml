@@ -89,3 +89,18 @@ exercises:
   answer: "buen"
   hint: "bueno"
   translation: "Хорошая погода, и ветра нет."
+- type: "cloze"
+  text: "___"
+  answer: "En verano hace mucho calor en Madrid."
+  also:
+  - "En Madrid hace mucho calor en verano."
+  - "En verano en Madrid hace mucho calor."
+  - "En Madrid en verano hace mucho calor."
+  translation: "Летом в Мадриде очень жарко."
+- type: "cloze"
+  text: "___"
+  answer: "Hoy llueve y hace viento."
+  also:
+  - "Hoy está lloviendo y hace viento."
+  - "Llueve y hace viento hoy."
+  translation: "Сегодня идёт дождь и ветрено."

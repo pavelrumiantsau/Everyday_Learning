@@ -82,3 +82,16 @@ exercises:
   answer: "vemos"
   hint: "ver (nosotros)"
   translation: "Мы смотрим фильм."
+- type: "cloze"
+  text: "___"
+  answer: "Salgo de casa a las ocho."
+  also:
+  - "Yo salgo de casa a las ocho."
+  translation: "Я выхожу из дома в восемь."
+- type: "cloze"
+  text: "___"
+  answer: "Hago muchas fotos."
+  also:
+  - "Yo hago muchas fotos."
+  - "Saco muchas fotos."
+  translation: "Я делаю много фотографий."

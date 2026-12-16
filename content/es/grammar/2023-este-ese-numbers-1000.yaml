@@ -86,3 +86,15 @@ exercises:
   answer: "mil"
   hint: "1000"
   translation: "Платье стоит тысячу евро."
+- type: "cloze"
+  text: "___"
+  answer: "Estas botas cuestan ciento cincuenta euros."
+  also:
+  - "Esas botas cuestan ciento cincuenta euros."
+  translation: "Эти сапоги стоят сто пятьдесят евро."
+- type: "cloze"
+  text: "___"
+  answer: "¿Cuánto cuestan esas camisetas?"
+  also:
+  - "¿Cuánto cuestan aquellas camisetas?"
+  translation: "Сколько стоят те футболки?"

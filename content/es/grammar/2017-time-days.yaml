@@ -85,3 +85,16 @@ exercises:
   answer: "A"
   hint: "во сколько"
   translation: "Во сколько ты обедаешь?"
+- type: "cloze"
+  text: "___"
+  answer: "Como a las dos de la tarde."
+  also:
+  - "Yo como a las dos de la tarde."
+  translation: "Я обедаю в два часа дня."
+- type: "cloze"
+  text: "___"
+  answer: "Hoy es sábado, no trabajo."
+  also:
+  - "Hoy es sábado y no trabajo."
+  - "Hoy es sábado, yo no trabajo."
+  translation: "Сегодня суббота, я не работаю."

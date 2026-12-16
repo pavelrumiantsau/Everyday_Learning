@@ -86,3 +86,15 @@ exercises:
   answer: "quieren"
   hint: "querer (ustedes)"
   translation: "Что вы будете (заказывать)?"
+- type: "cloze"
+  text: "___"
+  answer: "No bebemos cerveza."
+  also:
+  - "Nosotros no bebemos cerveza."
+  translation: "Мы не пьём пиво."
+- type: "cloze"
+  text: "___"
+  answer: "Mi hermano quiere un café con leche."
+  also:
+  - "Mi hermano quiere café con leche."
+  translation: "Мой брат хочет кофе с молоком."

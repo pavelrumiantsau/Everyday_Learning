@@ -90,3 +90,17 @@ exercises:
   answer: "idea"
   hint: "идея"
   translation: "— Пойдём на пляж? — Отличная идея!"
+- type: "cloze"
+  text: "___"
+  answer: "¿Quieres tomar un café conmigo?"
+  also:
+  - "¿Te apetece tomar un café conmigo?"
+  - "¿Quieres tomar café conmigo?"
+  - "¿Te apetece tomar café conmigo?"
+  translation: "Хочешь выпить со мной кофе?"
+- type: "cloze"
+  text: "___"
+  answer: "Lo siento, esta noche no puedo."
+  also:
+  - "Lo siento, no puedo esta noche."
+  translation: "Извини, сегодня вечером я не могу."
