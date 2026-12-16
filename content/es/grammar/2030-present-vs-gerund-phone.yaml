@@ -1,0 +1,89 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2030"
+cefr: "A2"
+order: 2030
+title: "Trabajo или estoy trabajando? И разговор по телефону"
+explanation:
+  ru: |
+    **Настоящее время** (*trabajo, estudio*) — что бывает обычно, всегда, вообще:
+    - *Trabajo en una empresa.* — Я работаю в компании (это моя работа).
+    - *Estudio español todos los días.* — Я каждый день занимаюсь испанским.
+
+    **estar + герундий** (*estoy trabajando*) — что происходит прямо сейчас, в эту минуту:
+    - *Ahora estoy trabajando, te llamo luego.* — Сейчас я работаю, позвоню тебе позже.
+
+    Подсказки: *ahora, ahora mismo, en este momento* — чаще *estar* + герундий; *siempre, normalmente, todos los días, a veces* — обычное настоящее.
+    О планах говорят не так: *Mañana trabajo* или *Mañana voy a trabajar*. А *ir* обычно и сейчас — просто настоящее время: *¿Adónde vas?* — Куда ты (сейчас) идёшь? («estás yendo» говорят редко).
+
+    **По телефону** (в Испании):
+    - отвечают: *¿Diga?* / *¿Dígame?* / *¿Sí?* — Алло?
+    - звонящий: *Hola, soy Ana. ¿Está Pablo?* — Привет, это Ана. Пабло можно? (по телефону «это я» — *soy*, не *es*)
+    - *¿De parte de quién?* — Кто его спрашивает? — *De parte de Ana.*
+    - *Un momento, por favor.* — Минутку, пожалуйста.
+    - *Ahora no puede ponerse, está en una reunión.* — Сейчас он не может подойти, он на совещании.
+    - *¿Quiere dejar un mensaje?* — Хотите что-нибудь передать?
+    - *Te llamo luego.* — Я тебе потом позвоню.
+comparison:
+  ru: |
+    По-русски «Я работаю в офисе» и «Не мешай, я работаю» звучат одинаково. По-испански это разные формы: *Trabajo en una oficina* — вообще, *Estoy trabajando* — прямо сейчас.
+    В русском по телефону говорят «это Ана», в испанском — *soy Ana* («я — Ана»).
+examples:
+- text: "Trabajo en una farmacia."
+  translation: "Я работаю в аптеке."
+  source: "tatoeba:1712360"
+- text: "Estudio español todos los días."
+  translation: "Я каждый день занимаюсь испанским."
+  source: "tatoeba:12897699"
+- text: "Lo estoy haciendo ahora."
+  translation: "Я делаю это сейчас."
+  source: "tatoeba:7166682"
+- text: "Él está en una reunión."
+  translation: "Он на встрече."
+  source: "tatoeba:5241313"
+- text: "Te llamo luego."
+  translation: "Я тебе потом позвоню."
+  source: "tatoeba:445691"
+exercises:
+- type: "cloze"
+  text: "Normalmente ___ en la oficina."
+  answer: "trabajo"
+  hint: "trabajar, yo"
+  translation: "Обычно я работаю в офисе."
+- type: "cloze"
+  text: "Ahora mismo ___ trabajando en casa."
+  answer: "estoy"
+  hint: "estar, yo"
+  translation: "Прямо сейчас я работаю дома."
+- type: "cloze"
+  text: "Mi hermana ___ inglés todos los días."
+  answer: "estudia"
+  hint: "estudiar, ella"
+  translation: "Моя сестра каждый день занимается английским."
+- type: "cloze"
+  text: "— ¿Qué estás haciendo? — Estoy ___ la cena."
+  answer: "preparando"
+  hint: "preparar"
+  translation: "— Что ты делаешь? — Готовлю ужин."
+- type: "cloze"
+  text: "— ¿Diga? — Hola, ___ Ana. ¿Está Pablo?"
+  answer: "soy"
+  hint: "ser"
+  translation: "— Алло? — Привет, это Ана. Пабло можно?"
+- type: "cloze"
+  text: "¿De parte de ___?"
+  answer: "quién"
+  hint: "кто"
+  translation: "Кто его спрашивает?"
+- type: "cloze"
+  text: "Ahora no puede ponerse. ¿Quiere dejar un ___?"
+  answer: "mensaje"
+  hint: "сообщение"
+  translation: "Сейчас он не может подойти. Хотите что-нибудь передать?"
+- type: "cloze"
+  text: "Estoy en una reunión, te ___ luego."
+  answer: "llamo"
+  hint: "llamar, yo"
+  translation: "Я на совещании, я тебе потом позвоню."

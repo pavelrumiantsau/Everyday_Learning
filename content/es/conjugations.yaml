@@ -108,3 +108,45 @@ es-w-0159:  # probar
   presente: [pruebo, pruebas, prueba, probamos, probáis, prueban]
 es-w-0101:  # llevar
   presente: [llevo, llevas, lleva, llevamos, lleváis, llevan]
+es-w-0092:  # pensar
+  presente: [pienso, piensas, piensa, pensamos, pensáis, piensan]
+es-w-0059:  # venir
+  presente: [vengo, vienes, viene, venimos, venís, vienen]
+es-w-0901:  # invitar
+  presente: [invito, invitas, invita, invitamos, invitáis, invitan]
+es-w-1234:  # quedar
+  presente: [quedo, quedas, queda, quedamos, quedáis, quedan]
+es-w-0032:  # esperar
+  presente: [espero, esperas, espera, esperamos, esperáis, esperan]
+es-w-1995:  # reservar
+  presente: [reservo, reservas, reserva, reservamos, reserváis, reservan]
+es-w-0413:  # visitar
+  presente: [visito, visitas, visita, visitamos, visitáis, visitan]
+es-w-0404:  # celebrar
+  presente: [celebro, celebras, celebra, celebramos, celebráis, celebran]
+es-w-2185:  # preparar
+  presente: [preparo, preparas, prepara, preparamos, preparáis, preparan]
+es-w-0083:  # buscar
+  presente: [busco, buscas, busca, buscamos, buscáis, buscan]
+es-w-0050:  # decir
+  presente: [digo, dices, dice, decimos, decís, dicen]
+es-w-0649:  # practicar
+  presente: [practico, practicas, practica, practicamos, practicáis, practican]
+es-w-0263:  # explicar
+  presente: [explico, explicas, explica, explicamos, explicáis, explican]
+es-w-0147:  # preguntar
+  presente: [pregunto, preguntas, pregunta, preguntamos, preguntáis, preguntan]
+es-w-1703:  # contestar
+  presente: [contesto, contestas, contesta, contestamos, contestáis, contestan]
+es-w-0029:  # entender
+  presente: [entiendo, entiendes, entiende, entendemos, entendéis, entienden]
+es-w-1664:  # aprobar
+  presente: [apruebo, apruebas, aprueba, aprobamos, aprobáis, aprueban]
+es-w-1720:  # suspender
+  presente: [suspendo, suspendes, suspende, suspendemos, suspendéis, suspenden]
+es-w-0086:  # llamar
+  presente: [llamo, llamas, llama, llamamos, llamáis, llaman]
+es-w-1237:  # dejar
+  presente: [dejo, dejas, deja, dejamos, dejáis, dejan]
+es-w-1981:  # enviar
+  presente: [envío, envías, envía, enviamos, enviáis, envían]

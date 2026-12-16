@@ -1,0 +1,92 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2028"
+cefr: "A2"
+order: 2028
+title: "¿Te apetece? Приглашаем, соглашаемся, отказываемся"
+explanation:
+  ru: |
+    **Пригласить, предложить:**
+    - *¿Quieres + инфинитив?* — *¿Quieres ir al cine?* — Хочешь пойти в кино?
+    - *¿Te apetece + инфинитив или существительное?* — мягче, «не хочешь ли»: *¿Te apetece dar un paseo? ¿Te apetece un café?*
+    - *¿Por qué no…?* — «может, …?»: *¿Por qué no vamos al teatro?* — Может, сходим в театр?
+    - *¿Vienes conmigo?* — Пойдёшь со мной? *¿Quieres venir a mi fiesta?* — Придёшь ко мне на вечеринку?
+
+    **apetecer** устроен как *gustar*: кому хочется — *me, te, le, nos, os, les*, а то, чего хочется, — подлежащее.
+    - *Me apetece un café.* — Мне хочется кофе.
+    - *No me apetece salir.* — Мне не хочется выходить.
+    - много вещей — *apetecen*: *¿Te apetecen unas patatas?*
+
+    **Согласиться:** *Vale. De acuerdo. ¡Claro! ¡Perfecto! ¡Qué buena idea!*
+
+    **Вежливо отказаться:** *Lo siento, no puedo.* + причина: *Tengo que trabajar.* — Мне надо работать. (*tengo que* + инфинитив — «мне надо»; подробно — в теме «Здоровье и тело».) Можно предложить другое время: *Hoy no puedo. ¿Otro día?*
+
+    **Договориться о встрече — quedar:**
+    - *¿Quedamos?* — Встретимся?
+    - *¿A qué hora quedamos?* — *Quedamos a las ocho.* — Встречаемся в восемь.
+    - *¿Dónde quedamos?* — *En la plaza.* — На площади.
+    - *quedar con* + кто: *Hoy quedo con Ana.* — Сегодня я встречаюсь с Аной.
+    - на прощание: *¡Nos vemos a las ocho!* — Увидимся в восемь!
+comparison:
+  ru: |
+    «Хочешь кофе?» — и *¿Quieres un café?*, и *¿Te apetece un café?* Во втором нет «я хочу»: дословно «тебе хочется?», поэтому *me apetece*, а не «yo apetezco».
+    «Давай встретимся», «во сколько встречаемся?» — по-испански обычно *quedar*: *¿Quedamos? ¿A qué hora quedamos?*
+examples:
+- text: "¿Quieres ir al cine?"
+  translation: "Хочешь пойти в кино?"
+  source: "tatoeba:716588"
+- text: "¿Te apetece dar un paseo?"
+  translation: "Хочешь прогуляться?"
+  source: "tatoeba:338206"
+- text: "Hoy no me apetece salir."
+  translation: "Сегодня мне не хочется выходить."
+  source: "tatoeba:7107750"
+- text: "¿Por qué no vienes conmigo al cine?"
+  translation: "Почему бы тебе не сходить со мной в кино?"
+  source: "tatoeba:2209050"
+- text: "Lo siento, no puedo cenar contigo."
+  translation: "Извини, я не могу с тобой поужинать."
+  source: "tatoeba:1831956"
+exercises:
+- type: "cloze"
+  text: "¿Te ___ ir al cine?"
+  answer: "apetece"
+  hint: "apetecer"
+  translation: "Хочешь пойти в кино?"
+- type: "cloze"
+  text: "Hoy no me ___ salir."
+  answer: "apetece"
+  hint: "apetecer"
+  translation: "Сегодня мне не хочется выходить."
+- type: "cloze"
+  text: "Ana, ¿___ venir a mi fiesta?"
+  answer: "quieres"
+  hint: "querer, tú"
+  translation: "Ана, хочешь прийти ко мне на вечеринку?"
+- type: "cloze"
+  text: "¿Por qué no ___ al teatro?"
+  answer: "vamos"
+  hint: "ir, nosotros"
+  translation: "Может, сходим в театр?"
+- type: "cloze"
+  text: "Lo siento, no ___. Tengo que trabajar."
+  answer: "puedo"
+  hint: "poder"
+  translation: "Извини, не могу. Мне надо работать."
+- type: "cloze"
+  text: "¿A qué hora ___?"
+  answer: "quedamos"
+  hint: "quedar, nosotros"
+  translation: "Во сколько встречаемся?"
+- type: "cloze"
+  text: "¿Quieres venir ___ al concierto?"
+  answer: "conmigo"
+  hint: "со мной"
+  translation: "Хочешь пойти со мной на концерт?"
+- type: "cloze"
+  text: "— ¿Vamos a la playa? — ¡Qué buena ___!"
+  answer: "idea"
+  hint: "идея"
+  translation: "— Пойдём на пляж? — Отличная идея!"

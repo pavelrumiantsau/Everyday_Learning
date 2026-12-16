@@ -136,8 +136,27 @@ units:
       - "Называю месяцы, даты и годы: mil novecientos noventa"
 
   # --- A2 ---
-  - { id: es-u13, stage: A2, title: "Планы и приглашения", can_do: ["Говорю о планах: voy a + инфинитив", "Приглашаю, соглашаюсь и вежливо отказываюсь: ¿Quieres…? ¿Te apetece…? Lo siento, no puedo"] }
-  - { id: es-u14, stage: A2, title: "Работа и учёба сейчас", can_do: ["Говорю, что происходит сейчас: estoy trabajando", "Рассказываю о работе и учёбе; разговариваю по телефону"] }
+  - id: es-u13
+    stage: A2
+    title: "Планы и приглашения"
+    lessons: [es-g-2027, es-g-2028]
+    phrases: [es-p-6502, es-p-6503, es-p-6504, es-p-2281, es-p-6505, es-p-6506, es-p-6507, es-p-6508, es-p-6509, es-p-6510, es-p-6511, es-p-6512, es-p-2304]
+    words: [es-w-2037, es-w-2117, es-w-0092, es-w-0059, es-w-6500, es-w-6501, es-w-0037, es-w-2001, es-w-0901, es-w-0565, es-w-0340, es-w-1234, es-w-0032, es-w-0028, es-w-1949, es-w-1297, es-w-1236, es-w-0109, es-w-1204, es-w-0123, es-w-2144, es-w-0322, es-w-1995, es-w-0216, es-w-0223, es-w-1656, es-w-0413, es-w-0198, es-w-0404, es-w-0131, es-w-0676, es-w-1404, es-w-2185]
+    can_do:
+      - "Говорю о планах: voy a + инфинитив; mañana, esta noche, la semana que viene"
+      - "Приглашаю, соглашаюсь и вежливо отказываюсь: ¿Quieres…? ¿Te apetece…? Lo siento, no puedo"
+      - "Договариваюсь о встрече: ¿Quedamos a las ocho? ¿Dónde quedamos?"
+  - id: es-u14
+    stage: A2
+    title: "Работа и учёба сейчас"
+    lessons: [es-g-2029, es-g-2030]
+    phrases: [es-p-6551, es-p-2284, es-p-6552, es-p-6553, es-p-6554, es-p-6555, es-p-6556, es-p-6557, es-p-6558]
+    words: [es-w-0064, es-w-0171, es-w-2264, es-w-0130, es-w-0174, es-w-1385, es-w-0525, es-w-0749, es-w-0083, es-w-0050, es-w-6550, es-w-0075, es-w-0336, es-w-2268, es-w-0974, es-w-2269, es-w-2074, es-w-2075, es-w-2092, es-w-0076, es-w-0073, es-w-0649, es-w-0263, es-w-0147, es-w-1703, es-w-0029, es-w-1664, es-w-1720, es-w-0086, es-w-2115, es-w-2081, es-w-1237, es-w-1981, es-w-1227]
+    can_do:
+      - "Говорю, что происходит сейчас: estoy trabajando, ¿qué estás haciendo?"
+      - "Различаю trabajo (вообще) и estoy trabajando (прямо сейчас)"
+      - "Рассказываю о работе и учёбе: jefe, reunión, curso, examen"
+      - "Разговариваю по телефону: ¿Diga? ¿De parte de quién? Te llamo luego"
   - { id: es-u15, stage: A2, title: "Здоровье и тело", can_do: ["Говорю, что болит: me duele la cabeza", "Даю совет: tienes que…, hay que…, bebe agua, descansa"] }
   - { id: es-u16, stage: A2, title: "Путешествия", can_do: ["Рассказываю, что уже сделал: he visitado…, ya / todavía no", "Покупаю билет, спрашиваю о транспорте", "Пишу открытку или короткое письмо"] }
   - { id: es-u17, stage: A2, title: "Прошлые выходные", can_do: ["Рассказываю, что делал: ayer trabajé, comí, fui, hice", "Различаю hoy he comido и ayer comí"] }

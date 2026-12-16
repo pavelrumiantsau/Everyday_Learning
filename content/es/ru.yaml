@@ -478,3 +478,74 @@ es-w-0802: "ноябрь"
 es-w-0803: "декабрь"
 es-w-1248: { meaning: "месяц", note: "мн. ч. meses; cada mes — каждый месяц" }
 es-w-0356: { meaning: "дата, число", note: "¿Cuál es la fecha de hoy? — Какое сегодня число? «Свидание» — не fecha, а una cita" }
+
+# --- es-u13 Планы и приглашения ---
+es-p-2281: { meaning: "послезавтра", note: "без предлога: Pasado mañana voy a Madrid. Завтра — mañana" }
+es-p-2304: { meaning: "поздравляю!; с днём рождения!", note: "всегда мн. ч.; ¡Felicidades por…! — поздравляю с… В Испании за успех ещё: ¡Enhorabuena!" }
+es-w-2037: { meaning: "следующий; ближайший", note: "без предлога: el próximo lunes — в следующий понедельник; la próxima semana = la semana que viene; la próxima vez — в следующий раз" }
+es-w-2001: { meaning: "хотеться (мне хочется…)", note: "устроен как gustar: me apetece un café — мне хочется кофе; ¿Te apetece ir al cine? — Хочешь пойти в кино? Много вещей — apetecen. Говорят в основном в Испании" }
+es-w-1234: { meaning: "встречаться (по договорённости), договориться о встрече", note: "Quedamos a las ocho. — Встречаемся в восемь. quedar con Ana — договориться встретиться с Аной. Другие значения: оставаться (в наличии) — No queda leche. — Молока не осталось; находиться — ¿Dónde queda…? Остаться где-то — quedarse: Me quedo en casa" }
+es-w-0901: { meaning: "приглашать; угощать", note: "invitar a + куда / что делать: Te invito a cenar. — Приглашаю тебя на ужин (часто значит «я плачу»). Invito yo. — Я угощаю" }
+es-w-0565: { meaning: "приглашение", note: "aceptar una invitación — принять приглашение" }
+es-w-0340: { meaning: "гость (приглашённый)", note: "ж. р. — invitada; estar invitado — быть приглашённым: Estás invitado. — Ты приглашён" }
+es-w-2117: { meaning: "план", note: "мн. ч. planes: ¿Tienes planes para el fin de semana? — Есть планы на выходные?" }
+es-w-1236: { meaning: "идея, мысль", note: "женский род: una buena idea. No tengo ni idea. — Понятия не имею" }
+es-w-0059: { meaning: "приходить, приезжать (сюда, к говорящему)", note: "неправильный: vengo, vienes, viene, venimos, venís, vienen. venir — сюда, ir — туда: ¿Vienes a mi casa? — Придёшь ко мне? Voy a tu casa. — Я иду к тебе. ¿Vienes conmigo? — Пойдёшь со мной?" }
+es-w-0092: { meaning: "думать; собираться (+ инфинитив)", note: "e → ie: pienso, piensas, piensa, pensamos, pensáis, piensan. Pienso ir a Madrid. — Собираюсь поехать в Мадрид. pensar en — думать о: Pienso en ti" }
+es-w-0032: { meaning: "ждать; надеяться", note: "кого-то — с a: Espero a Ana. Te espero a las ocho. — Жду тебя в восемь. Что-то — без предлога: Espero el autobús. Espero que sí. — Надеюсь, что да" }
+es-w-0028: { meaning: "скоро; рано", note: "¡Hasta pronto! — До скорого! В Испании ещё и «рано»: Es pronto. — Ещё рано" }
+es-w-0037: { meaning: "вместе", note: "согласуется: juntos, juntas (о женщинах): Vamos juntos. — Пойдём вместе" }
+es-w-1949: { meaning: "может быть, возможно", note: "то же — quizá, tal vez. Короткий ответ: — ¿Vienes? — Quizás. — Придёшь? — Может быть" }
+es-w-0123: { meaning: "назначенная встреча; приём (у врача); свидание", note: "Tengo una cita con el médico. — Я записан к врачу. Встреча с друзьями — обычно quedar: Hoy quedo con amigos" }
+es-w-2144: { meaning: "билет (в кино, театр, на концерт); вход", note: "билет на поезд, автобус, самолёт — billete. Выход — salida" }
+es-w-0322: { meaning: "театр", note: "ir al teatro — пойти в театр" }
+es-w-0216: { meaning: "пляж; море (куда поехать)", note: "ir a la playa — пойти на пляж, поехать на море" }
+es-w-1656: { meaning: "экскурсия; поездка (за город), поход", note: "ir de excursión — поехать на экскурсию, в поход" }
+es-w-0404: { meaning: "праздновать, отмечать", note: "celebrar el cumpleaños — отмечать день рождения" }
+es-w-0131: { meaning: "подарок", note: "hacer un regalo — сделать подарок; дарить — regalar" }
+es-w-1297: { meaning: "уверенный; надёжный, безопасный", note: "estar seguro — быть уверенным: No estoy seguro. — Не уверен. ¿Seguro? — Точно? ser seguro — быть безопасным" }
+es-w-0109: { meaning: "идеальный, отличный; отлично!", note: "ответ на предложение: — ¿Quedamos a las ocho? — ¡Perfecto! — Отлично!" }
+es-w-0223: { meaning: "прогулка", note: "dar un paseo — прогуляться; ir de paseo — пойти погулять" }
+es-w-1995: { meaning: "бронировать, заказывать (заранее)", note: "reservar una mesa — заказать столик; reservar las entradas — забронировать билеты" }
+es-w-0198: { meaning: "отпуск; каникулы", note: "всегда мн. ч., женский род: las vacaciones. estar de vacaciones — быть в отпуске; ir de vacaciones — поехать в отпуск" }
+es-w-0676: { meaning: "свадьба", note: "ir a una boda — пойти на свадьбу" }
+es-w-1404: { meaning: "матч, игра; партия (политическая)", note: "un partido de fútbol — футбольный матч; ver el partido — смотреть матч" }
+es-w-0413: { meaning: "навещать; посещать (город, музей)", note: "человека — с a: visitar a mis padres; место — без a: visitar Madrid, visitar el museo" }
+es-w-2185: { meaning: "готовить (еду); подготавливать", note: "preparar la cena — готовить ужин; prepararse para el examen — готовиться к экзамену" }
+es-w-1204: { meaning: "другой; ещё один", note: "без un: otro café — ещё (один) кофе, otra vez — ещё раз; otro día — в другой раз (в другой день)" }
+
+# --- es-u14 Работа и учёба сейчас ---
+es-p-2284: { meaning: "прямо сейчас", note: "То же — en este momento. Ahora mismo estoy trabajando. — Прямо сейчас я работаю" }
+es-w-0064: { meaning: "начальник, шеф", note: "о женщине — la jefa" }
+es-w-0171: { meaning: "коллега; одноклассник, однокурсник; сосед (по квартире)", note: "compañero de trabajo — коллега; compañero de clase — одноклассник; compañero de piso — сосед по квартире. Ж. р. — compañera" }
+es-w-2264: { meaning: "коллега", note: "форма одна: el colega, la colega. В разговоре в Испании — ещё и «приятель»" }
+es-w-0130: { meaning: "совещание, собрание; встреча", note: "estar en una reunión — быть на совещании; Tengo una reunión. — У меня совещание (встреча)" }
+es-w-0174: { meaning: "клиент; покупатель", note: "о женщине — la cliente или la clienta" }
+es-w-1385: { meaning: "проект; план", note: "мн. ч. proyectos" }
+es-w-0525: { meaning: "компьютер", note: "в Испании — el ordenador, в Латинской Америке — la computadora. Ноутбук — el portátil" }
+es-w-0749: { meaning: "расписание; рабочие часы, часы работы", note: "horario de trabajo — рабочий график; ¿Qué horario tiene la tienda? — Какие часы работы у магазина?" }
+es-w-0075: { meaning: "урок, занятие; класс", note: "ir a clase — идти на занятия; una clase de español — урок испанского; compañeros de clase — одноклассники" }
+es-w-0336: { meaning: "экзамен; контрольная", note: "мн. ч. exámenes. Сдавать (в процессе) — hacer un examen; сдать — aprobar; не сдать — suspender" }
+es-w-2268: { meaning: "оценка; записка, заметка", note: "sacar buenas notas — получать хорошие оценки" }
+es-w-0974: { meaning: "предмет (учебный)", note: "¿Cuál es tu asignatura favorita? — Какой у тебя любимый предмет?" }
+es-w-2269: { meaning: "домашнее задание, уроки", note: "всегда мн. ч.: hacer los deberes — делать уроки (так говорят в Испании)" }
+es-w-2074: { meaning: "вопрос", note: "задать вопрос — hacer una pregunta (не «preguntar una pregunta»)" }
+es-w-2075: { meaning: "ответ" }
+es-w-2092: { meaning: "ошибка", note: "мужской род: un error; por error — по ошибке" }
+es-w-0649: { meaning: "практиковать(ся), тренировать(ся); заниматься (спортом)", note: "practicar el español — практиковаться в испанском; practicar deporte — заниматься спортом" }
+es-w-0263: { meaning: "объяснять", note: "explicar algo a alguien — объяснять что-то кому-то" }
+es-w-0147: { meaning: "спрашивать", note: "спросить кого-то — preguntar a: Pregunta al profesor. Задать вопрос — hacer una pregunta. Просить (что-то дать, сделать) — pedir, не preguntar" }
+es-w-1703: { meaning: "отвечать", note: "contestar a una pregunta — ответить на вопрос; contestar al teléfono — ответить на звонок. То же — responder" }
+es-w-1664: { meaning: "сдать (экзамен); одобрить", note: "o → ue: apruebo, apruebas, aprueba, aprobamos, aprobáis, aprueban. aprobar el examen — сдать экзамен (успешно); сдавать (в процессе) — hacer un examen" }
+es-w-1720: { meaning: "не сдать, провалить (экзамен); отменить", note: "в Испании: suspender un examen — провалить экзамен; противоположное — aprobar" }
+es-w-0029: { meaning: "понимать", note: "e → ie: entiendo, entiendes, entiende, entendemos, entendéis, entienden. ¿Me entiendes? — Ты меня понимаешь?" }
+es-w-0050: { meaning: "говорить, сказать", note: "неправильный: digo, dices, dice, decimos, decís, dicen; герундий — diciendo. decir — сказать что-то (кому-то), hablar — говорить, разговаривать: ¿Qué dice? — Что он говорит? Hablo ruso" }
+es-w-0086: { meaning: "звонить; звать", note: "позвонить кому-то — llamar a: Llamo a mi madre. Te llamo luego. — Позвоню тебе позже. llamarse — называться, зваться" }
+es-w-2115: { meaning: "звонок (телефонный)", note: "hacer una llamada — позвонить" }
+es-w-2081: { meaning: "сообщение", note: "dejar un mensaje — оставить сообщение; mandar (enviar) un mensaje — отправить сообщение" }
+es-w-1237: { meaning: "оставлять; позволять", note: "dejar un mensaje — оставить сообщение; dejar las llaves en casa — оставить ключи дома. Mis padres no me dejan salir. — Родители не разрешают мне гулять" }
+es-w-1227: { meaning: "момент, минута", note: "Un momento. — Минутку. en este momento — сейчас, в данный момент" }
+es-w-0076: { meaning: "трудный, сложный" }
+es-w-0073: { meaning: "лёгкий, простой", note: "только «несложный»; лёгкий по весу — ligero" }
+es-w-1981: { meaning: "отправлять, посылать", note: "ударение на í: envío, envías, envía, enviamos, enviáis, envían. То же — mandar: enviar un correo — отправить письмо (e-mail)" }
+es-w-0083: { meaning: "искать", note: "без предлога: buscar trabajo — искать работу. Estoy buscando mis llaves. — Я ищу свои ключи" }
