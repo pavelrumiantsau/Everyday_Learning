@@ -56,6 +56,13 @@ export default async function (t: Smoke) {
   const again = (await get<{ cards: { cardId: string }[] }>("/queue?limit=200")).cards.some((c) => c.cardId === `${skipped}:recog`);
   check(!again, "after «Помню» the spot-checked word leaves the queue, and no second check comes the same day");
 
+  // Unit practice (ES-PLAN P6): «✍️ Напиши 3–5 предложений» → AI feedback (fake AI here), mistakes saved, unit words found.
+  check((await post("/course/units/es-u01/practice", { text: "Hola" })).status === 400, "unit practice: a too short text → 400");
+  const practice = (await (await post("/course/units/es-u01/practice", { text: "Hola, me llamo Ana. Soy de Lituania. ¿Y tú?" })).json()) as {
+    feedback?: { mistakes: unknown[] }; used?: string[];
+  };
+  check((practice.feedback?.mistakes.length ?? 0) > 0 && (practice.used?.length ?? 0) > 0, `unit practice es-u01 → feedback, unit words used: ${practice.used?.join(", ") ?? "none"}`);
+
   // Rules keep pace with the units: the next Spanish rule is a lesson of a reached unit, never an old (English) one.
   const reachedLessons = new Set<string>();
   for (const u of course.units) {

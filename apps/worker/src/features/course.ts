@@ -9,13 +9,18 @@
 //   GET  /api/course/listening/:id       a listening dialogue or announcement (audio /audio/lt/<id>.mp3)
 //   POST /api/course/units/:id/known     «Я это знаю»: words marked known (as in placement), lessons done without cards,
 //                                        the unit counted as passed
-import { currentUnit, PASS_PERCENT, UNIT_CHECK_SIZE, unitProgress, type Course, type CourseLang } from "@el/core";
+//   POST /api/course/units/:id/practice  Spanish units: «✍️ Напиши 3–5 предложений» → AI feedback in Russian; mistakes are
+//                                        saved and come back as «✏️ Как правильно?» cards (docs/ES-PLAN.md P6)
+import { currentUnit, localClock, PASS_PERCENT, UNIT_CHECK_SIZE, unitProgress, type Course, type CourseLang } from "@el/core";
+import { feedbackMessages, WritingFeedback } from "@el/llm";
 import { Hono, type Context } from "hono";
 import { EXAM_BY_ID, ITEM_BY_ID, LESSON_BY_ID, LISTENING_BY_ID, TASK_BY_ID, TEXT_BY_ID } from "../content";
 import { Db } from "../db";
 import { courseFor, esCourseSince, onEsBasics, reachedContent, switchEsCourse, syncEsParking, unitState } from "../es-course";
 import type { Feature } from "../feature";
-import { onFoundation } from "../profile";
+import { aiProfile, onFoundation, timezone } from "../profile";
+import { llmRouter, PROMPTS } from "./ai/llm";
+import { AiStore } from "./ai/store";
 import { savePlacement } from "./placement";
 import { bestScores } from "./tasks";
 
@@ -88,6 +93,52 @@ api.get("/course/units/:id", async (c) => {
     return e ? [{ id, level: e.level, title: e.title, passed: state.examsPassed.has(id) }] : [];
   });
   return c.json({ unit: { id: u.id, stage: u.stage, title: u.title, can_do: u.can_do }, words, lessons, texts, tasks, listening, exams, progress: unitProgress(u, state) });
+});
+
+const PRACTICE_MIN = 10;
+const PRACTICE_MAX = 1000;
+
+/**
+ * «✍️ Напиши 3–5 предложений» on a Spanish unit page (ES-PLAN P6): the writing check of the bot (prompts/feedback/writing.md)
+ * with explanations in Russian and the level set to this unit, so a beginner isn't marked down for what isn't taught yet.
+ * Mistakes go to `mistakes` → «✏️ Как правильно?» review cards. The text itself is not stored or logged.
+ */
+api.post("/course/units/:id/practice", async (c) => {
+  const u = courseOf(c).units.find((x) => x.id === c.req.param("id"));
+  if (!u || !u.id.startsWith("es-")) return c.json({ error: "unknown unit" }, 404);
+  const body = await c.req.json<{ text?: unknown }>().catch(() => ({}) as { text?: unknown });
+  const text = typeof body.text === "string" ? body.text.trim() : "";
+  if (text.length < PRACTICE_MIN || text.length > PRACTICE_MAX) return c.json({ error: `text: ${PRACTICE_MIN}–${PRACTICE_MAX} characters` }, 400);
+  const rules = u.lessons.map((id) => LESSON_BY_ID.get(id)?.title ?? id).join("; ");
+  const profile = {
+    ...aiProfile("es"),
+    explainIn: "Russian" as const,
+    level: `a beginner (A1–A2) practising the course unit «${u.title}»${rules ? ` (rules: ${rules})` : ""}; only mark real mistakes, don't expect structures beyond this level`,
+  };
+  const store = new AiStore(c.env.DB);
+  let out: WritingFeedback;
+  try {
+    const t0 = Date.now();
+    const r = await llmRouter(c.env, store).json("writing_feedback", { messages: feedbackMessages(PROMPTS, profile, text), temperature: 0.2, maxTokens: 2500 }, WritingFeedback);
+    console.log(`unit practice ${u.id}: ${text.length} chars → ${r.provider}/${r.model} in ${Date.now() - t0} ms, ${r.output.mistakes.length} mistakes`);
+    out = r.output;
+  } catch {
+    return c.json({ error: "ai unavailable" }, 503);
+  }
+  if (out.is_target_language && out.mistakes.length) {
+    const now = Date.now();
+    const day = localClock(new Date(now), timezone()).day;
+    await store.batch(out.mistakes.map((m) => store.addMistake("es", m, "writing", day, now)));
+  }
+  // Unit words and phrases the learner used (accents and case ignored), to show what was practised.
+  // Whole words only, accents ignored but ñ kept: " cafe " is found in "Un café…", "a" is not found inside "casa".
+  const words = (s: string) => ` ${s.normalize("NFD").replace(/[\u0300-\u0302\u0308]/g, "").normalize("NFC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()} `;
+  const written = words(text);
+  const used = [...u.phrases, ...u.words].flatMap((id) => {
+    const t = ITEM_BY_ID.get(id)?.text;
+    return t && written.includes(words(t)) ? [t] : [];
+  });
+  return c.json({ feedback: out, used });
 });
 
 /** One listening item: situation, lines (shown after answering), questions; audio at /audio/lt/<id>.mp3. */
