@@ -240,3 +240,84 @@ es-w-1169: { meaning: "второй; секунда", note: "el segundo piso, la
 es-w-1170: { meaning: "третий", note: "перед существительным м. р. — tercer: el tercer piso; ж. р. — tercera" }
 es-w-2311: { meaning: "четвёртый; четверть; комната", note: "el cuarto piso = четвёртый этаж; cuarto de baño = ванная" }
 es-w-2312: "пятый"
+# --- es-u07 Еда и кафе ---
+es-p-0005: "Счёт, пожалуйста."
+es-p-0009: { meaning: "Я бы хотел кофе с молоком.", note: "quisiera — вежливое «я бы хотел» (от querer); проще: Quiero un café con leche, por favor." }
+es-w-0067: { meaning: "есть; обедать", note: "глагол на -er: como, comes, come, comemos, coméis, comen. В Испании comer — это и «обедать»" }
+es-w-0139: { meaning: "пить", note: "в кафе чаще говорят tomar: ¿Qué vas a tomar?" }
+es-w-0061: { meaning: "брать; (о еде и напитках) есть, пить", note: "Tomo un café. — Я пью (беру) кофе. В кафе: ¿Qué va a tomar? — Что будете заказывать?" }
+es-w-0011: { meaning: "хотеть; любить (человека)", note: "e → ie: quiero, quieres, quiere, queremos, queréis, quieren. Te quiero. — Я тебя люблю." }
+es-w-0035: { meaning: "нравиться", note: "как русское «мне нравится»: me gusta el café (одно), me gustan las manzanas (много), me gusta leer" }
+es-w-0142: { meaning: "учить, учиться (узнавать новое)", note: "aprender a + инфинитив: aprender a nadar — учиться плавать" }
+es-w-0256: { meaning: "завтрак", note: "desayunar = завтракать" }
+es-w-2184: "завтракать"
+es-w-0078: { meaning: "еда; обед", note: "la comida — и еда вообще, и обед (главный приём пищи, в Испании около 14–15 ч)" }
+es-w-0128: { meaning: "ужин", note: "в Испании ужинают поздно, часто в 21–22 ч" }
+es-w-0156: "ужинать"
+es-w-0115: { meaning: "кофе; кафе", note: "мужской род: el café; café con leche — кофе с молоком; café solo — чёрный кофе" }
+es-w-0175: { meaning: "чай", note: "té с ударением = чай; te без ударения = тебя, тебе" }
+es-w-0039: { meaning: "вода", note: "женский род, но el agua (перед ударным a-): el agua fría; agua con gas / sin gas — с газом / без газа" }
+es-w-0203: { meaning: "молоко", note: "женский род: la leche" }
+es-w-1573: { meaning: "сок", note: "в Испании; в Латинской Америке — el jugo. zumo de naranja — апельсиновый сок" }
+es-w-0169: "пиво"
+es-w-1262: { meaning: "вино", note: "vino tinto — красное вино, vino blanco — белое" }
+es-w-0211: "хлеб"
+es-w-0222: "яйцо"
+es-w-0265: "сыр"
+es-w-0863: { meaning: "ветчина; хамон", note: "jamón serrano — испанский вяленый окорок" }
+es-w-1263: { meaning: "мясо", note: "женский род: la carne" }
+es-w-0262: { meaning: "курица (мясо)", note: "живая курица — la gallina" }
+es-w-0268: { meaning: "рыба (как еда)", note: "живая рыба — el pez" }
+es-w-0681: { meaning: "картофель, картошка", note: "в Испании; в Латинской Америке — la papa. patatas fritas — картофель фри; чипсы" }
+es-w-0719: "салат (блюдо)"
+es-w-0274: "суп"
+es-w-1265: { meaning: "овощи, зелень", note: "обычно во мн. ч.: las verduras" }
+es-w-0782: { meaning: "фрукты; фрукт", note: "о фруктах вообще — ед. ч.: la fruta" }
+es-w-0555: { meaning: "яблоко", note: "ещё — квартал (в городе)" }
+es-w-0283: "сахар"
+es-w-0753: { meaning: "десерт", note: "de postre — на десерт" }
+es-w-2186: { meaning: "бутерброд (из багета или булки)", note: "в Испании; из нарезного хлеба — un sándwich" }
+es-w-0876: { meaning: "меню; комплексный обед", note: "el menú del día — комплексный обед; меню со списком блюд в ресторане чаще называют la carta" }
+es-w-0295: { meaning: "тарелка; блюдо", note: "el primer plato — первое блюдо" }
+es-w-1288: { meaning: "счёт (в кафе, в банке)", note: "La cuenta, por favor. — Счёт, пожалуйста." }
+es-w-0137: { meaning: "голод", note: "tener hambre — быть голодным: Tengo hambre. — Я голоден. Женский род, но el hambre" }
+es-w-0556: { meaning: "жажда", note: "tener sed — хотеть пить: Tengo sed. — Я хочу пить." }
+es-w-2006: { meaning: "вкусный; богатый", note: "о еде — с estar: ¡Qué rico! / Está muy rico. — Очень вкусно. Ser rico — быть богатым" }
+es-w-1193: { meaning: "тоже не, также не", note: "после отрицания вместо también: — No como carne. — Yo tampoco. (Я тоже не ем.)" }
+es-w-1200: { meaning: "что-то, что-нибудь", note: "¿Algo más? — Что-нибудь ещё?" }
+
+# --- es-u08 Мой день и время ---
+es-p-2283: { meaning: "утром, по утрам", note: "с точным временем — de: a las ocho de la mañana — в восемь утра" }
+es-p-2280: { meaning: "выходные", note: "el fin de semana — на выходных; los fines de semana — по выходным" }
+es-w-0036: { meaning: "час; время (по часам)", note: "¿Qué hora es? — Который час? ¿A qué hora? — Во сколько?" }
+es-w-1247: "минута"
+es-w-0208: "часы (наручные, настенные)"
+es-w-0016: { meaning: "завтра; утро", note: "mañana — завтра; la mañana — утро: por la mañana — утром; mañana por la mañana — завтра утром" }
+es-w-0031: { meaning: "поздно; день, вечер (после обеда)", note: "tarde — поздно; la tarde — время с обеда до темноты: por la tarde, buenas tardes" }
+es-w-0027: { meaning: "ночь; вечер (когда темно)", note: "por la noche — вечером, ночью; esta noche — сегодня вечером" }
+es-w-0706: { meaning: "полдень", note: "a mediodía — в полдень, в 12 часов дня" }
+es-w-0013: "сегодня"
+es-w-0019: "сейчас, теперь"
+es-w-0333: { meaning: "понедельник", note: "дни недели — с маленькой буквы, мужского рода: el lunes — в понедельник, los lunes — по понедельникам" }
+es-w-0484: "вторник"
+es-w-0570: "среда"
+es-w-0479: "четверг"
+es-w-0224: "пятница"
+es-w-0332: { meaning: "суббота", note: "los sábados — по субботам (с lunes … viernes мн. ч. не меняется: los viernes)" }
+es-w-0331: { meaning: "воскресенье", note: "los domingos — по воскресеньям" }
+es-w-0030: { meaning: "неделя", note: "fin de semana — выходные" }
+es-w-2334: { meaning: "вставать (с постели); подниматься", note: "me levanto, te levantas, se levanta… Без -se: levantar — поднимать" }
+es-w-2068: { meaning: "принимать душ", note: "me ducho, te duchas, se ducha…" }
+es-w-1037: { meaning: "ложиться спать", note: "o → ue: me acuesto, te acuestas, se acuesta, nos acostamos" }
+es-w-0095: { meaning: "начинать; начинаться", note: "e → ie: empiezo, empiezas, empieza, empezamos. empezar a + инфинитив — начинать что-то делать" }
+es-w-0116: { meaning: "заканчивать; заканчиваться", note: "правильный глагол: termino, terminas, termina…" }
+es-w-0062: { meaning: "приходить, приезжать, прибывать", note: "куда — a: llego a casa — прихожу домой; llegar tarde — опаздывать" }
+es-w-0056: { meaning: "возвращаться", note: "o → ue: vuelvo, vuelves, vuelve, volvemos. volver a casa — возвращаться домой" }
+es-w-0071: { meaning: "спать", note: "o → ue: duermo, duermes, duerme, dormimos" }
+es-w-0017: { meaning: "мочь", note: "o → ue: puedo, puedes, puede, podemos. + инфинитив: No puedo dormir. — Я не могу спать." }
+es-w-1989: { meaning: "предпочитать", note: "e → ie: prefiero, prefieres, prefiere, preferimos" }
+es-w-0098: { meaning: "играть", note: "u → ue: juego, juegas, juega, jugamos. Во что — с a: jugar al fútbol. На инструменте — tocar" }
+es-w-0249: "рано"
+es-w-0311: "обычно"
+es-w-1940: { meaning: "после, потом", note: "después de + существительное или инфинитив: después de comer — после еды" }
+es-w-1939: { meaning: "потом, затем; позже", note: "hasta luego — до встречи" }

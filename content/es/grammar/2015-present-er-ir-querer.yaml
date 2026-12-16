@@ -1,0 +1,88 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2015"
+cefr: "A1"
+order: 2015
+title: "Como, bebo, quiero: глаголы на -er и -ir"
+explanation:
+  ru: |
+    Глаголы на **-er** и **-ir** спрягаются почти одинаково: у них окончания с **-e-**, а не с **-a-**, как у hablar.
+
+    **comer** (есть) — так же beber, aprender, leer:
+    - com**o**, com**es**, com**e**
+    - com**emos**, com**éis**, com**en**
+
+    **vivir** (жить) — так же escribir:
+    - viv**o**, viv**es**, viv**e**
+    - viv**imos**, viv**ís**, viv**en**
+
+    Разница только в «мы» и «вы»: *comemos, coméis* — но *vivimos, vivís*.
+
+    **querer** (хотеть) — окончания как у comer, но под ударением **e** в корне становится **ie**:
+    - qu**ie**ro, qu**ie**res, qu**ie**re
+    - queremos, queréis, qu**ie**ren
+
+    В кафе так и заказывают: *Quiero un café, por favor.* — Мне кофе, пожалуйста. Вежливее: *Quisiera un café.* — Я бы хотел кофе.
+    После *querer* может стоять инфинитив: *Quiero comer.* — Я хочу есть.
+comparison:
+  ru: |
+    *Tomar* в кафе — это и «есть», и «пить», как русское «что будешь?»: *¿Qué quieres tomar?* — Что ты будешь?
+examples:
+- text: "¿Comes carne?"
+  translation: "Ты ешь мясо?"
+  source: "tatoeba:1560351"
+- text: "Bebo café."
+  translation: "Я пью кофе."
+  source: "tatoeba:2252749"
+- text: "Comemos manzanas."
+  translation: "Мы едим яблоки."
+  source: "tatoeba:12939394"
+- text: "Quiero un café."
+  translation: "Я хочу кофе."
+  source: "tatoeba:2295338"
+- text: "¿Quieres un té?"
+  translation: "Хочешь чай?"
+  source: "tatoeba:1825546"
+exercises:
+- type: "cloze"
+  text: "Yo no ___ carne."
+  answer: "como"
+  hint: "comer"
+  translation: "Я не ем мясо."
+- type: "cloze"
+  text: "¿Tú ___ café?"
+  answer: "bebes"
+  hint: "beber"
+  translation: "Ты пьёшь кофе?"
+- type: "cloze"
+  text: "Nosotros ___ en casa."
+  answer: "comemos"
+  hint: "comer"
+  translation: "Мы едим дома."
+- type: "cloze"
+  text: "Mis hijos ___ español."
+  answer: "aprenden"
+  hint: "aprender"
+  translation: "Мои дети учат испанский."
+- type: "cloze"
+  text: "Vosotros ___ en Madrid."
+  answer: "vivís"
+  hint: "vivir"
+  translation: "Вы живёте в Мадриде."
+- type: "cloze"
+  text: "Nosotros ___ en español."
+  answer: "escribimos"
+  hint: "escribir"
+  translation: "Мы пишем по-испански."
+- type: "cloze"
+  text: "___ un té, por favor."
+  answer: "Quiero"
+  hint: "querer (yo)"
+  translation: "Мне чай, пожалуйста."
+- type: "cloze"
+  text: "¿Qué ___ tomar ustedes?"
+  answer: "quieren"
+  hint: "querer (ustedes)"
+  translation: "Что вы будете (заказывать)?"

@@ -1,0 +1,87 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2017"
+cefr: "A1"
+order: 2017
+title: "¿Qué hora es? Время и дни недели"
+explanation:
+  ru: |
+    **¿Qué hora es?** — Который час?
+    - *Es la una.* — Час. (только про час — **es la**)
+    - *Son las dos, son las tres…* — Два, три… (все остальные — **son las**)
+
+    Минуты после часа — через **y**, до следующего часа — через **menos**:
+    - *Son las tres y diez.* — 3:10. *y cuarto* — 3:15, *y media* — 3:30
+    - *Son las cuatro menos cuarto.* — 3:45 (без четверти четыре). *menos diez* — 3:50
+    - *Son las tres en punto.* — Ровно три.
+
+    **В** котором часу — **a**: *¿A qué hora…?* — *a la una, a las ocho.*
+    Утро, день, вечер с точным временем — **de**: *a las ocho de la mañana, a las cinco de la tarde, a las diez de la noche*.
+    Без времени — **por**: *por la mañana, por la tarde, por la noche*. В 12 часов дня — *a mediodía*.
+
+    **Дни недели** пишутся с маленькой буквы, мужского рода: *lunes, martes, miércoles, jueves, viernes, sábado, domingo*.
+    - *el lunes* — в понедельник (без предлога!)
+    - *los lunes* — по понедельникам
+    - *Hoy es lunes.* — Сегодня понедельник. (без артикля)
+comparison:
+  ru: |
+    *Menos cuarto* — как русское «без четверти»: называют следующий час. А *y media* — уже прошедший: *las tres y media* — половина четвёртого.
+examples:
+- text: "\"¿Qué hora es?\" \"Son las tres y veinte.\""
+  translation: "\"Сколько времени?\" - \"Три двадцать\"."
+  source: "tatoeba:562120"
+- text: "Es la una."
+  translation: "Сейчас один час."
+  source: "tatoeba:875816"
+- text: "Son las nueve menos diez."
+  translation: "Сейчас без десяти девять."
+  source: "tatoeba:456178"
+- text: "Son las ocho de la mañana."
+  translation: "Сейчас восемь утра."
+  source: "tatoeba:728893"
+- text: "Trabajo los domingos."
+  translation: "Я работаю по воскресеньям."
+  source: "tatoeba:2225127"
+exercises:
+- type: "cloze"
+  text: "___ la una."
+  answer: "Es"
+  hint: "ser"
+  translation: "Сейчас час."
+- type: "cloze"
+  text: "___ las cinco."
+  answer: "Son"
+  hint: "ser"
+  translation: "Сейчас пять часов."
+- type: "cloze"
+  text: "Son las tres y ___."
+  answer: "media"
+  hint: "30 минут"
+  translation: "Сейчас половина четвёртого."
+- type: "cloze"
+  text: "Son las ocho menos ___."
+  answer: "cuarto"
+  hint: "15 минут"
+  translation: "Сейчас без четверти восемь."
+- type: "cloze"
+  text: "Ceno ___ las nueve."
+  answer: "a"
+  hint: "в (о времени)"
+  translation: "Я ужинаю в девять."
+- type: "cloze"
+  text: "Desayuno a las siete de la ___."
+  answer: "mañana"
+  hint: "утро"
+  translation: "Я завтракаю в семь утра."
+- type: "cloze"
+  text: "Trabajo ___ lunes."
+  answer: "los"
+  hint: "по понедельникам"
+  translation: "Я работаю по понедельникам."
+- type: "cloze"
+  text: "¿___ qué hora comes?"
+  answer: "A"
+  hint: "во сколько"
+  translation: "Во сколько ты обедаешь?"

@@ -1,0 +1,81 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2016"
+cefr: "A1"
+order: 2016
+title: "Me gusta, me gustan: что мне нравится"
+explanation:
+  ru: |
+    **gustar** устроен как русское «нравиться»: кому — **me, te, le…**, а что нравится — это подлежащее.
+    - *Me gusta el café.* — Мне нравится кофе. (одна вещь → **gusta**)
+    - *Me gustan las manzanas.* — Мне нравятся яблоки. (много → **gustan**)
+    - *Me gusta comer.* — Мне нравится есть. (с инфинитивом → **gusta**)
+
+    Кому: **me** (мне), **te** (тебе), **le** (ему, ей, вам — usted), **nos** (нам), **os** (вам — vosotros), **les** (им, вам — ustedes).
+
+    Перед существительным нужен артикль: *Me gusta **el** té* (не «me gusta té»).
+    «Не» — перед *me, te…*: *No me gusta la leche.* Вопрос: *¿Te gusta el queso?*
+
+    Чтобы подчеркнуть или уточнить «кому», добавляют *a mí, a ti, a él, a ella…* или имя: *A Ana le gusta el té.*
+    Отсюда короткие ответы:
+    - *— Me gusta el pan. — **A mí también.*** — Мне тоже.
+    - *— No me gusta la cerveza. — **A mí tampoco.*** — Мне тоже нет.
+comparison:
+  ru: |
+    По-русски часто говорят «я люблю кофе» — по-испански это *me gusta el café*, а не «yo gusto». *Yo también / yo tampoco* — ответ на обычный глагол (*— Bebo té. — Yo también.*), а на *me gusta* отвечают *a mí también / a mí tampoco*.
+examples:
+- text: "Me gusta el té."
+  translation: "Я люблю чай."
+  source: "tatoeba:613092"
+- text: "¿Te gustan las manzanas?"
+  translation: "Яблоки любишь?"
+  source: "tatoeba:545896"
+- text: "No me gusta la leche."
+  translation: "Мне не нравится молоко."
+  source: "tatoeba:10205525"
+- text: "Me gusta comer pan con queso."
+  translation: "Я люблю есть хлеб с сыром."
+  source: "tatoeba:4991791"
+exercises:
+- type: "cloze"
+  text: "Me ___ el café."
+  answer: "gusta"
+  hint: "gustar"
+  translation: "Мне нравится кофе."
+- type: "cloze"
+  text: "Me ___ las manzanas."
+  answer: "gustan"
+  hint: "gustar"
+  translation: "Мне нравятся яблоки."
+- type: "cloze"
+  text: "¿Te ___ el pescado?"
+  answer: "gusta"
+  hint: "gustar"
+  translation: "Тебе нравится рыба?"
+- type: "cloze"
+  text: "No ___ gusta la cerveza."
+  answer: "me"
+  hint: "мне"
+  translation: "Мне не нравится пиво."
+- type: "cloze"
+  text: "A mi madre ___ gusta el té."
+  answer: "le"
+  hint: "ей"
+  translation: "Моей маме нравится чай."
+- type: "cloze"
+  text: "___ gusta comer en casa."
+  answer: "Nos"
+  hint: "нам"
+  translation: "Нам нравится есть дома."
+- type: "cloze"
+  text: "— Me gusta el pan. — A mí ___."
+  answer: "también"
+  hint: "тоже"
+  translation: "— Я люблю хлеб. — Я тоже."
+- type: "cloze"
+  text: "— No me gusta la leche. — A mí ___."
+  answer: "tampoco"
+  hint: "тоже не"
+  translation: "— Я не люблю молоко. — Я тоже."
