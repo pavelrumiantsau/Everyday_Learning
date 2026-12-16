@@ -1,0 +1,84 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2042"
+cefr: "A2"
+order: 2042
+title: "Estaba en el metro cuando…: фон (imperfecto) и событие (indefinido)"
+explanation:
+  ru: |
+    В рассказе о прошлом два времени работают вместе:
+    - **imperfecto — фон, обстановка**: где я был, что происходило, какая была погода, что было вокруг (по-русски обычно несовершенный вид: *был, шёл, стоял*)
+    - **indefinido — событие**: что случилось (по-русски обычно совершенный вид: *украли, позвонил, сломался*)
+
+    - *Estaba en el metro cuando me robaron la cartera.* — Я был в метро, когда у меня украли кошелёк.
+    - *Llovía y no tenía paraguas.* — Шёл дождь, а у меня не было зонта. (всё — фон)
+    - *Estaba comiendo cuando llegó Ana.* — Я ел, когда пришла Ана. (*estaba* + *-ando / -iendo* — «был занят чем-то»)
+
+    Спросите себя: «что было вокруг?» → imperfecto; «что случилось?» → indefinido.
+
+    **Рассказ о проблеме:**
+    *Ayer volvía a casa en metro. Había mucha gente. Cuando llegué a casa, vi que no tenía la cartera. Fui a la policía.* — Вчера я возвращался домой на метро. Было много народу. Когда я пришёл домой, я увидел, что у меня нет кошелька. Я пошёл в полицию.
+
+    **Если это случилось сегодня** — в Испании обычно pretérito perfecto: *Me han robado la cartera.* — У меня (только что) украли кошелёк. *Se ha roto la ducha.* — Душ сломался.
+comparison:
+  ru: |
+    Русский вид помогает, но не всегда. «Я жил в Мадриде пять лет» (и уехал; срок назван) — indefinido: *Viví en Madrid cinco años.* А фон для события — imperfecto: *Vivía en Madrid cuando conocí a Ana.* — Я жил в Мадриде, когда познакомился с Аной.
+examples:
+- text: "Estaba en el baño cuando el teléfono sonó."
+  translation: "Я был в ванной, когда зазвонил телефон."
+  source: "tatoeba:963242"
+- text: "Estaba comiendo cuando sonó el teléfono."
+  translation: "Я ел, когда зазвонил телефон."
+  source: "tatoeba:625817"
+- text: "Estaba lloviendo cuando tomé el autobús."
+  translation: "Когда я садился в автобус, шёл дождь."
+  source: "tatoeba:456162"
+- text: "Ya era de noche cuando llegué a casa."
+  translation: "Когда я вернулся домой, была уже ночь."
+  source: "tatoeba:6889112"
+- text: "Estaba viendo la televisión cuando llegó."
+  translation: "Я смотрел телевизор, когда он пришёл."
+  source: "tatoeba:1127827"
+exercises:
+- type: "cloze"
+  text: "___ en el metro cuando me robaron la cartera."
+  answer: "Estaba"
+  hint: "estar, yo"
+  translation: "Я был в метро, когда у меня украли кошелёк."
+- type: "cloze"
+  text: "Estaba en casa cuando ___ mi madre."
+  answer: "llamó"
+  hint: "llamar, ella"
+  translation: "Я был дома, когда позвонила мама."
+- type: "cloze"
+  text: "___ y no tenía paraguas."
+  answer: "Llovía"
+  hint: "llover"
+  translation: "Шёл дождь, а у меня не было зонта."
+- type: "cloze"
+  text: "Cuando llegué, la tienda ya ___ cerrada."
+  answer: "estaba"
+  hint: "estar"
+  translation: "Когда я пришёл, магазин уже был закрыт."
+- type: "cloze"
+  text: "Ayer ___ al cajero, pero no funcionaba."
+  answer: "fui"
+  hint: "ir, yo"
+  translation: "Вчера я пошёл к банкомату, но он не работал."
+- type: "cloze"
+  text: "El ascensor no ___ y subimos a pie."
+  answer: "funcionaba"
+  hint: "funcionar"
+  translation: "Лифт не работал, и мы поднялись пешком."
+- type: "cloze"
+  text: "Hacía frío porque no ___ calefacción."
+  answer: "había"
+  hint: "hay → прошедшее"
+  translation: "Было холодно, потому что не было отопления."
+- type: "cloze"
+  text: "Hoy ___ perdido las llaves."
+  answer: "he"
+  hint: "haber, yo"
+  translation: "Сегодня я потерял ключи."

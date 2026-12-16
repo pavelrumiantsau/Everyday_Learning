@@ -207,4 +207,14 @@ units:
       - "Рассказываю о детстве и привычках: cuando era niño, vivía en…, jugaba…, iba…"
       - "Описываю людей и места в прошлом: mi abuela era…, la casa tenía…, había…; говорю возраст: cuando tenía diez años"
       - "Сравниваю antes и ahora: antes vivía en un pueblo, ahora vivo en Madrid; ya no…"
-  - { id: es-u20, stage: A2, title: "Услуги, звонки, проблемы", can_do: ["Вежливо прошу: ¿podría…?, quería…; le / les", "Рассказываю, что случилось: фон (imperfecto) и событие (indefinido)"] }
+  - id: es-u20
+    stage: A2
+    title: "Услуги, звонки, проблемы"
+    lessons: [es-g-2041, es-g-2042]
+    phrases: [es-p-6850, es-p-6851, es-p-6852, es-p-6853, es-p-6854, es-p-6855, es-p-6856, es-p-6857]
+    words: [es-w-0114, es-w-0054, es-w-0051, es-w-2326, es-w-2345, es-w-6850, es-w-1984, es-w-1121, es-w-2103, es-w-0293, es-w-0335, es-w-0560, es-w-0362, es-w-2101, es-w-2086, es-w-2201, es-w-2166, es-w-2010, es-w-0264, es-w-0248, es-w-2008, es-w-1437, es-w-0713, es-w-0697, es-w-6853, es-w-1026, es-w-6852, es-w-0365, es-w-1716, es-w-0395, es-w-0444, es-w-1862, es-w-1008, es-w-0881, es-w-0586, es-w-6851, es-w-2062, es-w-0457, es-w-1041, es-w-1043, es-w-1997]
+    can_do:
+      - "Вежливо прошу о помощи и услуге: ¿Me puede ayudar?, ¿Podría…?, Quería…, ¿Le importa…?"
+      - "Говорю, кому: le doy, les escribo — и понимаю le / les в чужой речи"
+      - "Объясняю проблему: no funciona, está roto, he perdido…, me han robado…; понимаю «Se ha equivocado de número»"
+      - "Рассказываю, что случилось: фон (estaba, llovía, había) и событие (me robaron, llegué)"

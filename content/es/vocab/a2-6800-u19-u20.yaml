@@ -115,3 +115,135 @@
     - { text: "El perro está en el patio.", translation: "Собака во дворе.", source: "tatoeba:5227163" }
     - { text: "Helen está jugando en el patio.", translation: "Хелен играет во дворе.", source: "tatoeba:1259781" }
     - { text: "La ventana da al patio.", translation: "Окно выходит во двор.", source: "tatoeba:600936" }
+
+# --- es-u20 Услуги, звонки, проблемы ---
+- id: es-p-6850
+  type: phrase
+  cefr: A2
+  text: "¿Me puede ayudar?"
+  pos: phrase
+  meaning: { ru: "Вы можете мне помочь?" }
+  note: { ru: "puede — на «вы» (usted); на «ты» — ¿Me puedes ayudar? Ещё вежливее — ¿Me podría ayudar? — Не могли бы вы мне помочь? me можно поставить и в конец: ¿Puede ayudarme?" }
+  examples:
+    - { text: "Me he perdido. ¿Me puede ayudar, por favor?", translation: "Простите, вы можете мне помочь? Я заблудился.", source: "tatoeba:436400" }
+    - { text: "¿Me puedes ayudar?", translation: "Ты можешь мне помочь?", source: "tatoeba:1666854" }
+    - { text: "¿Me puedes ayudar con esto?", translation: "Ты можешь мне с этим помочь?", source: "tatoeba:3523677" }
+- id: es-p-6851
+  type: phrase
+  cefr: A2
+  text: "¿Podría…?"
+  pos: phrase
+  meaning: { ru: "Не могли бы вы…? (вежливая просьба)" }
+  note: { ru: "podría — «мог бы» (от poder), дальше инфинитив: ¿Podría repetir? — Не могли бы вы повторить? ¿Me podría decir…? — Не подскажете…? На «ты» — ¿Podrías…? Та же форма значит и «я мог бы»: ¿Podría usar su teléfono? — Можно мне воспользоваться вашим телефоном?" }
+  examples:
+    - { text: "¿Podría usted ayudarme?", translation: "Вы могли бы помочь мне?", source: "tatoeba:570551" }
+    - { text: "¿Podría usar su teléfono?", translation: "Могу я воспользоваться вашим телефоном?", source: "tatoeba:340546" }
+    - { text: "¿Podrías apagar la luz?", translation: "Ты не мог бы выключить свет?", source: "tatoeba:3150282" }
+- id: es-p-6852
+  type: phrase
+  cefr: A2
+  text: "Quería…"
+  pos: phrase
+  meaning: { ru: "Я хотел(а) бы… (вежливо)" }
+  note: { ru: "в магазине, гостинице, банке: Quería una habitación para dos noches. — Мне нужен номер на две ночи. Quería cambiar este jersey. Это imperfecto от querer, но значит не прошлое, а вежливость — мягче, чем quiero. Так же quisiera: Quisiera un café" }
+  examples:
+    - { text: "Quería preguntarte una cosa.", translation: "Я хотел спросить у тебя кое-что.", source: "tatoeba:3346068" }
+    - { text: "Quería pedir perdón.", translation: "Я хотел попросить прощения.", source: "tatoeba:7726704" }
+    - { text: "Quería hablar contigo.", translation: "Я хотел с тобой поговорить.", source: "tatoeba:3236354" }
+- id: es-p-6853
+  type: phrase
+  cefr: A2
+  text: "No funciona."
+  pos: phrase
+  meaning: { ru: "Не работает." }
+  note: { ru: "о технике, приборах, кранах: La ducha no funciona. — Душ не работает. Несколько вещей — No funcionan. Человек «работает» — trabaja" }
+  examples:
+    - { text: "La ducha no funciona.", translation: "Душ не работает.", source: "tatoeba:1000049" }
+    - { text: "Mi móvil no funciona.", translation: "У меня мобильный не работает.", source: "tatoeba:962972" }
+    - { text: "La tele no funciona.", translation: "Телик не работает.", source: "tatoeba:1928806" }
+- id: es-p-6854
+  type: phrase
+  cefr: A2
+  text: "¿Qué le ha pasado?"
+  pos: phrase
+  meaning: { ru: "Что с вами (с ним, с ней) случилось?" }
+  note: { ru: "le — ему, ей, вам (usted). На «ты» — ¿Qué te ha pasado? Просто «Что случилось?» — ¿Qué ha pasado? С кем — a: ¿Qué le ha pasado a Ana? — Что случилось с Аной?" }
+  examples:
+    - { text: "¿Qué le ha pasado a Tom?", translation: "Что случилось с Томом?", source: "tatoeba:4317948" }
+    - { text: "¿Qué le ha pasado a tu ojo?", translation: "Что случилось с твоим глазом?", source: "tatoeba:4121186" }
+    - { text: "¿Qué ha pasado?", translation: "Что случилось?", source: "tatoeba:477219" }
+- id: es-p-6855
+  type: phrase
+  cefr: A2
+  text: "Me han robado…"
+  pos: phrase
+  meaning: { ru: "У меня украли…" }
+  note: { ru: "кто украл, неизвестно — форма ellos: Me han robado la cartera. — У меня украли кошелёк. У него, у неё — Le han robado… В рассказе о прошлом — indefinido: Ayer me robaron el móvil en el metro" }
+  examples:
+    - { text: "A ella le han robado el móvil.", translation: "У неё украли мобильный.", source: "tatoeba:10082637" }
+    - { text: "A Tom le han robado la guitarra.", translation: "У Тома украли гитару.", source: "tatoeba:3295155" }
+    - { text: "Alguien me ha robado el pasaporte.", translation: "Кто-то украл у меня паспорт.", source: "tatoeba:2031468" }
+- id: es-p-6856
+  type: phrase
+  cefr: A2
+  text: "He perdido…"
+  pos: phrase
+  meaning: { ru: "Я потерял(а)…" }
+  note: { ru: "pretérito perfecto от perder (тема «Путешествия»): He perdido las llaves. — Я потерял ключи. Заблудиться — perderse: Me he perdido. — Я заблудился" }
+  examples:
+    - { text: "He perdido la llave.", translation: "Я потерял ключ.", source: "tatoeba:330654" }
+    - { text: "He perdido mi móvil.", translation: "Я потерял свой мобильный телефон.", source: "tatoeba:2702911" }
+    - { text: "He perdido mis gafas.", translation: "Я очки потерял.", source: "tatoeba:499628" }
+- id: es-p-6857
+  type: phrase
+  cefr: A2
+  text: "Se ha equivocado de número."
+  pos: phrase
+  meaning: { ru: "Вы ошиблись номером." }
+  note: { ru: "по телефону, на «вы»; на «ты» — Te has equivocado de número. equivocarse — ошибаться" }
+  examples:
+    - { text: "Lo siento, creo que se ha equivocado de número.", translation: "Мне жаль, думаю, вы ошиблись номером.", source: "tatoeba:865348" }
+- id: es-w-6850
+  type: word
+  cefr: A2
+  text: "avería"
+  pos: noun
+  gender: f
+  meaning: { ru: "поломка, неисправность (машины, техники)" }
+  note: { ru: "женский род: la avería. Сломанный (о машине, приборе) — averiado: El coche está averiado. В разговоре проще: Está roto. / No funciona" }
+  examples:
+    - { text: "La avería está en el motor.", translation: "Неисправность в двигателе.", source: "tatoeba:358579" }
+    - { text: "El mecánico arregló la avería sin demora.", translation: "Механик починил неисправность без промедления.", source: "tatoeba:2259350" }
+- id: es-w-6851
+  type: word
+  cefr: A2
+  text: "reclamación"
+  pos: noun
+  gender: f
+  meaning: { ru: "жалоба (официальная), претензия" }
+  note: { ru: "la hoja de reclamaciones — официальный бланк жалобы: в Испании его обязаны дать в магазине, кафе, гостинице. poner una reclamación — подать жалобу. Мн. ч. reclamaciones. Жаловаться — quejarse" }
+  examples:
+    - { text: "¿Me puede sacar la hoja de reclamaciones?", translation: "Вы можете достать мне жалобную книгу?", source: "tatoeba:1244115" }
+- id: es-w-6852
+  type: word
+  cefr: A2
+  text: "correos"
+  pos: noun
+  gender: m
+  meaning: { ru: "почта (почтовое отделение)" }
+  note: { ru: "в Испании почтовая служба называется Correos: ir a correos — пойти на почту; la oficina de correos — почтовое отделение. el correo — почта (письма); el correo electrónico — электронная почта" }
+  examples:
+    - { text: "Voy a la oficina de correos.", translation: "Я иду на почту.", source: "tatoeba:1684425" }
+    - { text: "Hay que ir a correos.", translation: "Надо пойти на почту.", source: "tatoeba:1105774" }
+    - { text: "La oficina de correos está cerrada.", translation: "Почтовое отделение закрыто.", source: "tatoeba:4081003" }
+- id: es-w-6853
+  type: word
+  cefr: A2
+  text: "cargador"
+  pos: noun
+  gender: m
+  meaning: { ru: "зарядка, зарядное устройство" }
+  note: { ru: "el cargador del móvil — зарядка для телефона. Телефон сел — Me he quedado sin batería" }
+  examples:
+    - { text: "No encuentro mi cargador.", translation: "Не могу найти свою зарядку.", source: "tatoeba:10743024" }
+    - { text: "Perdí el cargador de mi teléfono.", translation: "Я потерял зарядное устройство от своего телефона.", source: "tatoeba:1055969" }

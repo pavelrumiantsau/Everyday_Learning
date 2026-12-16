@@ -238,3 +238,23 @@ es-w-1643:  # dibujar
   presente: [dibujo, dibujas, dibuja, dibujamos, dibujáis, dibujan]
 es-w-0668:  # pintar
   presente: [pinto, pintas, pinta, pintamos, pintáis, pintan]
+es-w-0114:  # ayudar
+  presente: [ayudo, ayudas, ayuda, ayudamos, ayudáis, ayudan]
+es-w-2326:  # funcionar
+  presente: [funciono, funcionas, funciona, funcionamos, funcionáis, funcionan]
+es-w-1984:  # arreglar
+  presente: [arreglo, arreglas, arregla, arreglamos, arregláis, arreglan]
+es-w-0293:  # robar
+  presente: [robo, robas, roba, robamos, robáis, roban]
+es-w-0395:  # firmar
+  presente: [firmo, firmas, firma, firmamos, firmáis, firman]
+es-w-0881:  # cobrar
+  presente: [cobro, cobras, cobra, cobramos, cobráis, cobran]
+es-w-0586:  # devolver
+  presente: [devuelvo, devuelves, devuelve, devolvemos, devolvéis, devuelven]
+es-w-2062:  # quejarse
+  presente: [me quejo, te quejas, se queja, nos quejamos, os quejáis, se quejan]
+es-w-1041:  # equivocarse
+  presente: [me equivoco, te equivocas, se equivoca, nos equivocamos, os equivocáis, se equivocan]
+es-w-1043:  # preocuparse (Wiktionary table of preocupar + me/te/se/nos/os/se)
+  presente: [me preocupo, te preocupas, se preocupa, nos preocupamos, os preocupáis, se preocupan]
