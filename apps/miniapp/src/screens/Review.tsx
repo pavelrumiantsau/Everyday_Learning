@@ -3,6 +3,7 @@ import { useState } from "react";
 import { flushReviews, getQueue, recordReview, type QueueCard, type Rating } from "../api";
 import { Play } from "../Audio";
 import { ClozeReview } from "../features/Grammar";
+import { ConjReview } from "./ConjReview";
 import { FixReview } from "./FixReview";
 import { FLAG } from "../flags";
 import { Picture } from "../Picture";
@@ -65,6 +66,10 @@ export function Review({ initial, onDone }: { initial: QueueCard[]; onDone: () =
   if (card.kind === "cloze") {
     const position = `${index + 1} / ${cards.length}`;
     return <ClozeReview key={`${card.cardId}-${answered}`} card={card} position={position} progress={index / cards.length} onAnswer={(r) => void answer(r)} />;
+  }
+
+  if (card.kind.startsWith("conj-")) {
+    return <ConjReview key={`${card.cardId}-${answered}`} card={card} position={`${index + 1} / ${cards.length}`} progress={index / cards.length} onAnswer={(r) => void answer(r)} />;
   }
 
   const { item } = card;

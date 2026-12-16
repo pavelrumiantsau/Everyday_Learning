@@ -5,7 +5,7 @@ import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, relative as relativePath } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parse } from "yaml";
-import { Course, courseItemIds, esStressed, Exam, ItemFile, Lesson, ListeningFile, Milestones, ReadingText, Schedule, Sources, TaskFile, UkBlock, UkCheatSheet, type Exam as ExamT, type Item, type Listening, type Task, type UkCheatSheet as UkCheatSheetT } from "../packages/core/src/index.ts";
+import { Course, CONJ_TENSES, courseItemIds, esStressed, Exam, ItemFile, Lesson, ListeningFile, Milestones, ReadingText, Schedule, Sources, TaskFile, UkBlock, UkCheatSheet, type Exam as ExamT, type Item, type Listening, type Task, type UkCheatSheet as UkCheatSheetT } from "../packages/core/src/index.ts";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const checkOnly = process.argv.includes("--check");
@@ -46,10 +46,11 @@ const isUk = (rel: string) => rel.startsWith("content/uk/");
 const STRESS_FILE = "content/lt/stress.yaml";
 /** Russian meanings and notes for Spanish course words (docs/ES-PLAN.md §2), merged like the stress marks. */
 const ES_RU_FILE = "content/es/ru.yaml";
+const ES_CONJ_FILE = "content/es/conjugations.yaml";
 
 for (const file of yamlFiles(join(root, "content")).sort()) {
   const rel = relative(root, file);
-  if (isGrammar(rel) || isReading(rel) || isCourse(rel) || isTasks(rel) || isListening(rel) || isExam(rel) || isUk(rel) || rel === STRESS_FILE || rel === ES_RU_FILE) continue; // see below
+  if (isGrammar(rel) || isReading(rel) || isCourse(rel) || isTasks(rel) || isListening(rel) || isExam(rel) || isUk(rel) || rel === STRESS_FILE || rel === ES_RU_FILE || rel === ES_CONJ_FILE) continue; // see below
   const result = ItemFile.safeParse(parse(readFileSync(file, "utf8")));
   if (!result.success) {
     for (const issue of result.error.issues) errors.push(`${rel}: [${issue.path.join(".")}] ${issue.message}`);
@@ -293,6 +294,25 @@ function loadCourse(file: string, expectedId: Course["id"]): Course | null {
 }
 const course = loadCourse("content/lt/course/foundation.yaml", "lt-foundation");
 const esCourse = loadCourse("content/es/course/basics.yaml", "es-basics");
+// Conjugation tables of Spanish course verbs (content/es/conjugations.yaml, from Wiktionary via scripts/es-conj.py).
+if (esCourse) {
+  const byId = new Map(items.map((i) => [i.id, i]));
+  const inCourse = new Set(courseItemIds(esCourse));
+  const tables = (parse(readFileSync(join(root, ES_CONJ_FILE), "utf8")) ?? {}) as Record<string, Record<string, unknown>>;
+  for (const [id, tenses] of Object.entries(tables)) {
+    const item = byId.get(id);
+    if (!item || item.pos !== "verb" || !inCourse.has(id)) {
+      errors.push(`${ES_CONJ_FILE}: ${id} is not a verb of the Spanish course`);
+      continue;
+    }
+    for (const [tense, forms] of Object.entries(tenses ?? {})) {
+      if (!(tense in CONJ_TENSES)) errors.push(`${ES_CONJ_FILE}: ${id}: unknown tense "${tense}" (${Object.keys(CONJ_TENSES).join(", ")})`);
+      else if (!Array.isArray(forms) || forms.length !== 6 || !forms.every((f) => typeof f === "string" && f.trim())) errors.push(`${ES_CONJ_FILE}: ${id}.${tense} needs 6 forms`);
+      else (item.conj ??= {})[tense] = forms.map((f: string) => f.normalize("NFC"));
+    }
+  }
+}
+
 // Spanish course words show their stress (underlined vowel, packages/core/src/es-stress.ts) — the learner is a beginner.
 if (esCourse) {
   const byId = new Map(items.map((i) => [i.id, i]));

@@ -2,10 +2,11 @@
 // (docs/ES-PLAN.md) — units with progress, a unit page (can-do list, words, lessons, texts, listening, tasks, mock exams),
 // a 10-question unit check and «Я это знаю». A course the learner doesn't follow is hidden (GET /api/course → 404).
 import { useEffect, useMemo, useState } from "react";
-import { getCourse, getListening, type CourseLang, getUnit, markUnitKnown, saveUnitCheck, startTask, type CourseOverview, type ListeningItem, type UnitDetail } from "../api";
+import { getConjVerbs, getCourse, getListening, type ConjVerb, type CourseLang, getUnit, markUnitKnown, saveUnitCheck, startTask, type CourseOverview, type ListeningItem, type UnitDetail } from "../api";
 import type { MiniFeature } from "../features";
 import { haptic, tg } from "../telegram";
 import { ExamScreen } from "./Exam";
+import { ConjDrill } from "../screens/ConjReview";
 
 const STAGE: Record<string, string> = { sounds: "Звуки и буквы", A1: "Уровень A1", A2: "Уровень A2", exam: "Экзамен" };
 
@@ -43,8 +44,15 @@ function Screen({ close }: { close: () => void }) {
   const [unitId, setUnitId] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [lang] = useState<CourseLang>(openLang);
+  const [verbs, setVerbs] = useState<ConjVerb[]>([]);
+  const [drill, setDrill] = useState(false);
   const reload = () => getCourse(lang).then(setCourse, (e) => setError(String(e)));
-  useEffect(() => void reload(), []);
+  useEffect(() => {
+    void reload();
+    if (lang === "es") getConjVerbs().then(setVerbs, () => setVerbs([]));
+  }, []);
+
+  if (drill) return <ConjDrill verbs={verbs} back={() => setDrill(false)} />;
 
   if (unitId) return <UnitScreen id={unitId} passPercent={course?.passPercent ?? 80} checkSize={course?.checkSize ?? 10} back={() => { setUnitId(null); void reload(); }} />;
   if (error) return <main className="screen center hint">{error}</main>;
@@ -58,6 +66,12 @@ function Screen({ close }: { close: () => void }) {
         <button className="link" onClick={close}>Закрыть</button>
       </div>
       <p className="hint small">{ABOUT[lang]} Юнит засчитан, когда всё выучено — или проверка юнита на {course.passPercent}%+.</p>
+      {verbs.length > 0 && (
+        <button className="secondary row" onClick={() => { haptic("tap"); setDrill(true); }}>
+          <span>🔁 Спряжение: 10 вопросов</span>
+          <span className="hint small">глаголы, которые уже встречались: {verbs.map((v) => v.text).join(", ")} · тренировка, повторения не меняются</span>
+        </button>
+      )}
       {stages.map((stage) => (
         <section key={stage} className="settings-block">
           <h2>{STAGE[stage] ?? stage}</h2>

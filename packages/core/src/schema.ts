@@ -52,6 +52,8 @@ export const Item = z
     gen: z.string().min(1).optional(),
     /** Plural-only noun (santykiai, duomenys): `gen` is then the genitive plural. */
     plural_only: z.boolean().optional(),
+    /** Spanish course verbs: conjugation tables, tense → [yo, tú, él, nosotros, vosotros, ellos] (content/es/conjugations.yaml, merged at build). */
+    conj: z.record(z.string(), z.array(z.string().min(1)).length(6)).optional(),
     meaning: Localized,
     note: Localized.optional(),
     examples: z.array(Example).default([]),
