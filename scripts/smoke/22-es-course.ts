@@ -55,6 +55,11 @@ export default async function (t: Smoke) {
   await post("/reviews", { reviews: [{ id: `smoke-known-ok-${Date.now()}`, cardId: `${skipped}:recog`, rating: 3, reviewedAt: Date.now() }] });
   const again = (await get<{ cards: { cardId: string }[] }>("/queue?limit=200")).cards.some((c) => c.cardId === `${skipped}:recog`);
   check(!again, "after «Помню» the spot-checked word leaves the queue, and no second check comes the same day");
+  // «🎧 Напиши, что слышишь»: a course phrase whose meaning is known gets a dictation card (Mini App only).
+  if (skipped.startsWith("es-p-")) {
+    const dict = (await get<{ cards: { cardId: string; kind: string }[] }>("/queue?limit=200")).cards.find((c) => c.cardId === `${skipped}:dict`);
+    check(dict?.kind === "dict", `known phrase ${skipped} → «🎧 Напиши, что слышишь» card (${dict?.cardId ?? "none"})`);
+  }
 
   // Unit practice (ES-PLAN P6): «✍️ Напиши 3–5 предложений» → AI feedback (fake AI here), mistakes saved, unit words found.
   check((await post("/course/units/es-u01/practice", { text: "Hola" })).status === 400, "unit practice: a too short text → 400");

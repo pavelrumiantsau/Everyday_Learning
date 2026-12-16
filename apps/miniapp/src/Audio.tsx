@@ -47,7 +47,7 @@ function stopSpeech() {
   synth?.cancel();
 }
 
-function speak(text: string, lang: string) {
+function speak(text: string, lang: string, rate = 0.85) {
   if (!synth) return;
   current?.pause();
   synth.cancel();
@@ -55,8 +55,21 @@ function speak(text: string, lang: string) {
   u.lang = SPEECH[lang]!;
   const voice = voiceFor(lang);
   if (voice) u.voice = voice;
-  u.rate = 0.85; // a little slower for a beginner
+  u.rate = rate; // 0.85: a little slower for a beginner
   synth.speak(u);
+}
+
+/** For «🎧 Напиши, что слышишь»: says `text` with the device voice (Spanish); false when the device has no such voice. */
+export function say(text: string, lang: string, slow = false): boolean {
+  if (!canSpeak(lang)) return false;
+  speak(text, lang, slow ? 0.6 : 0.85);
+  return true;
+}
+
+/** True when the device can speak `lang`; re-renders when the voice list arrives. */
+export function useCanSpeak(lang: string): boolean {
+  useVoices();
+  return canSpeak(lang);
 }
 
 /** Re-renders when the device's voice list arrives (it loads asynchronously). */
