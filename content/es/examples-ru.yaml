@@ -1675,7 +1675,6 @@ es-w-2004:  # largo
   - { text: "¡Qué vuelo tan largo!", translation: "Какой долгий полёт!", source: "tatoeba:2869495" }
 es-w-0303:  # corto
   - { text: "Tiene el pelo corto.", translation: "У неё короткие волосы.", source: "tatoeba:2210040" }
-  - { text: "Su pelo está corto.", translation: "Его волосы короткие.", source: "tatoeba:6795697" }
 es-w-0040:  # mejor
   - { text: "Yo soy el mejor.", translation: "Я самый лучший.", source: "tatoeba:1316000" }
   - { text: "Mejor él que yo.", translation: "Лучше он, чем я.", source: "tatoeba:2388725" }
@@ -1710,7 +1709,7 @@ es-w-0196:  # calor
   - { text: "Hace calor hoy, ¿no?", translation: "Жарко сегодня, правда?", source: "tatoeba:817004" }
   - { text: "¿Tú no tienes calor?", translation: "Тебе не жарко?", source: "tatoeba:4487590" }
 es-w-0229:  # sol
-  - { text: "El sol es rojo.", translation: "Солнце красное.", source: "tatoeba:1185872" }
+  - { text: "Hoy hace sol.", translation: "Сегодня солнечно.", source: "tatoeba:571877" }
 es-w-0219:  # viento
   - { text: "No hay viento hoy.", translation: "Сегодня нет ветра.", source: "tatoeba:5074306" }
   - { text: "Hoy no hace viento.", translation: "Сегодня безветренно.", source: "tatoeba:1201879" }
@@ -1739,7 +1738,6 @@ es-w-2259:  # nublado
 es-w-0953:  # niebla
   - { text: "La niebla no levanta.", translation: "Туман не поднимается.", source: "tatoeba:6711446" }
   - { text: "A esta hora ya no hay niebla.", translation: "В это время уже нет тумана.", source: "tatoeba:6692059" }
-  - { text: "Se mantiene la niebla.", translation: "Туман стоит.", source: "tatoeba:6711445" }
 es-w-2150:  # cielo
   - { text: "El cielo es azul.", translation: "Небо синее.", source: "tatoeba:539388" }
   - { text: "¿Ves el cielo?", translation: "Видишь небо?", source: "tatoeba:6028349" }
