@@ -118,6 +118,7 @@ units:
     stage: A1
     title: "Город и дорога"
     lessons: [es-g-2021, es-g-2022]
+    texts: [es-r-2010]
     phrases: [es-p-6310, es-p-6311, es-p-6312, es-p-2240, es-p-6313, es-p-6314, es-p-6315]
     words: [es-w-0041, es-w-2120, es-w-0559, es-w-0172, es-w-1274, es-w-0867, es-w-0250, es-w-0513, es-w-0179, es-w-1276, es-w-1277, es-w-0217, es-w-0490, es-w-0358, es-w-2235, es-w-0221, es-w-0527, es-w-0205, es-w-0542, es-w-2229, es-w-0345, es-w-2160, es-w-1779, es-w-1280, es-w-0165, es-w-1240, es-w-0948, es-w-0430, es-w-2241, es-w-1194, es-w-1195, es-w-1220, es-w-1229, es-w-0043, es-w-0297, es-w-0961, es-w-0279, es-w-0100, es-w-0228]
     can_do:
