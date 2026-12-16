@@ -258,3 +258,88 @@
       answer: 0
       translation: "— Пабло можно? — Да, но он сейчас в душе."
       why: "ahora mismo — прямо сейчас → estar + герундий"
+- id: "es-c-04"
+  title: "He comido или comí?"
+  unit: "es-u17"
+  rule: "В Испании: время ещё не закончилось (hoy, esta mañana, esta semana, este año) или опыт (ya, todavía no, nunca, alguna vez) → he comido. Время закончилось (ayer, anoche, el sábado, la semana pasada, el año pasado, en 2010, hace dos días) → comí."
+  items:
+    - text: "Esta mañana ___ un café con Ana."
+      options: ["he tomado", "tomé"]
+      answer: 0
+      translation: "Сегодня утром я выпил кофе с Аной."
+      why: "esta mañana — сегодня, день не закончился → he tomado"
+    - text: "Anoche ___ con mis amigos."
+      options: ["cené", "he cenado"]
+      answer: 0
+      translation: "Вчера вечером я ужинал с друзьями."
+      why: "anoche — вчера, время закончилось → cené"
+    - text: "¿___ alguna vez en avión?"
+      options: ["Viajaste", "Has viajado"]
+      answer: 1
+      translation: "Ты когда-нибудь летал на самолёте?"
+      why: "alguna vez — опыт → has viajado"
+    - text: "El verano pasado ___ a Italia."
+      options: ["fui", "he ido"]
+      answer: 0
+      translation: "Прошлым летом я ездил в Италию."
+      why: "el verano pasado — время закончилось → fui"
+    - text: "Todavía no ___ la maleta."
+      options: ["hice", "he hecho"]
+      answer: 1
+      translation: "Я ещё не собрал чемодан."
+      why: "todavía no — ещё не, опыт → he hecho"
+    - text: "En 2019 mis padres ___ un piso en Valencia."
+      options: ["compraron", "han comprado"]
+      answer: 0
+      translation: "В 2019 году мои родители купили квартиру в Валенсии."
+      why: "en 2019 — время закончилось → compraron"
+    - text: "Este año ___ a Madrid tres veces."
+      options: ["fui", "he ido"]
+      answer: 1
+      translation: "В этом году я три раза ездил в Мадрид."
+      why: "este año — год ещё идёт → he ido"
+    - text: "Ayer el tren ___ tarde."
+      options: ["llegó", "ha llegado"]
+      answer: 0
+      translation: "Вчера поезд опоздал."
+      why: "ayer — время закончилось → llegó"
+    - text: "Ya ___ los platos."
+      options: ["fregué", "he fregado"]
+      answer: 1
+      translation: "Я уже помыл посуду."
+      why: "ya — уже → he fregado"
+    - text: "La semana pasada ___ en casa de mi abuela."
+      options: ["estuve", "he estado"]
+      answer: 0
+      translation: "На прошлой неделе я был у бабушки."
+      why: "la semana pasada — время закончилось → estuve"
+    - text: "Nunca ___ al tenis."
+      options: ["jugué", "he jugado"]
+      answer: 1
+      translation: "Я никогда не играл в теннис."
+      why: "nunca — опыт → he jugado"
+    - text: "El sábado ___ la casa."
+      options: ["he limpiado", "limpié"]
+      answer: 1
+      translation: "В субботу я убирался дома."
+      why: "el sábado — прошедший день → limpié"
+    - text: "Hoy ___ mucho dinero."
+      options: ["he gastado", "gasté"]
+      answer: 0
+      translation: "Сегодня я потратил много денег."
+      why: "hoy — день не закончился → he gastado"
+    - text: "Hace dos días ___ un regalo de mi hermana."
+      options: ["he recibido", "recibí"]
+      answer: 1
+      translation: "Два дня назад я получил подарок от сестры."
+      why: "hace dos días — время закончилось → recibí"
+    - text: "¿Qué ___ esta mañana?"
+      options: ["hiciste", "has hecho"]
+      answer: 1
+      translation: "Что ты делал сегодня утром?"
+      why: "esta mañana — сегодня → has hecho"
+    - text: "Anteayer Pablo ___ a sus padres."
+      options: ["ha llamado", "llamó"]
+      answer: 1
+      translation: "Позавчера Пабло позвонил родителям."
+      why: "anteayer — время закончилось → llamó"
