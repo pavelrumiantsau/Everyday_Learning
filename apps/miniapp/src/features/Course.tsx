@@ -1,7 +1,7 @@
 // «Курс»: the Lithuanian foundation course of a personal copy (docs/EXTENSION-PLAN.md §6.3) and Spanish from the basics
 // (docs/ES-PLAN.md) — units with progress, a unit page (can-do list, words, lessons, texts, listening, tasks, mock exams),
 // a 10-question unit check and «Я это знаю». A course the learner doesn't follow is hidden (GET /api/course → 404).
-import { useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState } from "react";
 import { getConjVerbs, getCourse, getListening, type ConjVerb, type CourseLang, getUnit, markUnitKnown, practiseUnit, saveUnitCheck, startTask, type CourseOverview, type ListeningItem, type UnitDetail, type UnitPracticeResult } from "../api";
 import type { MiniFeature } from "../features";
 import { haptic, tg } from "../telegram";
@@ -47,6 +47,7 @@ function Screen({ close }: { close: () => void }) {
   const [lang] = useState<CourseLang>(openLang);
   const [verbs, setVerbs] = useState<ConjVerb[]>([]);
   const [drill, setDrill] = useState(false);
+  const [mixed, setMixed] = useState<string[] | null>(null); // unit ids of a «🔀 Смешанная проверка»
   const reload = () => getCourse(lang).then(setCourse, (e) => setError(String(e)));
   useEffect(() => {
     void reload();
@@ -54,12 +55,14 @@ function Screen({ close }: { close: () => void }) {
   }, []);
 
   if (drill) return <ConjDrill verbs={verbs} back={() => setDrill(false)} />;
+  if (mixed) return <MixedCheck ids={mixed} back={() => setMixed(null)} />;
 
   if (unitId) return <UnitScreen id={unitId} passPercent={course?.passPercent ?? 80} checkSize={course?.checkSize ?? 10} back={() => { setUnitId(null); void reload(); }} />;
   if (error) return <main className="screen center hint">{error}</main>;
   if (!course) return <main className="screen center hint">Загрузка…</main>;
 
   const stages = [...new Set(course.units.map((u) => u.stage))];
+  const currentAt = course.units.findIndex((u) => u.id === course.current);
   return (
     <main className="screen">
       <div className="top-line">
@@ -77,7 +80,8 @@ function Screen({ close }: { close: () => void }) {
         <section key={stage} className="settings-block">
           <h2>{STAGE[stage] ?? stage}</h2>
           {course.units.filter((u) => u.stage === stage).map((u) => (
-            <button key={u.id} className={`secondary ${u.id === course.current ? "active" : ""}`} onClick={() => { haptic("tap"); setUnitId(u.id); }}>
+            <Fragment key={u.id}>
+            <button className={`secondary ${u.id === course.current ? "active" : ""}`} onClick={() => { haptic("tap"); setUnitId(u.id); }}>
               <span>{u.progress.complete ? "✅ " : u.id === course.current ? "▶ " : ""}{u.title}</span>
               <span className="hint small">
                 {u.progress.words.total + u.progress.lessons.total + u.progress.texts.total + u.progress.exams.total > 0
@@ -86,6 +90,17 @@ function Screen({ close }: { close: () => void }) {
               </span>
               <span className="progress unit-bar"><span className="bar" style={{ width: `${u.progress.percent}%` }} /></span>
             </button>
+            {(() => {
+              const block = mixedBlock(course.units.map((x) => x.id), u.id);
+              const reached = currentAt < 0 || course.units.findIndex((x) => x.id === u.id) <= currentAt;
+              return block && reached ? (
+                <button className="secondary row" onClick={() => { haptic("tap"); setMixed(block); }}>
+                  <span>🔀 Смешанная проверка: юниты {Number(block[0]!.slice(4))}–{Number(u.id.slice(4))}</span>
+                  <span className="hint small">20 вопросов по встреченным словам этих юнитов · тренировка ›</span>
+                </button>
+              ) : null;
+            })()}
+            </Fragment>
           ))}
         </section>
       ))}
@@ -282,6 +297,97 @@ function UnitPractice({ unit }: { unit: UnitDetail }) {
         </div>
       )}
     </section>
+  );
+}
+
+/** «🔀 Смешанная проверка» (docs/ES-PLAN.md, recycling): after es-u04, u08, … the ids of the last 4 numbered units, else null. */
+function mixedBlock(ids: string[], id: string): string[] | null {
+  const m = /^es-u(\d\d)$/.exec(id);
+  if (!m || Number(m[1]) % 4 !== 0) return null;
+  const n = Number(m[1]);
+  const block = [n - 3, n - 2, n - 1, n].map((k) => `es-u${String(k).padStart(2, "0")}`);
+  return block.every((b) => ids.includes(b)) ? block : null;
+}
+
+const MIXED_SIZE = 20;
+
+/**
+ * «🔀 Смешанная проверка» of 4 units: words already met there (all of them if fewer than 8 were met), word → meaning and
+ * meaning → word in turn. Practice only: nothing is saved; the words missed are listed at the end.
+ */
+function MixedCheck({ ids, back }: { ids: string[]; back: () => void }) {
+  const [units, setUnits] = useState<UnitDetail[] | null>(null);
+  const [error, setError] = useState(false);
+  useEffect(() => void Promise.all(ids.map(getUnit)).then(setUnits, () => setError(true)), []);
+  const questions = useMemo(() => {
+    if (!units) return [];
+    const all = units.flatMap((u) => u.words).filter((w) => w.meaning);
+    const met = all.filter((w) => w.introduced || w.learned);
+    const pool = met.length >= 8 ? met : all;
+    return shuffle(pool).slice(0, MIXED_SIZE).map((w, k) => {
+      const reverse = k % 2 === 1; // meaning → word
+      const label = (o: typeof w) => (reverse ? o.stress ?? o.text : o.meaning);
+      const others = shuffle(all.filter((o) => o.id !== w.id && label(o) !== label(w))).slice(0, 3).map(label);
+      return { word: w, reverse, prompt: reverse ? w.meaning : w.stress ?? w.text, answer: label(w), options: shuffle([label(w), ...others]) };
+    });
+  }, [units]);
+  const [i, setI] = useState(0);
+  const [picked, setPicked] = useState<string | null>(null);
+  const [missed, setMissed] = useState<UnitDetail["words"]>([]);
+  const [finished, setFinished] = useState(false);
+
+  if (error) return <main className="screen center"><p className="hint">Не получилось загрузить юниты.</p><button className="button" onClick={back}>Назад</button></main>;
+  if (!units) return <main className="screen center hint">Загрузка…</main>;
+  const q = questions[i];
+  if (finished || !q) {
+    return (
+      <main className="screen center">
+        <h1>{questions.length ? `${questions.length - missed.length} из ${questions.length}` : "Мало слов"}</h1>
+        {missed.length > 0 ? (
+          <>
+            <p className="hint">Повтори эти слова:</p>
+            <ul className="word-list">
+              {missed.map((w) => (
+                <li key={w.id}><b>{w.stress ?? w.text}</b> <span className="hint">{w.meaning}</span></li>
+              ))}
+            </ul>
+          </>
+        ) : questions.length ? <p>Всё верно! 🎉</p> : null}
+        <button className="button" onClick={back}>К курсу</button>
+      </main>
+    );
+  }
+  const pick = (m: string) => {
+    if (picked) return;
+    const ok = m === q.answer;
+    haptic(ok ? "done" : "tap");
+    setPicked(m);
+    if (!ok) setMissed((xs) => [...xs, q.word]);
+    setTimeout(() => {
+      setPicked(null);
+      if (i + 1 < questions.length) setI(i + 1);
+      else setFinished(true);
+    }, ok ? 500 : 1200);
+  };
+  return (
+    <main className="screen">
+      <div className="top-line">
+        <span className="hint small">Смешанная проверка · {i + 1} из {questions.length}</span>
+        <button className="link" onClick={back}>Прервать</button>
+      </div>
+      <div className="progress"><div className="bar" style={{ width: `${((i + 1) / questions.length) * 100}%` }} /></div>
+      <div className="card">
+        <span className="badge">{q.reverse ? "Как по-испански?" : "Что значит?"}</span>
+        <span className="word">{q.prompt}</span>
+      </div>
+      <div className="answer">
+        {q.options.map((m) => (
+          <button key={m} className={`secondary center-text ${picked && m === q.answer ? "right" : picked === m ? "wrong-pick" : ""}`} onClick={() => pick(m)}>
+            {m}
+          </button>
+        ))}
+      </div>
+    </main>
   );
 }
 
