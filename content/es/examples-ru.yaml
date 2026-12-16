@@ -681,7 +681,6 @@ es-w-2003:  # bajo
 es-w-1100:  # delgado
   - { text: "No soy delgado.", translation: "Я не тощий.", source: "tatoeba:3562817" }
   - { text: "Él es alto y delgado.", translation: "Он высокий и худой.", source: "tatoeba:1410567" }
-  - { text: "Soy delgado pero estoy gordo.", translation: "Я вообще-то худой, но сейчас располнел.", source: "tatoeba:586026" }
 es-w-0306:  # gordo
   - { text: "Tu gato es gordo.", translation: "Твой кот толстый.", source: "tatoeba:10744226" }
   - { text: "Es bajo y gordo.", translation: "Он маленький и толстый.", source: "tatoeba:2042168" }
@@ -708,8 +707,6 @@ es-w-0070:  # ojo
 es-w-0596:  # rubio
   - { text: "No es rubio natural.", translation: "Он не натуральный блондин.", source: "tatoeba:13943107" }
   - { text: "Esa chica tiene el cabello rubio.", translation: "У этой девочки светлые волосы.", source: "tatoeba:398679" }
-es-w-2348:  # moreno
-  - { text: "No es moreno natural.", translation: "Он не натуральный брюнет.", source: "tatoeba:1942281" }
 es-w-2012:  # simpático
   - { text: "Él es un tipo muy simpático.", translation: "Он очень славный парень.", source: "tatoeba:3238069" }
   - { text: "Él encontró a un joven simpático.", translation: "Он встретил приятного молодого человека.", source: "tatoeba:5394298" }
@@ -768,7 +765,6 @@ es-w-0182:  # color
   - { text: "¿De qué color es?", translation: "Какого он цвета?", source: "tatoeba:2980399" }
   - { text: "¿De qué color son?", translation: "Какого они цвета?", source: "tatoeba:10308400" }
 es-w-0244:  # rojo
-  - { text: "El sol es rojo.", translation: "Солнце красное.", source: "tatoeba:1185872" }
   - { text: "El libro es rojo.", translation: "Книга красная.", source: "tatoeba:957019" }
 es-w-0243:  # azul
   - { text: "El mar es azul.", translation: "Море синее.", source: "tatoeba:3667145" }
@@ -781,9 +777,7 @@ es-w-0245:  # verde
 es-w-0617:  # amarillo
   - { text: "Eso no es amarillo; es verde.", translation: "Это не жёлтый, а зелёный.", source: "tatoeba:2055330" }
   - { text: "Rojo, amarillo y azul son colores.", translation: "Красный, жёлтый и синий — это цвета.", source: "tatoeba:9151496" }
-  - { text: "El carro es amarillo.", translation: "Машина жёлтая.", source: "tatoeba:6172275" }
 es-w-2025:  # blanco
-  - { text: "El sol es blanco.", translation: "Солнце белое.", source: "tatoeba:1765217" }
   - { text: "El pan es blanco.", translation: "Хлеб белый.", source: "tatoeba:13685842" }
   - { text: "El gato es blanco.", translation: "Кот белый.", source: "tatoeba:3958307" }
 es-w-2026:  # negro
@@ -792,7 +786,6 @@ es-w-2026:  # negro
   - { text: "El libro es negro.", translation: "Книга чёрная.", source: "tatoeba:5257419" }
 es-w-0635:  # gris
   - { text: "El elefante es gris.", translation: "Слон серый.", source: "tatoeba:870435" }
-  - { text: "Mi computadora es gris.", translation: "Мой компьютер серый.", source: "tatoeba:3958289" }
   - { text: "El cielo es color gris.", translation: "Небо серое.", source: "tatoeba:4367046" }
 es-w-1074:  # marrón
   - { text: "El pan es marrón.", translation: "Хлеб коричневый.", source: "tatoeba:13466098" }
@@ -823,7 +816,6 @@ es-w-2153:  # edificio
 es-w-0090:  # habitación
   - { text: "Sal de tu habitación.", translation: "Выйди из своей комнаты.", source: "tatoeba:1865604" }
   - { text: "¿Es esa tu habitación?", translation: "Это твоя комната?", source: "tatoeba:1081862" }
-  - { text: "¡Sal de mi habitación!", translation: "Выйди из моей комнаты!", source: "tatoeba:2008774" }
 es-w-0553:  # dormitorio
   - { text: "Aquí está el dormitorio.", translation: "Вот спальня.", source: "tatoeba:13203382" }
   - { text: "¿Su dormitorio es grande?", translation: "У Вас большая спальня?", source: "tatoeba:10625438" }
@@ -840,7 +832,6 @@ es-w-1268:  # baño
 es-w-1531:  # balcón
   - { text: "Hay un banco en el balcón.", translation: "На балконе есть скамейка.", source: "tatoeba:1611081" }
   - { text: "Desayuné en el balcón.", translation: "Я позавтракал на балконе.", source: "tatoeba:7247569" }
-  - { text: "Tom se cayó del balcón.", translation: "Том упал с балкона.", source: "tatoeba:2745806" }
 es-w-0253:  # jardín
   - { text: "No en mi jardín.", translation: "Только не у меня в саду.", source: "tatoeba:5015711" }
   - { text: "Estoy en el jardín.", translation: "Я в саду.", source: "tatoeba:1321020" }

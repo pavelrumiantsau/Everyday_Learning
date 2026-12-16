@@ -60,7 +60,7 @@ exercises:
 - type: "cloze"
   text: "Las llaves ___ en la mesa."
   answer: "están"
-  hint: "hay / estar"
+  hint: "hay / está"
   translation: "Ключи на столе."
 - type: "cloze"
   text: "¿___ ascensor en el edificio?"
