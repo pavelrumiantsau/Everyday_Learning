@@ -81,6 +81,8 @@ exercises:
 - type: "cloze"
   text: "___"
   answer: "Nuestros hijos viven en Madrid."
+  also:
+  - "Nuestros niños viven en Madrid."
   translation: "Наши дети живут в Мадриде."
 - type: "cloze"
   text: "___"

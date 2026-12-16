@@ -96,4 +96,6 @@ exercises:
 - type: "cloze"
   text: "___"
   answer: "El espejo está encima del sofá."
+  also:
+  - "El espejo está sobre el sofá."
   translation: "Зеркало над диваном."
