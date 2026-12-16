@@ -296,6 +296,9 @@ export const getCourse = (lang: CourseLang) => call<CourseOverview>(`/course?lan
 /** Spanish from the basics: the switch. Off → parked Spanish cards come back and new words per day are restored. */
 export const getEsCourse = () => call<{ on: boolean; since: number | null }>("/es-course");
 export interface ConjVerb { id: string; text: string; stress: string | null; meaning: string; conj: Record<string, string[]> }
+/** «⚖️ Трудные пары» unlocked so far (Spanish course). */
+export interface ContrastSet { id: string; title: string; unit: string; rule: string; items: { text: string; options: string[]; answer: number; translation: string; why: string }[] }
+export const getContrasts = () => call<{ contrasts: ContrastSet[] }>("/es-course/contrasts").then((r) => r.contrasts);
 export const getConjVerbs = () => call<{ verbs: ConjVerb[] }>("/es-course/conj").then((r) => r.verbs);
 export const setEsCourse = (on: boolean) => call<{ on: boolean; since: number | null }>("/es-course", { method: "PUT", body: JSON.stringify({ on }) });
 export const getUnit = (id: string) => call<UnitDetail>(`/course/units/${id}`);

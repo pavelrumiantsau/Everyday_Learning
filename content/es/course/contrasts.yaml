@@ -1,0 +1,345 @@
+# «⚖️ Трудные пары»: contrast drills of the Spanish course «Испанский с нуля» (docs/ES-PLAN.md).
+# Format: packages/core/src/contrast.ts → Contrast. Each contrast unlocks with its unit of content/es/course/basics.yaml
+# and uses only words and grammar taught up to that unit. Spain Spanish.
+# Sentences, translations and explanations are written by hand with Claude Code (not from Tatoeba) and checked line by line;
+# exactly one option fits each sentence.
+- id: "es-c-01"
+  title: "Ser или estar?"
+  unit: "es-u05"
+  rule: "ser — кто или что это по сути: профессия, откуда, внешность, характер, цвет. estar — где находится и как себя чувствует (состояние). bien и mal — всегда с estar."
+  items:
+    - text: "Mi hermana ___ médica."
+      options: ["es", "está"]
+      answer: 0
+      translation: "Моя сестра врач."
+      why: "профессия → ser"
+    - text: "Pablo ___ en el hospital."
+      options: ["es", "está"]
+      answer: 1
+      translation: "Пабло в больнице."
+      why: "где находится → estar"
+    - text: "Mis abuelos ___ de Sevilla."
+      options: ["están", "son"]
+      answer: 1
+      translation: "Мои бабушка и дедушка из Севильи."
+      why: "откуда человек → ser"
+    - text: "Mi padre ___ muy bien."
+      options: ["está", "es"]
+      answer: 0
+      translation: "Мой отец чувствует себя очень хорошо."
+      why: "bien — всегда с estar"
+    - text: "La casa de mi tío ___ azul."
+      options: ["está", "es"]
+      answer: 1
+      translation: "Дом моего дяди синий."
+      why: "цвет предмета → ser"
+    - text: "Mi hermano ___ enfermo y no trabaja."
+      options: ["está", "es"]
+      answer: 0
+      translation: "Мой брат болеет и не работает."
+      why: "болеет сейчас — состояние → estar"
+    - text: "Yo ___ estudiante."
+      options: ["soy", "estoy"]
+      answer: 0
+      translation: "Я студент."
+      why: "кто я, занятие → ser"
+    - text: "Mis padres ___ en casa."
+      options: ["son", "están"]
+      answer: 1
+      translation: "Мои родители дома."
+      why: "где находятся → estar"
+    - text: "Ana ___ muy inteligente."
+      options: ["es", "está"]
+      answer: 0
+      translation: "Ана очень умная."
+      why: "черта характера → ser"
+    - text: "Mi madre ___ muy contenta."
+      options: ["es", "está"]
+      answer: 1
+      translation: "Моя мама очень довольна."
+      why: "как себя чувствует → estar"
+    - text: "Nosotros ___ lituanos."
+      options: ["estamos", "somos"]
+      answer: 1
+      translation: "Мы литовцы."
+      why: "национальность → ser"
+    - text: "Mi gato ___ en casa de mi abuela."
+      options: ["está", "es"]
+      answer: 0
+      translation: "Мой кот у бабушки."
+      why: "где находится → estar"
+    - text: "Mi profesor ___ alto y delgado."
+      options: ["está", "es"]
+      answer: 1
+      translation: "Мой преподаватель высокий и худой."
+      why: "внешность → ser"
+    - text: "¿___ ocupado? — Sí, un poco."
+      options: ["Estás", "Eres"]
+      answer: 0
+      translation: "Ты занят? — Да, немного."
+      why: "занят сейчас — состояние → estar"
+    - text: "¿___ de aquí?"
+      options: ["Estás", "Eres"]
+      answer: 1
+      translation: "Ты отсюда?"
+      why: "откуда человек → ser"
+    - text: "Mi amiga ___ mal."
+      options: ["está", "es"]
+      answer: 0
+      translation: "Моей подруге плохо."
+      why: "mal — всегда с estar"
+- id: "es-c-02"
+  title: "Hay или está?"
+  unit: "es-u06"
+  rule: "hay — что-то есть (это новое для собеседника): после hay — un / una, число, mucho или слово без артикля. está / están — где находится известный предмет: el / la, mi, tu, имя + está."
+  items:
+    - text: "En el salón ___ un sofá grande."
+      options: ["hay", "está"]
+      answer: 0
+      translation: "В гостиной большой диван."
+      why: "un sofá — новое: что есть → hay"
+    - text: "El sofá ___ delante de la ventana."
+      options: ["hay", "está"]
+      answer: 1
+      translation: "Диван стоит перед окном."
+      why: "el sofá — известный предмет, где он → está"
+    - text: "¿Dónde ___ mis llaves?"
+      options: ["están", "hay"]
+      answer: 0
+      translation: "Где мои ключи?"
+      why: "mis llaves — известные, где они → están"
+    - text: "En la cocina no ___ nevera."
+      options: ["está", "hay"]
+      answer: 1
+      translation: "На кухне нет холодильника."
+      why: "есть или нет (слово без артикля) → hay"
+    - text: "Mi casa ___ cerca de la escuela."
+      options: ["hay", "está"]
+      answer: 1
+      translation: "Мой дом недалеко от школы."
+      why: "mi casa — известная, где она → está"
+    - text: "___ dos camas en el dormitorio."
+      options: ["Hay", "Están"]
+      answer: 0
+      translation: "В спальне две кровати."
+      why: "число + что есть → hay"
+    - text: "La lámpara ___ encima de la mesa."
+      options: ["está", "hay"]
+      answer: 0
+      translation: "Лампа стоит на столе."
+      why: "la lámpara — известный предмет, где он → está"
+    - text: "Al lado de mi edificio ___ una tienda."
+      options: ["está", "hay"]
+      answer: 1
+      translation: "Рядом с моим домом есть магазин."
+      why: "una tienda — новое: что есть → hay"
+    - text: "En el piso de Ana ___ dos baños."
+      options: ["están", "hay"]
+      answer: 1
+      translation: "В квартире Аны две ванные комнаты."
+      why: "число + что есть → hay"
+    - text: "Los libros ___ en la estantería."
+      options: ["están", "hay"]
+      answer: 0
+      translation: "Книги стоят на полке."
+      why: "los libros — известные, где они → están"
+    - text: "Detrás de la puerta ___ un espejo."
+      options: ["hay", "está"]
+      answer: 0
+      translation: "За дверью зеркало."
+      why: "un espejo — новое: что есть → hay"
+    - text: "Tu móvil ___ en el sofá."
+      options: ["hay", "está"]
+      answer: 1
+      translation: "Твой телефон на диване."
+      why: "tu móvil — известный, где он → está"
+    - text: "¿Dónde ___ la cocina? — Al lado del salón."
+      options: ["está", "hay"]
+      answer: 0
+      translation: "Где кухня? — Рядом с гостиной."
+      why: "la cocina — известная, где она → está"
+    - text: "En mi calle ___ un restaurante muy bueno."
+      options: ["está", "hay"]
+      answer: 1
+      translation: "На моей улице есть очень хороший ресторан."
+      why: "un restaurante — новое: что есть → hay"
+    - text: "La habitación de mi hijo ___ al lado del baño."
+      options: ["está", "hay"]
+      answer: 0
+      translation: "Комната моего сына рядом с ванной."
+      why: "la habitación — известная, где она → está"
+    - text: "En el balcón ___ dos sillas y una mesa."
+      options: ["hay", "están"]
+      answer: 0
+      translation: "На балконе два стула и стол."
+      why: "что есть (число, una) → hay"
+- id: "es-c-04"
+  title: "He comido или comí?"
+  unit: "es-u17"
+  rule: "В Испании: время ещё не закончилось (hoy, esta mañana, esta semana, este año) или опыт (ya, todavía no, nunca, alguna vez) → he comido. Время закончилось (ayer, anoche, el sábado, la semana pasada, el año pasado, en 2010, hace dos días) → comí."
+  items:
+    - text: "Esta mañana ___ un café con Ana."
+      options: ["he tomado", "tomé"]
+      answer: 0
+      translation: "Сегодня утром я выпил кофе с Аной."
+      why: "esta mañana — сегодня, день не закончился → he tomado"
+    - text: "Anoche ___ con mis amigos."
+      options: ["cené", "he cenado"]
+      answer: 0
+      translation: "Вчера вечером я ужинал с друзьями."
+      why: "anoche — вчера, время закончилось → cené"
+    - text: "¿___ alguna vez en avión?"
+      options: ["Viajaste", "Has viajado"]
+      answer: 1
+      translation: "Ты когда-нибудь летал на самолёте?"
+      why: "alguna vez — опыт → has viajado"
+    - text: "El verano pasado ___ a Italia."
+      options: ["fui", "he ido"]
+      answer: 0
+      translation: "Прошлым летом я ездил в Италию."
+      why: "el verano pasado — время закончилось → fui"
+    - text: "Todavía no ___ la maleta."
+      options: ["hice", "he hecho"]
+      answer: 1
+      translation: "Я ещё не собрал чемодан."
+      why: "todavía no — ещё не, опыт → he hecho"
+    - text: "En 2019 mis padres ___ un piso en Valencia."
+      options: ["compraron", "han comprado"]
+      answer: 0
+      translation: "В 2019 году мои родители купили квартиру в Валенсии."
+      why: "en 2019 — время закончилось → compraron"
+    - text: "Este año ___ a Madrid tres veces."
+      options: ["fui", "he ido"]
+      answer: 1
+      translation: "В этом году я три раза ездил в Мадрид."
+      why: "este año — год ещё идёт → he ido"
+    - text: "Ayer el tren ___ tarde."
+      options: ["llegó", "ha llegado"]
+      answer: 0
+      translation: "Вчера поезд опоздал."
+      why: "ayer — время закончилось → llegó"
+    - text: "Ya ___ los platos."
+      options: ["fregué", "he fregado"]
+      answer: 1
+      translation: "Я уже помыл посуду."
+      why: "ya — уже → he fregado"
+    - text: "La semana pasada ___ en casa de mi abuela."
+      options: ["estuve", "he estado"]
+      answer: 0
+      translation: "На прошлой неделе я был у бабушки."
+      why: "la semana pasada — время закончилось → estuve"
+    - text: "Nunca ___ al tenis."
+      options: ["jugué", "he jugado"]
+      answer: 1
+      translation: "Я никогда не играл в теннис."
+      why: "nunca — опыт → he jugado"
+    - text: "El sábado ___ la casa."
+      options: ["he limpiado", "limpié"]
+      answer: 1
+      translation: "В субботу я убирался дома."
+      why: "el sábado — прошедший день → limpié"
+    - text: "Hoy ___ mucho dinero."
+      options: ["he gastado", "gasté"]
+      answer: 0
+      translation: "Сегодня я потратил много денег."
+      why: "hoy — день не закончился → he gastado"
+    - text: "Hace dos días ___ un regalo de mi hermana."
+      options: ["he recibido", "recibí"]
+      answer: 1
+      translation: "Два дня назад я получил подарок от сестры."
+      why: "hace dos días — время закончилось → recibí"
+    - text: "¿Qué ___ esta mañana?"
+      options: ["hiciste", "has hecho"]
+      answer: 1
+      translation: "Что ты делал сегодня утром?"
+      why: "esta mañana — сегодня → has hecho"
+    - text: "Anteayer Pablo ___ a sus padres."
+      options: ["ha llamado", "llamó"]
+      answer: 1
+      translation: "Позавчера Пабло позвонил родителям."
+      why: "anteayer — время закончилось → llamó"
+- id: "es-c-05"
+  title: "Comía или comí?"
+  unit: "es-u20"
+  rule: "imperfecto (comía) — фон и описание (что было вокруг, какой была обстановка) и привычки в прошлом: siempre, de niño, antes, todos los días, mientras. indefinido (comí) — событие, что случилось: ayer, anoche, el lunes, el año pasado, en 2015."
+  items:
+    - text: "De niña ___ todas las noches con mi madre."
+      options: ["leí", "leía"]
+      answer: 1
+      translation: "В детстве я каждый вечер читала с мамой."
+      why: "de niña, todas las noches — привычка → imperfecto"
+    - text: "Ayer ___ un paquete de mi hermano."
+      options: ["recibía", "recibí"]
+      answer: 1
+      translation: "Вчера я получил посылку от брата."
+      why: "ayer, один раз — событие → indefinido"
+    - text: "Mientras yo ___, mi marido preparaba la cena."
+      options: ["trabajaba", "trabajé"]
+      answer: 0
+      translation: "Пока я работала, мой муж готовил ужин."
+      why: "mientras — что длилось, фон → imperfecto"
+    - text: "El lunes me ___ el móvil en el metro."
+      options: ["robaron", "robaban"]
+      answer: 0
+      translation: "В понедельник у меня украли телефон в метро."
+      why: "что случилось в понедельник — событие → indefinido"
+    - text: "El patio de mi colegio ___ muy grande."
+      options: ["fue", "era"]
+      answer: 1
+      translation: "Двор моей школы был очень большим."
+      why: "описание места в прошлом → imperfecto"
+    - text: "Anoche ___ a casa a las once."
+      options: ["llegué", "llegaba"]
+      answer: 0
+      translation: "Вчера вечером я пришёл домой в одиннадцать."
+      why: "anoche, один раз — событие → indefinido"
+    - text: "Cuando salí de casa, ___."
+      options: ["llovía", "llovió"]
+      answer: 0
+      translation: "Когда я вышел из дома, шёл дождь."
+      why: "погода вокруг — фон → imperfecto"
+    - text: "Ayer ___ el técnico y arregló la calefacción."
+      options: ["venía", "vino"]
+      answer: 1
+      translation: "Вчера пришёл мастер и починил отопление."
+      why: "что случилось вчера — событие → indefinido"
+    - text: "El restaurante ___ lleno y no había mesas."
+      options: ["estaba", "estuvo"]
+      answer: 0
+      translation: "Ресторан был полон, и свободных столиков не было."
+      why: "обстановка, что было вокруг → imperfecto"
+    - text: "Estaba en el supermercado cuando ___ a mi profesor."
+      options: ["vi", "veía"]
+      answer: 0
+      translation: "Я был в супермаркете, когда увидел своего учителя."
+      why: "что случилось на фоне (estaba) → indefinido"
+    - text: "Mi maestra ___ los ojos azules."
+      options: ["tuvo", "tenía"]
+      answer: 1
+      translation: "У моей учительницы были голубые глаза."
+      why: "описание человека в прошлом → imperfecto"
+    - text: "El año pasado ___ un accidente con el coche."
+      options: ["tuve", "tenía"]
+      answer: 0
+      translation: "В прошлом году я попал в аварию на машине."
+      why: "что случилось один раз → indefinido"
+    - text: "Cuando vivía en Madrid, ___ al gimnasio todos los días."
+      options: ["fui", "iba"]
+      answer: 1
+      translation: "Когда я жил в Мадриде, я каждый день ходил в спортзал."
+      why: "todos los días — привычка → imperfecto"
+    - text: "En 2015 me ___ a Barcelona."
+      options: ["mudé", "mudaba"]
+      answer: 0
+      translation: "В 2015 году я переехал в Барселону."
+      why: "en 2015, один раз — событие → indefinido"
+    - text: "Cuando era pequeño, no me ___ la verdura."
+      options: ["gustó", "gustaba"]
+      answer: 1
+      translation: "Когда я был маленьким, я не любил овощи."
+      why: "cuando era pequeño — что было обычно → imperfecto"
+    - text: "Ayer ___ mis llaves en el bar."
+      options: ["perdí", "perdía"]
+      answer: 0
+      translation: "Вчера я потерял ключи в баре."
+      why: "ayer, один раз — событие → indefinido"

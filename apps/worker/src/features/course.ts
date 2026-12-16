@@ -2,6 +2,7 @@
 // copy) and Spanish from the basics (docs/ES-PLAN.md, the `es_course` switch). `?lang=lt|es` picks one; a course the
 // learner doesn't follow gets 404.
 //   GET/PUT /api/es-course               the Spanish switch: {on} → {on, since}
+//   GET  /api/es-course/contrasts        «⚖️ Трудные пары» unlocked by the units reached (ser/estar, hay/está…)
 //   GET  /api/es-course/conj             «🔁 Спряжение»: verbs with tables from the reached units the learner has met
 //   GET  /api/course                     units with progress and the current unit
 //   GET  /api/course/units/:id           one unit: words, lessons, texts with their state
@@ -14,9 +15,9 @@
 import { currentUnit, localClock, PASS_PERCENT, UNIT_CHECK_SIZE, unitProgress, type Course, type CourseLang } from "@el/core";
 import { feedbackMessages, WritingFeedback } from "@el/llm";
 import { Hono, type Context } from "hono";
-import { EXAM_BY_ID, ITEM_BY_ID, LESSON_BY_ID, LISTENING_BY_ID, TASK_BY_ID, TEXT_BY_ID } from "../content";
+import { ES_CONTRASTS, EXAM_BY_ID, ITEM_BY_ID, LESSON_BY_ID, LISTENING_BY_ID, TASK_BY_ID, TEXT_BY_ID } from "../content";
 import { Db } from "../db";
-import { courseFor, esCourseSince, onEsBasics, reachedContent, switchEsCourse, syncEsParking, unitState } from "../es-course";
+import { courseFor, esCourseSince, onEsBasics, reachedContent, reachedEsUnitIds, switchEsCourse, syncEsParking, unitState } from "../es-course";
 import type { Feature } from "../feature";
 import { aiProfile, onFoundation, timezone } from "../profile";
 import { llmRouter, PROMPTS } from "./ai/llm";
@@ -50,6 +51,12 @@ api.put("/es-course", async (c) => {
 });
 
 /** «🔁 Спряжение» (free practice, not scheduled): verbs with tables from the reached units that the learner has met. */
+api.get("/es-course/contrasts", async (c) => {
+  if (!onEsBasics()) return c.json({ error: "course off" }, 404);
+  const reached = await reachedEsUnitIds(new Db(c.env.DB), c.env.DB);
+  return c.json({ contrasts: ES_CONTRASTS.filter((x) => reached.has(x.unit)) });
+});
+
 api.get("/es-course/conj", async (c) => {
   if (!onEsBasics()) return c.json({ error: "no course" }, 404);
   const db = new Db(c.env.DB);

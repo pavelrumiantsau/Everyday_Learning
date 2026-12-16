@@ -1,11 +1,11 @@
 // Validates content/**/*.yaml and config/{schedule,milestones,sources}.yaml, then writes the JSON the Worker bundles.
 // Usage: pnpm build:content        (validate + write)
 //        pnpm content:validate     (validate only; used in CI)
-import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, relative as relativePath } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parse } from "yaml";
-import { Course, CONJ_TENSES, courseItemIds, esStressed, Exam, ItemFile, Lesson, ListeningFile, Milestones, ReadingText, Schedule, Sources, TaskFile, UkBlock, UkCheatSheet, type Exam as ExamT, type Item, type Listening, type Task, type UkCheatSheet as UkCheatSheetT } from "../packages/core/src/index.ts";
+import { Contrast, ContrastFile, Course, CONJ_TENSES, courseItemIds, esStressed, Exam, ItemFile, Lesson, ListeningFile, Milestones, ReadingText, Schedule, Sources, TaskFile, UkBlock, UkCheatSheet, type Exam as ExamT, type Item, type Listening, type Task, type UkCheatSheet as UkCheatSheetT } from "../packages/core/src/index.ts";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const checkOnly = process.argv.includes("--check");
@@ -48,6 +48,7 @@ const STRESS_FILE = "content/lt/stress.yaml";
 const ES_RU_FILE = "content/es/ru.yaml";
 const ES_CONJ_FILE = "content/es/conjugations.yaml";
 const ES_EXAMPLES_FILE = "content/es/examples-ru.yaml";
+const ES_CONTRASTS_FILE = "content/es/course/contrasts.yaml";
 
 for (const file of yamlFiles(join(root, "content")).sort()) {
   const rel = relative(root, file);
@@ -314,6 +315,24 @@ if (esCourse) {
   }
 }
 
+// «⚖️ Трудные пары» (content/es/course/contrasts.yaml): unique ids, unlocking unit in the Spanish course.
+let esContrasts: Contrast[] = [];
+if (esCourse && existsSync(join(root, ES_CONTRASTS_FILE))) {
+  const r = ContrastFile.safeParse(parse(readFileSync(join(root, ES_CONTRASTS_FILE), "utf8")) ?? []);
+  if (!r.success) errors.push(...r.error.issues.map((i) => `${ES_CONTRASTS_FILE}: ${i.path.join(".")}: ${i.message}`));
+  else {
+    esContrasts = r.data;
+    const units = new Set(esCourse.units.map((u) => u.id));
+    const seen = new Set<string>();
+    for (const c of esContrasts) {
+      if (seen.has(c.id)) errors.push(`${ES_CONTRASTS_FILE}: duplicate id ${c.id}`);
+      seen.add(c.id);
+      if (!units.has(c.unit)) errors.push(`${ES_CONTRASTS_FILE}: ${c.id}: unit ${c.unit} is not in the Spanish course`);
+    }
+    courseNote += `, ${esContrasts.length} contrasts (${esContrasts.reduce((n, c) => n + c.items.length, 0)} sentences)`;
+  }
+}
+
 // More examples for Spanish course words, translated into Russian (content/es/examples-ru.yaml, scripts/es-examples.py):
 // they come first, then the item's own Russian-translated ones; English-translated examples are dropped for these words.
 if (esCourse) {
@@ -434,6 +453,7 @@ if (!checkOnly) {
   writeFileSync(join(out, "sources.json"), JSON.stringify(sources.data));
   writeFileSync(join(out, "course.json"), JSON.stringify(course));
   writeFileSync(join(out, "es-course.json"), JSON.stringify(esCourse));
+  writeFileSync(join(out, "es-contrasts.json"), JSON.stringify(esContrasts));
   writeFileSync(join(out, "tasks.json"), JSON.stringify(tasks));
   writeFileSync(join(out, "listening.json"), JSON.stringify(listening));
   writeFileSync(join(out, "exams.json"), JSON.stringify(exams));

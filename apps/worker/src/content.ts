@@ -23,6 +23,10 @@ export const COURSE = courseJson as unknown as Course | null;
 import esCourseJson from "./generated/es-course.json";
 /** Spanish from the basics (content/es/course/basics.yaml, docs/ES-PLAN.md), or null before it exists. */
 export const ES_COURSE = esCourseJson as unknown as Course | null;
+import esContrastsJson from "./generated/es-contrasts.json";
+import type { Contrast } from "@el/core";
+/** «⚖️ Трудные пары» of the Spanish course (content/es/course/contrasts.yaml). */
+export const ES_CONTRASTS = esContrastsJson as unknown as Contrast[];
 import tasksJson from "./generated/tasks.json";
 import type { Task } from "@el/core";
 /** Writing tasks and speaking situations of the foundation course (content/lt/tasks). */
