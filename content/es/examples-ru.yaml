@@ -1285,7 +1285,6 @@ es-p-2286:  # de vez en cuando
   - { text: "Lo veo de vez en cuando.", translation: "Я вижу его время от времени.", source: "tatoeba:2842255" }
   - { text: "Sí, pasa de vez en cuando.", translation: "Да, время от времени такое случается.", source: "tatoeba:1069990" }
 es-p-6304:  # ¿Sabes nadar?
-  - { text: "¿Sabes nadar bien?", translation: "Ты хорошо плаваешь?", source: "tatoeba:1751060" }
 es-p-6305:  # No sé.
   - { text: "Yo ya no sé.", translation: "Я уже и не знаю.", source: "tatoeba:4527035" }
 es-w-0044:  # hacer
@@ -1344,7 +1343,6 @@ es-w-1979:  # viajar
   - { text: "Tom viaja solo.", translation: "Том путешествует в одиночку.", source: "tatoeba:3441201" }
   - { text: "Viajo en metro.", translation: "Я езжу на метро.", source: "tatoeba:8323887" }
 es-w-1987:  # encantar
-  - { text: "¡Creo que te va a encantar!", translation: "Думаю, тебе понравится!", source: "tatoeba:1505915" }
   - { text: "Me encanta leer.", translation: "Обожаю читать.", source: "tatoeba:2486360" }
   - { text: "Me encanta bailar.", translation: "Я люблю танцевать.", source: "tatoeba:753507" }
 es-w-0735:  # deporte
@@ -1352,8 +1350,6 @@ es-w-0735:  # deporte
   - { text: "No hago deporte.", translation: "Я не занимаюсь спортом.", source: "tatoeba:1731679" }
   - { text: "El fútbol es un deporte.", translation: "Футбол — это вид спорта.", source: "tatoeba:2620441" }
 es-w-0338:  # fútbol
-  - { text: "El fútbol es así.", translation: "Футбол таков.", source: "tatoeba:5464077" }
-  - { text: "Ella juega a fútbol.", translation: "Она играет в футбол.", source: "tatoeba:5714816" }
   - { text: "Tom juega al fútbol.", translation: "Том играет в футбол.", source: "tatoeba:9443893" }
 es-w-0853:  # tenis
   - { text: "Sé jugar al tenis.", translation: "Я умею играть в теннис.", source: "tatoeba:491070" }
@@ -1415,7 +1411,6 @@ es-w-0025:  # nunca
   - { text: "¡Nunca en la vida!", translation: "Никогда в жизни!", source: "tatoeba:5048650" }
 es-w-1230:  # vez
   - { text: "Es otoño otra vez.", translation: "Снова осень.", source: "tatoeba:2744190" }
-  - { text: "Bien por esta vez.", translation: "На этот раз ладно.", source: "tatoeba:8205663" }
   - { text: "¿Qué pasa esta vez?", translation: "Что на этот раз?", source: "tatoeba:8205661" }
 es-w-0097:  # libre
   - { text: "La entrada es libre.", translation: "Вход свободный.", source: "tatoeba:2264616" }
@@ -1439,9 +1434,7 @@ es-p-6312:  # ¿Cómo se va a…?
   - { text: "¿Cómo se va a la estación de policía?", translation: "Как добраться до полицейского участка?", source: "tatoeba:5898119" }
 es-p-2240:  # todo recto
   - { text: "Siga usted todo recto.", translation: "Продолжайте двигаться прямо.", source: "tatoeba:434465" }
-  - { text: "Ve todo recto.", translation: "Иди всё время прямо.", source: "tatoeba:867011" }
 es-p-6314:  # Gire a la derecha.
-  - { text: "Camine dos cuadras y gire a la derecha.", translation: "Пройдите два квартала и поверните направо.", source: "tatoeba:1999978" }
 es-p-6315:  # a pie
   - { text: "Preferimos ir a pie.", translation: "Мы предпочитаем ходить пешком.", source: "tatoeba:3441214" }
 es-w-0041:  # ir
@@ -1542,7 +1535,6 @@ es-w-0165:  # izquierda
 es-w-1240:  # seguir
   - { text: "Siga usted todo recto.", translation: "Продолжайте двигаться прямо.", source: "tatoeba:434465" }
   - { text: "Sigue recto y después gira a la derecha.", translation: "Следуй прямо, а затем поверни направо.", source: "tatoeba:2694843" }
-  - { text: "Siga corriendo.", translation: "Продолжайте бежать.", source: "tatoeba:5048233" }
 es-w-0948:  # girar
   - { text: "Gira la llave.", translation: "Поверни ключ.", source: "tatoeba:7276575" }
   - { text: "Gira a la derecha allí.", translation: "Поверни там направо.", source: "tatoeba:1214324" }

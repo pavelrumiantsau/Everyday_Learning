@@ -75,7 +75,7 @@ exercises:
 - type: "cloze"
   text: "No ___ a tu hermano."
   answer: "conozco"
-  hint: "conocer (yo)"
+  hint: "conocer (yo); людей — с a"
   translation: "Я не знаком с твоим братом."
 - type: "cloze"
   text: "Nosotros ___ una película."
