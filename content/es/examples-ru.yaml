@@ -1933,3 +1933,119 @@ es-w-2185:  # preparar
   - { text: "Yo preparo la cena.", translation: "Я готовлю ужин.", source: "tatoeba:1915014" }
   - { text: "¿Te preparo la cena?", translation: "Я приготовлю тебе ужин?", source: "tatoeba:2246450" }
   - { text: "¿Cómo preparas esta sopa?", translation: "Как готовить этот суп?", source: "tatoeba:5137885" }
+es-p-6551:  # ¿Qué estás haciendo?
+  - { text: "¿Qué estás haciendo ahí?", translation: "Что ты там делаешь?", source: "tatoeba:5020955" }
+es-p-2284:  # ahora mismo
+  - { text: "¿Eres feliz ahora mismo?", translation: "Ты сейчас счастлив?", source: "tatoeba:1715861" }
+  - { text: "Puede empezar ahora mismo.", translation: "Можете начать прямо сейчас.", source: "tatoeba:5029014" }
+es-p-6555:  # Un momento, por favor.
+  - { text: "Espera aquí un momento, por favor.", translation: "Подожди здесь немного, пожалуйста.", source: "tatoeba:560546" }
+es-w-0064:  # jefe
+  - { text: "Tom es mi jefe.", translation: "Том — мой начальник.", source: "tatoeba:9685210" }
+  - { text: "Tú eres el jefe.", translation: "Ты начальник.", source: "tatoeba:592447" }
+es-w-0171:  # compañero
+  - { text: "Soy tu compañero de habitación.", translation: "Я твой сосед по комнате.", source: "tatoeba:4910835" }
+  - { text: "Felicidades, compañero.", translation: "Поздравляю, коллега.", source: "tatoeba:6857992" }
+es-w-2264:  # colega
+  - { text: "Tom es mi colega.", translation: "Том — мой коллега.", source: "tatoeba:1496824" }
+  - { text: "¿Tu colega es americano?", translation: "Твой коллега американец?", source: "tatoeba:1190130" }
+  - { text: "Ella es una antigua colega mía.", translation: "Это моя бывшая коллега.", source: "tatoeba:13418910" }
+es-w-0130:  # reunión
+  - { text: "Voy a una reunión.", translation: "Я иду на собрание.", source: "tatoeba:4725531" }
+  - { text: "Estamos en una reunión.", translation: "У нас встреча.", source: "tatoeba:4375245" }
+  - { text: "Él está en una reunión.", translation: "Он на встрече.", source: "tatoeba:5241313" }
+es-w-0174:  # cliente
+  - { text: "Tom es un buen cliente.", translation: "Том — хороший клиент.", source: "tatoeba:1306124" }
+  - { text: "El cliente siempre tiene razón.", translation: "Клиент всегда прав.", source: "tatoeba:462671" }
+es-w-1385:  # proyecto
+  - { text: "Este es mi proyecto.", translation: "Это мой проект.", source: "tatoeba:4329292" }
+  - { text: "¿Cómo va tu proyecto?", translation: "Как твой проект?", source: "tatoeba:1042666" }
+  - { text: "Tengo un proyecto que hacer.", translation: "У меня есть проект, который надо сделать.", source: "tatoeba:2228345" }
+es-w-0525:  # ordenador
+  - { text: "Mi ordenador es rojo.", translation: "Мой компьютер красный.", source: "tatoeba:13203369" }
+  - { text: "El ordenador es nuevo.", translation: "Компьютер новый.", source: "tatoeba:475349" }
+  - { text: "Ella no tiene ordenador.", translation: "У неё нет компьютера.", source: "tatoeba:3682206" }
+es-w-0749:  # horario
+  - { text: "¿Hay un horario?", translation: "Есть расписание?", source: "tatoeba:4115904" }
+  - { text: "Revisaré mi horario.", translation: "Я проверю своё расписание.", source: "tatoeba:1545422" }
+es-w-0083:  # buscar
+  - { text: "Estoy buscando trabajo.", translation: "Я ищу работу.", source: "tatoeba:544061" }
+  - { text: "Él busca la llave.", translation: "Он ищет ключ.", source: "tatoeba:4130368" }
+  - { text: "Te estoy buscando.", translation: "Я тебя ищу.", source: "tatoeba:1005020" }
+es-w-0050:  # decir
+  - { text: "Eso no se dice.", translation: "Так не говорят.", source: "tatoeba:1242557" }
+  - { text: "Lo digo como es.", translation: "Я говорю как есть.", source: "tatoeba:9711338" }
+es-w-0075:  # clase
+  - { text: "Hoy no tengo clase.", translation: "Сегодня у меня нет занятий.", source: "tatoeba:10263414" }
+  - { text: "¿En qué clase estás?", translation: "В каком ты классе?", source: "tatoeba:1644240" }
+es-w-0336:  # examen
+  - { text: "El examen es fácil.", translation: "Экзамен лёгкий.", source: "tatoeba:2002627" }
+  - { text: "Mañana tengo un examen.", translation: "Завтра у меня экзамен.", source: "tatoeba:484464" }
+es-w-2268:  # nota
+  - { text: "Ella sacó buenas notas en matemáticas.", translation: "Она получила хорошие оценки по математике.", source: "tatoeba:1551149" }
+  - { text: "Me dejó una nota.", translation: "Он оставил мне записку.", source: "tatoeba:2392836" }
+es-w-0974:  # asignatura
+  - { text: "Estudiamos inglés, y esa asignatura es importante hoy.", translation: "Мы учим английский, а это очень важный нынче предмет.", source: "tatoeba:855858" }
+  - { text: "El examen de esta asignatura era muy difícil.", translation: "Экзамен по этому предмету был очень трудным.", source: "tatoeba:6583205" }
+es-w-2269:  # deberes
+  - { text: "Pone muchos deberes.", translation: "Он задаёт много уроков.", source: "tatoeba:330645" }
+  - { text: "Vamos a hacer los deberes.", translation: "Давай сделаем уроки.", source: "tatoeba:3484728" }
+es-w-2074:  # pregunta
+  - { text: "No es una pregunta.", translation: "Это не вопрос.", source: "tatoeba:4780449" }
+  - { text: "Esta es la pregunta.", translation: "Вот в чём вопрос.", source: "tatoeba:942380" }
+es-w-2075:  # respuesta
+  - { text: "No es la respuesta.", translation: "Это не ответ.", source: "tatoeba:1686442" }
+  - { text: "Mi respuesta es no.", translation: "Мой ответ — нет.", source: "tatoeba:2908458" }
+es-w-2092:  # error
+  - { text: "Este es mi error.", translation: "Это моя ошибка.", source: "tatoeba:4522034" }
+  - { text: "Hay otro error aquí.", translation: "Здесь есть ещё одна ошибка.", source: "tatoeba:8297498" }
+  - { text: "¿Dónde está el error?", translation: "Где ошибка?", source: "tatoeba:4009400" }
+es-w-0076:  # difícil
+  - { text: "Sé que es difícil.", translation: "Я знаю, что это трудно.", source: "tatoeba:2412462" }
+  - { text: "Es difícil para mí.", translation: "Это для меня сложно.", source: "tatoeba:619228" }
+  - { text: "La vida es difícil.", translation: "Жизнь трудна.", source: "tatoeba:1310120" }
+es-w-0073:  # fácil
+  - { text: "No es muy fácil.", translation: "Это не очень просто.", source: "tatoeba:6674825" }
+  - { text: "No es fácil leer.", translation: "Читать нелегко.", source: "tatoeba:6683927" }
+es-w-0649:  # practicar
+  - { text: "Quiero practicar español.", translation: "Я хочу практиковать испанский.", source: "tatoeba:12901667" }
+  - { text: "Practico deporte para la salud.", translation: "Я занимаюсь спортом для здоровья.", source: "tatoeba:2061477" }
+es-w-0263:  # explicar
+  - { text: "Eso explica muchas cosas.", translation: "Это многое объясняет.", source: "tatoeba:2707965" }
+  - { text: "Eso explica todo.", translation: "Это всё объясняет.", source: "tatoeba:3380493" }
+  - { text: "¿Puedes explicar eso?", translation: "Ты можешь это объяснить?", source: "tatoeba:7304571" }
+es-w-0147:  # preguntar
+  - { text: "¿Por qué lo preguntas?", translation: "Почему ты спрашиваешь?", source: "tatoeba:2574" }
+  - { text: "¿Por qué me preguntas?", translation: "Почему ты меня спрашиваешь?", source: "tatoeba:1496961" }
+es-w-1703:  # contestar
+  - { text: "Contesta a mi pregunta.", translation: "Ответь на мой вопрос.", source: "tatoeba:1868924" }
+  - { text: "Jack no contesta mis cartas.", translation: "Джек не отвечает на мои письма.", source: "tatoeba:1040772" }
+  - { text: "Cuando los llamo, no contesta nadie.", translation: "Когда я им звоню, никто не отвечает.", source: "tatoeba:638354" }
+es-w-0029:  # entender
+  - { text: "Él no os entiende.", translation: "Он вас не понимает.", source: "tatoeba:1363264" }
+  - { text: "Eso no lo entiendo.", translation: "Этого я не понимаю.", source: "tatoeba:1077546" }
+  - { text: "Tom no lo entiende.", translation: "Том этого не понимает.", source: "tatoeba:2029516" }
+es-w-1664:  # aprobar
+  - { text: "Ella aprobó el examen.", translation: "Она сдала экзамен.", source: "tatoeba:1361156" }
+  - { text: "Apruebo este plan.", translation: "Я одобряю этот план.", source: "tatoeba:5956156" }
+es-w-0086:  # llamar
+  - { text: "Llama a tu madre.", translation: "Позови маму.", source: "tatoeba:6683716" }
+  - { text: "Su madre te llama.", translation: "Её мама тебя зовёт.", source: "tatoeba:3450275" }
+  - { text: "Te llamo en una hora.", translation: "Я тебе через час позвоню.", source: "tatoeba:1384682" }
+es-w-2115:  # llamada
+  - { text: "La llamada es gratis.", translation: "Звонок бесплатный.", source: "tatoeba:1467661" }
+  - { text: "Espero una llamada.", translation: "Я жду звонка.", source: "tatoeba:2004410" }
+  - { text: "¿Dónde puedo hacer una llamada?", translation: "Где я могу позвонить?", source: "tatoeba:1582632" }
+es-w-2081:  # mensaje
+  - { text: "¿Puedo dejar un mensaje?", translation: "Я могу оставить сообщение?", source: "tatoeba:949182" }
+  - { text: "¡Gracias por su mensaje!", translation: "Спасибо Вам за сообщение!", source: "tatoeba:12018677" }
+  - { text: "Tienes un mensaje.", translation: "Для тебя есть сообщение.", source: "tatoeba:2084595" }
+es-w-1237:  # dejar
+  - { text: "¡No me deja vivir!", translation: "Он мне жить не даёт!", source: "tatoeba:1266581" }
+  - { text: "Deja entrar a Tom.", translation: "Впусти Тома.", source: "tatoeba:4554617" }
+es-w-1981:  # enviar
+  - { text: "Por favor, envía esta carta.", translation: "Пожалуйста, отправь это письмо.", source: "tatoeba:2839758" }
+es-w-1227:  # momento
+  - { text: "Un momento, por favor.", translation: "Одну минуту, пожалуйста.", source: "tatoeba:1327449" }
+  - { text: "¿Puedes venir un momento?", translation: "Ты можешь подойти на минутку?", source: "tatoeba:729392" }
+  - { text: "Salgo un momento.", translation: "Я выйду на минутку.", source: "tatoeba:769723" }

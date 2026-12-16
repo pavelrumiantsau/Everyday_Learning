@@ -513,3 +513,39 @@ es-w-1404: { meaning: "матч, игра; партия (политическа�
 es-w-0413: { meaning: "навещать; посещать (город, музей)", note: "человека — с a: visitar a mis padres; место — без a: visitar Madrid, visitar el museo" }
 es-w-2185: { meaning: "готовить (еду); подготавливать", note: "preparar la cena — готовить ужин; prepararse para el examen — готовиться к экзамену" }
 es-w-1204: { meaning: "другой; ещё один", note: "без un: otro café — ещё (один) кофе, otra vez — ещё раз; otro día — в другой раз (в другой день)" }
+
+# --- es-u14 Работа и учёба сейчас ---
+es-p-2284: { meaning: "прямо сейчас", note: "То же — en este momento. Ahora mismo estoy trabajando. — Прямо сейчас я работаю" }
+es-w-0064: { meaning: "начальник, шеф", note: "о женщине — la jefa" }
+es-w-0171: { meaning: "коллега; одноклассник, однокурсник; сосед (по квартире)", note: "compañero de trabajo — коллега; compañero de clase — одноклассник; compañero de piso — сосед по квартире. Ж. р. — compañera" }
+es-w-2264: { meaning: "коллега", note: "форма одна: el colega, la colega. В разговоре в Испании — ещё и «приятель»" }
+es-w-0130: { meaning: "совещание, собрание; встреча", note: "estar en una reunión — быть на совещании; Tengo una reunión. — У меня совещание (встреча)" }
+es-w-0174: { meaning: "клиент; покупатель", note: "о женщине — la cliente или la clienta" }
+es-w-1385: { meaning: "проект; план", note: "мн. ч. proyectos" }
+es-w-0525: { meaning: "компьютер", note: "в Испании — el ordenador, в Латинской Америке — la computadora. Ноутбук — el portátil" }
+es-w-0749: { meaning: "расписание; рабочие часы, часы работы", note: "horario de trabajo — рабочий график; ¿Qué horario tiene la tienda? — Какие часы работы у магазина?" }
+es-w-0075: { meaning: "урок, занятие; класс", note: "ir a clase — идти на занятия; una clase de español — урок испанского; compañeros de clase — одноклассники" }
+es-w-0336: { meaning: "экзамен; контрольная", note: "мн. ч. exámenes. Сдавать (в процессе) — hacer un examen; сдать — aprobar; не сдать — suspender" }
+es-w-2268: { meaning: "оценка; записка, заметка", note: "sacar buenas notas — получать хорошие оценки" }
+es-w-0974: { meaning: "предмет (учебный)", note: "¿Cuál es tu asignatura favorita? — Какой у тебя любимый предмет?" }
+es-w-2269: { meaning: "домашнее задание, уроки", note: "всегда мн. ч.: hacer los deberes — делать уроки (так говорят в Испании)" }
+es-w-2074: { meaning: "вопрос", note: "задать вопрос — hacer una pregunta (не «preguntar una pregunta»)" }
+es-w-2075: { meaning: "ответ" }
+es-w-2092: { meaning: "ошибка", note: "мужской род: un error; por error — по ошибке" }
+es-w-0649: { meaning: "практиковать(ся), тренировать(ся); заниматься (спортом)", note: "practicar el español — практиковаться в испанском; practicar deporte — заниматься спортом" }
+es-w-0263: { meaning: "объяснять", note: "explicar algo a alguien — объяснять что-то кому-то" }
+es-w-0147: { meaning: "спрашивать", note: "спросить кого-то — preguntar a: Pregunta al profesor. Задать вопрос — hacer una pregunta. Просить (что-то дать, сделать) — pedir, не preguntar" }
+es-w-1703: { meaning: "отвечать", note: "contestar a una pregunta — ответить на вопрос; contestar al teléfono — ответить на звонок. То же — responder" }
+es-w-1664: { meaning: "сдать (экзамен); одобрить", note: "o → ue: apruebo, apruebas, aprueba, aprobamos, aprobáis, aprueban. aprobar el examen — сдать экзамен (успешно); сдавать (в процессе) — hacer un examen" }
+es-w-1720: { meaning: "не сдать, провалить (экзамен); отменить", note: "в Испании: suspender un examen — провалить экзамен; противоположное — aprobar" }
+es-w-0029: { meaning: "понимать", note: "e → ie: entiendo, entiendes, entiende, entendemos, entendéis, entienden. ¿Me entiendes? — Ты меня понимаешь?" }
+es-w-0050: { meaning: "говорить, сказать", note: "неправильный: digo, dices, dice, decimos, decís, dicen; герундий — diciendo. decir — сказать что-то (кому-то), hablar — говорить, разговаривать: ¿Qué dice? — Что он говорит? Hablo ruso" }
+es-w-0086: { meaning: "звонить; звать", note: "позвонить кому-то — llamar a: Llamo a mi madre. Te llamo luego. — Позвоню тебе позже. llamarse — называться, зваться" }
+es-w-2115: { meaning: "звонок (телефонный)", note: "hacer una llamada — позвонить" }
+es-w-2081: { meaning: "сообщение", note: "dejar un mensaje — оставить сообщение; mandar (enviar) un mensaje — отправить сообщение" }
+es-w-1237: { meaning: "оставлять; позволять", note: "dejar un mensaje — оставить сообщение; dejar las llaves en casa — оставить ключи дома. Mis padres no me dejan salir. — Родители не разрешают мне гулять" }
+es-w-1227: { meaning: "момент, минута", note: "Un momento. — Минутку. en este momento — сейчас, в данный момент" }
+es-w-0076: { meaning: "трудный, сложный" }
+es-w-0073: { meaning: "лёгкий, простой", note: "только «несложный»; лёгкий по весу — ligero" }
+es-w-1981: { meaning: "отправлять, посылать", note: "ударение на í: envío, envías, envía, enviamos, enviáis, envían. То же — mandar: enviar un correo — отправить письмо (e-mail)" }
+es-w-0083: { meaning: "искать", note: "без предлога: buscar trabajo — искать работу. Estoy buscando mis llaves. — Я ищу свои ключи" }

@@ -134,3 +134,85 @@
     - { text: "Nos vemos mañana.", translation: "Увидимся завтра.", source: "tatoeba:2216149" }
     - { text: "Nos vemos a las tres.", translation: "Увидимся в три часа.", source: "tatoeba:964355" }
     - { text: "Nos vemos el viernes.", translation: "Увидимся в пятницу.", source: "tatoeba:1278664" }
+
+# --- es-u14 Работа и учёба сейчас ---
+- id: es-w-6550
+  type: word
+  cefr: A2
+  text: "curso"
+  pos: noun
+  gender: m
+  meaning: { ru: "курс (занятий); учебный год, класс" }
+  note: { ru: "hacer un curso de español — проходить курс испанского. В школе и университете — год обучения: ¿En qué curso estás? — В каком ты классе (на каком курсе)?" }
+  examples:
+    - { text: "Me gustaría hacer un curso de árabe.", translation: "Я бы хотел пойти на курсы арабского.", source: "tatoeba:2387943" }
+    - { text: "El curso de historia es interesante.", translation: "Курс истории интересный.", source: "tatoeba:462747" }
+    - { text: "Está en el cuarto curso.", translation: "Он на четвёртом курсе.", source: "tatoeba:1506597" }
+- id: es-p-6551
+  type: phrase
+  cefr: A2
+  text: "¿Qué estás haciendo?"
+  pos: phrase
+  meaning: { ru: "Что ты (сейчас) делаешь?" }
+  note: { ru: "estar + герундий — о том, что происходит прямо сейчас. ¿Qué haces? — и «что делаешь?», и «чем занимаешься вообще?»" }
+  examples:
+    - { text: "¿Qué estás haciendo ahora?", translation: "Что ты сейчас делаешь?", source: "tatoeba:625756" }
+    - { text: "¿Qué estás haciendo aquí?", translation: "Что ты здесь делаешь?", source: "tatoeba:765213" }
+- id: es-p-6552
+  type: phrase
+  cefr: A2
+  text: "¿A qué te dedicas?"
+  pos: phrase
+  meaning: { ru: "Чем ты занимаешься? Кем ты работаешь?" }
+  note: { ru: "о работе, профессии. Вежливо, на usted — ¿A qué se dedica? Ответ: Soy profesora. Trabajo en una empresa. Estudio en la universidad." }
+- id: es-p-6553
+  type: phrase
+  cefr: A2
+  text: "¿Diga?"
+  pos: phrase
+  meaning: { ru: "Алло? (так отвечают на звонок)" }
+  note: { ru: "в Испании: ¿Diga?, ¿Dígame? или просто ¿Sí? Звонящий: Hola, soy Ana. ¿Está Pablo? — Привет, это Ана. Пабло можно? (по телефону «это я» — soy, не es)" }
+- id: es-p-6554
+  type: phrase
+  cefr: A2
+  text: "¿De parte de quién?"
+  pos: phrase
+  meaning: { ru: "Кто его (её) спрашивает? Как вас представить?" }
+  note: { ru: "вопрос по телефону, когда просят позвать другого человека. Ответ: De parte de Ana. — Это Ана" }
+- id: es-p-6555
+  type: phrase
+  cefr: A2
+  text: "Un momento, por favor."
+  pos: phrase
+  meaning: { ru: "Минутку, пожалуйста." }
+  note: { ru: "по телефону — «подождите, сейчас позову». Короче: Un momento." }
+  examples:
+    - { text: "Un momento, por favor.", translation: "Одну минуту, пожалуйста.", source: "tatoeba:1327449" }
+    - { text: "¡Un momento! ¡No cuelgue!", translation: "Минутку! Не кладите трубку!", source: "tatoeba:3301619" }
+- id: es-p-6556
+  type: phrase
+  cefr: A2
+  text: "Ahora no puede ponerse."
+  pos: phrase
+  meaning: { ru: "Сейчас он (она) не может подойти к телефону." }
+  note: { ru: "ponerse (al teléfono) — подойти к телефону. Часто с причиной: Está en una reunión. — Он на совещании" }
+- id: es-p-6557
+  type: phrase
+  cefr: A2
+  text: "¿Quiere dejar un mensaje?"
+  pos: phrase
+  meaning: { ru: "Хотите что-нибудь передать? (оставить сообщение)" }
+  note: { ru: "на usted; на «ты» — ¿Quieres dejar un mensaje? Сам звонящий спрашивает: ¿Puedo dejar un mensaje?" }
+  examples:
+    - { text: "¿Desea dejar un mensaje?", translation: "Желаете оставить сообщение?", source: "tatoeba:2261065" }
+    - { text: "¿Puedo dejar un mensaje?", translation: "Я могу оставить сообщение?", source: "tatoeba:949182" }
+- id: es-p-6558
+  type: phrase
+  cefr: A2
+  text: "Te llamo luego."
+  pos: phrase
+  meaning: { ru: "Я тебе потом позвоню (перезвоню)." }
+  note: { ru: "настоящее время — о том, что сделаю скоро. Так же: Te llamo a las ocho. — Позвоню тебе в восемь" }
+  examples:
+    - { text: "Te llamo luego.", translation: "Я тебе потом позвоню.", source: "tatoeba:445691" }
+    - { text: "Te llamo a las ocho.", translation: "Я позвоню тебе в восемь.", source: "tatoeba:1944008" }
