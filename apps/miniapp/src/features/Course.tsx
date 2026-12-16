@@ -2,12 +2,13 @@
 // (docs/ES-PLAN.md) — units with progress, a unit page (can-do list, words, lessons, texts, listening, tasks, mock exams),
 // a 10-question unit check and «Я это знаю». A course the learner doesn't follow is hidden (GET /api/course → 404).
 import { Fragment, useEffect, useMemo, useState } from "react";
-import { getConjVerbs, getCourse, getListening, type ConjVerb, type CourseLang, getUnit, markUnitKnown, practiseUnit, saveUnitCheck, startTask, type CourseOverview, type ListeningItem, type UnitDetail, type UnitPracticeResult } from "../api";
+import { getContrasts, getConjVerbs, getCourse, type ContrastSet, getListening, type ConjVerb, type CourseLang, getUnit, markUnitKnown, practiseUnit, saveUnitCheck, startTask, type CourseOverview, type ListeningItem, type UnitDetail, type UnitPracticeResult } from "../api";
 import type { MiniFeature } from "../features";
 import { haptic, tg } from "../telegram";
 import { ExamScreen } from "./Exam";
 import { ConjDrill } from "../screens/ConjReview";
 import { NumbersDrill, type NumberLevel } from "../screens/NumbersDrill";
+import { ContrastDrill } from "../screens/ContrastDrill";
 import { Reader } from "./Reading";
 
 const STAGE: Record<string, string> = { sounds: "Звуки и буквы", A1: "Уровень A1", A2: "Уровень A2", exam: "Экзамен" };
@@ -50,15 +51,19 @@ function Screen({ close }: { close: () => void }) {
   const [drill, setDrill] = useState(false);
   const [mixed, setMixed] = useState<string[] | null>(null); // unit ids of a «🔀 Смешанная проверка»
   const [numbers, setNumbers] = useState<NumberLevel[] | null>(null); // «🔢 Числа на слух»
+  const [contrasts, setContrasts] = useState<ContrastSet[]>([]); // «⚖️ Трудные пары» unlocked so far
+  const [contrast, setContrast] = useState<ContrastSet | null>(null);
   const reload = () => getCourse(lang).then(setCourse, (e) => setError(String(e)));
   useEffect(() => {
     void reload();
     if (lang === "es") getConjVerbs().then(setVerbs, () => setVerbs([]));
+    if (lang === "es") getContrasts().then(setContrasts, () => setContrasts([]));
   }, []);
 
   if (drill) return <ConjDrill verbs={verbs} back={() => setDrill(false)} />;
   if (mixed) return <MixedCheck ids={mixed} back={() => setMixed(null)} />;
   if (numbers) return <NumbersDrill levels={numbers} back={() => setNumbers(null)} />;
+  if (contrast) return <ContrastDrill set={contrast} back={() => setContrast(null)} />;
 
   if (unitId) return <UnitScreen id={unitId} passPercent={course?.passPercent ?? 80} checkSize={course?.checkSize ?? 10} back={() => { setUnitId(null); void reload(); }} />;
   if (error) return <main className="screen center hint">{error}</main>;
@@ -87,6 +92,12 @@ function Screen({ close }: { close: () => void }) {
           <span className="hint small">глаголы, которые уже встречались: {verbs.map((v) => v.text).join(", ")} · тренировка, повторения не меняются</span>
         </button>
       )}
+      {contrasts.map((x) => (
+        <button key={x.id} className="secondary row" onClick={() => { haptic("tap"); setContrast(x); }}>
+          <span>⚖️ {x.title}</span>
+          <span className="hint small">трудная пара · 10 предложений · тренировка ›</span>
+        </button>
+      ))}
       {numberLevels && (
         <button className="secondary row" onClick={() => { haptic("tap"); setNumbers(numberLevels); }}>
           <span>🔢 Числа на слух: 10 вопросов</span>

@@ -111,6 +111,11 @@ async function reachedEsUnits(db: Db, d1: D1Database) {
   return reachedUnits(course, progress, new Set(results.map((r) => r.item_id)));
 }
 
+/** Ids of the Spanish units reached so far (course on). */
+export async function reachedEsUnitIds(db: Db, d1: D1Database): Promise<Set<string>> {
+  return new Set((await reachedEsUnits(db, d1)).map((u) => u.id));
+}
+
 /** Words, phrases and lessons of the Spanish units reached so far (course on). */
 export async function reachedContent(db: Db, d1: D1Database): Promise<string[]> {
   return unitContentIds(await reachedEsUnits(db, d1));
