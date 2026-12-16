@@ -30,6 +30,10 @@ FUNCTION_WORDS = set(
     "muy más este esta esto ese esa eso aquí allí tom mary hay yo tú él ella usted nosotros vosotros ellos ellas ustedes "
     "pero también bien mal ya".split()
 )
+# Course ids whose picks were all rejected by hand: the script must not add them again (keep this list when reviewing).
+REJECTED = set(
+    "es-p-6104 es-w-2348 es-p-6106 es-p-6201 es-p-6205 es-p-6208 es-p-6209 es-p-6304 es-p-6314".split()
+)
 TOKEN = re.compile(r"[\wáéíóúüñ]+", re.I)
 
 
@@ -66,7 +70,7 @@ def main() -> None:
     used: set[int] = {int(e["source"].split(":")[1]) for v in existing.values() for e in v}
     out = dict(existing)
     for iid in course_ids:
-        if iid in out:
+        if iid in out or iid in REJECTED:
             continue
         it = items[iid]
         own_ru = [e for e in it.get("examples", []) if re.search(r"[а-яё]", e["translation"], re.I)]
