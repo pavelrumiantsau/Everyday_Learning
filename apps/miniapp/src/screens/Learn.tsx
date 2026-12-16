@@ -201,7 +201,7 @@ function WordHead({ card, noLabel }: { card: WordCard; noLabel?: boolean }) {
       <span className="word">{head}</span>
       {item.forms ? <span className="forms">{head} — {item.forms.pres} — {item.forms.past}</span> : item.gen && <span className="gen">{item.gen}</span>}
       {!noLabel && grammarLabel(item) && <span className="hint small">{grammarLabel(item)}</span>}
-      <Play id={item.id} kind="word" />
+      <Play id={item.id} kind="word" text={item.text} />
     </>
   );
 }
@@ -218,7 +218,7 @@ function WordDetails({ card, hideMeaning }: { card: WordCard; hideMeaning?: bool
       {note && <span className="note">💡 {note}</span>}
       {example && (
         <span className="example">
-          <i>{example.text} <Play id={item.id} kind="ex" /></i>
+          <i>{example.text} <Play id={item.id} kind="ex" text={example.text} /></i>
           <span className="hint">{example.translation}</span>
         </span>
       )}

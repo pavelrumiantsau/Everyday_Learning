@@ -23,7 +23,7 @@ export function ConjReview({ card, position, progress, onAnswer }: { card: WordC
       <p className="hint small">
         {FLAG[card.lang]} {position} · 🔁 Спряжение
       </p>
-      <ClozeBody ex={ex} {...state} />
+      <ClozeBody ex={ex} {...state} audioId={`${item.id}-conj`} />
       {state.result && (
         <table className="conj-table">
           <tbody>
@@ -81,7 +81,7 @@ function DrillStep({ verb, person, n, onNext }: { verb: ConjVerb; person: number
         <div className="bar" style={{ width: `${(n / DRILL_SIZE) * 100}%` }} />
       </div>
       <p className="hint small">🔁 Спряжение · {n + 1} / {DRILL_SIZE}</p>
-      <ClozeBody ex={ex} {...state} />
+      <ClozeBody ex={ex} {...state} audioId={`${verb.id}-conj`} />
       {state.result && (
         <table className="conj-table">
           <tbody>

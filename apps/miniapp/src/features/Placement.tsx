@@ -150,7 +150,7 @@ function Words({ close: onDone, tabs }: { close: () => void; tabs: ReactNode }) 
         <span className="word">{item.stress ?? item.text}</span>
         {forms !== (item.stress ?? item.text) && <span className="gen">{forms.split(", ").slice(1).join(", ")}</span>}
         <span className="hint small">{grammarLabel(item)}</span>
-        <Play id={item.id} kind="word" />
+        <Play id={item.id} kind="word" text={item.text} />
         {revealed ? (
           <span className="answer">
             <span className="meaning">{item.meaning.ru ?? item.meaning.en}</span>

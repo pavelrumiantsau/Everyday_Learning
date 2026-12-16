@@ -95,7 +95,7 @@ Owner's default behaviour stays as it is until the switch is turned on, so `lega
 | 1 | E1–E3 course per language, switch, parking (+ smoke `22-es-course.ts`) | ✅ 2026-12-17 (branch `feat/es-basics`) |
 | 2 | Course map + content of es-s01, es-s02, es-u01…u04: 138 words (23 new `es-*-6001…6023`), Russian meanings in `content/es/ru.yaml`, 10 lessons `es-g-2001…2010`; units u05–u20 have titles and «Я могу…» only | ✅ 2026-12-17 |
 | 2a | Independent review (accuracy + coverage, 2026-12-16): fixes in lessons/notes; u01–u04 + 18 items `es-*-6024…6041` (de/en/a, *¿Cómo estás?*, survival phrases, questions about the other person), workplaces and question words; map u05–u20 reordered (verbs earlier, comparatives, imperative, invitations, past contrasts); rules limited to reached units | ✅ 2026-12-16 |
-| 3 | E4–E7 (Russian meanings, picture first, **device voice first** — needed for listening and r/rr, «Ещё») | ⏳ |
+| 3 | E4 Russian meanings ✅ (step 1); E5 picture before the answer on «Обратная» cards ✅; E6 device voice ✅ (🔊 speaks Spanish words, examples, lesson sentences and conjugation answers with speechSynthesis es-ES when there is no mp3; hidden if the device has no Spanish voice); E7 «➕ Ещё» ⏳ | ✅ 2026-12-16 (E7 ⏳) |
 | 3a | **P3 conjugation drill before u05**: `conj-presente` review cards for the 9 course verbs of u01–u04 (once the meaning card is past the learning steps) + «🔁 Спряжение» free practice in «Курс»; stress underline on course words | ✅ 2026-12-16 |
 | 4 | P1 + P2 (examples, word-in-context card) | ⏳ |
 | 5 | Units u05–u12 (A1 complete) + P3 conjugation drill | ⏳ |

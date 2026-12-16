@@ -104,7 +104,7 @@ export function ClozeBody({ ex, value, setValue, result, check, audioId, audioFi
   useEffect(() => input.current?.focus(), []);
   return (
     <div className="card cloze">
-      {audioId && (audioFirst || result) && <Play id={audioId} kind="word" />}
+      {audioId && (audioFirst || result) && <Play id={audioId} kind="word" text={ex.text.replace("___", ex.answer)} />}
       <Sentence ex={ex} filled={result ? ex.answer : undefined} result={result ?? undefined} />
       {ex.hint && <span className="hint small">({ex.hint})</span>}
       {!result ? (
@@ -506,7 +506,7 @@ function Screen({ close, startWithList = false }: { close: () => void; startWith
         {lesson.examples.map((e, i) => (
           <li key={i}>
             <span>
-              <i>{e.text}</i> <Play id={lessonAudioId(lesson.id, "e", i)} kind="word" small />
+              <i>{e.text}</i> <Play id={lessonAudioId(lesson.id, "e", i)} kind="word" small text={e.text} />
             </span>
             <span className="hint">{e.translation}</span>
           </li>
