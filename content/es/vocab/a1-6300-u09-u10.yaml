@@ -1,0 +1,66 @@
+# Spanish from the basics (docs/ES-PLAN.md): phrases for units es-u09 «Свободное время» and es-u10 «Город и дорога»
+# that the frequency batches never had. Ids es-w-/es-p-6300+ are explained in Russian (packages/core/src/schema.ts →
+# explanationLangOf). Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim
+# by sentence id (scripts/tatoeba.py es-ru). Meanings and notes: written with Claude Code.
+
+# --- es-u09 Свободное время ---
+- id: es-p-6300
+  type: phrase
+  cefr: A1
+  text: "¿Qué haces en tu tiempo libre?"
+  pos: phrase
+  meaning: { ru: "Что ты делаешь в свободное время?" }
+  note: { ru: "haces — от hacer (делать); ответ: Leo, nado, salgo con amigos…" }
+  examples:
+    - { text: "¿Qué haces en tu tiempo libre?", translation: "Что ты делаешь в свободное время?", source: "tatoeba:945495" }
+    - { text: "Lo hago en mi tiempo libre.", translation: "Я делаю это в свободное время.", source: "tatoeba:6741078" }
+- id: es-p-6301
+  type: phrase
+  cefr: A1
+  text: "¿Qué haces los fines de semana?"
+  pos: phrase
+  meaning: { ru: "Что ты делаешь по выходным?" }
+  note: { ru: "los fines de semana — по выходным (обычно); el fin de semana — в эти выходные" }
+  examples:
+    - { text: "Los fines de semana descanso.", translation: "По выходным я отдыхаю.", source: "tatoeba:7586068" }
+    - { text: "¿Qué haces el fin de semana?", translation: "Что ты делаешь в выходные?", source: "tatoeba:11051950" }
+- id: es-p-6302
+  type: phrase
+  cefr: A1
+  text: "todos los días"
+  pos: phrase
+  meaning: { ru: "каждый день" }
+  note: { ru: "дословно «все дни»; так же todas las semanas — каждую неделю" }
+  examples:
+    - { text: "Nado todos los días.", translation: "Я плаваю каждый день.", source: "tatoeba:520543" }
+    - { text: "¿Corres todos los días?", translation: "Ты бегаешь ежедневно?", source: "tatoeba:738708" }
+- id: es-p-6303
+  type: phrase
+  cefr: A1
+  text: "una vez a la semana"
+  pos: phrase
+  meaning: { ru: "раз в неделю" }
+  note: { ru: "dos veces a la semana — два раза в неделю; una vez al mes — раз в месяц" }
+  examples:
+    - { text: "Yo nado una vez a la semana.", translation: "Я плаваю раз в неделю.", source: "tatoeba:638547" }
+    - { text: "Voy al cine una vez a la semana.", translation: "Я хожу в кино раз в неделю.", source: "tatoeba:9983511" }
+- id: es-p-6304
+  type: phrase
+  cefr: A1
+  text: "¿Sabes nadar?"
+  pos: phrase
+  meaning: { ru: "Ты умеешь плавать?" }
+  note: { ru: "«уметь» = saber + инфинитив: Sé nadar. — Я умею плавать. No sé nadar. — Я не умею плавать." }
+  examples:
+    - { text: "¿Sabes nadar?", translation: "Ты умеешь плавать?", source: "tatoeba:727769" }
+    - { text: "¿Sabes bailar?", translation: "Ты умеешь танцевать?", source: "tatoeba:2067007" }
+- id: es-p-6305
+  type: phrase
+  cefr: A1
+  text: "No sé."
+  pos: phrase
+  meaning: { ru: "Не знаю." }
+  note: { ru: "sé — «я знаю» (от saber); с ударением, чтобы отличать от se" }
+  examples:
+    - { text: "No sé.", translation: "Не знаю.", source: "tatoeba:376608" }
+    - { text: "No sé. ¿Tú qué piensas?", translation: "Не знаю. Ты как думаешь?", source: "tatoeba:1551067" }

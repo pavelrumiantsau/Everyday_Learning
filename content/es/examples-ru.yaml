@@ -1270,3 +1270,166 @@ es-w-1939:  # luego
   - { text: "Te llamo luego.", translation: "Я тебе потом позвоню.", source: "tatoeba:445691" }
   - { text: "Te veo luego.", translation: "Увидимся позже.", source: "tatoeba:877691" }
   - { text: "Llámame luego.", translation: "Позвони мне позже.", source: "tatoeba:7726708" }
+es-p-6302:  # todos los días
+  - { text: "Corro todos los días.", translation: "Я бегаю каждый день.", source: "tatoeba:523578" }
+es-p-6303:  # una vez a la semana
+  - { text: "Se ven una vez a la semana.", translation: "Они видятся раз в неделю.", source: "tatoeba:1667229" }
+es-p-1978:  # a veces
+  - { text: "Sí, a veces.", translation: "Да, иногда.", source: "tatoeba:779880" }
+  - { text: "A veces estudio.", translation: "Я иногда занимаюсь.", source: "tatoeba:4948348" }
+es-p-2287:  # a menudo
+  - { text: "¿Hace eso a menudo?", translation: "Он это часто делает?", source: "tatoeba:1767654" }
+  - { text: "A menudo no desayuno.", translation: "Я часто не завтракаю.", source: "tatoeba:13030551" }
+  - { text: "Viajo a menudo.", translation: "Я часто путешествую.", source: "tatoeba:995130" }
+es-p-2286:  # de vez en cuando
+  - { text: "Lo veo de vez en cuando.", translation: "Я вижу его время от времени.", source: "tatoeba:2842255" }
+  - { text: "Sí, pasa de vez en cuando.", translation: "Да, время от времени такое случается.", source: "tatoeba:1069990" }
+es-p-6304:  # ¿Sabes nadar?
+  - { text: "¿Sabes nadar bien?", translation: "Ты хорошо плаваешь?", source: "tatoeba:1751060" }
+es-p-6305:  # No sé.
+  - { text: "Yo ya no sé.", translation: "Я уже и не знаю.", source: "tatoeba:4527035" }
+es-w-0044:  # hacer
+  - { text: "Él no lo hace.", translation: "Он этого не делает.", source: "tatoeba:3416330" }
+  - { text: "Sé lo que hago.", translation: "Я знаю, что делаю.", source: "tatoeba:2120359" }
+  - { text: "Lo hago por Tom.", translation: "Я делаю это для Тома.", source: "tatoeba:3674780" }
+es-w-0053:  # salir
+  - { text: "Salgo a las diez.", translation: "Я выхожу в десять.", source: "tatoeba:436384" }
+  - { text: "¿A qué hora salimos?", translation: "Во сколько мы уезжаем?", source: "tatoeba:9414784" }
+es-w-0047:  # ver
+  - { text: "Yo no lo veo.", translation: "Я его не вижу.", source: "tatoeba:4349874" }
+es-w-0104:  # poner
+  - { text: "Tom pone un libro en su escritorio.", translation: "Том кладёт на свой письменный стол книгу.", source: "tatoeba:10771174" }
+es-w-0149:  # traer
+  - { text: "Mañana te lo traigo.", translation: "Завтра я тебе его принесу.", source: "tatoeba:4388660" }
+  - { text: "¡Trae algo para leer!", translation: "Принеси чего-нибудь почитать!", source: "tatoeba:6015306" }
+es-w-0023:  # saber
+  - { text: "No sé si ir.", translation: "Не знаю, идти ли.", source: "tatoeba:7580228" }
+  - { text: "Eso no lo sé.", translation: "Этого я не знаю.", source: "tatoeba:720499" }
+  - { text: "Sé que no sé.", translation: "Я знаю, что я не знаю.", source: "tatoeba:765168" }
+es-w-0089:  # conocer
+  - { text: "Él no me conoce.", translation: "Он меня не знает.", source: "tatoeba:340657" }
+  - { text: "Él conoce a Mary.", translation: "Он знает Мэри.", source: "tatoeba:3375608" }
+  - { text: "Conozco a los dos.", translation: "Я знаю обоих.", source: "tatoeba:812487" }
+es-w-0424:  # nadar
+  - { text: "Él nada bien.", translation: "Он хорошо плавает.", source: "tatoeba:11524430" }
+  - { text: "Me gusta nadar.", translation: "Я люблю плавать.", source: "tatoeba:536567" }
+  - { text: "Quiero nadar.", translation: "Я хочу поплавать.", source: "tatoeba:9278146" }
+es-w-0151:  # bailar
+  - { text: "¿Por qué no bailas?", translation: "Почему ты не танцуешь?", source: "tatoeba:12663320" }
+  - { text: "Mi novia baila bien.", translation: "Моя подруга хорошо танцует.", source: "tatoeba:1809801" }
+  - { text: "Lo siento, no bailo.", translation: "Простите, я не танцую.", source: "tatoeba:11144685" }
+es-w-0152:  # cantar
+  - { text: "No, yo no canto.", translation: "Нет, я не пою.", source: "tatoeba:726765" }
+  - { text: "Él canta muy bien.", translation: "Он очень хорошо поёт.", source: "tatoeba:1200433" }
+  - { text: "Ella canta muy bien.", translation: "Она очень хорошо поёт.", source: "tatoeba:567891" }
+es-w-0153:  # correr
+  - { text: "Qué rápido corre él.", translation: "Как быстро он бежит.", source: "tatoeba:339857" }
+  - { text: "Corren en el parque.", translation: "Они бегают в парке.", source: "tatoeba:1586773" }
+  - { text: "Tom corre muy rápido.", translation: "Том бежит очень быстро.", source: "tatoeba:879364" }
+es-w-0161:  # tocar
+  - { text: "Yo toco el piano.", translation: "Я играю на пианино.", source: "tatoeba:2172973" }
+  - { text: "No toco el piano.", translation: "Я не играю на пианино.", source: "tatoeba:5045903" }
+es-w-0118:  # escuchar
+  - { text: "Él no me escucha.", translation: "Он не слушает меня.", source: "tatoeba:2246922" }
+  - { text: "Ella no me escucha.", translation: "Она меня не слушает.", source: "tatoeba:2269744" }
+  - { text: "Tom escucha a Mary.", translation: "Том слушает Мэри.", source: "tatoeba:5809718" }
+es-w-0421:  # cocinar
+  - { text: "Él cocina sin sal.", translation: "Он готовит без соли.", source: "tatoeba:2174585" }
+  - { text: "Su hija cocina mal.", translation: "Её дочь плохо готовит.", source: "tatoeba:5027105" }
+  - { text: "No cocino muy bien.", translation: "Я не очень хорошо готовлю.", source: "tatoeba:7918546" }
+es-w-0670:  # pasear
+  - { text: "Yo paseo cada mañana.", translation: "Я гуляю каждое утро.", source: "tatoeba:7304225" }
+es-w-1979:  # viajar
+  - { text: "Yo nunca viajo solo.", translation: "Я никогда не путешествую один.", source: "tatoeba:2278245" }
+  - { text: "Tom viaja solo.", translation: "Том путешествует в одиночку.", source: "tatoeba:3441201" }
+  - { text: "Viajo en metro.", translation: "Я езжу на метро.", source: "tatoeba:8323887" }
+es-w-1987:  # encantar
+  - { text: "¡Creo que te va a encantar!", translation: "Думаю, тебе понравится!", source: "tatoeba:1505915" }
+  - { text: "Me encanta leer.", translation: "Обожаю читать.", source: "tatoeba:2486360" }
+  - { text: "Me encanta bailar.", translation: "Я люблю танцевать.", source: "tatoeba:753507" }
+es-w-0735:  # deporte
+  - { text: "Ella hace mucho deporte.", translation: "Она много занимается спортом.", source: "tatoeba:12327957" }
+  - { text: "No hago deporte.", translation: "Я не занимаюсь спортом.", source: "tatoeba:1731679" }
+  - { text: "El fútbol es un deporte.", translation: "Футбол — это вид спорта.", source: "tatoeba:2620441" }
+es-w-0338:  # fútbol
+  - { text: "El fútbol es así.", translation: "Футбол таков.", source: "tatoeba:5464077" }
+  - { text: "Ella juega a fútbol.", translation: "Она играет в футбол.", source: "tatoeba:5714816" }
+  - { text: "Tom juega al fútbol.", translation: "Том играет в футбол.", source: "tatoeba:9443893" }
+es-w-0853:  # tenis
+  - { text: "Sé jugar al tenis.", translation: "Я умею играть в теннис.", source: "tatoeba:491070" }
+  - { text: "¿No juegas al tenis?", translation: "Ты не играешь в теннис?", source: "tatoeba:625861" }
+  - { text: "Juega bien al tenis.", translation: "Он хорошо играет в теннис.", source: "tatoeba:738502" }
+es-w-0138:  # música
+  - { text: "Eso no es música.", translation: "Это не музыка.", source: "tatoeba:2472434" }
+  - { text: "La música es amor.", translation: "Музыка - это любовь.", source: "tatoeba:9769917" }
+  - { text: "¿Qué es esta música?", translation: "Что это за музыка?", source: "tatoeba:2223604" }
+es-w-0199:  # cine
+  - { text: "Quiero ir al cine.", translation: "Я хочу пойти в кино.", source: "tatoeba:2214166" }
+  - { text: "¿Quieres ir al cine?", translation: "Хочешь пойти в кино?", source: "tatoeba:716588" }
+  - { text: "No puedo ir al cine.", translation: "Я не могу пойти в кино.", source: "tatoeba:1976639" }
+es-w-0121:  # película
+  - { text: "Quiero ver la película.", translation: "Я хочу посмотреть фильм.", source: "tatoeba:855133" }
+  - { text: "Quiero ver una película.", translation: "Я хочу фильм посмотреть.", source: "tatoeba:4762537" }
+  - { text: "¿Cómo termina la película?", translation: "Как заканчивается фильм?", source: "tatoeba:1695566" }
+es-w-0213:  # televisión
+  - { text: "Tom no ve televisión.", translation: "Том не смотрит телевизор.", source: "tatoeba:1493462" }
+  - { text: "No veo la televisión.", translation: "Я не смотрю телевизор.", source: "tatoeba:13709886" }
+  - { text: "¿No ves la televisión?", translation: "Ты не смотришь телевизор?", source: "tatoeba:13712837" }
+es-w-0113:  # libro
+  - { text: "Este es un libro.", translation: "Это книга.", source: "tatoeba:336805" }
+  - { text: "Este es mi libro.", translation: "Это моя книга.", source: "tatoeba:338559" }
+es-w-0584:  # guitarra
+  - { text: "Él toca la guitarra.", translation: "Он играет на гитаре.", source: "tatoeba:2447382" }
+  - { text: "Sé tocar la guitarra.", translation: "Я умею играть на гитаре.", source: "tatoeba:1115635" }
+  - { text: "Yo no tengo guitarra.", translation: "У меня нет гитары.", source: "tatoeba:7263614" }
+es-w-0514:  # piano
+  - { text: "Un piano es caro.", translation: "Пианино дорогое.", source: "tatoeba:576673" }
+  - { text: "Sé tocar el piano.", translation: "Я умею играть на пианино.", source: "tatoeba:765907" }
+  - { text: "¿Toca él el piano?", translation: "Он играет на пианино?", source: "tatoeba:857834" }
+es-w-0567:  # gimnasio
+  - { text: "¿Quieres ir al gimnasio conmigo?", translation: "Хочешь пойти со мной в спортзал?", source: "tatoeba:2314003" }
+  - { text: "Hay muchos aparatos nuevos en el gimnasio.", translation: "В спортзале много новых тренажёров.", source: "tatoeba:943972" }
+es-w-0400:  # piscina
+  - { text: "Él tiene una piscina.", translation: "У него есть бассейн.", source: "tatoeba:3323981" }
+  - { text: "No tenemos una piscina.", translation: "У нас нет бассейна.", source: "tatoeba:2944053" }
+  - { text: "¡A la piscina!", translation: "В бассейн!", source: "tatoeba:464247" }
+es-w-0087:  # fiesta
+  - { text: "¡Felicidades por la fiesta!", translation: "Поздравляю с праздником!", source: "tatoeba:3297293" }
+  - { text: "¿Cuándo es la fiesta?", translation: "Когда праздник?", source: "tatoeba:1523906" }
+  - { text: "Quiero ir a la fiesta.", translation: "Я хочу пойти на вечеринку.", source: "tatoeba:356694" }
+es-w-0462:  # concierto
+  - { text: "¿Cuándo empieza el concierto?", translation: "Когда начинается концерт?", source: "tatoeba:3786272" }
+  - { text: "Quería ir al concierto.", translation: "Я хотел сходить на концерт.", source: "tatoeba:743305" }
+  - { text: "¿Te gustó el concierto?", translation: "Тебе понравился концерт?", source: "tatoeba:5132974" }
+es-w-2084:  # foto
+  - { text: "¿Dónde está su foto?", translation: "Где её фотография?", source: "tatoeba:2294380" }
+  - { text: "Es su foto.", translation: "Это его фотография.", source: "tatoeba:3523615" }
+  - { text: "¿Quieres mi foto?", translation: "Хочешь мою фотографию?", source: "tatoeba:727289" }
+es-w-0022:  # siempre
+  - { text: "No siempre es feliz.", translation: "Он не всегда счастлив.", source: "tatoeba:1085986" }
+  - { text: "No siempre es fácil.", translation: "Это не всегда просто.", source: "tatoeba:2442813" }
+  - { text: "¿Es Tom siempre así?", translation: "Том всегда такой?", source: "tatoeba:5706502" }
+es-w-0025:  # nunca
+  - { text: "No lo hago nunca.", translation: "Я так никогда не делаю.", source: "tatoeba:2879316" }
+  - { text: "No me ayuda nunca.", translation: "Он мне никогда не помогает.", source: "tatoeba:2117255" }
+  - { text: "¡Nunca en la vida!", translation: "Никогда в жизни!", source: "tatoeba:5048650" }
+es-w-1230:  # vez
+  - { text: "Es otoño otra vez.", translation: "Снова осень.", source: "tatoeba:2744190" }
+  - { text: "Bien por esta vez.", translation: "На этот раз ладно.", source: "tatoeba:8205663" }
+  - { text: "¿Qué pasa esta vez?", translation: "Что на этот раз?", source: "tatoeba:8205661" }
+es-w-0097:  # libre
+  - { text: "La entrada es libre.", translation: "Вход свободный.", source: "tatoeba:2264616" }
+  - { text: "Siento que soy libre.", translation: "Я чувствую, что свободен.", source: "tatoeba:2991" }
+  - { text: "Solo quiero ser libre.", translation: "Я просто хочу быть свободным.", source: "tatoeba:2165485" }
+es-w-0015:  # tiempo
+  - { text: "Todo a su tiempo.", translation: "Всему своё время.", source: "tatoeba:1123214" }
+  - { text: "Ya no hay tiempo.", translation: "Времени уже нет.", source: "tatoeba:7447561" }
+  - { text: "No hay mucho tiempo.", translation: "Времени немного.", source: "tatoeba:1476925" }
+es-w-0103:  # interesante
+  - { text: "Tom no es interesante.", translation: "Том - неинтересный человек.", source: "tatoeba:9980841" }
+  - { text: "La vida es interesante.", translation: "Жизнь интересна.", source: "tatoeba:1264065" }
+  - { text: "Interesante, ¿a que sí?", translation: "Интересно, да?", source: "tatoeba:10685741" }
+es-w-1054:  # favorito
+  - { text: "Este es mi favorito.", translation: "Этот мой любимый.", source: "tatoeba:4329280" }
+  - { text: "¿Cuál es tu favorito?", translation: "Какой твой любимый?", source: "tatoeba:1838400" }
+  - { text: "Es mi plato favorito.", translation: "Это моё любимое блюдо.", source: "tatoeba:1455939" }

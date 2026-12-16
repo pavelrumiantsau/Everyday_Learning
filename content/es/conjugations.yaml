@@ -58,3 +58,35 @@ es-w-1989:  # preferir
   presente: [prefiero, prefieres, prefiere, preferimos, preferís, prefieren]
 es-w-0098:  # jugar
   presente: [juego, juegas, juega, jugamos, jugáis, juegan]
+es-w-0044:  # hacer
+  presente: [hago, haces, hace, hacemos, hacéis, hacen]
+es-w-0053:  # salir
+  presente: [salgo, sales, sale, salimos, salís, salen]
+es-w-0047:  # ver
+  presente: [veo, ves, ve, vemos, veis, ven]
+es-w-0104:  # poner
+  presente: [pongo, pones, pone, ponemos, ponéis, ponen]
+es-w-0149:  # traer
+  presente: [traigo, traes, trae, traemos, traéis, traen]
+es-w-0023:  # saber
+  presente: [sé, sabes, sabe, sabemos, sabéis, saben]
+es-w-0089:  # conocer
+  presente: [conozco, conoces, conoce, conocemos, conocéis, conocen]
+es-w-0424:  # nadar
+  presente: [nado, nadas, nada, nadamos, nadáis, nadan]
+es-w-0151:  # bailar
+  presente: [bailo, bailas, baila, bailamos, bailáis, bailan]
+es-w-0152:  # cantar
+  presente: [canto, cantas, canta, cantamos, cantáis, cantan]
+es-w-0153:  # correr
+  presente: [corro, corres, corre, corremos, corréis, corren]
+es-w-0161:  # tocar
+  presente: [toco, tocas, toca, tocamos, tocáis, tocan]
+es-w-0118:  # escuchar
+  presente: [escucho, escuchas, escucha, escuchamos, escucháis, escuchan]
+es-w-0421:  # cocinar
+  presente: [cocino, cocinas, cocina, cocinamos, cocináis, cocinan]
+es-w-0670:  # pasear
+  presente: [paseo, paseas, pasea, paseamos, paseáis, pasean]
+es-w-1979:  # viajar
+  presente: [viajo, viajas, viaja, viajamos, viajáis, viajan]

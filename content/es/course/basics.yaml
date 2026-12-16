@@ -95,7 +95,16 @@ units:
       - "Называю время и дни недели"
       - "Рассказываю о своём дне: me levanto, me ducho…"
       - "Спрягаю глаголы с чередованием: empiezo, quiero, puedo, juego"
-  - { id: es-u09, stage: A1, title: "Свободное время", can_do: ["Говорю о хобби и спорте, как часто что-то делаю", "Знаю неправильные формы yo: hago, salgo, pongo", "Говорю, что могу и умею: puedo / sé + инфинитив"] }
+  - id: es-u09
+    stage: A1
+    title: "Свободное время"
+    lessons: [es-g-2019, es-g-2020]
+    phrases: [es-p-6300, es-p-6301, es-p-6302, es-p-6303, es-p-1978, es-p-2287, es-p-2286, es-p-6304, es-p-6305]
+    words: [es-w-0044, es-w-0053, es-w-0047, es-w-0104, es-w-0149, es-w-0023, es-w-0089, es-w-0424, es-w-0151, es-w-0152, es-w-0153, es-w-0161, es-w-0118, es-w-0421, es-w-0670, es-w-1979, es-w-1987, es-w-0735, es-w-0338, es-w-0853, es-w-0138, es-w-0199, es-w-0121, es-w-0213, es-w-0113, es-w-0584, es-w-0514, es-w-0567, es-w-0400, es-w-0087, es-w-0462, es-w-2084, es-w-0022, es-w-0025, es-w-1230, es-w-0097, es-w-0015, es-w-0103, es-w-1054]
+    can_do:
+      - "Говорю о хобби и спорте, как часто что-то делаю: a veces, nunca, una vez a la semana"
+      - "Знаю неправильные формы yo: hago, salgo, pongo, traigo, veo"
+      - "Говорю, что могу и умею: puedo / sé + инфинитив"
   - { id: es-u10, stage: A1, title: "Город и дорога", can_do: ["Говорю, куда иду: voy al centro", "Понимаю, как пройти: siga, gire a la derecha", "Сравниваю места: más grande que, tan bonito como"] }
   - { id: es-u11, stage: A1, title: "Покупки и одежда", can_do: ["Спрашиваю цену и размер; числа до 1000", "Использую este / ese и lo, la: ¿Lo tiene en azul? Me lo llevo.", "Сравниваю: más barato que, mejor, peor"] }
   - { id: es-u12, stage: A1, title: "Погода, месяцы, даты", can_do: ["Говорю о погоде: hace frío, llueve, está nublado", "Называю месяцы, даты и годы: mil novecientos noventa"] }

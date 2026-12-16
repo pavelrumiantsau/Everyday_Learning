@@ -321,3 +321,47 @@ es-w-0249: "рано"
 es-w-0311: "обычно"
 es-w-1940: { meaning: "после, потом", note: "después de + существительное или инфинитив: después de comer — после еды" }
 es-w-1939: { meaning: "потом, затем; позже", note: "hasta luego — до встречи" }
+
+# --- es-u09 Свободное время ---
+es-p-1978: "иногда"
+es-p-2287: "часто"
+es-p-2286: "время от времени, иногда"
+es-w-0044: { meaning: "делать", note: "в yo — hago: hago, haces, hace, hacemos… hacer deporte — заниматься спортом" }
+es-w-0053: { meaning: "выходить; уходить; ходить куда-нибудь (развлекаться)", note: "в yo — salgo: salgo, sales, sale… salir de casa — выходить из дома; salir con amigos — встречаться с друзьями, гулять" }
+es-w-0104: { meaning: "класть, ставить; включать (телевизор, музыку)", note: "в yo — pongo: pongo, pones, pone… poner la tele — включить телевизор" }
+es-w-0149: { meaning: "приносить; привозить", note: "в yo — traigo: traigo, traes, trae… — сюда, к говорящему" }
+es-w-0047: { meaning: "видеть; смотреть (телевизор, фильм)", note: "в yo — veo: veo, ves, ve, vemos, veis, ven. ver la tele — смотреть телевизор" }
+es-w-0023: { meaning: "знать (факт); уметь", note: "в yo — sé: sé, sabes, sabe, sabemos… уметь = saber + инфинитив: Sé nadar. — Я умею плавать." }
+es-w-0089: { meaning: "знать (человека, место), быть знакомым; знакомиться", note: "в yo — conozco: conozco, conoces, conoce… людей — с a: ¿Conoces a Tom? Факт — saber: Sé dónde vive." }
+es-w-0424: "плавать"
+es-w-0151: "танцевать"
+es-w-0152: "петь"
+es-w-0153: "бегать, бежать"
+es-w-0161: { meaning: "играть (на инструменте); трогать", note: "без предлога: tocar la guitarra — играть на гитаре. В игру, в спорт — jugar: jugar al fútbol" }
+es-w-0118: { meaning: "слушать", note: "без предлога: escuchar música — слушать музыку" }
+es-w-0421: "готовить (еду)"
+es-w-0670: { meaning: "гулять (пешком), прогуливаться", note: "pasear por el parque — гулять по парку; «пойти погулять с друзьями» — salir" }
+es-w-1979: "путешествовать; ездить (в поездки)"
+es-w-1987: { meaning: "очень нравиться, обожать", note: "как gustar: Me encanta bailar. — Обожаю танцевать. Me encantan los libros. muy с ним не ставят" }
+es-w-0735: { meaning: "спорт; вид спорта", note: "hacer deporte — заниматься спортом" }
+es-w-0338: { meaning: "футбол", note: "jugar al fútbol — играть в футбол" }
+es-w-0853: { meaning: "теннис", note: "jugar al tenis — играть в теннис" }
+es-w-0138: "музыка"
+es-w-0199: { meaning: "кино, кинотеатр", note: "ir al cine — ходить в кино" }
+es-w-0121: { meaning: "фильм", note: "женский род: una película; ver una película — смотреть фильм" }
+es-w-0213: { meaning: "телевидение; телевизор", note: "разговорно — la tele: ver la tele — смотреть телевизор" }
+es-w-0113: "книга"
+es-w-0584: "гитара"
+es-w-0514: "пианино, фортепиано"
+es-w-0567: { meaning: "спортзал, фитнес-клуб", note: "не «гимназия»: ir al gimnasio — ходить в спортзал" }
+es-w-0400: "бассейн"
+es-w-0087: { meaning: "вечеринка; праздник", note: "ir a una fiesta — пойти на вечеринку" }
+es-w-0462: "концерт"
+es-w-2084: { meaning: "фото, фотография", note: "женский род: la foto (сокращение от la fotografía); hacer fotos — фотографировать" }
+es-w-0022: "всегда"
+es-w-0025: { meaning: "никогда", note: "перед глаголом — без no: Nunca veo la tele. После глагола — с no: No veo nunca la tele." }
+es-w-1230: { meaning: "раз", note: "мн. ч. veces: una vez, dos veces; a veces — иногда" }
+es-w-0097: { meaning: "свободный", note: "tiempo libre — свободное время; ¿Estás libre? — Ты свободен?" }
+es-w-0015: { meaning: "время; погода", note: "время вообще (по часам — la hora): No tengo tiempo. — У меня нет времени. О погоде: hace buen tiempo" }
+es-w-0103: "интересный"
+es-w-1054: { meaning: "любимый", note: "mi deporte favorito — мой любимый вид спорта; mi película favorita — мой любимый фильм" }
