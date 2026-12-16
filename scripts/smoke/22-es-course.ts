@@ -75,9 +75,20 @@ export default async function (t: Smoke) {
   const drill = await get<{ verbs: { id: string; conj: Record<string, string[]> }[] }>("/es-course/conj");
   check(drill.verbs.some((v) => v.id === "es-w-1131") && drill.verbs.every((v) => v.conj.presente?.length === 6), `«🔁 Спряжение» verbs: ${drill.verbs.map((v) => v.id).join(", ")}`);
 
+  // Course texts: «Чтение» lists only those of reached units (later ones open from their unit page).
+  const unitTexts = new Map<string, string[]>();
+  for (const u of course.units) unitTexts.set(u.id, (await get<{ texts: { id: string }[] }>(`/course/units/${u.id}`)).texts.map((x) => x.id));
+  const allCourseTexts = [...unitTexts.values()].flat();
+  const nowAt = (await get<{ current: string }>("/course?lang=es")).current;
+  const later = course.units.slice(course.units.findIndex((u) => u.id === nowAt) + 1).flatMap((u) => unitTexts.get(u.id) ?? []);
+  const listed = new Set((await get<{ texts: { id: string }[] }>("/reading")).texts.map((x) => x.id));
+  check(later.every((id) => !listed.has(id)), `«Чтение» hides the texts of units after ${nowAt} (${later.length} of ${allCourseTexts.length} course texts)`);
+
   // Off: everything back as it was.
   const off = (await (await put("/es-course", { on: false })).json()) as { on: boolean };
   const back = (await get<Words>("/words?lang=es")).words;
+  const listedOff = new Set((await get<{ texts: { id: string }[] }>("/reading")).texts.map((x) => x.id));
+  check(allCourseTexts.every((id) => !listedOff.has(id)), "course off → no course text in «Чтение»");
   const restored = (await get<Prefs>("/settings")).prefs.new_per_day;
   check(!off.on && back.every((w) => w.due !== null), "switching off puts every parked card back into reviews");
   check(restored.es === perDay.es && restored.lt === perDay.lt, `switching off restores new words per day (ES ${restored.es}, LT ${restored.lt})`);
