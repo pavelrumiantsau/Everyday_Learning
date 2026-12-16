@@ -22,6 +22,7 @@ units:
     stage: A1
     title: "Привет! Знакомство"
     lessons: [es-g-2003, es-g-2004]
+    texts: [es-r-2001]
     phrases: [es-p-1152, es-p-6010, es-p-6027, es-p-6028, es-p-1151, es-p-6030, es-p-2300, es-p-2299, es-p-6007, es-p-6008, es-p-2298, es-p-6011, es-p-6012, es-p-2295, es-p-2296, es-p-2297, es-p-2301, es-p-6022, es-p-2302, es-p-0007, es-p-0008, es-p-6031, es-p-6032, es-p-6033]
     words: [es-w-6001, es-w-6002, es-w-1129, es-w-1130, es-w-1133, es-w-1134, es-w-1131, es-w-6006, es-w-1135, es-w-1136, es-w-6003, es-w-1137, es-w-6004, es-w-6005, es-w-1214, es-w-1215, es-w-1191, es-w-1147, es-w-1138, es-w-1142, es-w-1139, es-w-6009, es-w-6029, es-w-1233, es-w-0552, es-w-0048, es-w-2119]
     can_do:
@@ -33,6 +34,7 @@ units:
     stage: A1
     title: "Страны, языки, профессии"
     lessons: [es-g-2005, es-g-2006]
+    texts: [es-r-2002]
     phrases: [es-p-6013, es-p-6034, es-p-6035, es-p-6036, es-p-6037]
     words: [es-w-6026, es-w-6025, es-w-6024, es-w-1206, es-w-1140, es-w-0063, es-w-0038, es-w-0074, es-w-0266, es-w-2090, es-w-0042, es-w-0012, es-w-0111, es-w-0781, es-w-0529, es-w-6014, es-w-6015, es-w-6041, es-w-0201, es-w-0343, es-w-0391, es-w-0018, es-w-1290, es-w-0134, es-w-0354, es-w-0792, es-w-0734, es-w-1292, es-w-1291, es-w-1293, es-w-1113, es-w-0561, es-w-0105, es-w-0202, es-w-0141, es-w-0140, es-w-1221, es-w-1192, es-w-1149, es-w-1273, es-w-0084, es-w-0126, es-w-0204, es-w-1275, es-w-1196]
     can_do:
@@ -44,6 +46,7 @@ units:
     stage: A1
     title: "Числа, возраст, телефон"
     lessons: [es-g-2008, es-g-2007]
+    texts: [es-r-2003]
     phrases: [es-p-6023, es-p-6038, es-p-1145]
     words: [es-w-6016, es-w-1153, es-w-1154, es-w-1155, es-w-1156, es-w-1157, es-w-1158, es-w-1159, es-w-1160, es-w-1161, es-w-1162, es-w-1163, es-w-1164, es-w-1601, es-w-1743, es-w-1165, es-w-6017, es-w-6018, es-w-6019, es-w-6020, es-w-1166, es-w-6021, es-w-0532, es-w-2305, es-w-0679, es-w-2306, es-w-2307, es-w-2308, es-w-2309, es-w-0315, es-w-0014, es-w-0033, es-w-0124, es-w-1143, es-w-0102, es-w-0081, es-w-0353, es-w-0321, es-w-0125, es-w-0129, es-w-1144, es-w-1141, es-w-1146, es-w-0069, es-w-0065, es-w-0068, es-w-0024]
     can_do:

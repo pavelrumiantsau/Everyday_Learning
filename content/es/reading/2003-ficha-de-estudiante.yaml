@@ -1,0 +1,47 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u03: glossary and topic in Russian.
+# Written with Claude Code (source: generated), only grammar and words taught up to this unit.
+id: es-r-2003
+cefr: A1
+kind: form
+title: "Ficha de estudiante"
+topic: "анкета в языковой школе"
+source: generated
+text: |
+  Escuela de español «Sol», Valencia
+
+  Nombre: Andrés
+  Apellido: Kovalenko
+  Edad: treinta y cuatro años
+  País: Ucrania
+  Ciudad: Valencia
+  Teléfono móvil: seis, uno, dos – cuarenta y ocho – treinta y nueve – cero, siete
+  Idiomas: ucraniano, ruso, inglés
+  Trabajo: ingeniero
+
+  ¿Por qué estudia usted español?
+  Porque vivo y trabajo en España. Tengo dos amigos españoles, Raúl y Elena. Ellos hablan español muy rápido y yo no entiendo mucho. Raúl tiene treinta años y Elena tiene veintiocho. Tienen una casa grande en la calle Colón.
+glossary:
+  - { word: edad, lemma: edad, pos: noun, gender: f, meaning: "возраст", item: es-w-0124 }
+  - { word: años, lemma: año, pos: noun, gender: m, meaning: "год", item: es-w-0033, note: "мн. ч.: año → años" }
+  - { word: Ucrania, lemma: Ucrania, pos: noun, gender: f, meaning: "Украина" }
+  - { word: estudia, lemma: estudiar, pos: verb, meaning: "учить, изучать", item: es-w-0266, note: "наст. вр., usted (как «он»)" }
+  - { word: España, lemma: España, pos: noun, gender: f, meaning: "Испания" }
+  - { word: tengo, lemma: tener, pos: verb, meaning: "иметь; tengo — у меня есть", item: es-w-0014, note: "наст. вр., я" }
+  - { word: españoles, lemma: español, pos: adj, meaning: "испанский; испанцы", item: es-w-0529, note: "мн. ч.: español → españoles" }
+  - { word: hablan, lemma: hablar, pos: verb, meaning: "говорить", item: es-w-0038, note: "наст. вр., они" }
+  - { word: rápido, lemma: rápido, pos: adv, meaning: "быстро" }
+  - { word: tiene, lemma: tener, pos: verb, meaning: "иметь; tiene … años — ему … лет", item: es-w-0014, note: "наст. вр., он / она" }
+  - { word: veintiocho, lemma: veintiocho, pos: num, meaning: "двадцать восемь", note: "20–29 пишутся одним словом" }
+  - { word: tienen, lemma: tener, pos: verb, meaning: "иметь; tienen — у них есть", item: es-w-0014, note: "наст. вр., они" }
+  - { word: entiendo, lemma: entender, pos: verb, meaning: "понимать", item: es-w-0029, note: "наст. вр., я: no entiendo — не понимаю" }
+questions:
+  - q: "¿Cuántos años tiene Andrés?"
+    options: ["Cuarenta y tres", "Treinta y cuatro", "Treinta y nueve"]
+    answer: 1
+  - q: "¿Dónde vive Andrés?"
+    options: ["En Ucrania", "En Madrid", "En Valencia"]
+    answer: 2
+  - q: "¿Por qué no entiende mucho Andrés?"
+    options: ["Porque Raúl y Elena hablan muy rápido", "Porque no tiene amigos españoles", "Porque no estudia español"]
+    answer: 0
