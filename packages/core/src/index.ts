@@ -18,6 +18,8 @@ export * from "./course";
 export * from "./es-stress";
 export * from "./conj";
 export * from "./ctx";
+export * from "./aloud";
+export * from "./numbers";
 export * from "./tasks";
 export * from "./listening";
 export * from "./exam";

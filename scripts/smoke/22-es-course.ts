@@ -68,6 +68,22 @@ export default async function (t: Smoke) {
   };
   check((practice.feedback?.mistakes.length ?? 0) > 0 && (practice.used?.length ?? 0) > 0, `unit practice es-u01 → feedback, unit words used: ${practice.used?.join(", ") ?? "none"}`);
 
+  // «🗣 Прочитать вслух» (read-aloud step): the text goes to the chat; the next voice message is compared with it.
+  t.calls.length = 0;
+  t.llm.requests.length = 0;
+  check((await post("/reading/es-r-2001/aloud", {})).ok && t.calls.some((c) => c.method === "sendMessage" && String(c.body.text).includes("Прочитай вслух")), "«🗣 Прочитать вслух»: the text is sent to the chat");
+  check((await post("/reading/lt-r-0001/aloud", {})).status === 404, "read aloud: only Spanish course texts");
+  t.fakeResults.getFile = { file_id: "aloud-1", file_path: "voice/aloud_1.oga" };
+  await t.post({ update_id: Date.now(), message: { message_id: 900, from: { id: Number(t.OWNER) }, chat: { id: Number(t.OWNER), type: "private" }, voice: { file_id: "aloud-1", duration: 20, mime_type: "audio/ogg" } } });
+  let aloud = "";
+  for (let k = 0; k < 100 && !aloud; k++) {
+    aloud = t.calls.map((c) => String(c.body?.text ?? "")).find((s) => s.includes("Распознано")) ?? "";
+    if (!aloud) await new Promise((r) => setTimeout(r, 100));
+  }
+  const stt = t.llm.requests.find((r) => r.path.endsWith("/audio/transcriptions"));
+  check(/Распознано \d+ из \d+ слов/.test(aloud) && !!stt && /name="language"\r\n\r\nes/.test(stt.body), `a voice message → Spanish transcription compared with the text (${aloud.split("\n").find((l) => l.includes("Распознано")) ?? "no answer"})`);
+  delete t.fakeResults.getFile;
+
   // Rules keep pace with the units: the next Spanish rule is a lesson of a reached unit, never an old (English) one.
   const reachedLessons = new Set<string>();
   for (const u of course.units) {
