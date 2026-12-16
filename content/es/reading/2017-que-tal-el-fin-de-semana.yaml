@@ -1,0 +1,54 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u17: indefinido regular + fui, hice, estuve, tuve; hoy he… / ayer…
+# Written with Claude Code (source: generated), checked line by line; glossary and notes in Russian.
+id: es-r-2017
+cefr: A2
+kind: dialogue
+title: "¿Qué tal el fin de semana?"
+topic: "разговор о выходных"
+source: generated
+text: |
+  Es lunes. Marta y Raúl son compañeros de trabajo. Están tomando un café en la oficina.
+
+  — Hola, Marta. ¿Qué tal el fin de semana?
+  — ¡Genial! El sábado fui al campo con unos amigos. Caminamos tres horas y después hicimos una barbacoa. Lo pasé muy bien. ¿Y tú? ¿Qué hiciste?
+  — Nada especial. El sábado por la mañana limpié la casa y lavé la ropa. Por la tarde fui de compras al centro, pero no compré nada.
+  — ¿Y el domingo?
+  — El domingo estuve en casa. Me levanté tarde, comí con mis padres y por la tarde escuché música. Por la noche tuve que preparar la reunión de hoy.
+  — ¡Qué aburrido!
+  — Sí, un poco. Pero hoy he dormido bien y he llegado temprano a la oficina.
+  — Yo no. Anoche volví del campo a las doce y hoy he llegado tarde.
+glossary:
+  - { word: "compañeros", lemma: "compañero", meaning: "коллега", pos: noun, gender: m, note: "compañeros de trabajo — коллеги", item: es-w-0171 }
+  - { word: "Genial", lemma: "genial", meaning: "отличный; здорово!", pos: adj, item: es-w-6701 }
+  - { word: "fui", lemma: "ir", meaning: "идти, ехать", note: "indefinido, я: fui al campo — я ездил за город" }
+  - { word: "campo", lemma: "campo", meaning: "деревня, природа (за городом)", pos: noun, gender: m, note: "ir al campo — поехать за город", item: es-w-2158 }
+  - { word: "Caminamos", lemma: "caminar", meaning: "ходить пешком; гулять", note: "indefinido, мы (= настоящее; понятно по смыслу: el sábado)", item: es-w-0154 }
+  - { word: "hicimos", lemma: "hacer", meaning: "делать", note: "indefinido, мы: hice, hiciste, hizo, hicimos…" }
+  - { word: "barbacoa", lemma: "barbacoa", meaning: "барбекю, шашлыки", pos: noun, gender: f, item: es-w-1632 }
+  - { word: "pasé", lemma: "Lo pasé muy bien.", meaning: "я очень хорошо провёл(а) время", pos: phrase, note: "pasar, indefinido, я", item: es-p-6702 }
+  - { word: "hiciste", lemma: "hacer", meaning: "делать", note: "indefinido, ты: ¿Qué hiciste? — Что ты делал(а)?" }
+  - { word: "especial", lemma: "nada especial", meaning: "ничего особенного", pos: phrase, item: es-p-6704 }
+  - { word: "limpié", lemma: "limpiar", meaning: "убирать, чистить", note: "indefinido, я (-ar → -é)", item: es-w-0260 }
+  - { word: "lavé", lemma: "lavar", meaning: "мыть; стирать", note: "indefinido, я: lavé la ropa — постирал(а) одежду", item: es-w-0655 }
+  - { word: "compras", lemma: "ir de compras", meaning: "ходить по магазинам", pos: phrase, note: "fui de compras — я ходил(а) по магазинам", item: es-p-6705 }
+  - { word: "compré", lemma: "comprar", meaning: "покупать", note: "indefinido, я; no compré nada — ничего не купил(а)" }
+  - { word: "estuve", lemma: "estar", meaning: "быть, находиться", note: "indefinido, я: estuve en casa — я был(а) дома" }
+  - { word: "levanté", lemma: "levantarse", meaning: "вставать", note: "indefinido, я: me levanté — я встал(а)" }
+  - { word: "comí", lemma: "comer", meaning: "есть; обедать", note: "indefinido, я (-er → -í)" }
+  - { word: "escuché", lemma: "escuchar", meaning: "слушать", note: "indefinido, я" }
+  - { word: "tuve", lemma: "tener", meaning: "иметь", note: "indefinido, я: tuve que preparar — мне пришлось готовить" }
+  - { word: "dormido", lemma: "dormir", meaning: "спать", note: "причастие: hoy he dormido — сегодня (ночью) я спал(а)" }
+  - { word: "llegado", lemma: "llegar", meaning: "приходить, приезжать", note: "причастие: hoy he llegado (сегодня) — но ayer llegué (вчера)" }
+  - { word: "Anoche", lemma: "anoche", meaning: "вчера вечером; прошлой ночью", pos: adv, item: es-w-1951 }
+  - { word: "volví", lemma: "volver", meaning: "возвращаться", note: "indefinido, я: o не меняется (volví)" }
+questions:
+  - q: "¿Adónde fue Marta el sábado?"
+    options: ["Al centro", "Al campo", "A la oficina"]
+    answer: 1
+  - q: "¿Qué hizo Raúl el sábado por la tarde?"
+    options: ["Fue de compras", "Hizo una barbacoa", "Estuvo en casa"]
+    answer: 0
+  - q: "¿Quién ha llegado tarde hoy?"
+    options: ["Raúl", "El jefe", "Marta"]
+    answer: 2

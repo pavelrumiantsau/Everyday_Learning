@@ -1,0 +1,56 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u16: pretérito perfecto; ya / todavía no / alguna vez; a postcard.
+# Written with Claude Code (source: generated), checked line by line; glossary and notes in Russian.
+id: es-r-2016
+cefr: A2
+kind: note
+title: "Una postal de Mallorca"
+topic: "открытка из отпуска"
+source: generated
+text: |
+  Querida Ana:
+
+  ¡Hola desde Mallorca! Estamos de vacaciones en la isla con los niños. El hotel es pequeño, pero está muy cerca del mar. Hace sol y mucho calor.
+
+  Esta semana hemos visitado Palma y hemos visto la catedral, la iglesia más famosa de la isla. Hoy hemos ido a la playa y los niños han nadado todo el día. Javier ha perdido la llave de la habitación, pero en el hotel tienen otra.
+
+  Todavía no hemos ido a la montaña, pero vamos a ir el sábado. Ya hemos comprado los billetes de barco para volver el domingo.
+
+  ¿Y tú? ¿Has estado alguna vez en Mallorca? Es una isla muy bonita.
+
+  Un abrazo,
+  Elena
+glossary:
+  - { word: "Querida", lemma: "querido", meaning: "дорогая (в обращении)", pos: adj, note: "в начале письма: Querida Ana: — после имени двоеточие", item: es-w-6652 }
+  - { word: "desde", lemma: "desde", meaning: "из, от (откуда)", pos: prep, note: "¡Hola desde Mallorca! — Привет с Мальорки!", item: es-w-1211 }
+  - { word: "vacaciones", lemma: "vacaciones", meaning: "отпуск; каникулы", pos: noun, gender: f, note: "estar de vacaciones — быть в отпуске", item: es-w-0198 }
+  - { word: "isla", lemma: "isla", meaning: "остров", pos: noun, gender: f, item: es-w-0192 }
+  - { word: "mar", lemma: "mar", meaning: "море", pos: noun, gender: m, item: es-w-0231 }
+  - { word: "hemos", lemma: "haber", meaning: "вспомогательный глагол", note: "he, has, ha, hemos, habéis, han + причастие: hemos visitado — мы посетили", item: es-w-6650 }
+  - { word: "visitado", lemma: "visitar", meaning: "посещать", note: "причастие (-ar → -ado)", item: es-w-0413 }
+  - { word: "visto", lemma: "ver", meaning: "видеть", note: "неправильное причастие: hemos visto — мы видели" }
+  - { word: "catedral", lemma: "catedral", meaning: "собор", pos: noun, gender: f }
+  - { word: "ido", lemma: "ir", meaning: "идти, ехать", note: "причастие: hemos ido — мы ходили (ездили)" }
+  - { word: "han", lemma: "haber", meaning: "вспомогательный глагол", note: "они: han nadado — (они) плавали" }
+  - { word: "nadado", lemma: "nadar", meaning: "плавать", note: "причастие: han nadado — (они) плавали" }
+  - { word: "ha", lemma: "haber", meaning: "вспомогательный глагол", note: "он, она: ha perdido — потерял" }
+  - { word: "perdido", lemma: "perder", meaning: "терять", note: "причастие (-er → -ido)", item: es-w-0110 }
+  - { word: "otra", lemma: "otro", meaning: "другой; ещё один", pos: adj, note: "tienen otra — у них есть ещё одна (llave)", item: es-w-1204 }
+  - { word: "Todavía", lemma: "todavía", meaning: "ещё; всё ещё", note: "todavía no — ещё не", item: es-w-0055 }
+  - { word: "montaña", lemma: "montaña", meaning: "гора; горы", pos: noun, gender: f, item: es-w-0337 }
+  - { word: "Ya", lemma: "ya", meaning: "уже", note: "ya hemos comprado — мы уже купили", item: es-w-1216 }
+  - { word: "billetes", lemma: "billete", meaning: "билет (на поезд, корабль, самолёт)", pos: noun, gender: m, item: es-w-0675 }
+  - { word: "barco", lemma: "barco", meaning: "корабль; лодка", pos: noun, gender: m, item: es-w-1279 }
+  - { word: "Has", lemma: "haber", meaning: "вспомогательный глагол", note: "ты: ¿Has estado…? — Ты был(а)…?" }
+  - { word: "vez", lemma: "alguna vez", meaning: "когда-нибудь", pos: phrase, item: es-p-6655 }
+  - { word: "abrazo", lemma: "abrazo", meaning: "объятие", pos: noun, gender: m, note: "Un abrazo — обнимаю (в конце письма)", item: es-w-0574 }
+questions:
+  - q: "¿Dónde está Elena?"
+    options: ["En Madrid", "En Mallorca", "En la montaña"]
+    answer: 1
+  - q: "¿Qué ha perdido Javier?"
+    options: ["El billete", "El pasaporte", "La llave de la habitación"]
+    answer: 2
+  - q: "¿Cuándo van a ir a la montaña?"
+    options: ["El sábado", "Hoy", "El domingo"]
+    answer: 0

@@ -167,6 +167,7 @@ units:
     lessons: [es-g-2031, es-g-2032]
     phrases: [es-p-6600, es-p-6601, es-p-6602, es-p-6603, es-p-6606, es-p-6607, es-p-6604, es-p-6605]
     words: [es-w-2088, es-w-1250, es-w-0072, es-w-1251, es-w-0220, es-w-0813, es-w-0207, es-w-1257, es-w-0482, es-w-0539, es-w-0194, es-w-0066, es-w-0225, es-w-1254, es-w-1256, es-w-1255, es-w-0195, es-w-0465, es-w-1253, es-w-1999, es-w-1289, es-w-0135, es-w-0599, es-w-2338, es-w-1225, es-w-0509, es-w-1874, es-w-0982, es-w-1592, es-w-0522, es-w-2257, es-w-0774, es-w-0878, es-w-2253, es-w-1990, es-w-0398, es-w-0740, es-w-0564, es-w-1203]
+    texts: [es-r-2015]
     can_do:
       - "Говорю, что болит: me duele la cabeza, me duelen los pies"
       - "Объясняю врачу или в аптеке, что со мной: tengo fiebre, estoy resfriado, ¿tiene algo para la tos?"
@@ -177,6 +178,7 @@ units:
     lessons: [es-g-2033, es-g-2034]
     phrases: [es-p-6654, es-p-6655, es-p-2239, es-p-6656, es-p-6657, es-p-6658, es-p-6659]
     words: [es-w-6650, es-w-0119, es-w-0956, es-w-1226, es-w-1464, es-w-0517, es-w-0298, es-w-0337, es-w-0231, es-w-0192, es-w-0675, es-w-1439, es-w-0132, es-w-2230, es-w-1278, es-w-0341, es-w-0188, es-w-1279, es-w-0759, es-w-2145, es-w-0606, es-w-0811, es-w-0639, es-w-0526, es-w-0703, es-w-1216, es-w-0055, es-w-0143, es-w-0299, es-w-0110, es-w-0162, es-w-2336, es-w-0187, es-w-6651, es-w-6652, es-w-0574, es-w-6653]
+    texts: [es-r-2016]
     can_do:
       - "Рассказываю, что уже сделал и где был: he visitado…, ¿has estado en…?, ya / todavía no / nunca"
       - "Покупаю билет, спрашиваю о транспорте: un billete de ida y vuelta, ¿a qué hora sale el tren?"
@@ -187,6 +189,7 @@ units:
     lessons: [es-g-2035, es-g-2036]
     phrases: [es-p-6700, es-p-6701, es-p-6702, es-p-6703, es-p-6704, es-p-6705, es-p-6706]
     words: [es-w-0085, es-w-1951, es-w-2282, es-w-6700, es-w-2036, es-w-6701, es-w-1611, es-w-2030, es-w-2064, es-w-2065, es-w-6702, es-w-2164, es-w-1632, es-w-2158, es-w-0854, es-w-2109, es-w-0154, es-w-1313, es-w-1329, es-w-0666, es-w-0251, es-w-0260, es-w-1991, es-w-0655, es-w-2205, es-w-2208, es-w-1217, es-w-1963, es-w-1199, es-w-1202, es-w-1201, es-w-1219, es-w-0058, es-w-0052, es-w-0238]
+    texts: [es-r-2017]
     can_do:
       - "Рассказываю, что делал: ayer trabajé, comí, fui, hice"
       - "Различаю hoy he comido и ayer comí"
