@@ -100,7 +100,7 @@ async function learnedSince(d1: D1Database, from: number): Promise<Set<string>> 
 }
 
 /** Words, phrases and lessons of the Spanish units reached so far (course on). */
-async function reachedContent(db: Db, d1: D1Database): Promise<string[]> {
+export async function reachedContent(db: Db, d1: D1Database): Promise<string[]> {
   const course = ES_COURSE!;
   const state = await unitState(db, d1, course);
   const progress = course.units.map((u) => unitProgress(u, state));

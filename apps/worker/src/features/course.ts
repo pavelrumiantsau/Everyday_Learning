@@ -2,6 +2,7 @@
 // copy) and Spanish from the basics (docs/ES-PLAN.md, the `es_course` switch). `?lang=lt|es` picks one; a course the
 // learner doesn't follow gets 404.
 //   GET/PUT /api/es-course               the Spanish switch: {on} → {on, since}
+//   GET  /api/es-course/conj             «🔁 Спряжение»: verbs with tables from the reached units the learner has met
 //   GET  /api/course                     units with progress and the current unit
 //   GET  /api/course/units/:id           one unit: words, lessons, texts with their state
 //   POST /api/course/units/:id/check     {correct, total} → unit-check score (best is kept)
@@ -12,7 +13,7 @@ import { currentUnit, PASS_PERCENT, UNIT_CHECK_SIZE, unitProgress, type Course, 
 import { Hono, type Context } from "hono";
 import { EXAM_BY_ID, ITEM_BY_ID, LESSON_BY_ID, LISTENING_BY_ID, TASK_BY_ID, TEXT_BY_ID } from "../content";
 import { Db } from "../db";
-import { courseFor, esCourseSince, onEsBasics, switchEsCourse, syncEsParking, unitState } from "../es-course";
+import { courseFor, esCourseSince, onEsBasics, reachedContent, switchEsCourse, syncEsParking, unitState } from "../es-course";
 import type { Feature } from "../feature";
 import { onFoundation } from "../profile";
 import { savePlacement } from "./placement";
@@ -41,6 +42,18 @@ api.put("/es-course", async (c) => {
   await switchEsCourse(db, body.on);
   await syncEsParking(db, c.env.DB);
   return c.json({ on: onEsBasics(), since: esCourseSince() });
+});
+
+/** «🔁 Спряжение» (free practice, not scheduled): verbs with tables from the reached units that the learner has met. */
+api.get("/es-course/conj", async (c) => {
+  if (!onEsBasics()) return c.json({ error: "no course" }, 404);
+  const db = new Db(c.env.DB);
+  const [reached, introduced] = await Promise.all([reachedContent(db, c.env.DB), db.introducedItemIds()]);
+  const verbs = reached.flatMap((id) => {
+    const it = ITEM_BY_ID.get(id);
+    return it?.conj && introduced.has(id) ? [{ id, text: it.text, stress: it.stress ?? null, meaning: it.meaning.ru ?? it.meaning.en ?? "", conj: it.conj }] : [];
+  });
+  return c.json({ verbs });
 });
 
 api.get("/course", async (c) => {

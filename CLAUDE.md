@@ -53,7 +53,7 @@ course `es-basics` on the «Курс» machinery, old Spanish cards parked, cour
   onPollAnswer, api, onTick) and one line in `src/features/index.ts` (**`tutor` must stay last**: it takes plain text). Migrations in
   `migrations/` (next: **0016**). Settings at runtime: `src/prefs.ts` (config/schedule.yaml defaults + D1 overrides).
 - `apps/miniapp` — React 19 + Vite. Features in `src/features/*.tsx` (`HomeEntry` + `Screen`), listed in `src/features.tsx`;
-  review screen `src/screens/Review.tsx` (card kinds: recog, forms, prod, cloze, fix). Telegram theme CSS variables in `styles.css`.
+  review screen `src/screens/Review.tsx` (card kinds: recog, forms, prod, cloze, fix, conj-<tense>). Telegram theme CSS variables in `styles.css`.
 - `content/<lang>/{vocab,phrasebook,grammar,reading}/*.yaml`, `config/*.yaml` (schedule, llm, milestones, sources), `prompts/**`.
 - `scripts/` — content build/validate, sources, candidates, batches (`scripts/batches/*.py`), audio (`tts.py`), smoke test
   (`scripts/smoke.ts` + `scripts/smoke/NN-*.ts`, next: **22**), setup scripts.
@@ -74,6 +74,7 @@ pnpm content:images   # word pictures (pilot, Nov 2026) in apps/miniapp/public/i
                       # win; the rest is generated from scripts/images/*.yaml (id → scene, or ~ for none) by Workers AI, which needs
                       # CLOUDFLARE_API_TOKEN. After adding SVG files: `python3 scripts/images.py --local` (manifest only); check by eye
                       # with `--sheet`
+python3 scripts/es-conj.py es-w-0014 …  # Spanish conjugation tables from Wiktionary → content/es/conjugations.yaml (course verbs)
 python3 scripts/tatoeba.py lt 'regex'   # find Tatoeba examples (also es/fr; --words w1 w2 to auto-pick per word)
 pnpm content:stress   # LT stress marks from Wiktionary → content/lt/stress.yaml (cached, ~1 req/s); run after new LT words
 pnpm content:reports  # open "report a mistake" entries from the live DB

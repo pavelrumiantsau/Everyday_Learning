@@ -143,13 +143,13 @@ export function ClozeBody({ ex, value, setValue, result, check, audioId, audioFi
 
 // --- review queue: cloze card with the 4 ratings ---
 
-const RATINGS: { rating: Rating; label: string; cls: string }[] = [
+export const RATINGS: { rating: Rating; label: string; cls: string }[] = [
   { rating: 1, label: "Снова", cls: "again" },
   { rating: 2, label: "Трудно", cls: "hard" },
   { rating: 3, label: "Хорошо", cls: "good" },
   { rating: 4, label: "Легко", cls: "easy" },
 ];
-const SUGGESTED: Record<AnswerResult, Rating> = { correct: 3, almost: 2, wrong: 1 };
+export const SUGGESTED: Record<AnswerResult, Rating> = { correct: 3, almost: 2, wrong: 1 };
 
 export function ClozeReview({ card, position, progress, onAnswer }: { card: ClozeCard; position: string; progress: number; onAnswer: (r: Rating) => void }) {
   const state = useClozeInput(card.exercise);

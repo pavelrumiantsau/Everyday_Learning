@@ -1,0 +1,22 @@
+# Conjugation tables for the course drill «Спряжение» (docs/ES-PLAN.md P3). Format: verb id → tense → 6 forms
+# [yo, tú, él/ella/usted, nosotros, vosotros, ellos/ellas/ustedes]. Only course verbs; a tense is drilled once the
+# unit that teaches it is reached (presente: with the verb itself).
+# Source: English Wiktionary (https://en.wiktionary.org), CC BY-SA 4.0, collected by scripts/es-conj.py — never typed by hand.
+es-w-1131:  # ser
+  presente: [soy, eres, es, somos, sois, son]
+es-w-6006:  # llamarse
+  presente: [me llamo, te llamas, se llama, nos llamamos, os llamáis, se llaman]
+es-w-0038:  # hablar
+  presente: [hablo, hablas, habla, hablamos, habláis, hablan]
+es-w-0074:  # trabajar
+  presente: [trabajo, trabajas, trabaja, trabajamos, trabajáis, trabajan]
+es-w-0266:  # estudiar
+  presente: [estudio, estudias, estudia, estudiamos, estudiáis, estudian]
+es-w-0063:  # vivir
+  presente: [vivo, vives, vive, vivimos, vivís, viven]
+es-w-0141:  # escribir
+  presente: [escribo, escribes, escribe, escribimos, escribís, escriben]
+es-w-0140:  # leer
+  presente: [leo, lees, lee, leemos, leéis, leen]
+es-w-0014:  # tener
+  presente: [tengo, tienes, tiene, tenemos, tenéis, tienen]

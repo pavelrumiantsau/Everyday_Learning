@@ -5,7 +5,7 @@ export type Lang = "lt" | "es" | "fr";
 /** `learning`: new words not learned yet («Учить новые слова»); they are not part of `due`. */
 /** `langs`: the languages this learner studies; `needsSetup`: a personal copy whose setup wizard isn't answered yet. */
 export interface Session { day: string; reviewsToday: number; newToday: number; due: number; learning: number; known: Partial<Record<Lang, number>>; langs: Lang[]; needsSetup: boolean; course: boolean; esCourse?: boolean; strictLetters: boolean }
-export interface WordCard { cardId: string; kind: "recog" | "forms" | "prod"; lang: Lang; item: Item }
+export interface WordCard { cardId: string; kind: "recog" | "forms" | "prod" | `conj-${string}`; lang: Lang; item: Item }
 /** Grammar exercise card (lt-g-0001:cloze1), created when a lesson is marked done. */
 export interface ClozeCard { cardId: string; kind: "cloze"; lang: Lang; lessonId: string; lessonTitle: string; exercise: Exercise }
 /** A learner's own mistake (saved by the AI tutor/feedback), reviewed as "how is it right?". */
@@ -292,6 +292,8 @@ export const getListening = (id: string) => call<ListeningItem>(`/course/listeni
 export const getCourse = (lang: CourseLang) => call<CourseOverview>(`/course?lang=${lang}`);
 /** Spanish from the basics: the switch. Off → parked Spanish cards come back and new words per day are restored. */
 export const getEsCourse = () => call<{ on: boolean; since: number | null }>("/es-course");
+export interface ConjVerb { id: string; text: string; stress: string | null; meaning: string; conj: Record<string, string[]> }
+export const getConjVerbs = () => call<{ verbs: ConjVerb[] }>("/es-course/conj").then((r) => r.verbs);
 export const setEsCourse = (on: boolean) => call<{ on: boolean; since: number | null }>("/es-course", { method: "PUT", body: JSON.stringify({ on }) });
 export const getUnit = (id: string) => call<UnitDetail>(`/course/units/${id}`);
 export const saveUnitCheck = (id: string, correct: number, total: number) =>

@@ -96,7 +96,7 @@ Owner's default behaviour stays as it is until the switch is turned on, so `lega
 | 2 | Course map + content of es-s01, es-s02, es-u01…u04: 138 words (23 new `es-*-6001…6023`), Russian meanings in `content/es/ru.yaml`, 10 lessons `es-g-2001…2010`; units u05–u20 have titles and «Я могу…» only | ✅ 2026-12-17 |
 | 2a | Independent review (accuracy + coverage, 2026-12-16): fixes in lessons/notes; u01–u04 + 18 items `es-*-6024…6041` (de/en/a, *¿Cómo estás?*, survival phrases, questions about the other person), workplaces and question words; map u05–u20 reordered (verbs earlier, comparatives, imperative, invitations, past contrasts); rules limited to reached units | ✅ 2026-12-16 |
 | 3 | E4–E7 (Russian meanings, picture first, **device voice first** — needed for listening and r/rr, «Ещё») | ⏳ |
-| 3a | **P3 conjugation drill before u05** (ser, tener, -ar verbs are already in u01–u03; verb forms are the main gap) | ⏳ |
+| 3a | **P3 conjugation drill before u05**: `conj-presente` review cards for the 9 course verbs of u01–u04 (once the meaning card is past the learning steps) + «🔁 Спряжение» free practice in «Курс»; stress underline on course words | ✅ 2026-12-16 |
 | 4 | P1 + P2 (examples, word-in-context card) | ⏳ |
 | 5 | Units u05–u12 (A1 complete) + P3 conjugation drill | ⏳ |
 | 6 | P4–P6 | ⏳ |
@@ -120,6 +120,12 @@ Owner's default behaviour stays as it is until the switch is turned on, so `lega
   up to the current unit, or further if a word of a later unit was introduced since the start); reached → due now (a check
   of words met before); off → back to the FSRS due date. Runs before /queue, /learn, /session and the morning message.
 - A unit counts a word as learned only if it was answered since the course start (`learnedSince`).
+- Conjugation drill (P3): tables in `content/es/conjugations.yaml` (from Wiktionary via `python3 scripts/es-conj.py <verb ids>`,
+  never typed by hand; build checks: course verb, 6 forms, known tense). `packages/core/src/conj.ts`: tenses (`CONJ_TENSES`,
+  `unit` = the unit that unlocks a later tense — wire it in when u16+ get tables), persons, `conjExercise`. Card
+  `es-w-0014:conj-presente` (`ensureCards`, course on, meaning card in state 2/3); review asks one random person, then the
+  table (`ConjReview.tsx`). `GET /api/es-course/conj` → «🔁 Спряжение» in «Курс»: 10 questions on met verbs, not scheduled.
+- Stress: course words get `stress` with the stressed vowel underlined (U+0332, `es-stress.ts`, RAE rules), not ´.
 - Rule of the day: Lithuanian days become Spanish days while on; only lessons of the reached units (`esRuleLessonIds`), so
   rules keep pace with the words and never fall into the old English lessons; no lesson left → a review day.
 - Russian everywhere for course content: `meaningOf` and cards prefer `meaning.ru`; quizzes take distractors with the same
