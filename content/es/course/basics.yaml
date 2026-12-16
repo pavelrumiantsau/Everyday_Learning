@@ -77,6 +77,7 @@ units:
     stage: A1
     title: "Дом и квартира"
     lessons: [es-g-2013, es-g-2014]
+    texts: [es-r-2006]
     phrases: [es-p-6110, es-p-6107, es-p-6108, es-p-0006, es-p-6109, es-p-2242, es-p-6106]
     words: [es-w-1267, es-w-2153, es-w-0090, es-w-0553, es-w-1269, es-w-0133, es-w-1268, es-w-1531, es-w-0253, es-w-1270, es-w-0177, es-w-0215, es-w-1271, es-w-0378, es-w-0562, es-w-0374, es-w-6111, es-w-0127, es-w-0214, es-w-0108, es-w-0466, es-w-0380, es-w-2195, es-w-0886, es-w-0383, es-w-1334, es-w-0471, es-w-0176, es-w-1284, es-w-1285, es-w-1282, es-w-1283, es-w-1213, es-w-0034, es-w-0088, es-w-1222, es-w-1168, es-w-1169, es-w-1170, es-w-2311, es-w-2312, es-w-2360, es-w-6112, es-w-6113]
     can_do: ["Описываю квартиру и комнаты; называю этаж: primero, segundo", "Говорю, что где: hay / está; en, encima de, al lado de", "Показываю: esto, eso"]
@@ -84,6 +85,7 @@ units:
     stage: A1
     title: "Еда и кафе"
     lessons: [es-g-2015, es-g-2016]
+    texts: [es-r-2007]
     phrases: [es-p-6200, es-p-0009, es-p-6201, es-p-6202, es-p-0005, es-p-6203, es-p-6204, es-p-6205]
     words: [es-w-0067, es-w-0139, es-w-0061, es-w-0011, es-w-0035, es-w-0142, es-w-0256, es-w-2184, es-w-0078, es-w-0128, es-w-0156, es-w-0115, es-w-0175, es-w-0039, es-w-0203, es-w-1573, es-w-0169, es-w-1262, es-w-0211, es-w-0222, es-w-0265, es-w-0863, es-w-1263, es-w-0262, es-w-0268, es-w-0681, es-w-0719, es-w-0274, es-w-1265, es-w-0782, es-w-0555, es-w-0283, es-w-0753, es-w-2186, es-w-0876, es-w-0295, es-w-1288, es-w-0137, es-w-0556, es-w-2006, es-w-1193, es-w-1200]
     can_do:
