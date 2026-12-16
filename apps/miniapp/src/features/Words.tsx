@@ -32,8 +32,8 @@ function dueLabel(due: number | null): string {
   return days <= 0 ? "повтор сегодня" : `повтор через ${days} дн.`;
 }
 
-// Search ignores case and stress marks (grave, acute, tilde), not letters: ž stays ž.
-const plain = (s: string) => s.normalize("NFD").replace(/[̀́̃]/g, "").normalize("NFC").toLowerCase();
+// Search ignores case and stress marks (grave, acute, tilde; Spanish underline), not letters: ž stays ž.
+const plain = (s: string) => s.normalize("NFD").replace(/[̲̀́̃]/g, "").normalize("NFC").toLowerCase();
 
 function Screen({ close }: { close: () => void }) {
   const langs = activeLangs();

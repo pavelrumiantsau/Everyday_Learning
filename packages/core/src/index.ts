@@ -15,6 +15,7 @@ export * from "./diff";
 export * from "./reading";
 export * from "./profile";
 export * from "./course";
+export * from "./es-stress";
 export * from "./tasks";
 export * from "./listening";
 export * from "./exam";
