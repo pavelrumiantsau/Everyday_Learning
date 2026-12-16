@@ -1,0 +1,61 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u11: este/ese, lo, mejor, más … que, numbers to 1000.
+# Written with Claude Code (source: generated), checked line by line; glossary and notes in Russian.
+id: es-r-2011
+cefr: A1
+kind: dialogue
+title: "En la tienda de ropa"
+topic: "покупаем пальто"
+source: generated
+text: |
+  Es sábado. Marta está en una tienda de ropa del centro. Quiere comprar un abrigo nuevo.
+
+  — Buenas tardes. ¿Cuánto cuesta este abrigo negro?
+  — Trescientos cincuenta euros.
+  — ¡Es muy caro! ¿Y ese abrigo gris?
+  — Ese cuesta ciento veinte euros. Es más barato, pero también es más corto. ¿Qué talla tiene?
+  — La treinta y ocho. ¿Lo tiene en azul?
+  — Sí, aquí está.
+  — ¿Puedo probármelo?
+  — Sí, sí.
+
+  Marta lo prueba. El abrigo azul es muy bonito. Es mejor que el negro y es más barato.
+
+  — Me lo llevo. ¿Y cuánto cuesta esta bufanda roja?
+  — Quince euros.
+  — Vale, también la compro. ¿Cuánto es?
+  — Son ciento treinta y cinco euros.
+  — ¿Puedo pagar con tarjeta?
+  — Sí, con tarjeta o en efectivo.
+glossary:
+  - { word: "abrigo", lemma: "abrigo", meaning: "пальто", pos: noun, gender: m, item: es-w-0304 }
+  - { word: "cuesta", lemma: "costar", meaning: "стоить", note: "наст. вр., он/она: o → ue (cuesta, cuestan)", item: es-w-0302 }
+  - { word: "este", lemma: "este", meaning: "этот (рядом со мной)", note: "м. р.; ж. р. — esta: esta bufanda", item: es-w-6400 }
+  - { word: "trescientos", lemma: "trescientos", meaning: "триста", pos: num, item: es-w-6404 }
+  - { word: "euros", lemma: "euro", meaning: "евро", pos: noun, gender: m, item: es-w-1287 }
+  - { word: "caro", lemma: "caro", meaning: "дорогой (по цене)", pos: adj, item: es-w-0247 }
+  - { word: "ese", lemma: "ese", meaning: "этот, тот (рядом с тобой или чуть дальше)", note: "здесь без существительного: «тот (стоит)…»", item: es-w-6401 }
+  - { word: "ciento", lemma: "ciento", meaning: "сто (в числах 101–199)", note: "ciento veinte — 120; ровно сто — cien", item: es-w-6402 }
+  - { word: "barato", lemma: "barato", meaning: "дешёвый", pos: adj, note: "más barato — дешевле", item: es-w-0246 }
+  - { word: "corto", lemma: "corto", meaning: "короткий", pos: adj, note: "más corto — короче", item: es-w-0303 }
+  - { word: "talla", lemma: "talla", meaning: "размер (одежды)", pos: noun, gender: f, note: "¿Qué talla tiene? — Какой у вас размер? La treinta y ocho — 38-й", item: es-w-2225 }
+  - { word: "lo", lemma: "lo", meaning: "его (вещь м. р.)", pos: pron, note: "lo = el abrigo; стоит перед глаголом: lo prueba — примеряет его" }
+  - { word: "probármelo", lemma: "¿Puedo probármelo?", meaning: "можно (его) примерить?", note: "готовая фраза: ¿Puedo probármelo? — Можно примерить?", item: es-p-6413 }
+  - { word: "prueba", lemma: "probar", meaning: "примерять; пробовать", note: "наст. вр., она: o → ue", item: es-w-0159 }
+  - { word: "mejor", lemma: "mejor", meaning: "лучше", note: "mejor que — лучше, чем (не «más bueno»)", item: es-w-0040 }
+  - { word: "llevo", lemma: "llevar", meaning: "брать с собой; носить", note: "Me lo llevo. — Беру (его).", item: es-w-0101 }
+  - { word: "bufanda", lemma: "bufanda", meaning: "шарф", pos: noun, gender: f, item: es-w-2222 }
+  - { word: "Son", lemma: "ser", meaning: "быть", note: "о цене всего: Son 135 euros. — С вас 135 евро." }
+  - { word: "pagar", lemma: "pagar", meaning: "платить", pos: verb, item: es-w-0080 }
+  - { word: "tarjeta", lemma: "tarjeta", meaning: "карта, карточка", pos: noun, gender: f, item: es-w-0190 }
+  - { word: "efectivo", lemma: "efectivo", meaning: "наличные", pos: noun, gender: m, note: "en efectivo — наличными", item: es-w-1286 }
+questions:
+  - q: "¿Qué quiere comprar Marta?"
+    options: ["Un abrigo", "Una falda", "Unos zapatos"]
+    answer: 0
+  - q: "¿Cuánto cuesta el abrigo azul?"
+    options: ["Trescientos cincuenta euros", "Quince euros", "Ciento veinte euros"]
+    answer: 2
+  - q: "¿Qué compra Marta también?"
+    options: ["Una camisa", "Una bufanda roja", "Un jersey gris"]
+    answer: 1
