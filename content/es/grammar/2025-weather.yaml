@@ -1,0 +1,91 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2025"
+cefr: "A1"
+order: 2025
+title: "¿Qué tiempo hace? Hace, está, hay"
+explanation:
+  ru: |
+    **¿Qué tiempo hace?** — Какая погода? О погоде говорят тремя способами.
+
+    **1. hace** + существительное:
+    - *hace frío* — холодно, *hace calor* — жарко, *hace fresco* — прохладно
+    - *hace sol* — солнечно, *hace viento* — ветрено
+    - *hace buen tiempo / mal tiempo* — хорошая / плохая погода (*buen, mal* — так *bueno, malo* сокращаются перед существительным м. р.); *hace veinte grados* — двадцать градусов
+
+    *frío, calor, sol* здесь — существительные, поэтому «очень» — **mucho**: *hace mucho frío, hace mucho calor* (не «muy frío»).
+
+    **2. Глагол** — только в 3-м лице:
+    - **llueve** — идёт дождь (*llover*, o → ue)
+    - **nieva** — идёт снег (*nevar*, e → ie)
+    - *Llueve mucho.* — Часто идут дожди.
+
+    **3. está** + прилагательное, **hay** + существительное:
+    - *está nublado* — облачно, пасмурно
+    - *hay niebla* — туман, *hay nubes* — облака
+
+    Не путайте: *hace frío* — (на улице) холодно; *tengo frío* — мне холодно; *el agua está fría* — вода холодная.
+
+    **Времена года**: *la primavera, el verano, el otoño, el invierno*. «Весной, летом…» — **en**: *En verano hace calor.*
+comparison:
+  ru: |
+    По-русски «холодно», «жарко» — без глагола. В испанском глагол нужен всегда, чаще всего *hace*: *Hace frío* — дословно «делает холод». А «идёт дождь» — одно слово: *llueve*.
+examples:
+- text: "¿Qué tiempo hace hoy?"
+  translation: "Какая сегодня погода?"
+  source: "tatoeba:687357"
+- text: "Hace buen tiempo."
+  translation: "Погода хорошая."
+  source: "tatoeba:1215730"
+- text: "En invierno hace frío."
+  translation: "Зимой холодно."
+  source: "tatoeba:8323879"
+- text: "Está nublado."
+  translation: "Облачно."
+  source: "tatoeba:1306029"
+- text: "Llueve mucho en junio."
+  translation: "В июне очень дождливо."
+  source: "tatoeba:454056"
+exercises:
+- type: "cloze"
+  text: "¿Qué tiempo ___ hoy?"
+  answer: "hace"
+  hint: "hacer"
+  translation: "Какая сегодня погода?"
+- type: "cloze"
+  text: "Hoy hace ___ frío."
+  answer: "mucho"
+  hint: "очень"
+  translation: "Сегодня очень холодно."
+- type: "cloze"
+  text: "En verano ___ calor."
+  answer: "hace"
+  hint: "hacer"
+  translation: "Летом жарко."
+- type: "cloze"
+  text: "Hoy ___ nublado."
+  answer: "está"
+  hint: "estar"
+  translation: "Сегодня облачно."
+- type: "cloze"
+  text: "En otoño ___ mucho."
+  answer: "llueve"
+  hint: "llover"
+  translation: "Осенью часто идут дожди."
+- type: "cloze"
+  text: "A veces ___ en Madrid en invierno."
+  answer: "nieva"
+  hint: "nevar"
+  translation: "Иногда зимой в Мадриде идёт снег."
+- type: "cloze"
+  text: "Por la mañana ___ niebla."
+  answer: "hay"
+  hint: "hace, está или hay?"
+  translation: "Утром туман."
+- type: "cloze"
+  text: "Hace ___ tiempo y no hace viento."
+  answer: "buen"
+  hint: "bueno"
+  translation: "Хорошая погода, и ветра нет."

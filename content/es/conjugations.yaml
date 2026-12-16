@@ -98,3 +98,13 @@ es-w-0948:  # girar
   presente: [giro, giras, gira, giramos, giráis, giran]
 es-w-0430:  # cruzar
   presente: [cruzo, cruzas, cruza, cruzamos, cruzáis, cruzan]
+es-w-0077:  # comprar
+  presente: [compro, compras, compra, compramos, compráis, compran]
+es-w-0302:  # costar
+  presente: [cuesto, cuestas, cuesta, costamos, costáis, cuestan]
+es-w-0080:  # pagar
+  presente: [pago, pagas, paga, pagamos, pagáis, pagan]
+es-w-0159:  # probar
+  presente: [pruebo, pruebas, prueba, probamos, probáis, prueban]
+es-w-0101:  # llevar
+  presente: [llevo, llevas, lleva, llevamos, lleváis, llevan]

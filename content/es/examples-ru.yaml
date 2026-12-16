@@ -1575,3 +1575,234 @@ es-w-0100:  # tranquilo
 es-w-0228:  # gente
   - { text: "La gente es gente.", translation: "Люди есть люди.", source: "tatoeba:13714902" }
   - { text: "Conozco a esa gente.", translation: "Я знаю этих людей.", source: "tatoeba:2975974" }
+es-p-0004:  # ¿Cuánto cuesta?
+  - { text: "¿Cuánto cuesta una caja?", translation: "Почём коробка?", source: "tatoeba:5074681" }
+  - { text: "¿Cuánto cuesta ese queso?", translation: "Сколько стоит этот сыр?", source: "tatoeba:597700" }
+  - { text: "¿Cuánto cuesta el pastel?", translation: "Сколько стоит торт?", source: "tatoeba:2246085" }
+es-p-6415:  # Me lo llevo.
+  - { text: "¡Me lo llevo valga lo que valga!", translation: "Беру! Цена значения не имеет!", source: "tatoeba:1721389" }
+es-w-0120:  # ropa
+  - { text: "La ropa está allí.", translation: "Одежда там.", source: "tatoeba:5473561" }
+  - { text: "¿Dónde está tu ropa?", translation: "Где твоя одежда?", source: "tatoeba:2047427" }
+  - { text: "¿Tiene ropa para niños?", translation: "У Вас есть детская одежда?", source: "tatoeba:434573" }
+es-w-0307:  # camisa
+  - { text: "¿No es tu camisa?", translation: "Это не твоя рубашка?", source: "tatoeba:5140950" }
+  - { text: "Mi camisa es naranja.", translation: "Моя рубашка оранжевая.", source: "tatoeba:5140940" }
+  - { text: "No quiero esta camisa.", translation: "Я не хочу эту рубашку.", source: "tatoeba:1832370" }
+es-w-0636:  # camiseta
+  - { text: "Tom tiene una camiseta verde.", translation: "У Тома есть зелёная футболка.", source: "tatoeba:13949971" }
+  - { text: "Lavé mi camiseta.", translation: "Я постирал свою футболку.", source: "tatoeba:528552" }
+  - { text: "Tom se quitó la camiseta.", translation: "Том снял футболку.", source: "tatoeba:10039164" }
+es-w-0200:  # pantalones
+  - { text: "Me pongo los pantalones.", translation: "Я надеваю брюки.", source: "tatoeba:445866" }
+  - { text: "Tus pantalones están sucios.", translation: "У тебя брюки грязные.", source: "tatoeba:2894410" }
+  - { text: "¿Dónde están mis pantalones?", translation: "Где мои штаны?", source: "tatoeba:9211760" }
+es-w-0890:  # falda
+  - { text: "Quiero comprar esa falda.", translation: "Я хочу купить эту юбку.", source: "tatoeba:11977245" }
+  - { text: "La falda es verde.", translation: "Юбка зелёная.", source: "tatoeba:1160417" }
+  - { text: "Esa falda es larga.", translation: "Эта юбка длинная.", source: "tatoeba:3789598" }
+es-w-0724:  # vestido
+  - { text: "Ese vestido es barato.", translation: "Это платье дешёвое.", source: "tatoeba:1946450" }
+  - { text: "¡Qué bonito vestido tienes!", translation: "Какое у тебя красивое платье!", source: "tatoeba:3352792" }
+es-w-0181:  # zapato
+  - { text: "El perro se comió mi zapato.", translation: "Пёс сгрыз мой ботинок.", source: "tatoeba:636856" }
+es-w-0888:  # calcetín
+  - { text: "Me falta un calcetín.", translation: "У меня не хватает носка.", source: "tatoeba:1892428" }
+es-w-0304:  # abrigo
+  - { text: "¿Tienes mi abrigo?", translation: "Моё пальто у тебя?", source: "tatoeba:12911751" }
+  - { text: "Tu abrigo es muy bonito.", translation: "У тебя очень красивое пальто.", source: "tatoeba:1726837" }
+  - { text: "En invierno me pongo un abrigo.", translation: "Зимой я надеваю пальто.", source: "tatoeba:1801357" }
+es-w-0301:  # chaqueta
+  - { text: "Quiero comprar esta chaqueta.", translation: "Я хочу купить эту куртку.", source: "tatoeba:4289895" }
+  - { text: "Quiero una chaqueta como la que llevas.", translation: "Хочу такую же куртку, как у тебя.", source: "tatoeba:970938" }
+  - { text: "Me gusta tu chaqueta.", translation: "Мне нравится твоя куртка.", source: "tatoeba:3303176" }
+es-w-2220:  # jersey
+  - { text: "Llevo jersey porque tengo frío.", translation: "Я надела свитер, потому что мне холодно.", source: "tatoeba:455962" }
+  - { text: "¿Cuánto cuesta este jersey, por favor?", translation: "Скажите, пожалуйста, сколько стоит этот свитер?", source: "tatoeba:436228" }
+  - { text: "¿Puedo probarme este jersey?", translation: "Могу я примерить этот свитер?", source: "tatoeba:797217" }
+es-w-2223:  # gorro
+  - { text: "Siempre voy sin gorro.", translation: "Я всегда хожу без шапки.", source: "tatoeba:7564638" }
+  - { text: "Quítate tu gorro.", translation: "Сними свою шапку.", source: "tatoeba:1258462" }
+  - { text: "Se me perdió el gorro en el autobús.", translation: "Я потерял в автобусе шапку.", source: "tatoeba:2078341" }
+es-w-2222:  # bufanda
+  - { text: "Le compré una bufanda a Mary.", translation: "Я купил Мэри шарф.", source: "tatoeba:5939225" }
+  - { text: "¿No te gusta mi bufanda amarilla?", translation: "Тебе не нравится мой жёлтый шарф?", source: "tatoeba:5951995" }
+es-w-0077:  # comprar
+  - { text: "Compro un libro.", translation: "Я покупаю книгу.", source: "tatoeba:13414675" }
+  - { text: "Quiero comprar pan.", translation: "Я хочу купить хлеба.", source: "tatoeba:6004147" }
+  - { text: "Compramos pan.", translation: "Мы покупаем хлеб.", source: "tatoeba:2502714" }
+es-w-0302:  # costar
+  - { text: "Lo barato cuesta caro.", translation: "Дешёвое стоит дорого.", source: "tatoeba:1203178" }
+  - { text: "Eso cuesta tres euros.", translation: "Это стоит три евро.", source: "tatoeba:1731627" }
+  - { text: "Hablar no cuesta nada.", translation: "Болтовня ничего не стоит.", source: "tatoeba:2010026" }
+es-w-0185:  # precio
+  - { text: "¿Puede bajar el precio?", translation: "Вы можете снизить цену?", source: "tatoeba:434417" }
+  - { text: "La vida no tiene precio.", translation: "Жизнь бесценна.", source: "tatoeba:13365195" }
+  - { text: "¿Tienen todos el mismo precio?", translation: "У всех одинаковая цена?", source: "tatoeba:5648983" }
+es-w-0247:  # caro
+  - { text: "Eso es muy caro.", translation: "Это очень дорого.", source: "tatoeba:4649113" }
+es-w-0246:  # barato
+  - { text: "Lo barato sale caro.", translation: "Дешёвое обходится дорого.", source: "tatoeba:1390219" }
+  - { text: "Todo está muy barato.", translation: "Все очень дешево.", source: "tatoeba:3231114" }
+es-w-1287:  # euro
+  - { text: "Un euro es uno punto cinco dólares.", translation: "Один евро — это полтора доллара.", source: "tatoeba:1404532" }
+es-w-0021:  # dinero
+  - { text: "Eso no es dinero.", translation: "Это не деньги.", source: "tatoeba:2216726" }
+  - { text: "Él no tiene dinero.", translation: "У него нет денег.", source: "tatoeba:573769" }
+es-w-0080:  # pagar
+  - { text: "¿Cuánto te paga Tom?", translation: "Сколько Том тебе платит?", source: "tatoeba:3231187" }
+  - { text: "Nosotros te pagamos bien.", translation: "Мы хорошо тебе платим.", source: "tatoeba:5952626" }
+  - { text: "¿Quién te paga?", translation: "Кто тебе платит?", source: "tatoeba:5056321" }
+es-w-0190:  # tarjeta
+  - { text: "Aquí está mi tarjeta.", translation: "Вот моя карточка.", source: "tatoeba:1279968" }
+  - { text: "Prefiero pagar con tarjeta.", translation: "Я предпочитаю расплатиться картой.", source: "tatoeba:7134894" }
+  - { text: "¿Efectivo o tarjeta?", translation: "Наличными или картой?", source: "tatoeba:13796354" }
+es-w-1286:  # efectivo
+  - { text: "Quisiera pagar en efectivo.", translation: "Я бы хотел заплатить наличными.", source: "tatoeba:730315" }
+  - { text: "¿Vas a pagar en efectivo?", translation: "Ты заплатишь наличными?", source: "tatoeba:1172472" }
+es-w-2225:  # talla
+  - { text: "¿Talla grande o mediana?", translation: "Большого или среднего размера?", source: "tatoeba:3302490" }
+  - { text: "Quisiera una talla mediana.", translation: "Я бы хотел среднего размера.", source: "tatoeba:2267151" }
+es-w-0159:  # probar
+  - { text: "Ellas prueban el arroz.", translation: "Они пробуют рис.", source: "tatoeba:463183" }
+  - { text: "Ahora prueba tú.", translation: "Теперь попробуй ты.", source: "tatoeba:7726625" }
+es-w-0101:  # llevar
+  - { text: "¿Me llevas a casa?", translation: "Ты отвезёшь меня домой?", source: "tatoeba:1384689" }
+  - { text: "Ya no llevo gafas.", translation: "Я уже не ношу очки.", source: "tatoeba:1805490" }
+es-w-2004:  # largo
+  - { text: "El camino es largo.", translation: "Путь длинный.", source: "tatoeba:1355621" }
+  - { text: "Tengo el pelo largo.", translation: "У меня длинные волосы.", source: "tatoeba:6168133" }
+  - { text: "¡Qué vuelo tan largo!", translation: "Какой долгий полёт!", source: "tatoeba:2869495" }
+es-w-0303:  # corto
+  - { text: "Tiene el pelo corto.", translation: "У неё короткие волосы.", source: "tatoeba:2210040" }
+es-w-0040:  # mejor
+  - { text: "Yo soy el mejor.", translation: "Я самый лучший.", source: "tatoeba:1316000" }
+  - { text: "Mejor él que yo.", translation: "Лучше он, чем я.", source: "tatoeba:2388725" }
+es-w-1302:  # peor
+  - { text: "Veo peor que tú.", translation: "Я вижу хуже тебя.", source: "tatoeba:7695030" }
+  - { text: "Va de mal a peor.", translation: "Становится всё хуже и хуже.", source: "tatoeba:2192806" }
+  - { text: "No sé qué es peor.", translation: "Я не знаю, что хуже.", source: "tatoeba:2980" }
+es-w-6403:  # doscientos
+  - { text: "Este río tiene doscientos kilómetros de largo.", translation: "Длина этой реки - двести километров.", source: "tatoeba:2902527" }
+es-w-6404:  # trescientos
+  - { text: "Ese edificio tiene más de trescientos años.", translation: "Этому зданию более трёхсот лет.", source: "tatoeba:10158680" }
+es-w-6406:  # quinientos
+  - { text: "Este árbol tiene más de mil quinientos años.", translation: "Этому дереву более полутора тысяч лет.", source: "tatoeba:2517372" }
+es-w-1167:  # mil
+  - { text: "Tiene dos mil libros.", translation: "У неё две тысячи книг.", source: "tatoeba:11245996" }
+  - { text: "Feliz dos mil trece.", translation: "Счастливого 2013 года!", source: "tatoeba:2082411" }
+es-p-6440:  # ¿Qué tiempo hace?
+  - { text: "¿Qué tiempo hace en Nueva York?", translation: "Какая погода в Нью-Йорке?", source: "tatoeba:357536" }
+es-p-6441:  # Hace buen tiempo.
+  - { text: "Hoy hace buen tiempo.", translation: "Сегодня хорошая погода.", source: "tatoeba:13920275" }
+  - { text: "¿Hace buen tiempo?", translation: "Погода хорошая?", source: "tatoeba:2096343" }
+es-p-6442:  # Hace mal tiempo.
+  - { text: "Hoy hace mal tiempo.", translation: "Сегодня плохая погода.", source: "tatoeba:2403340" }
+  - { text: "Hace mal tiempo. Hace frío y llueve.", translation: "Погода плохая. Холодно и идёт дождь.", source: "tatoeba:463089" }
+es-p-6443:  # ¿Qué día es hoy?
+  - { text: "¿Sabes qué día es hoy?", translation: "Ты знаешь, какой сегодня день?", source: "tatoeba:1987433" }
+es-w-0136:  # frío
+  - { text: "El café está frío.", translation: "Кофе холодный.", source: "tatoeba:462655" }
+  - { text: "¡Qué frío que hace!", translation: "Как же холодно!", source: "tatoeba:7276472" }
+es-w-0196:  # calor
+  - { text: "Va a hacer calor.", translation: "Будет жарко.", source: "tatoeba:12021830" }
+  - { text: "Hace calor hoy, ¿no?", translation: "Жарко сегодня, правда?", source: "tatoeba:817004" }
+  - { text: "¿Tú no tienes calor?", translation: "Тебе не жарко?", source: "tatoeba:4487590" }
+es-w-0229:  # sol
+  - { text: "Hoy hace sol.", translation: "Сегодня солнечно.", source: "tatoeba:571877" }
+es-w-0219:  # viento
+  - { text: "No hay viento hoy.", translation: "Сегодня нет ветра.", source: "tatoeba:5074306" }
+  - { text: "Hoy no hace viento.", translation: "Сегодня безветренно.", source: "tatoeba:1201879" }
+es-w-0402:  # fresco
+  - { text: "El pan está fresco.", translation: "Хлеб свежий.", source: "tatoeba:2429745" }
+  - { text: "Hoy hace más fresco.", translation: "Сегодня прохладнее.", source: "tatoeba:7114877" }
+es-w-0230:  # lluvia
+  - { text: "Otra vez lluvia.", translation: "Опять дождь.", source: "tatoeba:4477328" }
+  - { text: "Mi hijo juega bajo la lluvia.", translation: "Мой сын играет под дождём.", source: "tatoeba:1502962" }
+es-w-1325:  # llover
+  - { text: "Hoy va a llover.", translation: "Сегодня будет дождь.", source: "tatoeba:10651318" }
+  - { text: "Mañana va a llover.", translation: "Завтра будет дождь.", source: "tatoeba:709227" }
+es-w-0355:  # nieve
+  - { text: "La nieve no para.", translation: "Снег не перестаёт идти.", source: "tatoeba:6674845" }
+es-w-1326:  # nevar
+  - { text: "No para de nevar.", translation: "Снег не прекращается.", source: "tatoeba:6672140" }
+  - { text: "Va a nevar.", translation: "Будет снег.", source: "tatoeba:723311" }
+  - { text: "¿Va a nevar hoy por la noche?", translation: "Сегодня ночью будет снег?", source: "tatoeba:864356" }
+es-w-0689:  # nube
+  - { text: "La nube es gris.", translation: "Облако серое.", source: "tatoeba:3326077" }
+  - { text: "No había una nube en el cielo.", translation: "На небе не было ни облачка.", source: "tatoeba:1604986" }
+es-w-2259:  # nublado
+  - { text: "Es un día nublado.", translation: "День облачный.", source: "tatoeba:747665" }
+  - { text: "Está nublado.", translation: "Облачно.", source: "tatoeba:1306029" }
+  - { text: "Hoy está más nublado que ayer.", translation: "Сегодня более облачно, чем вчера.", source: "tatoeba:1086929" }
+es-w-0953:  # niebla
+  - { text: "La niebla no levanta.", translation: "Туман не поднимается.", source: "tatoeba:6711446" }
+  - { text: "A esta hora ya no hay niebla.", translation: "В это время уже нет тумана.", source: "tatoeba:6692059" }
+es-w-2150:  # cielo
+  - { text: "El cielo es azul.", translation: "Небо синее.", source: "tatoeba:539388" }
+  - { text: "¿Ves el cielo?", translation: "Видишь небо?", source: "tatoeba:6028349" }
+es-w-1294:  # temperatura
+  - { text: "¿Cuál es la temperatura?", translation: "Какая температура?", source: "tatoeba:8016918" }
+  - { text: "Su temperatura es normal.", translation: "У неё нормальная температура.", source: "tatoeba:1446456" }
+es-w-1698:  # paraguas
+  - { text: "Ese es mi paraguas.", translation: "Это мой зонт.", source: "tatoeba:2295361" }
+  - { text: "Este es mi paraguas.", translation: "Это мой зонтик.", source: "tatoeba:2269720" }
+  - { text: "¿Dónde está mi paraguas?", translation: "Где мой зонт?", source: "tatoeba:1496007" }
+es-w-0483:  # primavera
+  - { text: "La primavera termina hoy.", translation: "Сегодня кончается весна.", source: "tatoeba:13965509" }
+  - { text: "¿Cuándo empieza la primavera?", translation: "Когда наступает весна?", source: "tatoeba:4725520" }
+es-w-0189:  # verano
+  - { text: "Ya es verano ahora.", translation: "Сейчас уже лето.", source: "tatoeba:1718395" }
+  - { text: "Ya estamos en verano.", translation: "Уже лето.", source: "tatoeba:1201255" }
+  - { text: "Es verano, no invierno.", translation: "Сейчас лето, а не зима.", source: "tatoeba:3096182" }
+es-w-0827:  # otoño
+  - { text: "El otoño termina hoy.", translation: "Сегодня кончается осень.", source: "tatoeba:13965519" }
+  - { text: "Es otoño otra vez.", translation: "Снова осень.", source: "tatoeba:2744190" }
+es-w-0382:  # invierno
+  - { text: "En invierno hace frío.", translation: "Зимой холодно.", source: "tatoeba:8323879" }
+  - { text: "Ya estamos en invierno.", translation: "Уже зима.", source: "tatoeba:7359669" }
+  - { text: "El invierno termina hoy.", translation: "Сегодня кончается зима.", source: "tatoeba:13965504" }
+es-w-0857:  # enero
+  - { text: "Tenemos nieve en enero.", translation: "У нас в январе снег.", source: "tatoeba:2998489" }
+  - { text: "Ya es enero.", translation: "Сейчас январь.", source: "tatoeba:12883938" }
+es-w-0859:  # febrero
+  - { text: "Ya es febrero.", translation: "Сейчас февраль.", source: "tatoeba:12883944" }
+  - { text: "El mes de febrero termina hoy.", translation: "Сегодня кончается февраль.", source: "tatoeba:13965205" }
+es-w-0800:  # marzo
+  - { text: "Ya es marzo.", translation: "Сейчас март.", source: "tatoeba:12883945" }
+  - { text: "Hoy es cinco de marzo.", translation: "Сегодня пятое марта.", source: "tatoeba:656171" }
+es-w-0801:  # abril
+  - { text: "Ya es abril.", translation: "Сейчас апрель.", source: "tatoeba:12883950" }
+  - { text: "El mes de abril termina hoy.", translation: "Сегодня кончается апрель.", source: "tatoeba:13965225" }
+es-w-1249:  # mayo
+  - { text: "Ya es mayo.", translation: "Сейчас май.", source: "tatoeba:12883954" }
+  - { text: "El mes de mayo termina hoy.", translation: "Сегодня кончается май.", source: "tatoeba:13965243" }
+es-w-0738:  # junio
+  - { text: "Ya es junio.", translation: "Сейчас июнь.", source: "tatoeba:12883958" }
+  - { text: "El mes de junio termina hoy.", translation: "Сегодня кончается июнь.", source: "tatoeba:13958944" }
+es-w-0494:  # julio
+  - { text: "Ahora es julio.", translation: "Сейчас июль.", source: "tatoeba:10191148" }
+  - { text: "Mi cumpleaños es en julio.", translation: "Мой день рождения в июле.", source: "tatoeba:1464248" }
+  - { text: "El mes de julio termina hoy.", translation: "Сегодня кончается июль.", source: "tatoeba:13965253" }
+es-w-0799:  # agosto
+  - { text: "Ya es agosto.", translation: "Сейчас август.", source: "tatoeba:10132889" }
+  - { text: "En agosto no hay clases.", translation: "В августе нет уроков.", source: "tatoeba:336522" }
+es-w-0723:  # septiembre
+  - { text: "Ya es septiembre.", translation: "Сейчас сентябрь.", source: "tatoeba:12883978" }
+  - { text: "El otoño empieza en septiembre.", translation: "Осень начинается в сентябре.", source: "tatoeba:9736897" }
+es-w-0760:  # octubre
+  - { text: "Ya es octubre.", translation: "Сейчас октябрь.", source: "tatoeba:12883981" }
+  - { text: "Hoy es once de octubre.", translation: "Сегодня одиннадцатое октября.", source: "tatoeba:1529510" }
+es-w-0802:  # noviembre
+  - { text: "Ya es noviembre.", translation: "Сейчас ноябрь.", source: "tatoeba:12883983" }
+  - { text: "Mi cumpleaños es en noviembre.", translation: "У меня день рождения в ноябре.", source: "tatoeba:856907" }
+es-w-0803:  # diciembre
+  - { text: "Ya es diciembre.", translation: "Сейчас декабрь.", source: "tatoeba:12883927" }
+  - { text: "El mes de diciembre termina hoy.", translation: "Сегодня кончается декабрь.", source: "tatoeba:13965369" }
+es-w-1248:  # mes
+  - { text: "Vuelve en un mes.", translation: "Возвращайся через месяц.", source: "tatoeba:3187546" }
+  - { text: "¿Cuánto te pagan por mes?", translation: "Сколько тебе платят в месяц?", source: "tatoeba:12930913" }
+es-w-0356:  # fecha
+  - { text: "¿Cuál es la fecha de hoy?", translation: "Какое сегодня число?", source: "tatoeba:332137" }
+  - { text: "¿Sabes por qué es importante esta fecha?", translation: "Ты знаешь, почему эта дата важна?", source: "tatoeba:962856" }
+  - { text: "Me equivoqué de fecha.", translation: "Я перепутал дату.", source: "tatoeba:10188681" }
