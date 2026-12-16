@@ -79,10 +79,15 @@ export default async function (t: Smoke) {
   const unitTexts = new Map<string, string[]>();
   for (const u of course.units) unitTexts.set(u.id, (await get<{ texts: { id: string }[] }>(`/course/units/${u.id}`)).texts.map((x) => x.id));
   const allCourseTexts = [...unitTexts.values()].flat();
-  const nowAt = (await get<{ current: string }>("/course?lang=es")).current;
-  const later = course.units.slice(course.units.findIndex((u) => u.id === nowAt) + 1).flatMap((u) => unitTexts.get(u.id) ?? []);
+  // Reached = up to the current unit or the furthest unit with a word already met (ser above is a unit 1 word), so the
+  // listed course texts must be those of a prefix of units, and the last unit's text stays hidden.
   const listed = new Set((await get<{ texts: { id: string }[] }>("/reading")).texts.map((x) => x.id));
-  check(later.every((id) => !listed.has(id)), `«Чтение» hides the texts of units after ${nowAt} (${later.length} of ${allCourseTexts.length} course texts)`);
+  const shown = allCourseTexts.filter((id) => listed.has(id));
+  const lastText = unitTexts.get(course.units[course.units.length - 1]!.id) ?? [];
+  check(
+    shown.every((id, i) => id === allCourseTexts[i]) && lastText.length > 0 && lastText.every((id) => !listed.has(id)),
+    `«Чтение» lists only texts of reached units (${shown.length} of ${allCourseTexts.length} course texts: ${shown.join(", ") || "none"})`,
+  );
 
   // Off: everything back as it was.
   const off = (await (await put("/es-course", { on: false })).json()) as { on: boolean };
