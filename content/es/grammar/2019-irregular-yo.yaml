@@ -1,0 +1,84 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2019"
+cefr: "A1"
+order: 2019
+title: "Hago, salgo, veo: особая форма yo"
+explanation:
+  ru: |
+    У нескольких частых глаголов неправильная только форма **yo** («я»). Остальные лица — по обычным правилам (-er, -ir):
+    - *hacer* (делать) — **hago**, haces, hace, hacemos, hacéis, hacen
+    - *salir* (выходить) — **salgo**, sales, sale, salimos, salís, salen
+    - *poner* (класть, включать) — **pongo**, pones, pone, ponemos, ponéis, ponen
+    - *traer* (приносить) — **traigo**, traes, trae, traemos, traéis, traen
+    - *ver* (видеть, смотреть) — **veo**, ves, ve, vemos, veis, ven
+
+    Так же: *saber* (знать, уметь) — **sé**, sabes, sabe…; *conocer* (знать человека, место) — **conozco**, conoces, conoce…
+
+    Полезные сочетания:
+    - *hacer deporte* — заниматься спортом; *hacer fotos* — фотографировать
+    - *salir con amigos* — встречаться с друзьями; *salir de casa* — выходить из дома
+    - *poner la tele, poner música* — включить телевизор, музыку
+    - *ver la tele, ver una película* — смотреть телевизор, фильм
+comparison:
+  ru: |
+    По-русски тоже бывает, что особая только форма «я»: *вижу* — но *видишь, видит*; *хожу* — но *ходишь, ходит*. В испанском так же: *hago* — но *haces, hace*.
+examples:
+- text: "No hago deporte."
+  translation: "Я не занимаюсь спортом."
+  source: "tatoeba:1731679"
+- text: "Salgo a las diez."
+  translation: "Я выхожу в десять."
+  source: "tatoeba:436384"
+- text: "Pongo el libro sobre la mesa."
+  translation: "Я кладу книгу на стол."
+  source: "tatoeba:5029668"
+- text: "Por la tarde veo la televisión."
+  translation: "Вечером я смотрю телевизор."
+  source: "tatoeba:1786760"
+- text: "¿Qué haces?"
+  translation: "Что делаешь?"
+  source: "tatoeba:4052592"
+exercises:
+- type: "cloze"
+  text: "Los sábados ___ deporte."
+  answer: "hago"
+  hint: "hacer (yo)"
+  translation: "По субботам я занимаюсь спортом."
+- type: "cloze"
+  text: "___ con mis amigos los viernes."
+  answer: "Salgo"
+  hint: "salir (yo)"
+  translation: "По пятницам я встречаюсь с друзьями."
+- type: "cloze"
+  text: "Por la noche ___ la tele."
+  answer: "veo"
+  hint: "ver (yo)"
+  translation: "Вечером я смотрю телевизор."
+- type: "cloze"
+  text: "Siempre ___ música por la mañana."
+  answer: "pongo"
+  hint: "poner (yo)"
+  translation: "Утром я всегда включаю музыку."
+- type: "cloze"
+  text: "Mañana ___ las fotos."
+  answer: "traigo"
+  hint: "traer (yo)"
+  translation: "Завтра я принесу фотографии."
+- type: "cloze"
+  text: "¿Qué ___ los fines de semana?"
+  answer: "haces"
+  hint: "hacer (tú)"
+  translation: "Что ты делаешь по выходным?"
+- type: "cloze"
+  text: "No ___ a tu hermano."
+  answer: "conozco"
+  hint: "conocer (yo); людей — с a"
+  translation: "Я не знаком с твоим братом."
+- type: "cloze"
+  text: "Nosotros ___ una película."
+  answer: "vemos"
+  hint: "ver (nosotros)"
+  translation: "Мы смотрим фильм."

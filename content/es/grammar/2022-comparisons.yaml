@@ -1,0 +1,87 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2022"
+cefr: "A1"
+order: 2022
+title: "Más grande que: сравниваем места"
+explanation:
+  ru: |
+    **Больше / меньше, чем:**
+    - **más** + прилагательное + **que** — более …, чем: *Madrid es más grande que Toledo.*
+    - **menos** + прилагательное + **que** — менее …, чем: *El centro es menos tranquilo que mi barrio.*
+
+    **Такой же, как:** **tan** + прилагательное + **como**: *El museo es tan bonito como la iglesia.*
+    С *no* — «не такой …, как»: *Mi ciudad no es tan grande como Madrid.*
+
+    С существительным *más / menos … que* — так же: *Madrid tiene más museos que Toledo.*
+
+    **Самый:** *el / la / los / las* + (существительное) + **más** + прилагательное (+ **de**):
+    *Es la plaza más bonita de la ciudad.* — Это самая красивая площадь в городе.
+    *¿Cuál es el museo más famoso?*
+
+    Прилагательное согласуется как обычно: *la calle más antigua, los barrios más tranquilos*.
+    После *que* и *como* — *yo, tú*: *más alto que yo*.
+    «Лучше» и «хуже» — особые слова (*mejor, peor*), они будут в теме «Покупки и одежда».
+comparison:
+  ru: |
+    По-русски можно «больше Рима» или «больше, чем Рим». В испанском всегда *que*: *más grande que Roma*.
+    Отдельного слова «самый» нет: *el más grande* — дословно «тот более большой».
+examples:
+- text: "Tokio es más grande que Roma."
+  translation: "Токио больше Рима."
+  source: "tatoeba:932270"
+- text: "Tengo menos libros que tú."
+  translation: "У меня меньше книг, чем у тебя."
+  source: "tatoeba:1415528"
+- text: "Es tan bonita como su hermana."
+  translation: "Она так же красива, как её сестра."
+  source: "tatoeba:658170"
+- text: "Kioto no es tan grande como Osaka."
+  translation: "Киото не такой большой, как Осака."
+  source: "tatoeba:1341306"
+- text: "París es la ciudad más bonita del mundo."
+  translation: "Париж - самый красивый город в мире."
+  source: "tatoeba:2805"
+exercises:
+- type: "cloze"
+  text: "Madrid es ___ grande que Toledo."
+  answer: "más"
+  hint: "более"
+  translation: "Мадрид больше Толедо."
+- type: "cloze"
+  text: "El parque es más tranquilo ___ la plaza."
+  answer: "que"
+  hint: "чем"
+  translation: "В парке тише, чем на площади."
+- type: "cloze"
+  text: "El museo es ___ bonito como la iglesia."
+  answer: "tan"
+  hint: "такой же"
+  translation: "Музей такой же красивый, как церковь."
+- type: "cloze"
+  text: "Mi calle no es tan grande ___ tu calle."
+  answer: "como"
+  hint: "как"
+  translation: "Моя улица не такая большая, как твоя."
+- type: "cloze"
+  text: "Mi barrio es ___ moderno que el centro."
+  answer: "menos"
+  hint: "менее"
+  translation: "Мой район менее современный, чем центр."
+- type: "cloze"
+  text: "Es la plaza más ___ de la ciudad."
+  answer: "bonita"
+  hint: "bonito"
+  translation: "Это самая красивая площадь в городе."
+- type: "cloze"
+  text: "Es el museo ___ famoso de España."
+  answer: "más"
+  hint: "самый"
+  translation: "Это самый известный музей Испании."
+- type: "cloze"
+  text: "Las calles del centro son más ___ que las calles de mi barrio."
+  answer: "antiguas"
+  hint: "antiguo"
+  translation: "Улицы в центре более старые, чем в моём районе."
