@@ -31,7 +31,7 @@ explanation:
 comparison:
   ru: |
     «Ещё не» — *todavía no*, а «ещё один», «ещё кофе» — *otro*: *otro café*. *todavía* — «ещё» только во времени.
-    «Я никогда не был» — двумя способами: *Nunca he estado…* или *No he estado nunca…* Если *nunca* после глагола, перед глаголом нужно *no* — двойное отрицание, как в русском «никогда **не**»: не «he estado nunca».
+    «Я никогда не был» — двумя способами: *Nunca he estado…* или *No he estado nunca…* Если *nunca* после глагола, перед глаголом нужно *no* — двойное отрицание, как в русском «никогда **не**». Без *no* так нельзя: «He estado nunca» — ошибка.
 examples:
 - text: "Ya he comido."
   translation: "Я уже поел."
