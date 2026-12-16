@@ -157,7 +157,16 @@ units:
       - "Различаю trabajo (вообще) и estoy trabajando (прямо сейчас)"
       - "Рассказываю о работе и учёбе: jefe, reunión, curso, examen"
       - "Разговариваю по телефону: ¿Diga? ¿De parte de quién? Te llamo luego"
-  - { id: es-u15, stage: A2, title: "Здоровье и тело", can_do: ["Говорю, что болит: me duele la cabeza", "Даю совет: tienes que…, hay que…, bebe agua, descansa"] }
+  - id: es-u15
+    stage: A2
+    title: "Здоровье и тело"
+    lessons: [es-g-2031, es-g-2032]
+    phrases: [es-p-6600, es-p-6601, es-p-6602, es-p-6603, es-p-6606, es-p-6607, es-p-6604, es-p-6605]
+    words: [es-w-2088, es-w-1250, es-w-0072, es-w-1251, es-w-0220, es-w-0813, es-w-0207, es-w-1257, es-w-0482, es-w-0539, es-w-0194, es-w-0066, es-w-0225, es-w-1254, es-w-1256, es-w-1255, es-w-0195, es-w-0465, es-w-1253, es-w-1999, es-w-1289, es-w-0135, es-w-0599, es-w-2338, es-w-1225, es-w-0509, es-w-1874, es-w-0982, es-w-1592, es-w-0522, es-w-2257, es-w-0774, es-w-0878, es-w-2253, es-w-1990, es-w-0398, es-w-0740, es-w-0564, es-w-1203]
+    can_do:
+      - "Говорю, что болит: me duele la cabeza, me duelen los pies"
+      - "Объясняю врачу или в аптеке, что со мной: tengo fiebre, estoy resfriado, ¿tiene algo para la tos?"
+      - "Даю совет: tienes que…, hay que…, bebe agua, descansa"
   - { id: es-u16, stage: A2, title: "Путешествия", can_do: ["Рассказываю, что уже сделал: he visitado…, ya / todavía no", "Покупаю билет, спрашиваю о транспорте", "Пишу открытку или короткое письмо"] }
   - { id: es-u17, stage: A2, title: "Прошлые выходные", can_do: ["Рассказываю, что делал: ayer trabajé, comí, fui, hice", "Различаю hoy he comido и ayer comí"] }
   - { id: es-u18, stage: A2, title: "История жизни", can_do: ["Рассказываю биографию: nací, estuve, tuve, pude", "Говорю, как давно: hace dos años"] }

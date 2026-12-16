@@ -549,3 +549,44 @@ es-w-0076: { meaning: "трудный, сложный" }
 es-w-0073: { meaning: "лёгкий, простой", note: "только «несложный»; лёгкий по весу — ligero" }
 es-w-1981: { meaning: "отправлять, посылать", note: "ударение на í: envío, envías, envía, enviamos, enviáis, envían. То же — mandar: enviar un correo — отправить письмо (e-mail)" }
 es-w-0083: { meaning: "искать", note: "без предлога: buscar trabajo — искать работу. Estoy buscando mis llaves. — Я ищу свои ключи" }
+
+# --- es-u15 Здоровье и тело ---
+es-w-2088: "тело"
+es-w-1250: { meaning: "голова", note: "Me duele la cabeza. — У меня болит голова (с частями тела — la, а не mi)" }
+es-w-0194: { meaning: "рука (вся, от плеча)", note: "кисть руки — la mano. Me duele el brazo. — У меня болит рука" }
+es-w-0066: { meaning: "рука (кисть)", note: "женский род, хотя на -o: la mano, las manos. Вся рука от плеча — el brazo" }
+es-w-0195: { meaning: "нога (вся, от бедра)", note: "ступня — el pie" }
+es-w-1253: { meaning: "нога (ступня), стопа", note: "мн. ч. pies: Me duelen los pies. — У меня болят ноги. a pie — пешком" }
+es-w-1254: { meaning: "спина", note: "Me duele la espalda. — У меня болит спина" }
+es-w-1256: { meaning: "желудок; живот", note: "Me duele el estómago. — У меня болит живот" }
+es-w-0482: { meaning: "горло", note: "Me duele la garganta. — У меня болит горло" }
+es-w-0207: { meaning: "зуб", note: "мн. ч. dientes: lavarse los dientes — чистить зубы. Коренной зуб — la muela" }
+es-w-1251: "рот"
+es-w-0220: { meaning: "нос", note: "женский род: la nariz; мн. ч. narices" }
+es-w-0813: { meaning: "ухо (снаружи)", note: "внутреннее ухо, слух — el oído: Me duele el oído. — У меня болит ухо" }
+es-w-0225: { meaning: "палец (руки или ноги)", note: "палец ноги — dedo del pie" }
+es-w-0072: "лицо"
+es-w-1255: { meaning: "сердце", note: "мн. ч. corazones (без знака ударения)" }
+es-w-1257: { meaning: "шея; воротник" }
+es-w-0539: "плечо"
+es-w-0465: "колено"
+es-w-1999: { meaning: "болеть (о части тела)", note: "устроен как gustar: у кого болит — me, te, le…, а что болит — подлежащее. Me duele la cabeza. Болит много — duelen: Me duelen los pies. o → ue. Быть больным — estar enfermo" }
+es-w-1289: { meaning: "боль", note: "мужской род: el dolor. dolor de cabeza — головная боль; Tengo dolor de estómago. — У меня болит живот" }
+es-w-0135: { meaning: "здоровье", note: "женский род: la salud. ¡Salud! — Будь здоров! (когда чихают) и «За здоровье!» (тост)" }
+es-w-0509: { meaning: "(высокая) температура, жар", note: "женский род: la fiebre. Tengo fiebre. — У меня температура. Температура воздуха — la temperatura" }
+es-w-1874: { meaning: "кашель", note: "женский род: la tos. Tengo tos. — Я кашляю, у меня кашель" }
+es-w-0982: { meaning: "грипп", note: "женский род: la gripe. Tengo gripe. — У меня грипп" }
+es-w-1592: { meaning: "простуда; простуженный", note: "tener un resfriado — простудиться, быть простуженным; то же — estar resfriado (resfriada)" }
+es-w-0522: { meaning: "таблетка", note: "tomar una pastilla — принять таблетку" }
+es-w-0774: { meaning: "рецепт (врача и кулинарный)", note: "con receta — по рецепту" }
+es-w-2257: { meaning: "лекарство", note: "tomar un medicamento — принимать лекарство. То же — la medicina (ещё и «медицина»)" }
+es-w-0878: { meaning: "зубной врач, стоматолог", note: "форма одна: el dentista, la dentista. ir al dentista — пойти к зубному" }
+es-w-2253: { meaning: "неотложная помощь, приёмный покой (в больнице)", note: "всегда мн. ч.: ir a urgencias — поехать в больницу (в приёмный покой). Машина скорой помощи — la ambulancia" }
+es-w-0599: { meaning: "здоровый", note: "comer sano — правильно питаться. Здоровье — la salud" }
+es-w-1990: { meaning: "отдыхать", note: "Descansa. — Отдохни. descansar — отдыхать от усталости, работы; быть в отпуске — estar de vacaciones" }
+es-w-0398: { meaning: "заботиться, ухаживать, присматривать", note: "за человеком — с a: cuidar a los niños. cuidarse — беречь себя: ¡Cuídate! — Береги себя!" }
+es-w-2338: { meaning: "чувствовать себя", note: "e → ie: me siento, te sientes, se siente, nos sentimos, os sentís, se sienten. Me siento mal. — Мне плохо. В Испании часто и Me encuentro mal. Не путать: me siento — ещё и «я сажусь» (sentarse)" }
+es-w-1225: { meaning: "происходить, случаться; проходить; проводить (время)", note: "¿Qué te pasa? — Что с тобой? ¿Qué pasa? — Что случилось? pasar las vacaciones en la playa — проводить отпуск на море" }
+es-w-0740: { meaning: "совет", note: "dar un consejo — дать совет; мн. ч. consejos" }
+es-w-0564: { meaning: "упражнение; физические упражнения", note: "hacer ejercicio — заниматься спортом, двигаться" }
+es-w-1203: { meaning: "каждый", note: "не меняется: cada día, cada semana; cada ocho horas — каждые восемь часов" }

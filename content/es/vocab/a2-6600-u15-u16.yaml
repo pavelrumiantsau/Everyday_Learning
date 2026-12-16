@@ -1,0 +1,90 @@
+# Spanish from the basics (docs/ES-PLAN.md): words and phrases for units es-u15 «Здоровье и тело» and es-u16
+# «Путешествия» that the frequency batches never had. Ids es-w-/es-p-6600+ are explained in Russian
+# (packages/core/src/schema.ts → explanationLangOf). Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and
+# Russian translation copied verbatim by sentence id (scripts/tatoeba.py es-ru); items without a fitting Tatoeba pair have
+# none. Meanings and notes: written with Claude Code.
+
+# --- es-u15 Здоровье и тело ---
+- id: es-p-6600
+  type: phrase
+  cefr: A2
+  text: "Me duele la cabeza."
+  pos: phrase
+  meaning: { ru: "У меня болит голова." }
+  note: { ru: "doler устроен как gustar: болит одно — me duele, болит много — me duelen: Me duelen los pies. — У меня болят ноги. С частями тела — артикль, не mi: me duele la cabeza (не «mi cabeza»)" }
+  examples:
+    - { text: "Me duele la cabeza.", translation: "У меня болит голова.", source: "tatoeba:339837" }
+    - { text: "¿Te duele la cabeza?", translation: "У тебя болит голова?", source: "tatoeba:1057240" }
+    - { text: "Me duelen las piernas.", translation: "У меня болят ноги.", source: "tatoeba:4718889" }
+- id: es-p-6601
+  type: phrase
+  cefr: A2
+  text: "¿Dónde te duele?"
+  pos: phrase
+  meaning: { ru: "Где у тебя болит?" }
+  note: { ru: "на «вы» (врач пациенту): ¿Dónde le duele? Ответ: Me duele aquí. — Болит здесь. Что с тобой? — ¿Qué te pasa?" }
+  examples:
+    - { text: "¿Dónde te duele?", translation: "Где болит?", source: "tatoeba:345728" }
+    - { text: "¿Dónde le duele?", translation: "Где у Вас болит?", source: "tatoeba:1749154" }
+    - { text: "Me duele aquí.", translation: "У меня болит тут.", source: "tatoeba:456098" }
+- id: es-p-6602
+  type: phrase
+  cefr: A2
+  text: "Tengo fiebre."
+  pos: phrase
+  meaning: { ru: "У меня температура." }
+  note: { ru: "с tener, как и возраст: tener fiebre — иметь (повышенную) температуру; так же tener tos — кашлять, tener gripe — болеть гриппом" }
+  examples:
+    - { text: "Tienes fiebre.", translation: "У тебя температура.", source: "tatoeba:3562609" }
+    - { text: "¿Tienes fiebre?", translation: "У тебя температура?", source: "tatoeba:977643" }
+    - { text: "Tengo fiebre alta.", translation: "У меня высокая температура.", source: "tatoeba:979185" }
+- id: es-p-6603
+  type: phrase
+  cefr: A2
+  text: "Estoy resfriado."
+  pos: phrase
+  meaning: { ru: "Я простужен. Я простыл." }
+  note: { ru: "состояние — с estar; женщина говорит Estoy resfriada. То же — Tengo un resfriado" }
+  examples:
+    - { text: "Hoy estoy un poco resfriado.", translation: "Сегодня я немного простужен.", source: "tatoeba:1239461" }
+- id: es-p-6604
+  type: phrase
+  cefr: A2
+  text: "tener que…"
+  pos: phrase
+  meaning: { ru: "надо, нужно; должен (+ инфинитив)" }
+  note: { ru: "кому надо — видно по форме tener: tengo que, tienes que, tiene que, tenemos que, tenéis que, tienen que + инфинитив. Tengo que trabajar. — Мне надо работать. que обязательно (не «tengo trabajar»). Надо вообще, всем — hay que" }
+  examples:
+    - { text: "Tengo que trabajar.", translation: "Мне надо работать.", source: "tatoeba:1786356" }
+    - { text: "Tienes que comer.", translation: "Тебе надо есть.", source: "tatoeba:4594540" }
+    - { text: "Tienes que esperar.", translation: "Тебе надо подождать.", source: "tatoeba:10696373" }
+- id: es-p-6605
+  type: phrase
+  cefr: A2
+  text: "hay que…"
+  pos: phrase
+  meaning: { ru: "надо, нужно (вообще, всем) (+ инфинитив)" }
+  note: { ru: "безличное: лица нет, форма одна — hay que. Hay que beber mucha agua. — Надо пить много воды. Надо конкретному человеку — tener que: Tienes que beber agua" }
+  examples:
+    - { text: "Hay que ir a correos.", translation: "Надо пойти на почту.", source: "tatoeba:1105774" }
+    - { text: "Hay que estudiar para aprobar el examen.", translation: "Чтобы сдать экзамен, нужно заниматься.", source: "tatoeba:6583226" }
+    - { text: "Hay que trabajar, no pensar.", translation: "Работать надо, а не думать.", source: "tatoeba:1136045" }
+- id: es-p-6606
+  type: phrase
+  cefr: A2
+  text: "¿Tiene algo para…?"
+  pos: phrase
+  meaning: { ru: "У вас есть что-нибудь от…? (в аптеке)" }
+  note: { ru: "«от» здесь — para: ¿Tiene algo para la tos? — У вас есть что-нибудь от кашля? ¿Tiene algo para el dolor de cabeza? — …от головной боли?" }
+  examples:
+    - { text: "¿Tiene algo para el resfriado?", translation: "У Вас есть что-нибудь от простуды?", source: "tatoeba:6695383" }
+- id: es-p-6607
+  type: phrase
+  cefr: A2
+  text: "¡Que te mejores!"
+  pos: phrase
+  meaning: { ru: "Поправляйся! Выздоравливай!" }
+  note: { ru: "готовая фраза (форма mejores — сослагательное наклонение, его пока не разбираем). На «вы» — ¡Que se mejore!" }
+  examples:
+    - { text: "Que te mejores.", translation: "Поправляйся.", source: "tatoeba:10888674" }
+    - { text: "Espero que te mejores pronto.", translation: "Надеюсь, ты скоро поправишься.", source: "tatoeba:798182" }

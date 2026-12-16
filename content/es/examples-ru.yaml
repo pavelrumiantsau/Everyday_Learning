@@ -2048,3 +2048,134 @@ es-w-1227:  # momento
   - { text: "Un momento, por favor.", translation: "Одну минуту, пожалуйста.", source: "tatoeba:1327449" }
   - { text: "¿Puedes venir un momento?", translation: "Ты можешь подойти на минутку?", source: "tatoeba:729392" }
   - { text: "Salgo un momento.", translation: "Я выйду на минутку.", source: "tatoeba:769723" }
+es-w-2088:  # cuerpo
+  - { text: "Tiene un cuerpo perfecto.", translation: "У неё идеальное тело.", source: "tatoeba:1946095" }
+es-w-1250:  # cabeza
+  - { text: "Tu cabeza es grande.", translation: "У тебя большая голова.", source: "tatoeba:6797749" }
+  - { text: "¡Manos sobre la cabeza!", translation: "Руки на голову!", source: "tatoeba:3174555" }
+es-w-0072:  # cara
+  - { text: "Su cara está triste.", translation: "У неё грустное лицо.", source: "tatoeba:6797764" }
+  - { text: "Tienes una cara triste.", translation: "У тебя грустное лицо.", source: "tatoeba:6797763" }
+es-w-1251:  # boca
+  - { text: "Comemos con la boca.", translation: "Мы едим ртом.", source: "tatoeba:1131038" }
+  - { text: "Tienes que cerrar la boca.", translation: "Тебе надо заткнуться.", source: "tatoeba:3940236" }
+es-w-0220:  # nariz
+  - { text: "Tiene una nariz grande.", translation: "У неё большой нос.", source: "tatoeba:5027133" }
+  - { text: "Le pica la nariz.", translation: "У него нос чешется.", source: "tatoeba:5014342" }
+  - { text: "Su nariz es recta.", translation: "Её нос прямой.", source: "tatoeba:6797846" }
+es-w-0813:  # oreja
+  - { text: "Me pica la oreja.", translation: "У меня чешется ухо.", source: "tatoeba:526937" }
+  - { text: "Te está sangrando la oreja.", translation: "У тебя из уха течёт кровь.", source: "tatoeba:2975781" }
+es-w-0207:  # diente
+  - { text: "Ojo por ojo, diente por diente.", translation: "Око за око, зуб за зуб.", source: "tatoeba:345908" }
+  - { text: "Me duele el diente.", translation: "У меня болит зуб.", source: "tatoeba:456486" }
+es-w-1257:  # cuello
+  - { text: "Tiene un cuello muy largo.", translation: "У неё очень длинная шея.", source: "tatoeba:2266330" }
+  - { text: "Estoy hasta el cuello con el trabajo.", translation: "Я по горло в работе.", source: "tatoeba:1518442" }
+es-w-0482:  # garganta
+  - { text: "Me duele la garganta.", translation: "У меня болит горло.", source: "tatoeba:345507" }
+  - { text: "Mi garganta está seca.", translation: "У меня в горле пересохло.", source: "tatoeba:1386305" }
+  - { text: "¿Te duele la garganta?", translation: "У тебя болит горло?", source: "tatoeba:3745257" }
+es-w-0539:  # hombro
+  - { text: "¿Cómo está tu hombro?", translation: "Как твоё плечо?", source: "tatoeba:4489495" }
+  - { text: "¿Cómo está su hombro?", translation: "Как Ваше плечо?", source: "tatoeba:4489497" }
+es-w-0194:  # brazo
+  - { text: "¿Cómo está su brazo?", translation: "Как её рука?", source: "tatoeba:1681383" }
+  - { text: "Vas a perder tu brazo.", translation: "Ты потеряешь руку.", source: "tatoeba:4545636" }
+  - { text: "Él alzó el brazo.", translation: "Он поднял руку.", source: "tatoeba:1021886" }
+es-w-0066:  # mano
+  - { text: "Levanta la mano izquierda.", translation: "Подними левую руку.", source: "tatoeba:338565" }
+  - { text: "¿Qué tiene en la mano?", translation: "Что Вы держите в руке?", source: "tatoeba:3899707" }
+  - { text: "¿Qué tienes en tu mano?", translation: "Что у тебя в руке?", source: "tatoeba:670942" }
+es-w-0225:  # dedo
+  - { text: "El dedo del medio es el más largo.", translation: "Средний палец - самый длинный.", source: "tatoeba:2088919" }
+  - { text: "No te cortes el dedo.", translation: "Не порежь себе палец.", source: "tatoeba:816996" }
+es-w-1254:  # espalda
+  - { text: "Tom tiene problemas en la espalda.", translation: "У Тома проблемы со спиной.", source: "tatoeba:4103895" }
+  - { text: "Ella lleva una mochila a su espalda.", translation: "У неё на спине рюкзак.", source: "tatoeba:1685464" }
+es-w-1256:  # estómago
+  - { text: "Me duele el estómago.", translation: "У меня болит живот.", source: "tatoeba:346304" }
+  - { text: "¿Te duele el estómago?", translation: "У тебя живот болит?", source: "tatoeba:958341" }
+es-w-1255:  # corazón
+  - { text: "Vives en mi corazón.", translation: "Ты живёшь в моём сердце.", source: "tatoeba:2112460" }
+  - { text: "Yo tengo un corazón.", translation: "У меня есть сердце.", source: "tatoeba:2917358" }
+  - { text: "Estás en mi corazón.", translation: "Ты в моем сердце.", source: "tatoeba:4520697" }
+es-w-0195:  # pierna
+  - { text: "Él tiene solo una pierna.", translation: "Он одноногий.", source: "tatoeba:8853258" }
+  - { text: "Me rompí la pierna.", translation: "Я сломал ногу.", source: "tatoeba:1248573" }
+  - { text: "Me duele la pierna.", translation: "У меня болит нога.", source: "tatoeba:1359449" }
+es-w-0465:  # rodilla
+  - { text: "Me duele la rodilla.", translation: "У меня болит колено.", source: "tatoeba:5058390" }
+  - { text: "Le dolía mucho la rodilla.", translation: "У него сильно болело колено.", source: "tatoeba:944338" }
+es-w-1253:  # pie
+  - { text: "Su pie es pequeño.", translation: "У неё маленькая нога.", source: "tatoeba:6797784" }
+es-w-1999:  # doler
+  - { text: "Te prometo que no te va a doler.", translation: "Обещаю тебе, что больно не будет.", source: "tatoeba:2323353" }
+  - { text: "Si te empieza a doler, toma un analgésico.", translation: "Если начнёт болеть, прими болеутоляющее.", source: "tatoeba:360061" }
+es-w-1289:  # dolor
+  - { text: "Tengo dolor de cabeza.", translation: "У меня болит голова.", source: "tatoeba:436630" }
+  - { text: "¿Tienes dolor de cabeza?", translation: "У тебя болит голова?", source: "tatoeba:720051" }
+  - { text: "Siento tu dolor.", translation: "Я чувствую твою боль.", source: "tatoeba:2654067" }
+es-w-0135:  # salud
+  - { text: "¿Cómo está tu salud?", translation: "Как здоровье?", source: "tatoeba:1458086" }
+  - { text: "¡A tu salud!", translation: "За твоё здоровье!", source: "tatoeba:872346" }
+  - { text: "Es bueno para la salud.", translation: "Это полезно для здоровья.", source: "tatoeba:1539894" }
+es-w-0599:  # sano
+  - { text: "No estoy sano.", translation: "Я не здоров.", source: "tatoeba:3438788" }
+  - { text: "Come sano.", translation: "Ешь здоровую пищу.", source: "tatoeba:6681466" }
+  - { text: "¿Está sano?", translation: "Он здоров?", source: "tatoeba:2351599" }
+es-w-2338:  # sentirse
+  - { text: "Hoy me siento bien.", translation: "Сегодня я чувствую себя хорошо.", source: "tatoeba:330665" }
+  - { text: "Me siento muy bien.", translation: "Я чувствую себя очень хорошо.", source: "tatoeba:1253656" }
+  - { text: "Ya me siento mejor.", translation: "Мне уже лучше.", source: "tatoeba:5780423" }
+es-w-1225:  # pasar
+  - { text: "¿Y ahora qué pasa?", translation: "А теперь в чём дело?", source: "tatoeba:5568814" }
+es-w-0509:  # fiebre
+  - { text: "Tú no tienes fiebre.", translation: "У тебя нет температуры.", source: "tatoeba:1205482" }
+  - { text: "El chico tiene fiebre.", translation: "У мальчика высокая температура.", source: "tatoeba:1335461" }
+  - { text: "Ellas no tienen fiebre.", translation: "У них нет температуры.", source: "tatoeba:545580" }
+es-w-1874:  # tos
+  - { text: "Tom tiene tos.", translation: "У Тома кашель.", source: "tatoeba:1257785" }
+  - { text: "No sé por qué tengo tos.", translation: "Я не знаю, почему у меня кашель.", source: "tatoeba:1126588" }
+  - { text: "Tengo una tos seca.", translation: "У меня сухой кашель.", source: "tatoeba:1984617" }
+es-w-0982:  # gripe
+  - { text: "Él tiene la gripe.", translation: "У него грипп.", source: "tatoeba:339789" }
+  - { text: "Tengo gripe y estoy cansado.", translation: "У меня грипп, и я устал.", source: "tatoeba:1386225" }
+  - { text: "Él está en cama con gripe.", translation: "Он лежит в постели с гриппом.", source: "tatoeba:850034" }
+es-w-1592:  # resfriado
+  - { text: "Hoy estoy un poco resfriado.", translation: "Сегодня я немного простужен.", source: "tatoeba:1239461" }
+  - { text: "¿Tiene algo para el resfriado?", translation: "У Вас есть что-нибудь от простуды?", source: "tatoeba:6695383" }
+  - { text: "Se puede agravar tu resfriado.", translation: "Твоя простуда может обостриться.", source: "tatoeba:7747579" }
+es-w-0522:  # pastilla
+  - { text: "Me tomo una pastilla cada ocho horas.", translation: "Каждые восемь часов я принимаю таблетку.", source: "tatoeba:7584790" }
+  - { text: "Esta es una pastilla para dormir muy fuerte.", translation: "Это очень сильное снотворное.", source: "tatoeba:3846154" }
+  - { text: "Tom tragó la pastilla.", translation: "Том проглотил пилюлю.", source: "tatoeba:3029007" }
+es-w-2257:  # medicamento
+  - { text: "¿Por qué tomas este medicamento?", translation: "Почему ты принимаешь это лекарство?", source: "tatoeba:7742432" }
+  - { text: "¿Tengo que tomar este medicamento?", translation: "Я должен принять это лекарство?", source: "tatoeba:607043" }
+es-w-0774:  # receta
+  - { text: "Esta receta es muy fácil.", translation: "Это очень простой рецепт.", source: "tatoeba:8786671" }
+es-w-0878:  # dentista
+  - { text: "Tom es mi dentista.", translation: "Том - мой стоматолог.", source: "tatoeba:10558463" }
+  - { text: "Mañana voy al dentista.", translation: "Я завтра иду к зубному.", source: "tatoeba:2856513" }
+  - { text: "Tengo que ir al dentista.", translation: "Мне надо к зубному.", source: "tatoeba:673391" }
+es-w-2253:  # urgencias
+  - { text: "Tuve que ir a urgencias.", translation: "Мне пришлось поехать в отделение неотложной помощи.", source: "tatoeba:2405363" }
+es-w-1990:  # descansar
+  - { text: "Descansa un poco.", translation: "Отдохни немного.", source: "tatoeba:1748264" }
+  - { text: "¿Descansamos un poco?", translation: "Немного отдохнем?", source: "tatoeba:6907227" }
+es-w-0398:  # cuidar
+  - { text: "Cuida a tu familia.", translation: "Заботься о своей семье.", source: "tatoeba:3995581" }
+  - { text: "Cuido la casa.", translation: "Я присматриваю за домом.", source: "tatoeba:6607835" }
+  - { text: "Cuida tu salud.", translation: "Береги своё здоровье.", source: "tatoeba:6681479" }
+es-w-0740:  # consejo
+  - { text: "Este es mi consejo.", translation: "Это мой совет.", source: "tatoeba:1415257" }
+  - { text: "Es un buen consejo.", translation: "Это хороший совет.", source: "tatoeba:5035018" }
+  - { text: "Gracias por tu consejo.", translation: "Спасибо тебе за совет.", source: "tatoeba:1011749" }
+es-w-0564:  # ejercicio
+  - { text: "Es un buen ejercicio.", translation: "Это хорошее упражнение.", source: "tatoeba:5015029" }
+  - { text: "Esto no es un ejercicio.", translation: "Это не упражнение.", source: "tatoeba:2088972" }
+es-w-1203:  # cada
+  - { text: "Se hablan cada día.", translation: "Они разговаривают каждый день.", source: "tatoeba:7842077" }
+  - { text: "Me baño cada mañana.", translation: "Я каждое утро принимаю ванну.", source: "tatoeba:436972" }
+  - { text: "Estoy cada día mejor.", translation: "С каждым днём мне лучше.", source: "tatoeba:6705730" }

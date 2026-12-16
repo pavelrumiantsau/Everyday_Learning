@@ -150,3 +150,11 @@ es-w-1237:  # dejar
   presente: [dejo, dejas, deja, dejamos, dejáis, dejan]
 es-w-1981:  # enviar
   presente: [envío, envías, envía, enviamos, enviáis, envían]
+es-w-1990:  # descansar
+  presente: [descanso, descansas, descansa, descansamos, descansáis, descansan]
+es-w-0398:  # cuidar
+  presente: [cuido, cuidas, cuida, cuidamos, cuidáis, cuidan]
+es-w-2338:  # sentirse (Wiktionary table of sentir + me/te/se/nos/os/se)
+  presente: [me siento, te sientes, se siente, nos sentimos, os sentís, se sienten]
+es-w-1225:  # pasar
+  presente: [paso, pasas, pasa, pasamos, pasáis, pasan]
