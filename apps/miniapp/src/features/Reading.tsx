@@ -14,6 +14,7 @@ import {
   getText,
   lookupWord,
   markTextRead,
+  readAloud,
   type Lang,
   type ReadingList,
   type ReadingRating,
@@ -23,7 +24,7 @@ import {
 } from "../api";
 import type { MiniFeature } from "../features";
 import { FLAG } from "../flags";
-import { haptic } from "../telegram";
+import { haptic, tg } from "../telegram";
 
 function HomeEntry({ open }: { open: () => void }) {
   const [list, setList] = useState<ReadingList | null>(null);
@@ -237,6 +238,18 @@ export function Reader({ id, lang, onDone, back }: { id: string; lang: Lang; onD
       <button className="button big" onClick={() => setQuiz(true)}>
         {text.questions.length ? "Проверить понимание" : "Дочитал(а)"}
       </button>
+      {/^es-r-2\d{3}$/.test(text.id) && (
+        <button
+          className="secondary center-text"
+          onClick={() => {
+            haptic("tap");
+            void readAloud(text.id).then(() => tg?.close?.(), () => window.alert("Не получилось отправить текст в чат — попробуй позже."));
+          }}
+        >
+          🗣 Прочитать вслух
+          <span className="hint small">текст придёт в чат — ответь голосовым, я скажу, какие слова не распознались</span>
+        </button>
+      )}
       {text.own && (
         <button
           className="secondary center-text"

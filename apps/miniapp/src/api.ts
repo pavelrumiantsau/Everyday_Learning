@@ -188,6 +188,8 @@ export interface WordInfo {
   added: boolean;
 }
 export const getReading = () => call<ReadingList>("/reading");
+/** «🗣 Прочитать вслух» (Spanish course texts): the text goes to the bot chat; the next voice message is compared with it. */
+export const readAloud = (id: string) => call<{ ok: boolean }>(`/reading/${encodeURIComponent(id)}/aloud`, { method: "POST" });
 export const getText = (id: string) => call<{ text: ReadingTextFull; read: boolean }>(`/reading/texts/${encodeURIComponent(id)}`);
 const markTextReadNow = (r: ReadResult) =>
   call<{ ok: true; nextLevel: string }>(`/reading/texts/${encodeURIComponent(r.id)}/done`, { method: "POST", body: JSON.stringify(r) }, 15_000);
