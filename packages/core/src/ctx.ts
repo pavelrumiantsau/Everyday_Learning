@@ -35,3 +35,10 @@ export function ctxExamples(item: CtxItem): number[] {
   if (item.type === "phrase") return [];
   return item.examples.flatMap((_, i) => (ctxExercise(item, i) ? [i] : []));
 }
+
+/**
+ * «🎧 Напиши, что слышишь» (docs/ES-PLAN.md, listening): a review card `es-p-6010:dict` — the device voice says a course
+ * phrase, the learner types it. Only whole phrases: no templates with «…», no alternatives (/ or brackets), ≤ 8 words.
+ */
+export const dictable = (item: { id: string; text: string }): boolean =>
+  item.id.startsWith("es-p-") && !/[/()…]|\.\.\./.test(item.text) && item.text.trim().split(/\s+/).length <= 8;

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ctxExamples, ctxExercise } from "../src/ctx";
+import { ctxExamples, ctxExercise, dictable } from "../src/ctx";
 
 const casa = {
   id: "es-w-0012",
@@ -47,5 +47,17 @@ describe("context card", () => {
 
   it("phrases get no context card", () => {
     expect(ctxExamples({ ...casa, type: "phrase" })).toEqual([]);
+  });
+});
+
+describe("dictable («🎧 Напиши, что слышишь»)", () => {
+  it("takes whole course phrases only", () => {
+    expect(dictable({ id: "es-p-1152", text: "¡Hola!" })).toBe(true);
+    expect(dictable({ id: "es-p-6010", text: "¿Cómo te llamas?" })).toBe(true);
+    expect(dictable({ id: "es-w-0012", text: "casa" })).toBe(false); // words: not a phrase
+    expect(dictable({ id: "es-p-6100", text: "¿Cómo se dice…?" })).toBe(false); // template
+    expect(dictable({ id: "es-p-6101", text: "tener que..." })).toBe(false);
+    expect(dictable({ id: "es-p-6102", text: "¿Qué tal? / ¿Cómo estás?" })).toBe(false); // alternatives
+    expect(dictable({ id: "es-p-6103", text: "uno dos tres cuatro cinco seis siete ocho nueve" })).toBe(false); // > 8 words
   });
 });
