@@ -1,7 +1,7 @@
 // Grammar: rule of the day (explanation → examples → exercises → "Готово"), cloze cards in reviews, and
 // «📚 Пройденные правила» — every rule seen so far, to read again and redo its exercises.
 import { lessonAudioId } from "@el/core/audio";
-import { checkAnswer, clozeParts, exerciseCardId, parseExerciseCardId, type AnswerResult } from "@el/core/grammar";
+import { checkAnswer, clozeParts, exerciseCardId, isWholeSentence, parseExerciseCardId, type AnswerResult } from "@el/core/grammar";
 import type { Exercise, Lesson } from "@el/core";
 import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import {
@@ -102,10 +102,19 @@ function exerciseAudio(lessonId: string, index: number) {
 export function ClozeBody({ ex, value, setValue, result, check, audioId, audioFirst }: { ex: Exercise; audioId?: string; audioFirst?: boolean } & ReturnType<typeof useClozeInput>) {
   const input = useRef<HTMLInputElement>(null);
   useEffect(() => input.current?.focus(), []);
+  const whole = isWholeSentence(ex); // «Переведи»: the translation is the task (docs/ES-PLAN.md, sentence building)
   return (
     <div className="card cloze">
       {audioId && (audioFirst || result) && <Play id={audioId} kind="word" text={ex.text.replace("___", ex.answer)} />}
-      <Sentence ex={ex} filled={result ? ex.answer : undefined} result={result ?? undefined} />
+      {whole ? (
+        <>
+          <span className="badge">Переведи</span>
+          <p className="cloze-sentence">{ex.translation}</p>
+          {result && <p className={`cloze-sentence blank ${result}`}>{ex.answer}</p>}
+        </>
+      ) : (
+        <Sentence ex={ex} filled={result ? ex.answer : undefined} result={result ?? undefined} />
+      )}
       {ex.hint && <span className="hint small">({ex.hint})</span>}
       {!result ? (
         <input
@@ -114,7 +123,7 @@ export function ClozeBody({ ex, value, setValue, result, check, audioId, audioFi
           value={value}
           onChange={(e) => setValue(e.target.value)}
           onKeyDown={(e) => e.key === "Enter" && check()}
-          placeholder="Впиши пропущенное"
+          placeholder={whole ? "Напиши всё предложение" : "Впиши пропущенное"}
           autoCapitalize="off"
           autoCorrect="off"
           autoComplete="off"
@@ -134,7 +143,7 @@ export function ClozeBody({ ex, value, setValue, result, check, audioId, audioFi
               Твой ответ: <s>{value.trim()}</s> · правильно: <b>{ex.answer}</b>
             </span>
           )}
-          <span className="hint">{ex.translation}</span>
+          {!whole && <span className="hint">{ex.translation}</span>}
         </div>
       )}
     </div>

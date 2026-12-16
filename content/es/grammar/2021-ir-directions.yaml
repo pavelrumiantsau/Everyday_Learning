@@ -87,3 +87,16 @@ exercises:
   answer: "enfrente"
   hint: "напротив"
   translation: "Банк напротив супермаркета."
+- type: "cloze"
+  text: "___"
+  answer: "Vamos al centro a pie."
+  also:
+  - "Nosotros vamos al centro a pie."
+  - "Vamos a pie al centro."
+  translation: "Мы идём в центр пешком."
+- type: "cloze"
+  text: "___"
+  answer: "Ana y Pablo van a la estación en taxi."
+  also:
+  - "Ana y Pablo van en taxi a la estación."
+  translation: "Ана и Пабло едут на вокзал на такси."

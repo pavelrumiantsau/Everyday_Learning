@@ -88,3 +88,13 @@ exercises:
   answer: "menor"
   hint: "младше"
   translation: "Моей сестре двадцать лет, она младше меня."
+- type: "cloze"
+  text: "___"
+  answer: "¿Dónde están mis llaves? No las veo."
+  translation: "Где мои ключи? Я их не вижу."
+- type: "cloze"
+  text: "___"
+  answer: "Este restaurante es mejor que ese."
+  also:
+  - "Este restaurante es mejor que aquel."
+  translation: "Этот ресторан лучше, чем тот."

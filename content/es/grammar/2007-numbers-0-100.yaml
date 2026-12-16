@@ -71,3 +71,15 @@ exercises:
   answer: "cien"
   hint: "100"
   translation: "У меня сто евро."
+- type: "cloze"
+  text: "___"
+  answer: "Tengo cuarenta y cinco años."
+  also:
+  - "Yo tengo cuarenta y cinco años."
+  translation: "Мне сорок пять лет."
+- type: "cloze"
+  text: "___"
+  answer: "Tiene treinta y un años."
+  also:
+  - "Ella tiene treinta y un años."
+  translation: "Ей тридцать один год."

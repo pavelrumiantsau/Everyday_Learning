@@ -82,3 +82,16 @@ exercises:
   answer: "dónde"
   hint: "где"
   translation: "Откуда ты?"
+- type: "cloze"
+  text: "___"
+  answer: "Ella es médica y él es profesor."
+  also:
+  - "Ella es médica y él profesor."
+  translation: "Она врач, а он учитель."
+- type: "cloze"
+  text: "___"
+  answer: "¿Eres española?"
+  also:
+  - "¿Tú eres española?"
+  - "¿Eres tú española?"
+  translation: "Ты испанка?"

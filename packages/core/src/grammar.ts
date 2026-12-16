@@ -61,6 +61,9 @@ export function parseExerciseCardId(cardId: string): { lessonId: string; index: 
 /** The blank in a cloze sentence. */
 export const BLANK = "___";
 
+/** A sentence-building exercise (docs/ES-PLAN.md): the whole sentence is the blank, typed from its translation. */
+export const isWholeSentence = (ex: { text: string }) => ex.text.trim() === BLANK;
+
 /** Splits "Aš ___ namie." into ["Aš ", " namie."]. */
 export function clozeParts(text: string): [string, string] {
   const i = text.indexOf(BLANK);

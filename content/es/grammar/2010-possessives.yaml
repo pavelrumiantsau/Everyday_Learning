@@ -78,3 +78,15 @@ exercises:
   answer: "nietos"
   hint: "nieto"
   translation: "У моих бабушки и дедушки пятеро внуков."
+- type: "cloze"
+  text: "___"
+  answer: "Nuestros hijos viven en Madrid."
+  also:
+  - "Nuestros niños viven en Madrid."
+  translation: "Наши дети живут в Мадриде."
+- type: "cloze"
+  text: "___"
+  answer: "Su casa es muy grande."
+  also:
+  - "La casa de ellos es muy grande."
+  translation: "Их дом очень большой."

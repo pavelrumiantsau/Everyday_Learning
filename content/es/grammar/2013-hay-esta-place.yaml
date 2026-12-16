@@ -87,3 +87,15 @@ exercises:
   answer: "entre"
   hint: "между"
   translation: "Стол между диваном и окном."
+- type: "cloze"
+  text: "___"
+  answer: "En la cocina hay una mesa y dos sillas."
+  also:
+  - "Hay una mesa y dos sillas en la cocina."
+  translation: "На кухне есть стол и два стула."
+- type: "cloze"
+  text: "___"
+  answer: "El espejo está encima del sofá."
+  also:
+  - "El espejo está sobre el sofá."
+  translation: "Зеркало над диваном."

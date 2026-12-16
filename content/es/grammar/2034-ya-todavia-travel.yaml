@@ -89,3 +89,18 @@ exercises:
   answer: "abrazo"
   hint: "обнимаю"
   translation: "Дорогая Ана! Я в Мадриде. Сегодня я сходил в музей. Обнимаю, Пабло."
+- type: "cloze"
+  text: "___"
+  answer: "El tren todavía no ha llegado."
+  also:
+  - "Todavía no ha llegado el tren."
+  - "El tren no ha llegado todavía."
+  translation: "Поезд ещё не пришёл."
+- type: "cloze"
+  text: "___"
+  answer: "Ya he comprado el billete."
+  also:
+  - "Ya he comprado un billete."
+  - "He comprado ya el billete."
+  - "Ya he sacado el billete."
+  translation: "Я уже купил билет."

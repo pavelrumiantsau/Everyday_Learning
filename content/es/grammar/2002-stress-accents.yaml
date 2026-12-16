@@ -68,3 +68,13 @@ exercises:
   answer: "tú"
   hint: "ты (tu): со знаком или без?"
   translation: "А ты? — Хорошо, спасибо."
+- type: "cloze"
+  text: "___"
+  answer: "Hablo inglés y francés."
+  also:
+  - "Yo hablo inglés y francés."
+  translation: "Я говорю по-английски и по-французски."
+- type: "cloze"
+  text: "___"
+  answer: "¿Quién es él?"
+  translation: "Кто он?"

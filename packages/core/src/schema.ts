@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { principalFormsLine } from "./labels";
 import { normalizeWord, wordsOf } from "./reading";
+import { isWholeSentence } from "./grammar";
 
 export const LANGS = ["lt", "es", "fr"] as const;
 export type Lang = (typeof LANGS)[number];
@@ -88,7 +89,10 @@ export const ItemFile = z.array(Item);
 const ClozeExercise = z
   .object({
     type: z.literal("cloze"),
-    /** Sentence with exactly one blank: "Vaikystėje aš dažnai ___ kaime." */
+    /**
+     * Sentence with exactly one blank: "Vaikystėje aš dažnai ___ kaime." Just "___" = build the whole sentence from its
+     * translation («Я из Литвы.» → "Soy de Lituania.", docs/ES-PLAN.md): the translation is the task, shown before answering.
+     */
     text: z.string().min(1),
     /** Expected answer for the blank. */
     answer: z.string().trim().min(1, "exercise answer must not be empty"),
@@ -121,9 +125,13 @@ export const Lesson = z
     /** Comparison with Russian/Ukrainian (LT) or English (ES/FR), only where it helps. */
     comparison: Localized.optional(),
     examples: z.array(Example).min(3).max(5),
-    exercises: z.array(Exercise).min(4).max(8),
+    /** Up to 8 cloze exercises plus up to 2 whole sentences (text "___"). */
+    exercises: z.array(Exercise).min(4).max(10),
   })
   .superRefine((lesson, ctx) => {
+    const whole = lesson.exercises.filter(isWholeSentence).length;
+    if (whole > 2) ctx.addIssue({ code: "custom", path: ["exercises"], message: `at most 2 whole-sentence exercises (text "___"), got ${whole}` });
+    if (lesson.exercises.length - whole > 8) ctx.addIssue({ code: "custom", path: ["exercises"], message: `at most 8 cloze exercises, got ${lesson.exercises.length - whole}` });
     const lang = lesson.id.slice(0, 2) as Lang;
     const expl = explanationLangOf(lesson.id);
     if (!lesson.explanation[expl]) {

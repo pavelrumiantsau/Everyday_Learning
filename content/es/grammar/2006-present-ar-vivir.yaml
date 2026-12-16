@@ -78,3 +78,17 @@ exercises:
   answer: "vivo"
   hint: "vivir"
   translation: "Я живу в Вильнюсе."
+- type: "cloze"
+  text: "___"
+  answer: "Vivo y trabajo en Vilna."
+  also:
+  - "Yo vivo y trabajo en Vilna."
+  - "Vivo y trabajo en Vilnius."
+  - "Yo vivo y trabajo en Vilnius."
+  translation: "Я живу и работаю в Вильнюсе."
+- type: "cloze"
+  text: "___"
+  answer: "Hablamos ruso y un poco de español."
+  also:
+  - "Nosotros hablamos ruso y un poco de español."
+  translation: "Мы говорим по-русски и немного по-испански."

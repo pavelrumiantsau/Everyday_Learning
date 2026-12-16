@@ -81,3 +81,13 @@ exercises:
   answer: "muchos"
   hint: "mucho"
   translation: "У меня много друзей в Мадриде."
+- type: "cloze"
+  text: "___"
+  answer: "Mi hermano es alto y rubio."
+  translation: "Мой брат высокий и светловолосый."
+- type: "cloze"
+  text: "___"
+  answer: "Tengo mucho trabajo."
+  also:
+  - "Yo tengo mucho trabajo."
+  translation: "У меня много работы."

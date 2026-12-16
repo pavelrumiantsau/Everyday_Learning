@@ -92,3 +92,16 @@ exercises:
   answer: "busqué"
   hint: "buscar, yo"
   translation: "Вчера я всё утро искал ключи."
+- type: "cloze"
+  text: "___"
+  answer: "Ayer me levanté muy tarde."
+  also:
+  - "Me levanté muy tarde ayer."
+  translation: "Вчера я встал очень поздно."
+- type: "cloze"
+  text: "___"
+  answer: "¿Trabajaste mucho ayer?"
+  also:
+  - "¿Ayer trabajaste mucho?"
+  - "¿Tú trabajaste mucho ayer?"
+  translation: "Ты вчера много работал?"

@@ -68,3 +68,16 @@ exercises:
   answer: "Cómo"
   hint: "как"
   translation: "Как ты? — Хорошо, спасибо."
+- type: "cloze"
+  text: "___"
+  answer: "No, no soy Pablo."
+  also:
+  - "No, yo no soy Pablo."
+  translation: "Нет, я не Пабло."
+- type: "cloze"
+  text: "___"
+  answer: "¿Eres estudiante?"
+  also:
+  - "¿Tú eres estudiante?"
+  - "¿Eres tú estudiante?"
+  translation: "Ты студент?"

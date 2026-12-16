@@ -1,5 +1,5 @@
-import { buildQuiz, CONJ_TENSE_IDS, CONJ_TENSES, conjKind, courseItemIds, ctxExamples, dictable, formatNewItem, inWindow, langOf, localClock, newCard, pickNewItems, type CardJson, type ConjKind, type Item } from "@el/core";
-import { ES_COURSE, ITEM_BY_ID } from "./content";
+import { buildQuiz, CONJ_TENSE_IDS, CONJ_TENSES, conjKind, courseItemIds, ctxExamples, dictable, exerciseCardId, formatNewItem, isWholeSentence, inWindow, langOf, localClock, newCard, pickNewItems, type CardJson, type ConjKind, type Item } from "@el/core";
+import { ES_COURSE, ITEM_BY_ID, LESSON_BY_ID } from "./content";
 import { getPrefs } from "./prefs";
 import type { Db } from "./db";
 import type { BotContext } from "./feature";
@@ -57,10 +57,23 @@ export async function ensureCards(db: Db, now = new Date()): Promise<number> {
     if (item.conj && pastSteps.has(id)) kinds.push(...conjKinds.filter((k) => item.conj![k.slice(5)]));
     return kinds.filter((k) => !existing.has(cardIdFor(id, k))).map((k) => ({ item, k }));
   });
-  if (missing.length) {
-    await db.batch(missing.map(({ item, k }) => db.insertCard(cardIdFor(item.id, k), item.id, langOf(item), newCard(now), now.getTime())));
+  // Sentence-building exercises («Переведи», text "___") appended to a lesson already done: their cards, like the others'.
+  // A lesson "done with cards" has at least one exercise card; one marked known without cards ({cards: false}) has none.
+  const withCards = new Set([...existing].filter((id) => /-g-\d+:cloze\d+$/.test(id)).map((id) => id.slice(0, id.indexOf(":"))));
+  const sentences = [...withCards].flatMap((lessonId) => {
+    const lesson = LESSON_BY_ID.get(lessonId);
+    return (lesson?.exercises ?? []).flatMap((ex, i) => {
+      const cardId = exerciseCardId(lessonId, i);
+      return isWholeSentence(ex) && !existing.has(cardId) ? [{ cardId, lessonId, lang: lessonId.slice(0, 2) }] : [];
+    });
+  });
+  if (missing.length || sentences.length) {
+    await db.batch([
+      ...missing.map(({ item, k }) => db.insertCard(cardIdFor(item.id, k), item.id, langOf(item), newCard(now), now.getTime())),
+      ...sentences.map((s) => db.insertCard(s.cardId, s.lessonId, s.lang, newCard(now), now.getTime())),
+    ]);
   }
-  return missing.length;
+  return missing.length + sentences.length;
 }
 
 /** Called by the 15-minute cron: morning lesson, evening reminder, then each feature's onTick. */

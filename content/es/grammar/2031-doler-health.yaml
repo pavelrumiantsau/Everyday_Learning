@@ -89,3 +89,15 @@ exercises:
   answer: "para"
   hint: "«от»"
   translation: "У вас есть что-нибудь от кашля?"
+- type: "cloze"
+  text: "___"
+  answer: "Me duelen los dientes."
+  also:
+  - "A mí me duelen los dientes."
+  translation: "У меня болят зубы."
+- type: "cloze"
+  text: "___"
+  answer: "A Ana le duele la garganta, tiene fiebre."
+  also:
+  - "A Ana le duele la garganta y tiene fiebre."
+  translation: "У Аны болит горло, у неё температура."

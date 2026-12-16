@@ -79,3 +79,13 @@ exercises:
   answer: "del"
   hint: "de + el"
   translation: "Это машина учителя."
+- type: "cloze"
+  text: "___"
+  answer: "Tengo un hermano y una hermana."
+  also:
+  - "Yo tengo un hermano y una hermana."
+  translation: "У меня есть брат и сестра."
+- type: "cloze"
+  text: "___"
+  answer: "El perro del niño es pequeño."
+  translation: "Собака мальчика маленькая."

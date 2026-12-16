@@ -90,3 +90,16 @@ exercises:
   answer: "abierto"
   hint: "abrir"
   translation: "Я открыл окно."
+- type: "cloze"
+  text: "___"
+  answer: "Hoy me he levantado temprano."
+  also:
+  - "Me he levantado temprano hoy."
+  - "Hoy me he levantado pronto."
+  translation: "Сегодня я встал рано."
+- type: "cloze"
+  text: "___"
+  answer: "Hemos estado en Madrid tres veces."
+  also:
+  - "Nosotros hemos estado en Madrid tres veces."
+  translation: "Мы были в Мадриде три раза."

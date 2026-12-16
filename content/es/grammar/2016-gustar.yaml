@@ -79,3 +79,15 @@ exercises:
   answer: "tampoco"
   hint: "тоже не"
   translation: "— Я не люблю молоко. — Я тоже."
+- type: "cloze"
+  text: "___"
+  answer: "Me gustan los gatos."
+  also:
+  - "A mí me gustan los gatos."
+  translation: "Мне нравятся кошки."
+- type: "cloze"
+  text: "___"
+  answer: "A mi padre no le gusta el pescado."
+  also:
+  - "No le gusta el pescado a mi padre."
+  translation: "Моему отцу не нравится рыба."

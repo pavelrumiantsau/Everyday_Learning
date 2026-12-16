@@ -91,3 +91,15 @@ exercises:
   answer: "pusiste"
   hint: "poner, tú"
   translation: "Куда ты положил ключи?"
+- type: "cloze"
+  text: "___"
+  answer: "No pudimos ir a la boda."
+  also:
+  - "Nosotros no pudimos ir a la boda."
+  translation: "Мы не смогли пойти на свадьбу."
+- type: "cloze"
+  text: "___"
+  answer: "Ayer vi a Ana en el parque."
+  also:
+  - "Vi a Ana en el parque ayer."
+  translation: "Вчера я видел Ану в парке."
