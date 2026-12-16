@@ -89,3 +89,17 @@ exercises:
   answer: "creció"
   hint: "crecer, ella"
   translation: "Ана выросла в маленькой деревне, а сейчас живёт в Барселоне."
+- type: "cloze"
+  text: "___"
+  answer: "Estudio español desde hace dos meses."
+  also:
+  - "Aprendo español desde hace dos meses."
+  - "Desde hace dos meses estudio español."
+  - "Llevo dos meses estudiando español."
+  translation: "Я учу испанский уже два месяца."
+- type: "cloze"
+  text: "___"
+  answer: "Mis padres se mudaron a Barcelona hace cinco años."
+  also:
+  - "Hace cinco años mis padres se mudaron a Barcelona."
+  translation: "Мои родители переехали в Барселону пять лет назад."

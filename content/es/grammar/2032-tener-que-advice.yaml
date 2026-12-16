@@ -91,3 +91,15 @@ exercises:
   answer: "ven"
   hint: "venir, на «ты»"
   translation: "Ана, иди сюда, пожалуйста."
+- type: "cloze"
+  text: "___"
+  answer: "Tienes que dormir más."
+  also:
+  - "Tú tienes que dormir más."
+  translation: "Тебе надо больше спать."
+- type: "cloze"
+  text: "___"
+  answer: "Ve al médico y descansa."
+  also:
+  - "Vete al médico y descansa."
+  translation: "Сходи к врачу и отдохни."

@@ -87,3 +87,16 @@ exercises:
   answer: "llamo"
   hint: "llamar, yo"
   translation: "Я на совещании, я тебе потом позвоню."
+- type: "cloze"
+  text: "___"
+  answer: "Normalmente voy al trabajo a pie."
+  also:
+  - "Normalmente voy a pie al trabajo."
+  - "Normalmente yo voy al trabajo a pie."
+  translation: "Обычно я хожу на работу пешком."
+- type: "cloze"
+  text: "___"
+  answer: "¿Qué estás haciendo ahora? ¿Estás trabajando?"
+  also:
+  - "¿Qué haces ahora? ¿Estás trabajando?"
+  translation: "Что ты сейчас делаешь? Ты работаешь?"

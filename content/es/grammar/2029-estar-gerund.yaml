@@ -81,3 +81,16 @@ exercises:
   answer: "diciendo"
   hint: "decir"
   translation: "Что говорит учитель?"
+- type: "cloze"
+  text: "___"
+  answer: "Estamos viendo una película."
+  also:
+  - "Nosotros estamos viendo una película."
+  translation: "Мы (сейчас) смотрим фильм."
+- type: "cloze"
+  text: "___"
+  answer: "Mis padres están cenando ahora."
+  also:
+  - "Ahora mis padres están cenando."
+  - "Mis padres ahora están cenando."
+  translation: "Мои родители сейчас ужинают."

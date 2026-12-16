@@ -89,3 +89,15 @@ exercises:
   answer: "comí"
   hint: "comer, yo; вчера → indefinido"
   translation: "Вчера я обедал в ресторане."
+- type: "cloze"
+  text: "___"
+  answer: "El fin de semana pasado fui a Madrid."
+  also:
+  - "Fui a Madrid el fin de semana pasado."
+  translation: "В прошлые выходные я ездил в Мадрид."
+- type: "cloze"
+  text: "___"
+  answer: "Hoy no he hecho nada."
+  also:
+  - "No he hecho nada hoy."
+  translation: "Сегодня я ничего не делал."
