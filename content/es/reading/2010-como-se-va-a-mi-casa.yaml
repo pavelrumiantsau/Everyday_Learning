@@ -1,0 +1,58 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u10: glossary and topic in Russian.
+# Written with Claude Code (source: generated), only grammar and words taught up to this unit.
+id: es-r-2010
+cefr: A1
+kind: note
+title: "¿Cómo se va a mi casa?"
+topic: "как дойти до моего дома"
+source: generated
+text: |
+  ¡Hola, Tomás!
+
+  El sábado hay una fiesta en mi casa, en el barrio de Lavapiés. Mi piso está lejos de tu barrio, pero puedes ir en metro.
+
+  Mi barrio es menos tranquilo que tu barrio, pero es más bonito. Aquí hay mucha gente y muchos restaurantes. La plaza de Lavapiés es la plaza más bonita de Madrid. ¡Es tan bonita como la Plaza Mayor!
+
+  Sales del metro en Lavapiés y vas todo recto hasta la plaza. En la plaza giras a la izquierda. Cruzas la calle y mi edificio está en la esquina, enfrente del banco, al lado de una farmacia. Vivo en el segundo piso.
+
+  ¿Vas en metro o en bicicleta?
+
+  ¡Hasta el sábado!
+  Elena
+glossary:
+  - { word: fiesta, lemma: fiesta, pos: noun, gender: f, meaning: "вечеринка; праздник", item: es-w-0087 }
+  - { word: barrio, lemma: barrio, pos: noun, gender: m, meaning: "район, квартал", item: es-w-0358 }
+  - { word: lejos, lemma: lejos, pos: adv, meaning: "далеко; lejos de — далеко от", item: es-w-0088 }
+  - { word: ir, lemma: ir, pos: verb, meaning: "идти, ехать", item: es-w-0041, note: "puedes ir — ты можешь поехать" }
+  - { word: metro, lemma: metro, pos: noun, gender: m, meaning: "метро", item: es-w-0527, note: "en metro — на метро" }
+  - { word: menos, lemma: menos, pos: adv, meaning: "менее", item: es-w-1195, note: "menos tranquilo que — менее спокойный, чем" }
+  - { word: tranquilo, lemma: tranquilo, pos: adj, meaning: "тихий, спокойный", item: es-w-0100 }
+  - { word: más, lemma: más, pos: adv, meaning: "более", item: es-w-1194, note: "más bonito — красивее; la plaza más bonita — самая красивая площадь" }
+  - { word: gente, lemma: gente, pos: noun, gender: f, meaning: "люди", item: es-w-0228, note: "ед. ч. и ж. р.: mucha gente — много людей" }
+  - { word: restaurantes, lemma: restaurante, pos: noun, gender: m, meaning: "рестораны", item: es-w-0204, note: "мн. ч." }
+  - { word: plaza, lemma: plaza, pos: noun, gender: f, meaning: "площадь", item: es-w-0559 }
+  - { word: tan, lemma: tan, pos: adv, meaning: "так, такой", item: es-w-1220, note: "tan bonita como — такая же красивая, как" }
+  - { word: sales, lemma: salir, pos: verb, meaning: "выходить", item: es-w-0053, note: "наст. вр., ты: sales del metro — выходишь из метро" }
+  - { word: vas, lemma: ir, pos: verb, meaning: "идти, ехать", item: es-w-0041, note: "наст. вр., ты" }
+  - { word: recto, lemma: todo recto, pos: phrase, meaning: "прямо", item: es-p-2240 }
+  - { word: hasta, lemma: hasta, pos: prep, meaning: "до", item: es-w-1210, note: "hasta la plaza — до площади; ¡Hasta el sábado! — До субботы!" }
+  - { word: giras, lemma: girar, pos: verb, meaning: "поворачивать", item: es-w-0948, note: "наст. вр., ты" }
+  - { word: izquierda, lemma: izquierda, pos: noun, gender: f, meaning: "левая сторона", item: es-w-0165, note: "a la izquierda — налево" }
+  - { word: cruzas, lemma: cruzar, pos: verb, meaning: "переходить", item: es-w-0430, note: "наст. вр., ты" }
+  - { word: esquina, lemma: esquina, pos: noun, gender: f, meaning: "угол (улицы)", item: es-w-0345, note: "en la esquina — на углу" }
+  - { word: enfrente, lemma: enfrente, pos: adv, meaning: "напротив", item: es-w-2241, note: "enfrente del banco: de + el = del" }
+  - { word: banco, lemma: banco, pos: noun, gender: m, meaning: "банк", item: es-w-0172 }
+  - { word: farmacia, lemma: farmacia, pos: noun, gender: f, meaning: "аптека", item: es-w-1274 }
+  - { word: o, lemma: o, pos: conj, meaning: "или" }
+  - { word: bicicleta, lemma: bicicleta, pos: noun, gender: f, meaning: "велосипед", item: es-w-0542, note: "en bicicleta — на велосипеде" }
+questions:
+  - q: "¿Cuándo es la fiesta?"
+    options: ["El viernes", "El sábado", "El domingo"]
+    answer: 1
+  - q: "¿Cómo es el barrio de Elena?"
+    options: ["Más tranquilo que el barrio de Tomás", "Menos bonito que el barrio de Tomás", "Menos tranquilo, pero más bonito"]
+    answer: 2
+  - q: "¿Dónde está el edificio de Elena?"
+    options: ["En la esquina, enfrente del banco", "Al lado del metro", "Enfrente de la farmacia"]
+    answer: 0

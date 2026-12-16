@@ -1,0 +1,43 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u02: glossary and topic in Russian.
+# Written with Claude Code (source: generated), only grammar and words taught up to this unit.
+id: es-r-2002
+cefr: A1
+kind: bio
+title: "Soy de Lituania"
+topic: "о себе: страна, языки, работа"
+source: generated
+text: |
+  Hola, me llamo Daiva. Soy lituana, de Vilna, pero vivo en España, en Madrid. Soy ingeniera y trabajo en una empresa alemana. En la oficina hablo inglés y alemán.
+
+  Mi amigo Pierre es de Francia. Es profesor y trabaja en una escuela. Vive aquí, en mi calle. Él habla francés, inglés y un poco de ruso. Yo hablo lituano, ruso, inglés y un poco de español. Pierre y yo estudiamos español en la universidad. Leemos y escribimos mucho.
+
+  ¿Y tú? ¿De dónde eres? ¿Dónde vives y dónde trabajas?
+glossary:
+  - { word: lituana, lemma: lituano, pos: adj, meaning: "литовка; литовский", item: es-w-6015, note: "ж. р. от lituano" }
+  - { word: Vilna, lemma: Vilna, pos: noun, meaning: "Вильнюс", note: "так город называют по-испански" }
+  - { word: vivo, lemma: vivir, pos: verb, meaning: "жить", item: es-w-0063, note: "наст. вр., я" }
+  - { word: España, lemma: España, pos: noun, gender: f, meaning: "Испания" }
+  - { word: ingeniera, lemma: ingeniero, pos: noun, gender: f, meaning: "инженер (женщина)", item: es-w-0792, note: "ж. р. от ingeniero; профессия после ser — без артикля" }
+  - { word: trabajo, lemma: trabajar, pos: verb, meaning: "работать", item: es-w-0074, note: "наст. вр., я" }
+  - { word: una, lemma: un, pos: part, meaning: "один, какой-то (неопределённый артикль)", note: "ж. р.: una empresa; подробно — в юните «Семья»" }
+  - { word: la, lemma: el, pos: part, meaning: "определённый артикль", note: "ж. р.: la oficina; подробно — в юните «Семья»" }
+  - { word: alemana, lemma: alemán, pos: adj, meaning: "немецкая", item: es-w-0391, note: "ж. р. от alemán, без знака ударения" }
+  - { word: hablo, lemma: hablar, pos: verb, meaning: "говорить", item: es-w-0038, note: "наст. вр., я" }
+  - { word: Francia, lemma: Francia, pos: noun, gender: f, meaning: "Франция" }
+  - { word: trabaja, lemma: trabajar, pos: verb, meaning: "работать", item: es-w-0074, note: "наст. вр., он" }
+  - { word: vive, lemma: vivir, pos: verb, meaning: "жить", item: es-w-0063, note: "наст. вр., он" }
+  - { word: estudiamos, lemma: estudiar, pos: verb, meaning: "учить, изучать", item: es-w-0266, note: "наст. вр., мы" }
+  - { word: leemos, lemma: leer, pos: verb, meaning: "читать", item: es-w-0140, note: "наст. вр., мы (глагол на -er: -emos)" }
+  - { word: escribimos, lemma: escribir, pos: verb, meaning: "писать", item: es-w-0141, note: "наст. вр., мы (глагол на -ir: -imos)" }
+  - { word: eres, lemma: ser, pos: verb, meaning: "быть", item: es-w-1131, note: "наст. вр., ты: ¿De dónde eres? — Откуда ты?" }
+questions:
+  - q: "¿Dónde vive Daiva?"
+    options: ["En Vilna", "En Madrid", "En Francia"]
+    answer: 1
+  - q: "¿Qué es Pierre?"
+    options: ["Es profesor", "Es ingeniero", "Es estudiante"]
+    answer: 0
+  - q: "¿Qué idiomas habla Pierre?"
+    options: ["Lituano y ruso", "Alemán y español", "Francés, inglés y un poco de ruso"]
+    answer: 2

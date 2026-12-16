@@ -1,0 +1,48 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u06: glossary and topic in Russian.
+# Written with Claude Code (source: generated), only grammar and words taught up to this unit.
+id: es-r-2006
+cefr: A1
+kind: ad
+title: "Piso en alquiler"
+topic: "объявление: квартира"
+source: generated
+text: |
+  Piso en alquiler en Valencia, calle de la Paz, número 12.
+
+  Es un piso grande y bonito. Está en la tercera planta de un edificio pequeño. Hay ascensor.
+
+  El piso tiene un salón, una cocina, un baño y dos dormitorios. En el salón hay un sofá, una mesa, cuatro sillas y una estantería. Al lado del salón hay un balcón. La cocina es pequeña, pero tiene nevera. El baño tiene ducha. En el primer dormitorio hay una cama grande; en el segundo, una cama pequeña y un armario.
+
+  El edificio está cerca de una escuela y al lado de una tienda.
+
+  Teléfono: seis, cinco, cuatro – treinta y dos – dieciocho – cero, nueve (Carmen).
+glossary:
+  - { word: piso, lemma: piso, pos: noun, gender: m, meaning: "квартира (в Испании); этаж", item: es-w-1267 }
+  - { word: alquiler, lemma: alquiler, pos: noun, gender: m, meaning: "аренда", note: "piso en alquiler — квартира сдаётся" }
+  - { word: está, lemma: estar, pos: verb, meaning: "находиться", item: es-w-1132, note: "наст. вр., он / она: где находится" }
+  - { word: tercera, lemma: tercero, pos: adj, meaning: "третья", item: es-w-1170, note: "ж. р.: la tercera planta; м. р. перед словом — el tercer piso" }
+  - { word: planta, lemma: planta, pos: noun, gender: f, meaning: "этаж", item: es-w-2360 }
+  - { word: edificio, lemma: edificio, pos: noun, gender: m, meaning: "здание, дом", item: es-w-2153 }
+  - { word: hay, lemma: hay, pos: verb, meaning: "есть, имеется", item: es-w-6111, note: "от haber; одна форма для ед. и мн. ч." }
+  - { word: ascensor, lemma: ascensor, pos: noun, gender: m, meaning: "лифт", item: es-w-0562 }
+  - { word: salón, lemma: salón, pos: noun, gender: m, meaning: "гостиная", item: es-w-1269 }
+  - { word: dormitorios, lemma: dormitorio, pos: noun, gender: m, meaning: "спальни", item: es-w-0553, note: "мн. ч." }
+  - { word: sillas, lemma: silla, pos: noun, gender: f, meaning: "стулья", item: es-w-0214, note: "мн. ч." }
+  - { word: estantería, lemma: estantería, pos: noun, gender: f, meaning: "стеллаж, полки", item: es-w-2195 }
+  - { word: lado, lemma: al lado de, pos: phrase, meaning: "рядом с", item: es-p-2242, note: "al lado del salón: de + el = del" }
+  - { word: nevera, lemma: nevera, pos: noun, gender: f, meaning: "холодильник", item: es-w-1334 }
+  - { word: ducha, lemma: ducha, pos: noun, gender: f, meaning: "душ", item: es-w-0471 }
+  - { word: primer, lemma: primero, pos: adj, meaning: "первый", item: es-w-1168, note: "перед существительным м. р. теряет -o: el primer dormitorio" }
+  - { word: segundo, lemma: segundo, pos: adj, meaning: "второй", item: es-w-1169, note: "en el segundo (dormitorio) — существительное не повторяют" }
+  - { word: cerca, lemma: cerca, pos: adv, meaning: "близко; cerca de — недалеко от", item: es-w-0034 }
+questions:
+  - q: "¿En qué planta está el piso?"
+    options: ["En la primera", "En la segunda", "En la tercera"]
+    answer: 2
+  - q: "¿Qué hay en el salón?"
+    options: ["Una cama y un armario", "Un sofá, una mesa y cuatro sillas", "Una nevera"]
+    answer: 1
+  - q: "¿Dónde está el edificio?"
+    options: ["Al lado de una tienda", "Lejos de la escuela", "Al lado de un hospital"]
+    answer: 0
