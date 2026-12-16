@@ -2,7 +2,7 @@
 // (docs/ES-PLAN.md) — units with progress, a unit page (can-do list, words, lessons, texts, listening, tasks, mock exams),
 // a 10-question unit check and «Я это знаю». A course the learner doesn't follow is hidden (GET /api/course → 404).
 import { useEffect, useMemo, useState } from "react";
-import { getConjVerbs, getCourse, getListening, type ConjVerb, type CourseLang, getUnit, markUnitKnown, saveUnitCheck, startTask, type CourseOverview, type ListeningItem, type UnitDetail } from "../api";
+import { getConjVerbs, getCourse, getListening, type ConjVerb, type CourseLang, getUnit, markUnitKnown, practiseUnit, saveUnitCheck, startTask, type CourseOverview, type ListeningItem, type UnitDetail, type UnitPracticeResult } from "../api";
 import type { MiniFeature } from "../features";
 import { haptic, tg } from "../telegram";
 import { ExamScreen } from "./Exam";
@@ -155,6 +155,7 @@ function UnitScreen({ id, passPercent, checkSize, back }: { id: string; passPerc
           ))}
         </section>
       )}
+      {unit.unit.id.startsWith("es-") && unit.words.length > 0 && <UnitPractice unit={unit} />}
       {unit.exams.length > 0 && (
         <section className="settings-block">
           <h2>Пробный экзамен</h2>
@@ -217,6 +218,70 @@ function UnitScreen({ id, passPercent, checkSize, back }: { id: string; passPerc
         </button>
       )}
     </main>
+  );
+}
+
+/**
+ * «✍️ Напиши 3–5 предложений» (docs/ES-PLAN.md P6): a few of the unit's words and its rules as a hint, the text is checked
+ * by the AI (explanations in Russian); mistakes come back in «Повторить» as «✏️ Как правильно?».
+ */
+function UnitPractice({ unit }: { unit: UnitDetail }) {
+  const [text, setText] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [result, setResult] = useState<UnitPracticeResult | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  // Words met so far first (the learner knows them), then the rest of the unit.
+  const hint = useMemo(
+    () => [...unit.words.filter((w) => w.introduced), ...unit.words.filter((w) => !w.introduced)].slice(0, 8).map((w) => w.stress ?? w.text),
+    [unit],
+  );
+  const send = async () => {
+    haptic("tap");
+    setBusy(true);
+    setError(null);
+    try {
+      setResult(await practiseUnit(unit.unit.id, text));
+      haptic("done");
+    } catch {
+      setError("Не получилось проверить — попробуй ещё раз чуть позже.");
+    } finally {
+      setBusy(false);
+    }
+  };
+  const fb = result?.feedback;
+  return (
+    <section className="settings-block">
+      <h2>✍️ Напиши 3–5 предложений</h2>
+      <p className="hint small">
+        О себе или о своём дне, по-испански, со словами и правилами юнита. Например: {hint.join(", ")}.
+        {unit.lessons.length > 0 && <> Правила: {unit.lessons.map((l) => l.title).join("; ")}.</>}
+      </p>
+      <textarea className="text-input" rows={5} lang="es" placeholder="Me llamo… Soy de…" value={text} onChange={(e) => setText(e.target.value)} />
+      <button className="button" disabled={busy || text.trim().length < 10} onClick={() => void send()}>
+        {busy ? "Проверяю…" : "Проверить"}
+      </button>
+      {error && <p className="hint">{error}</p>}
+      {fb && !fb.is_target_language && <p className="hint">Это не похоже на испанский — напиши несколько предложений по-испански.</p>}
+      {fb?.is_target_language && (
+        <div className="answer">
+          {fb.comment && <p>{fb.comment}</p>}
+          {fb.mistakes.length > 0 ? (
+            <>
+              <p><b>Исправлено:</b> <i>{fb.corrected}</i></p>
+              <ul className="summary-list">
+                {fb.mistakes.map((m, i) => (
+                  <li key={i}><s>{m.original}</s> → <b>{m.corrected}</b> — {m.explanation}</li>
+                ))}
+              </ul>
+              <p className="hint small">Ошибки сохранены: они придут в «Повторить» как «✏️ Как правильно?».</p>
+            </>
+          ) : (
+            <p>✅ Ошибок нет.</p>
+          )}
+          {!!result?.used.length && <p className="hint small">Слова юнита в тексте: {result.used.join(", ")}.</p>}
+        </div>
+      )}
+    </section>
   );
 }
 

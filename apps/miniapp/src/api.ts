@@ -338,6 +338,13 @@ export const submitExamListening = (id: string, answers: (number | null)[][]) =>
 /** Sends the speaking situations to the bot chat one by one; the learner answers by voice. */
 export const startExamSpeaking = (id: string) => call<{ ok: true }>(`/exams/${id}/speaking`, { method: "POST" });
 
+/** «✍️ Напиши 3–5 предложений» (Spanish units, ES-PLAN P6): AI feedback in Russian; `used` = unit words found in the text. */
+export interface UnitPracticeResult {
+  feedback: { is_target_language: boolean; corrected: string; mistakes: { original: string; corrected: string; explanation: string }[]; comment: string };
+  used: string[];
+}
+export const practiseUnit = (id: string, text: string) =>
+  call<UnitPracticeResult>(`/course/units/${id}/practice`, { method: "POST", body: JSON.stringify({ text }) });
 export const markUnitKnown = (id: string) => call<{ progress: UnitProgress }>(`/course/units/${id}/known`, { method: "POST" });
 
 // --- «Мои слова» ---
