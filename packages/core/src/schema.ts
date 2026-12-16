@@ -206,7 +206,9 @@ export const ReadingText = z
   .superRefine((t, ctx) => {
     const lang = t.id.slice(0, 2) as Lang;
     const words = wordsOf(t.text);
-    const shortOk = t.track === "foundation" && (t.cefr === "A1" || t.cefr === "A2");
+    // Short texts are fine for the beginner courses: the Lithuanian foundation track and the Spanish course (es-r-2001+).
+    const beginnerCourse = t.track === "foundation" || (lang === "es" && explanationLangOf(t.id) === "ru");
+    const shortOk = beginnerCourse && (t.cefr === "A1" || t.cefr === "A2");
     const [min, max] = shortOk ? FOUNDATION_READING_WORDS : READING_WORDS[t.cefr];
     if (words.length < min || words.length > max) {
       ctx.addIssue({ code: "custom", path: ["text"], message: `${t.cefr} texts need ${min}–${max} words (has ${words.length})` });

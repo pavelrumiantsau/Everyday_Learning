@@ -7,6 +7,7 @@ import type { MiniFeature } from "../features";
 import { haptic, tg } from "../telegram";
 import { ExamScreen } from "./Exam";
 import { ConjDrill } from "../screens/ConjReview";
+import { Reader } from "./Reading";
 
 const STAGE: Record<string, string> = { sounds: "Звуки и буквы", A1: "Уровень A1", A2: "Уровень A2", exam: "Экзамен" };
 
@@ -97,12 +98,14 @@ function UnitScreen({ id, passPercent, checkSize, back }: { id: string; passPerc
   const [mode, setMode] = useState<"view" | "check">("view");
   const [listeningId, setListeningId] = useState<string | null>(null);
   const [examId, setExamId] = useState<string | null>(null);
+  const [textId, setTextId] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const reload = () => getUnit(id).then(setUnit, () => undefined);
   useEffect(() => void reload(), [id]);
 
   if (!unit) return <main className="screen center hint">Загрузка…</main>;
   if (listeningId) return <ListeningScreen id={listeningId} back={() => setListeningId(null)} />;
+  if (textId) return <Reader id={textId} lang={textId.slice(0, 2) as "lt" | "es"} back={() => setTextId(null)} onDone={() => { setTextId(null); void reload(); }} />;
   if (examId) return <ExamScreen id={examId} back={() => { setExamId(null); void reload(); }} />;
   if (mode === "check") return <UnitCheck unit={unit} size={checkSize} passPercent={passPercent} done={() => { setMode("view"); void reload(); }} />;
 
@@ -144,7 +147,12 @@ function UnitScreen({ id, passPercent, checkSize, back }: { id: string; passPerc
       {unit.texts.length > 0 && (
         <section className="settings-block">
           <h2>Тексты</h2>
-          <ul className="summary-list">{unit.texts.map((t) => <li key={t.id}>{t.read ? "✅ " : ""}{t.title}</li>)}</ul>
+          {unit.texts.map((t) => (
+            <button key={t.id} className="secondary row" onClick={() => { haptic("tap"); setTextId(t.id); }}>
+              <span>{t.read ? "✅ " : "📖 "}{t.title}</span>
+              <span className="hint small">читать ›</span>
+            </button>
+          ))}
         </section>
       )}
       {unit.exams.length > 0 && (

@@ -186,7 +186,8 @@ function AddOwn({ onCancel, onSaved }: { onCancel: () => void; onSaved: (id: str
 
 interface Selected { word: string; sentence: string; key: string }
 
-function Reader({ id, lang, onDone }: { id: string; lang: Lang; onDone: () => void }) {
+/** One text: tap a word for its meaning, then the quiz. `back` adds a «‹ Назад» link (used from a course unit). */
+export function Reader({ id, lang, onDone, back }: { id: string; lang: Lang; onDone: () => void; back?: () => void }) {
   const [text, setText] = useState<ReadingTextFull | null>(null);
   const [selected, setSelected] = useState<Selected | null>(null);
   const [quiz, setQuiz] = useState(false);
@@ -200,6 +201,11 @@ function Reader({ id, lang, onDone }: { id: string; lang: Lang; onDone: () => vo
 
   return (
     <main className="screen">
+      {back && (
+        <div className="top-line">
+          <button className="link" onClick={back}>‹ Назад</button>
+        </div>
+      )}
       <h1>{text.title}</h1>
       <p className="hint small">
         {FLAG[lang]} {text.cefr ? `${text.cefr} · ` : ""}
