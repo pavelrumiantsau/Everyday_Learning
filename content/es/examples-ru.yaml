@@ -2303,3 +2303,108 @@ es-w-0574:  # abrazo
   - { text: "Tom le dio un abrazo a Mary.", translation: "Том обнял Мэри.", source: "tatoeba:5809711" }
 es-w-6653:  # beso
   - { text: "Tom quiere un beso.", translation: "Том хочет поцелуя.", source: "tatoeba:2260478" }
+es-p-6703:  # ¿Adónde fuiste?
+  - { text: "¿Adónde fuiste el domingo pasado?", translation: "Куда ты ходил в прошлое воскресенье?", source: "tatoeba:570325" }
+es-p-6706:  # tomar algo
+  - { text: "Vayamos a tomar algo.", translation: "Пойдём что-нибудь выпьем.", source: "tatoeba:7872811" }
+es-w-0085:  # ayer
+  - { text: "Ayer, hoy y mañana.", translation: "Вчера, сегодня и завтра.", source: "tatoeba:11919710" }
+  - { text: "¿Tom vino aquí ayer?", translation: "Том вчера сюда приходил?", source: "tatoeba:3650167" }
+  - { text: "Jugamos al tenis ayer.", translation: "Вчера мы играли в теннис.", source: "tatoeba:595901" }
+es-w-1951:  # anoche
+  - { text: "Anoche vi a Tom.", translation: "Я вчера вечером Тома видел.", source: "tatoeba:2444823" }
+  - { text: "Tom me llamó anoche.", translation: "Прошлой ночью Том мне звонил.", source: "tatoeba:2094563" }
+es-w-2282:  # anteayer
+  - { text: "Anteayer recibí tu carta.", translation: "Я получил твоё письмо позавчера.", source: "tatoeba:740089" }
+  - { text: "Anteayer hizo viento.", translation: "Позавчера был ветер.", source: "tatoeba:3518078" }
+  - { text: "Anteayer fue viernes.", translation: "Позавчера была пятница.", source: "tatoeba:10079707" }
+es-w-2036:  # último
+  - { text: "¿Quién va el último?", translation: "Кто последний?", source: "tatoeba:5711646" }
+  - { text: "Es el último tren.", translation: "Это последний поезд.", source: "tatoeba:5033527" }
+  - { text: "Es el último.", translation: "Это последний.", source: "tatoeba:1584358" }
+es-w-1611:  # precioso
+  - { text: "Su pelo es largo y precioso.", translation: "У неё прекрасные длинные волосы.", source: "tatoeba:1347465" }
+  - { text: "Estamos desperdiciando tiempo precioso.", translation: "Мы теряем драгоценное время.", source: "tatoeba:3802340" }
+es-w-2030:  # especial
+  - { text: "Eres especial para mí.", translation: "Ты для меня особенный.", source: "tatoeba:9501253" }
+  - { text: "Tom es especial.", translation: "Том особенный.", source: "tatoeba:2828317" }
+es-w-2064:  # divertirse
+  - { text: "Tom no sabe divertirse.", translation: "Том не умеет развлекаться.", source: "tatoeba:1530596" }
+  - { text: "Ella solo quiere divertirse.", translation: "Она всего лишь хочет развлечься.", source: "tatoeba:1894292" }
+es-w-2164:  # copa
+  - { text: "El champán burbujeaba en la copa.", translation: "Шампанское играло в бокале.", source: "tatoeba:8825658" }
+es-w-2158:  # campo
+  - { text: "¡Qué campo más bonito!", translation: "Какое красивое поле!", source: "tatoeba:1741743" }
+  - { text: "Tom quiere vivir en el campo.", translation: "Том хочет жить в сельской местности.", source: "tatoeba:3028985" }
+  - { text: "Su familia trabaja en el campo.", translation: "Его семья работает в поле.", source: "tatoeba:1078826" }
+es-w-0854:  # siesta
+  - { text: "Necesito una siesta.", translation: "Мне нужно вздремнуть.", source: "tatoeba:3562822" }
+  - { text: "Me voy a echar una siesta.", translation: "Я собираюсь вздремнуть.", source: "tatoeba:455894" }
+es-w-2109:  # rato
+  - { text: "Duerme un rato, ¿vale?", translation: "Поспи немного, хорошо?", source: "tatoeba:1929088" }
+  - { text: "Espera un rato.", translation: "Подожди немного.", source: "tatoeba:7420160" }
+es-w-0154:  # caminar
+  - { text: "No puede caminar más.", translation: "Он не может больше идти.", source: "tatoeba:5036541" }
+  - { text: "Mi bebé puede caminar.", translation: "Мой ребёнок умеет ходить.", source: "tatoeba:3042615" }
+es-w-1313:  # ganar
+  - { text: "Tom va a ganar.", translation: "Том победит.", source: "tatoeba:2496366" }
+  - { text: "No vamos a ganar.", translation: "Мы не победим.", source: "tatoeba:2688774" }
+  - { text: "Puedo ganar esta vez.", translation: "Я могу выиграть в этот раз.", source: "tatoeba:2301607" }
+es-w-1329:  # equipo
+  - { text: "Ellos son un equipo.", translation: "Они команда.", source: "tatoeba:4674494" }
+  - { text: "Somos un buen equipo.", translation: "Мы - хорошая команда.", source: "tatoeba:8775259" }
+  - { text: "¿En qué equipo juegas?", translation: "Из какой ты команды?", source: "tatoeba:2050768" }
+es-w-0666:  # gastar
+  - { text: "No quiero gastar dinero.", translation: "Я не хочу тратиться.", source: "tatoeba:13736046" }
+  - { text: "Tiene más dinero del que puede gastar.", translation: "У него больше денег, чем он может потратить.", source: "tatoeba:2567796" }
+es-w-0251:  # recibir
+  - { text: "Acabo de recibir tu carta.", translation: "Я только что получил твоё письмо.", source: "tatoeba:1528085" }
+es-w-0260:  # limpiar
+  - { text: "¿Puedes limpiar tu habitación?", translation: "Ты можешь убрать у себя в комнате?", source: "tatoeba:1703192" }
+  - { text: "¿Quién va a limpiar esto?", translation: "Кто будет это убирать?", source: "tatoeba:11169860" }
+  - { text: "Tenemos que limpiar el coche.", translation: "Нам надо помыть машину.", source: "tatoeba:3295162" }
+es-w-1991:  # ordenar
+  - { text: "Tengo que terminar de ordenar mi habitación.", translation: "Мне надо закончить уборку в своей комнате.", source: "tatoeba:5014923" }
+es-w-0655:  # lavar
+  - { text: "Me quiero lavar.", translation: "Я хочу помыться.", source: "tatoeba:1210065" }
+  - { text: "Voy a lavar mi coche.", translation: "Я помою машину.", source: "tatoeba:1306756" }
+  - { text: "Tenemos que lavar la ropa.", translation: "Мы должны постирать одежду.", source: "tatoeba:2270012" }
+es-w-2205:  # fregar
+  - { text: "Te toca a ti fregar los platos, ayer lo hice yo.", translation: "Твоя очередь мыть посуду. Вчера я мыл.", source: "tatoeba:654425" }
+  - { text: "Ella estaba fregando los platos.", translation: "Она мыла тарелки.", source: "tatoeba:356742" }
+es-w-2208:  # planchar
+  - { text: "Su trabajo es planchar ropa.", translation: "Их работа — гладить одежду.", source: "tatoeba:2946303" }
+  - { text: "Tengo que planchar mi camisa.", translation: "Мне надо погладить себе рубашку.", source: "tatoeba:1397083" }
+es-w-1217:  # entonces
+  - { text: "¿Entonces vienes o no?", translation: "Так ты придёшь или нет?", source: "tatoeba:9986513" }
+  - { text: "¿De quién son entonces?", translation: "Чьи же они?", source: "tatoeba:6627386" }
+  - { text: "Entonces vamos a empezar.", translation: "Тогда начнём.", source: "tatoeba:1169565" }
+es-w-1963:  # finalmente
+  - { text: "Finalmente, Tom se cansará.", translation: "Том в конце концов устанет.", source: "tatoeba:4995596" }
+  - { text: "El hombre finalmente confesó.", translation: "Мужчина наконец сознался.", source: "tatoeba:1363653" }
+  - { text: "Finalmente Tom encontró trabajo.", translation: "Том наконец нашёл работу.", source: "tatoeba:1195404" }
+es-w-1199:  # nada
+  - { text: "Es todo o nada.", translation: "Всё или ничего.", source: "tatoeba:564506" }
+  - { text: "No me des nada.", translation: "Ничего мне не давай.", source: "tatoeba:2741461" }
+es-w-1202:  # nadie
+  - { text: "No veo a nadie.", translation: "Я никого не вижу.", source: "tatoeba:1605486" }
+  - { text: "No hay nadie más.", translation: "Больше никого нет.", source: "tatoeba:1334295" }
+  - { text: "No hay nadie ahí.", translation: "Там никого нет.", source: "tatoeba:2372670" }
+es-w-1201:  # alguien
+  - { text: "¿Hay alguien en casa?", translation: "Есть кто дома?", source: "tatoeba:740590" }
+  - { text: "¿Hay alguien más aquí?", translation: "Здесь ещё кто-нибудь есть?", source: "tatoeba:3424443" }
+  - { text: "¿Alguien sabe de esto?", translation: "Кто-нибудь об этом знает?", source: "tatoeba:6690446" }
+es-w-1219:  # solo
+  - { text: "Él vive ahí solo.", translation: "Он живёт там один.", source: "tatoeba:853272" }
+  - { text: "Es solo un juego.", translation: "Это лишь игра.", source: "tatoeba:1114324" }
+  - { text: "No puedo ir solo.", translation: "Я не могу идти один.", source: "tatoeba:2225183" }
+es-w-0058:  # bastante
+  - { text: "Hace bastante calor hoy.", translation: "Сегодня довольно жарко.", source: "tatoeba:615101" }
+  - { text: "Él tiene bastante tiempo.", translation: "Времени у него достаточно.", source: "tatoeba:2168738" }
+es-w-0052:  # demasiado
+  - { text: "Eso ya es demasiado.", translation: "Это уже слишком.", source: "tatoeba:4961870" }
+  - { text: "Yo soy demasiado bajo.", translation: "Я слишком низкий.", source: "tatoeba:436446" }
+  - { text: "Él es demasiado viejo.", translation: "Он слишком старый.", source: "tatoeba:582492" }
+es-w-0238:  # lleno
+  - { text: "Mi vaso está lleno.", translation: "Мой стакан полон.", source: "tatoeba:2589642" }
+  - { text: "No gracias. Estoy lleno.", translation: "Нет, спасибо. Я сыт.", source: "tatoeba:1387024" }

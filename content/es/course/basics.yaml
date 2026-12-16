@@ -177,7 +177,16 @@ units:
       - "Рассказываю, что уже сделал и где был: he visitado…, ¿has estado en…?, ya / todavía no / nunca"
       - "Покупаю билет, спрашиваю о транспорте: un billete de ida y vuelta, ¿a qué hora sale el tren?"
       - "Пишу открытку или короткое письмо: Querida Ana: … Un abrazo"
-  - { id: es-u17, stage: A2, title: "Прошлые выходные", can_do: ["Рассказываю, что делал: ayer trabajé, comí, fui, hice", "Различаю hoy he comido и ayer comí"] }
+  - id: es-u17
+    stage: A2
+    title: "Прошлые выходные"
+    lessons: [es-g-2035, es-g-2036]
+    phrases: [es-p-6700, es-p-6701, es-p-6702, es-p-6703, es-p-6704, es-p-6705, es-p-6706]
+    words: [es-w-0085, es-w-1951, es-w-2282, es-w-6700, es-w-2036, es-w-6701, es-w-1611, es-w-2030, es-w-2064, es-w-2065, es-w-6702, es-w-2164, es-w-1632, es-w-2158, es-w-0854, es-w-2109, es-w-0154, es-w-1313, es-w-1329, es-w-0666, es-w-0251, es-w-0260, es-w-1991, es-w-0655, es-w-2205, es-w-2208, es-w-1217, es-w-1963, es-w-1199, es-w-1202, es-w-1201, es-w-1219, es-w-0058, es-w-0052, es-w-0238]
+    can_do:
+      - "Рассказываю, что делал: ayer trabajé, comí, fui, hice"
+      - "Различаю hoy he comido и ayer comí"
+      - "Спрашиваю и рассказываю о выходных: ¿Qué tal el fin de semana? ¿Qué hiciste? Lo pasé muy bien"
   - { id: es-u18, stage: A2, title: "История жизни", can_do: ["Рассказываю биографию: nací, estuve, tuve, pude", "Говорю, как давно: hace dos años"] }
   - { id: es-u19, stage: A2, title: "Когда я был ребёнком", can_do: ["Описываю прошлое и привычки: cuando era niño, vivía…", "Сравниваю antes и ahora"] }
   - { id: es-u20, stage: A2, title: "Услуги, звонки, проблемы", can_do: ["Вежливо прошу: ¿podría…?, quería…; le / les", "Рассказываю, что случилось: фон (imperfecto) и событие (indefinido)"] }

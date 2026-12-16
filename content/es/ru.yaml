@@ -626,3 +626,37 @@ es-w-0299: { meaning: "ломать, разбивать", note: "причаст�
 es-w-0110: { meaning: "терять; опаздывать (на поезд, самолёт)", note: "e → ie: pierdo, pierdes, pierde, perdemos, perdéis, pierden. He perdido el pasaporte. — Я потерял паспорт. perder el tren — опоздать на поезд" }
 es-w-0162: { meaning: "вынимать, доставать; получать", note: "sacar fotos — фотографировать; sacar un billete — купить билет; sacar dinero — снять деньги" }
 es-w-2336: { meaning: "оставаться; останавливаться (в гостинице)", note: "me quedo, te quedas, se queda… Me quedo en casa. — Я остаюсь дома. quedarse en un hotel — остановиться в гостинице. Без -se, quedar — договориться о встрече" }
+
+# --- es-u17 Прошлые выходные ---
+es-w-0085: { meaning: "вчера", note: "с ayer — прошедшее pretérito indefinido: Ayer trabajé. — Вчера я работал (не «he trabajado»). ayer por la tarde — вчера днём, вечером" }
+es-w-1951: { meaning: "вчера вечером; прошлой ночью", note: "одно слово: Anoche cené en casa. — Вчера вечером я ужинал дома" }
+es-w-2282: { meaning: "позавчера", note: "то же — antes de ayer" }
+es-w-2036: { meaning: "последний", note: "la última vez — в последний раз. «Прошлый» (о неделе, годе) — pasado: la semana pasada" }
+es-w-2064: { meaning: "веселиться, развлекаться, хорошо проводить время", note: "e → ie: me divierto, te diviertes, se divierte, nos divertimos, os divertís, se divierten. ¡Que te diviertas! — Повеселись! В прошедшем: me divertí, но он — se divirtió" }
+es-w-2065: { meaning: "скучать (когда неинтересно)", note: "me aburro, te aburres… Скучать по кому-то — echar de menos, не aburrirse. Скучный — aburrido" }
+es-w-0260: { meaning: "убирать, чистить", note: "limpiar la casa — убирать квартиру (дом)" }
+es-w-0655: { meaning: "мыть; стирать", note: "lavar la ropa — стирать; lavar el coche — мыть машину. Мыться самому — lavarse: me lavo las manos" }
+es-w-1991: { meaning: "наводить порядок, убирать (раскладывать по местам)", note: "ordenar la habitación — прибраться в комнате. Ещё и «приказывать»" }
+es-w-2205: { meaning: "мыть (посуду, пол)", note: "e → ie: friego, friegas, friega, fregamos, fregáis, friegan. fregar los platos — мыть посуду (так говорят в Испании). В прошедшем: fregué" }
+es-w-2208: "гладить (утюгом)"
+es-w-1313: { meaning: "выигрывать; зарабатывать", note: "ganar un partido — выиграть матч; ganar dinero — зарабатывать деньги. Проиграть — perder" }
+es-w-1329: { meaning: "команда; оборудование", note: "¿Qué equipo ganó? — Какая команда выиграла?" }
+es-w-2158: { meaning: "деревня, сельская местность, природа (за городом); поле", note: "ir al campo — поехать за город, на природу; vivir en el campo — жить в деревне. Деревня как населённый пункт — pueblo" }
+es-w-1632: { meaning: "барбекю, шашлыки; мангал, гриль", note: "hacer una barbacoa — жарить мясо на гриле, устроить барбекю" }
+es-w-0854: { meaning: "сиеста, дневной сон", note: "dormir la siesta (echarse una siesta) — поспать днём, после обеда" }
+es-w-2164: { meaning: "бокал; (алкогольный) напиток; кубок", note: "una copa de vino — бокал вина; tomar una copa — выпить (вечером, в баре). Стакан для воды — vaso" }
+es-w-2109: { meaning: "(недолгое) время, некоторое время", note: "un rato — немного, какое-то время: Descansé un rato. — Я немного отдохнул. hace un rato — только что, недавно" }
+es-w-1217: { meaning: "тогда; значит, итак", note: "в разговоре: Entonces, ¿vienes o no? — Так ты идёшь или нет? В рассказе — «и тогда», «и тут»" }
+es-w-1963: { meaning: "наконец, в конце концов", note: "в рассказе о прошлом: Finalmente volvimos a casa. — В конце концов мы вернулись домой. То же — al final" }
+es-w-1199: { meaning: "ничего", note: "после глагола нужно no: No hice nada. — Я ничего не делал. De nada. — Не за что" }
+es-w-1202: { meaning: "никто", note: "после глагола нужно no: No vi a nadie. — Я никого не видел (a — как перед человеком). В начале — без no: Nadie vino. — Никто не пришёл" }
+es-w-1201: { meaning: "кто-то, кто-нибудь", note: "¿Hay alguien? — Есть кто-нибудь? Vi a alguien. — Я кого-то видел (a — как перед человеком)" }
+es-w-2030: { meaning: "особенный, особый, специальный", note: "одна форма для обоих родов: un día especial, una cena especial. nada especial — ничего особенного" }
+es-w-1611: { meaning: "очень красивый, чудесный; драгоценный", note: "в Испании очень частое слово: Es precioso. — Это очень красиво" }
+es-w-0058: { meaning: "довольно; достаточно", note: "bastante bien — довольно хорошо. Перед существительным во мн. ч. — bastantes: bastantes amigos — довольно много друзей" }
+es-w-0052: { meaning: "слишком; слишком много", note: "Comí demasiado. — Я слишком много съел. demasiado caro — слишком дорого" }
+es-w-0238: { meaning: "полный, заполненный", note: "El bar está lleno. — Бар полон (народу). Estoy lleno. — Я наелся" }
+es-w-0154: { meaning: "ходить пешком; гулять", note: "Caminamos dos horas. — Мы два часа шли пешком (гуляли). То же — andar; прогуляться — dar un paseo" }
+es-w-0666: { meaning: "тратить (деньги); расходовать", note: "Gasté mucho dinero. — Я потратил много денег. Проводить время — pasar, не gastar" }
+es-w-0251: { meaning: "получать; принимать (гостей)", note: "recibir un mensaje — получить сообщение; recibir un regalo — получить подарок" }
+es-w-1219: { meaning: "один (без других); только", note: "Fui solo al cine. — Я ходил в кино один (женщина — sola). «Только» — тоже solo (раньше часто писали sólo): Solo tengo diez euros" }
