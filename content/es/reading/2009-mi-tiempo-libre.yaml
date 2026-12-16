@@ -1,0 +1,51 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u09: glossary and topic in Russian.
+# Written with Claude Code (source: generated), only grammar and words taught up to this unit.
+id: es-r-2009
+cefr: A1
+kind: text
+title: "Mi tiempo libre"
+topic: "свободное время"
+source: generated
+text: |
+  Me llamo Clara y vivo en Granada. En mi tiempo libre hago mucho deporte. Corro todos los días por la mañana, y una vez a la semana nado en la piscina. No sé jugar al tenis, pero juego al fútbol con mis amigas.
+
+  Los fines de semana salgo con mis amigos. A veces vemos una película en el cine, y de vez en cuando bailamos en una fiesta. No sé cantar, pero toco la guitarra. Mi hermano sabe tocar el piano.
+
+  Los domingos cocino para mi familia y pongo música. Nunca veo la televisión, pero leo mucho: siempre traigo un libro al trabajo.
+
+  Hoy no puedo salir: estoy muy cansada.
+glossary:
+  - { word: tiempo, lemma: tiempo, pos: noun, gender: m, meaning: "время", item: es-w-0015, note: "tiempo libre — свободное время" }
+  - { word: hago, lemma: hacer, pos: verb, meaning: "делать", item: es-w-0044, note: "наст. вр., я (особая форма); hacer deporte — заниматься спортом" }
+  - { word: deporte, lemma: deporte, pos: noun, gender: m, meaning: "спорт", item: es-w-0735 }
+  - { word: corro, lemma: correr, pos: verb, meaning: "бегать", item: es-w-0153, note: "наст. вр., я" }
+  - { word: vez, lemma: una vez a la semana, pos: phrase, meaning: "раз в неделю", item: es-p-6303 }
+  - { word: nado, lemma: nadar, pos: verb, meaning: "плавать", item: es-w-0424, note: "наст. вр., я" }
+  - { word: piscina, lemma: piscina, pos: noun, gender: f, meaning: "бассейн", item: es-w-0400 }
+  - { word: sé, lemma: saber, pos: verb, meaning: "знать; уметь", item: es-w-0023, note: "наст. вр., я (особая форма): no sé jugar — я не умею играть" }
+  - { word: juego, lemma: jugar, pos: verb, meaning: "играть", item: es-w-0098, note: "наст. вр., я: jugar al fútbol — играть в футбол (a + el = al)" }
+  - { word: salgo, lemma: salir, pos: verb, meaning: "выходить; ходить куда-нибудь (развлекаться)", item: es-w-0053, note: "наст. вр., я (особая форма)" }
+  - { word: vemos, lemma: ver, pos: verb, meaning: "смотреть, видеть", item: es-w-0047, note: "наст. вр., мы" }
+  - { word: película, lemma: película, pos: noun, gender: f, meaning: "фильм", item: es-w-0121 }
+  - { word: bailamos, lemma: bailar, pos: verb, meaning: "танцевать", item: es-w-0151, note: "наст. вр., мы" }
+  - { word: toco, lemma: tocar, pos: verb, meaning: "играть (на инструменте)", item: es-w-0161, note: "наст. вр., я: tocar la guitarra" }
+  - { word: sabe, lemma: saber, pos: verb, meaning: "уметь", item: es-w-0023, note: "наст. вр., он: sabe tocar — умеет играть" }
+  - { word: cocino, lemma: cocinar, pos: verb, meaning: "готовить (еду)", item: es-w-0421, note: "наст. вр., я" }
+  - { word: para, lemma: para, pos: prep, meaning: "для" }
+  - { word: pongo, lemma: poner, pos: verb, meaning: "включать (музыку); класть", item: es-w-0104, note: "наст. вр., я (особая форма)" }
+  - { word: nunca, lemma: nunca, pos: adv, meaning: "никогда", item: es-w-0025, note: "перед глаголом — без no: nunca veo" }
+  - { word: veo, lemma: ver, pos: verb, meaning: "смотреть, видеть", item: es-w-0047, note: "наст. вр., я (особая форма)" }
+  - { word: leo, lemma: leer, pos: verb, meaning: "читать", item: es-w-0140, note: "наст. вр., я" }
+  - { word: traigo, lemma: traer, pos: verb, meaning: "приносить", item: es-w-0149, note: "наст. вр., я (особая форма)" }
+  - { word: puedo, lemma: poder, pos: verb, meaning: "мочь", item: es-w-0017, note: "наст. вр., я: o → ue" }
+questions:
+  - q: "¿Cuándo nada Clara en la piscina?"
+    options: ["Todos los días", "Una vez a la semana", "Nunca"]
+    answer: 1
+  - q: "¿Qué toca Clara?"
+    options: ["La guitarra", "El piano", "La guitarra y el piano"]
+    answer: 0
+  - q: "¿Por qué no sale Clara hoy?"
+    options: ["Porque ve la televisión", "Porque cocina para su familia", "Porque está muy cansada"]
+    answer: 2

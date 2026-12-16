@@ -96,6 +96,7 @@ units:
     stage: A1
     title: "Мой день и время"
     lessons: [es-g-2017, es-g-2018]
+    texts: [es-r-2008]
     phrases: [es-p-6206, es-p-6207, es-p-6210, es-p-6211, es-p-6212, es-p-2283, es-p-6208, es-p-6209, es-p-2280]
     words: [es-w-0036, es-w-1247, es-w-0208, es-w-0016, es-w-0031, es-w-0027, es-w-0706, es-w-0013, es-w-0019, es-w-0333, es-w-0484, es-w-0570, es-w-0479, es-w-0224, es-w-0332, es-w-0331, es-w-0030, es-w-2334, es-w-2068, es-w-1037, es-w-0095, es-w-0116, es-w-0062, es-w-0056, es-w-0071, es-w-0017, es-w-1989, es-w-0098, es-w-0249, es-w-0311, es-w-1940, es-w-1939]
     can_do:
@@ -106,6 +107,7 @@ units:
     stage: A1
     title: "Свободное время"
     lessons: [es-g-2019, es-g-2020]
+    texts: [es-r-2009]
     phrases: [es-p-6300, es-p-6301, es-p-6302, es-p-6303, es-p-1978, es-p-2287, es-p-2286, es-p-6304, es-p-6305]
     words: [es-w-0044, es-w-0053, es-w-0047, es-w-0104, es-w-0149, es-w-0023, es-w-0089, es-w-0424, es-w-0151, es-w-0152, es-w-0153, es-w-0161, es-w-0118, es-w-0421, es-w-0670, es-w-1979, es-w-1987, es-w-0735, es-w-0338, es-w-0853, es-w-0138, es-w-0199, es-w-0121, es-w-0213, es-w-0113, es-w-0584, es-w-0514, es-w-0567, es-w-0400, es-w-0087, es-w-0462, es-w-2084, es-w-0022, es-w-0025, es-w-1230, es-w-0097, es-w-0015, es-w-0103, es-w-1054]
     can_do:

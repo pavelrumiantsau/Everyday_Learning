@@ -1,0 +1,48 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u08: glossary and topic in Russian.
+# Written with Claude Code (source: generated), only grammar and words taught up to this unit.
+id: es-r-2008
+cefr: A1
+kind: text
+title: "El día de Sergio"
+topic: "мой день"
+source: generated
+text: |
+  Me llamo Sergio y soy enfermero. Trabajo en un hospital de Bilbao.
+
+  De lunes a viernes me levanto muy temprano, a las seis menos cuarto. Me ducho y desayuno un café con leche. Mi trabajo empieza a las siete. Termino a las tres de la tarde y después vuelvo a casa. Como con mi mujer, Elena. Por la tarde duermo un poco. Por la noche cenamos a las nueve y media, y normalmente me acuesto a las once.
+
+  Los sábados y los domingos no trabajo. Me levanto tarde, a las diez. Por la mañana juego con mis hijos en casa. Prefiero el domingo: puedo dormir mucho.
+glossary:
+  - { word: enfermero, lemma: enfermero, pos: noun, gender: m, meaning: "медбрат", item: es-w-1291 }
+  - { word: lunes, lemma: lunes, pos: noun, gender: m, meaning: "понедельник", item: es-w-0333, note: "de lunes a viernes — с понедельника по пятницу" }
+  - { word: levanto, lemma: levantarse, pos: verb, meaning: "вставать", item: es-w-2334, note: "наст. вр., я: me levanto" }
+  - { word: temprano, lemma: temprano, pos: adv, meaning: "рано", item: es-w-0249 }
+  - { word: menos, lemma: menos cuarto, pos: phrase, meaning: "без четверти", item: es-p-6212, note: "a las seis menos cuarto — в 5:45" }
+  - { word: ducho, lemma: ducharse, pos: verb, meaning: "принимать душ", item: es-w-2068, note: "наст. вр., я: me ducho" }
+  - { word: desayuno, lemma: desayunar, pos: verb, meaning: "завтракать", item: es-w-2184, note: "наст. вр., я" }
+  - { word: empieza, lemma: empezar, pos: verb, meaning: "начинаться", item: es-w-0095, note: "наст. вр., он: e → ie" }
+  - { word: termino, lemma: terminar, pos: verb, meaning: "заканчивать", item: es-w-0116, note: "наст. вр., я" }
+  - { word: tarde, lemma: tarde, meaning: "день, вечер (после обеда); поздно", item: es-w-0031, note: "a las tres de la tarde — в три часа дня; me levanto tarde — я встаю поздно" }
+  - { word: después, lemma: después, pos: adv, meaning: "потом, после", item: es-w-1940 }
+  - { word: vuelvo, lemma: volver, pos: verb, meaning: "возвращаться", item: es-w-0056, note: "наст. вр., я: o → ue" }
+  - { word: mujer, lemma: mujer, pos: noun, gender: f, meaning: "жена; женщина", item: es-w-1180 }
+  - { word: duermo, lemma: dormir, pos: verb, meaning: "спать", item: es-w-0071, note: "наст. вр., я: o → ue" }
+  - { word: cenamos, lemma: cenar, pos: verb, meaning: "ужинать", item: es-w-0156, note: "наст. вр., мы" }
+  - { word: media, lemma: y media, pos: phrase, meaning: "и половина, …тридцать", item: es-p-6210, note: "a las nueve y media — в 9:30" }
+  - { word: normalmente, lemma: normalmente, pos: adv, meaning: "обычно", item: es-w-0311 }
+  - { word: acuesto, lemma: acostarse, pos: verb, meaning: "ложиться спать", item: es-w-1037, note: "наст. вр., я: me acuesto, o → ue" }
+  - { word: sábados, lemma: sábado, pos: noun, gender: m, meaning: "суббота", item: es-w-0332, note: "los sábados — по субботам" }
+  - { word: juego, lemma: jugar, pos: verb, meaning: "играть", item: es-w-0098, note: "наст. вр., я: u → ue" }
+  - { word: prefiero, lemma: preferir, pos: verb, meaning: "предпочитать", item: es-w-1989, note: "наст. вр., я: e → ie" }
+  - { word: puedo, lemma: poder, pos: verb, meaning: "мочь", item: es-w-0017, note: "наст. вр., я: o → ue" }
+questions:
+  - q: "¿A qué hora se levanta Sergio de lunes a viernes?"
+    options: ["A las seis y cuarto", "A las seis menos cuarto", "A las siete"]
+    answer: 1
+  - q: "Por la tarde, Sergio…"
+    options: ["duerme un poco", "juega con sus hijos", "trabaja en el hospital"]
+    answer: 0
+  - q: "¿Qué día prefiere Sergio?"
+    options: ["El lunes", "El sábado", "El domingo"]
+    answer: 2
