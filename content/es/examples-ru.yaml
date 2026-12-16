@@ -1992,7 +1992,6 @@ es-w-2269:  # deberes
   - { text: "Vamos a hacer los deberes.", translation: "Давай сделаем уроки.", source: "tatoeba:3484728" }
 es-w-2074:  # pregunta
   - { text: "No es una pregunta.", translation: "Это не вопрос.", source: "tatoeba:4780449" }
-  - { text: "Esta es la pregunta.", translation: "Вот в чём вопрос.", source: "tatoeba:942380" }
 es-w-2075:  # respuesta
   - { text: "No es la respuesta.", translation: "Это не ответ.", source: "tatoeba:1686442" }
   - { text: "Mi respuesta es no.", translation: "Мой ответ — нет.", source: "tatoeba:2908458" }
