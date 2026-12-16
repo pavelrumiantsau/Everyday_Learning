@@ -58,6 +58,7 @@ units:
     stage: A1
     title: "Семья"
     lessons: [es-g-2009, es-g-2010]
+    texts: [es-r-2004]
     phrases: [es-p-6039, es-p-6040]
     words: [es-w-0045, es-w-1171, es-w-0096, es-w-1172, es-w-1173, es-w-0099, es-w-0093, es-w-1174, es-w-1175, es-w-1176, es-w-1177, es-w-1178, es-w-0328, es-w-1179, es-w-2072, es-w-1181, es-w-1182, es-w-1183, es-w-1186, es-w-2073, es-w-0761, es-w-0575, es-w-1185, es-w-0242, es-w-0648, es-w-2034, es-w-2035, es-w-0079, es-w-0082, es-w-0117, es-w-0209, es-w-2359]
     can_do:
@@ -68,6 +69,7 @@ units:
     stage: A1
     title: "Какой он? Люди, внешность, характер"
     lessons: [es-g-2011, es-g-2012]
+    texts: [es-r-2005]
     phrases: [es-p-6100, es-p-6105, es-p-6101, es-p-6104, es-p-6102, es-p-6103]
     words: [es-w-1184, es-w-1180, es-w-1187, es-w-1188, es-w-2070, es-w-2071, es-w-2002, es-w-2003, es-w-1100, es-w-0306, es-w-0258, es-w-0411, es-w-0091, es-w-1252, es-w-0070, es-w-0596, es-w-2348, es-w-2012, es-w-6114, es-w-2015, es-w-0897, es-w-2017, es-w-0261, es-w-1189, es-w-1190, es-w-1132, es-w-0241, es-w-0252, es-w-0106, es-w-0239, es-w-1260, es-w-0240, es-w-0182, es-w-0244, es-w-0243, es-w-0245, es-w-0617, es-w-2025, es-w-2026, es-w-0635, es-w-1074]
     can_do: ["Описываю человека: alto, simpático, joven — и согласую род и число", "Различаю ser и estar в простых случаях: es alto / está cansado", "Различаю muy и mucho; называю цвета"]
