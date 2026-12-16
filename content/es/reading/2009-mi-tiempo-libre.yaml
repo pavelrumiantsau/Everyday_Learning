@@ -12,7 +12,7 @@ text: |
 
   Los fines de semana salgo con mis amigos. A veces vemos una película en el cine, y de vez en cuando bailamos en una fiesta. No sé cantar, pero toco la guitarra. Mi hermano sabe tocar el piano.
 
-  Los domingos cocino para mi familia y pongo música. Nunca veo la televisión, pero leo mucho: siempre traigo un libro al trabajo.
+  Los domingos cocino para mi familia y pongo música. Nunca veo la televisión, pero leo mucho por la noche.
 
   Hoy no puedo salir: estoy muy cansada.
 glossary:
@@ -37,7 +37,6 @@ glossary:
   - { word: nunca, lemma: nunca, pos: adv, meaning: "никогда", item: es-w-0025, note: "перед глаголом — без no: nunca veo" }
   - { word: veo, lemma: ver, pos: verb, meaning: "смотреть, видеть", item: es-w-0047, note: "наст. вр., я (особая форма)" }
   - { word: leo, lemma: leer, pos: verb, meaning: "читать", item: es-w-0140, note: "наст. вр., я" }
-  - { word: traigo, lemma: traer, pos: verb, meaning: "приносить", item: es-w-0149, note: "наст. вр., я (особая форма)" }
   - { word: puedo, lemma: poder, pos: verb, meaning: "мочь", item: es-w-0017, note: "наст. вр., я: o → ue" }
 questions:
   - q: "¿Cuándo nada Clara en la piscina?"

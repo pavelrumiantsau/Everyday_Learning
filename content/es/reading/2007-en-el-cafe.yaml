@@ -23,7 +23,7 @@ text: |
   Ana: Muy bueno. El pan aquí es muy rico. ¿Quieres un postre?
   Pablo: No, gracias. No tengo hambre.
   Ana: Pues yo sí. Me gustan mucho los postres de aquí.
-  Pablo: ¿Y bebes otro café?
+  Pablo: ¿Quieres otro café?
   Ana: No, gracias. Camarero, la cuenta, por favor.
 glossary:
   - { word: camarero, lemma: camarero, pos: noun, gender: m, meaning: "официант", item: es-w-0734 }
@@ -46,7 +46,6 @@ glossary:
   - { word: hambre, lemma: hambre, pos: noun, gender: f, meaning: "голод", item: es-w-0137, note: "tengo hambre — я голоден; no tengo hambre — я не голоден" }
   - { word: pues, lemma: pues, meaning: "ну, а (в начале ответа)" }
   - { word: gustan, lemma: gustar, pos: verb, meaning: "нравиться", item: es-w-0035, note: "me gustan + мн. ч.: me gustan los postres" }
-  - { word: bebes, lemma: beber, pos: verb, meaning: "пить", item: es-w-0139, note: "наст. вр., ты" }
   - { word: otro, lemma: otro, pos: adj, meaning: "ещё один, другой", item: es-w-1204, note: "без артикля: otro café — ещё кофе" }
 questions:
   - q: "¿Qué quiere Ana?"
