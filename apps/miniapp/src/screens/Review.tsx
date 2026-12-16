@@ -98,15 +98,16 @@ export function Review({ initial, onDone }: { initial: QueueCard[]; onDone: () =
           <span className="badge">Обратная · {FLAG[card.lang]}</span>
           <span className="word">{meaning}</span>
           {grammar && <span className="hint small">{grammar}</span>}
+          {/* the picture is a cue for recalling the word, so it comes before the answer (ES-PLAN E5) */}
+          <Picture id={item.id} />
           {revealed ? (
             <span className="answer">
               <span className="meaning">{forms ?? (item.gen ? `${head}, ${item.gen}` : head)}</span>
-              <Play id={item.id} kind="word" />
-              <Picture id={item.id} />
+              <Play id={item.id} kind="word" text={item.text} />
               {note && <span className="note">💡 {note}</span>}
               {example && (
                 <span className="example">
-                  <i>{example.text} <Play id={item.id} kind="ex" /></i>
+                  <i>{example.text} <Play id={item.id} kind="ex" text={example.text} /></i>
                   <span className="hint">{example.translation}</span>
                 </span>
               )}
@@ -121,7 +122,7 @@ export function Review({ initial, onDone }: { initial: QueueCard[]; onDone: () =
         <span className="word">{head}</span>
         {!isForms && item.gen && <span className="gen">{item.gen}</span>}
         {!isForms && grammar && <span className="hint small">{grammar}</span>}
-        {(revealed || !item.forms) && <Play id={item.id} kind="word" />}
+        {(revealed || !item.forms) && <Play id={item.id} kind="word" text={item.text} />}
         {revealed ? (
           <span className="answer">
             {isForms ? <span className="forms big">{forms}</span> : <span className="meaning">{meaning}</span>}
@@ -130,7 +131,7 @@ export function Review({ initial, onDone }: { initial: QueueCard[]; onDone: () =
             {note && <span className="note">💡 {note}</span>}
             {example && (
               <span className="example">
-                <i>{example.text} <Play id={item.id} kind="ex" /></i>
+                <i>{example.text} <Play id={item.id} kind="ex" text={example.text} /></i>
                 <span className="hint">{example.translation}</span>
               </span>
             )}

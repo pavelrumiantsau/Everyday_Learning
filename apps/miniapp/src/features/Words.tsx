@@ -118,7 +118,7 @@ function Screen({ close }: { close: () => void }) {
                 }}>
                   <Thumb id={w.id} onOpen={setZoom} />
                   <span className="grow">
-                    {w.learned ? "✅" : "🆕"} <b>{w.stress ?? w.text}</b> {w.fromReading && "📖"} <Play id={w.id} kind="word" small />
+                    {w.learned ? "✅" : "🆕"} <b>{w.stress ?? w.text}</b> {w.fromReading && "📖"} <Play id={w.id} kind="word" small text={w.text} />
                   </span>
                   <span className="hint">
                     {w.meaning}
