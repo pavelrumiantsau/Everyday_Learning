@@ -170,3 +170,55 @@ es-w-0162:  # sacar
   presente: [saco, sacas, saca, sacamos, sacáis, sacan]
 es-w-2336:  # quedarse (Wiktionary table of quedar + me/te/se/nos/os/se)
   presente: [me quedo, te quedas, se queda, nos quedamos, os quedáis, se quedan]
+es-w-2064:  # divertirse (Wiktionary table of divertir + me/te/se/nos/os/se)
+  presente: [me divierto, te diviertes, se divierte, nos divertimos, os divertís, se divierten]
+es-w-2065:  # aburrirse (Wiktionary table of aburrir + me/te/se/nos/os/se)
+  presente: [me aburro, te aburres, se aburre, nos aburrimos, os aburrís, se aburren]
+es-w-0260:  # limpiar
+  presente: [limpio, limpias, limpia, limpiamos, limpiáis, limpian]
+es-w-0655:  # lavar
+  presente: [lavo, lavas, lava, lavamos, laváis, lavan]
+es-w-1991:  # ordenar
+  presente: [ordeno, ordenas, ordena, ordenamos, ordenáis, ordenan]
+es-w-2205:  # fregar
+  presente: [friego, friegas, friega, fregamos, fregáis, friegan]
+es-w-2208:  # planchar
+  presente: [plancho, planchas, plancha, planchamos, plancháis, planchan]
+es-w-1313:  # ganar
+  presente: [gano, ganas, gana, ganamos, ganáis, ganan]
+es-w-0154:  # caminar
+  presente: [camino, caminas, camina, caminamos, camináis, caminan]
+es-w-0666:  # gastar
+  presente: [gasto, gastas, gasta, gastamos, gastáis, gastan]
+es-w-0251:  # recibir
+  presente: [recibo, recibes, recibe, recibimos, recibís, reciben]
+es-w-0946:  # nacer
+  presente: [nazco, naces, nace, nacemos, nacéis, nacen]
+es-w-0419:  # crecer
+  presente: [crezco, creces, crece, crecemos, crecéis, crecen]
+es-w-2060:  # casarse (Wiktionary table of casar + me/te/se/nos/os/se)
+  presente: [me caso, te casas, se casa, nos casamos, os casáis, se casan]
+es-w-2061:  # divorciarse (Wiktionary table of divorciar + me/te/se/nos/os/se)
+  presente: [me divorcio, te divorcias, se divorcia, nos divorciamos, os divorciáis, se divorcian]
+es-w-1713:  # mudarse (Wiktionary table of mudar + me/te/se/nos/os/se)
+  presente: [me mudo, te mudas, se muda, nos mudamos, os mudáis, se mudan]
+es-w-2266:  # jubilarse (Wiktionary table of jubilar + me/te/se/nos/os/se)
+  presente: [me jubilo, te jubilas, se jubila, nos jubilamos, os jubiláis, se jubilan]
+es-w-1314:  # morir
+  presente: [muero, mueres, muere, morimos, morís, mueren]
+es-w-2322:  # enamorarse (Wiktionary table of enamorar + me/te/se/nos/os/se)
+  presente: [me enamoro, te enamoras, se enamora, nos enamoramos, os enamoráis, se enamoran]
+es-w-0107:  # dar
+  presente: [doy, das, da, damos, dais, dan]
+es-w-0146:  # pedir
+  presente: [pido, pides, pide, pedimos, pedís, piden]
+es-w-0112:  # cambiar
+  presente: [cambio, cambias, cambia, cambiamos, cambiáis, cambian]
+es-w-0060:  # encontrar
+  presente: [encuentro, encuentras, encuentra, encontramos, encontráis, encuentran]
+es-w-0158:  # recordar
+  presente: [recuerdo, recuerdas, recuerda, recordamos, recordáis, recuerdan]
+es-w-0257:  # olvidar
+  presente: [olvido, olvidas, olvida, olvidamos, olvidáis, olvidan]
+es-w-0160:  # contar
+  presente: [cuento, cuentas, cuenta, contamos, contáis, cuentan]

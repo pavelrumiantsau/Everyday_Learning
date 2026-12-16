@@ -1,0 +1,94 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2035"
+cefr: "A2"
+order: 2035
+title: "Ayer trabajé: прошедшее время pretérito indefinido"
+explanation:
+  ru: |
+    **Pretérito indefinido** — прошедшее время для того, что случилось в **законченное** время: вчера, в прошлые выходные, в прошлом году.
+
+    **-ar** (*hablar*): habl**é**, habl**aste**, habl**ó**, habl**amos**, habl**asteis**, habl**aron**
+
+    **-er и -ir** — одинаковые окончания:
+    - *comer*: com**í**, com**iste**, com**ió**, com**imos**, com**isteis**, com**ieron**
+    - *vivir*: viv**í**, viv**iste**, viv**ió**, viv**imos**, viv**isteis**, viv**ieron**
+
+    **Обратите внимание:**
+    - знак ударения в формах *yo* и *él* обязателен: *hablo* — я говорю, *habló* — он говорил; *trabajo* — я работаю, *trabajó* — он работал.
+    - *nosotros* у -ar и -ir — как в настоящем: *hablamos* — мы говорим и мы говорили, *vivimos*. Разницу видно по словам-сигналам: *Ayer hablamos con Ana.*
+    - чередования настоящего времени (*e → ie, o → ue*) у глаголов на -ar и -er здесь нет: *volver → volví*, *empezar → empecé*, *jugar → jugué*. (Глаголы на -ir вроде *dormir* — в следующей теме.)
+    - возвратные — с *me, te, se…* как обычно: *Me levanté tarde.* — Я встал поздно.
+
+    **Орфография в форме yo**, чтобы звук не изменился:
+    - -car → **-qué**: buscar → *busqué*, sacar → *saqué*
+    - -gar → **-gué**: llegar → *llegué*, pagar → *pagué*, jugar → *jugué*
+    - -zar → **-cé**: empezar → *empecé*
+
+    Остальные формы обычные: *buscaste, llegó, empezamos*.
+
+    **Слова-сигналы:** *ayer* — вчера, *anoche* — вчера вечером, *anteayer* — позавчера, *el sábado* — в субботу, *el fin de semana pasado* — в прошлые выходные, *la semana pasada* — на прошлой неделе, *el año pasado* — в прошлом году, *hace dos días* — два дня назад, *en 2010* — в 2010 году.
+    - *Ayer trabajé y por la noche cené con Ana.* — Вчера я работал, а вечером ужинал с Аной.
+comparison:
+  ru: |
+    По-русски в прошедшем меняется род (работал, работала), а по-испански — лицо: *trabajé* — я работал(а), *trabajaste* — ты работал(а), *trabajó* — он, она, вы работали. Поэтому местоимение не нужно: *Trabajé mucho.*
+    Одна форма отвечает и за «делал», и за «сделал»: *Ayer comí en casa.* — Вчера я обедал дома. *Comí una manzana.* — Я съел яблоко.
+examples:
+- text: "Ayer trabajé todo el día."
+  translation: "Вчера я работал весь день."
+  source: "tatoeba:5098941"
+- text: "Ayer comí arroz."
+  translation: "Вчера я ел рис."
+  source: "tatoeba:10188664"
+- text: "¿Con quién hablaste?"
+  translation: "С кем ты говорил?"
+  source: "tatoeba:1242534"
+- text: "Llegué a Pekín el mes pasado."
+  translation: "Я приехал в Пекин в прошлом месяце."
+  source: "tatoeba:2741988"
+- text: "Llegamos hace dos días."
+  translation: "Мы приехали два дня назад."
+  source: "tatoeba:3441204"
+exercises:
+- type: "cloze"
+  text: "Ayer ___ todo el día."
+  answer: "trabajé"
+  hint: "trabajar, yo"
+  translation: "Вчера я работал весь день."
+- type: "cloze"
+  text: "Anoche ___ en un restaurante con Ana."
+  answer: "cené"
+  hint: "cenar, yo"
+  translation: "Вчера вечером я ужинал в ресторане с Аной."
+- type: "cloze"
+  text: "¿___ con tu madre ayer?"
+  answer: "Hablaste"
+  hint: "hablar, tú"
+  translation: "Ты вчера говорил с мамой?"
+- type: "cloze"
+  text: "El sábado pasado Pablo ___ un libro."
+  answer: "compró"
+  hint: "comprar, él"
+  translation: "В прошлую субботу Пабло купил книгу."
+- type: "cloze"
+  text: "Ayer ___ en casa de mis padres."
+  answer: "comí"
+  hint: "comer, yo"
+  translation: "Вчера я обедал у родителей."
+- type: "cloze"
+  text: "Mis amigos ___ dos años en Madrid."
+  answer: "vivieron"
+  hint: "vivir, ellos"
+  translation: "Мои друзья два года жили в Мадриде."
+- type: "cloze"
+  text: "Anoche ___ a casa muy tarde."
+  answer: "llegué"
+  hint: "llegar, yo"
+  translation: "Вчера вечером я пришёл домой очень поздно."
+- type: "cloze"
+  text: "Ayer ___ mis llaves toda la mañana."
+  answer: "busqué"
+  hint: "buscar, yo"
+  translation: "Вчера я всё утро искал ключи."

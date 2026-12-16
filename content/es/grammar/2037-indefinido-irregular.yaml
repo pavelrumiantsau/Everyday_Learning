@@ -1,0 +1,93 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2037"
+cefr: "A2"
+order: 2037
+title: "Pude, vine, dije, vi: ещё неправильные формы indefinido"
+explanation:
+  ru: |
+    **Новая основа + окончания -e, -iste, -o, -imos, -isteis, -ieron** (без знака ударения), как у *estuve, tuve*:
+    - *poder* → **pud-**: pude, pudiste, pudo, pudimos, pudisteis, pudieron
+    - *poner* → **pus-**: puse, pusiste, puso, pusimos, pusisteis, pusieron
+    - *saber* → **sup-**: supe, supiste, supo… (*supe* — «я узнал»)
+    - *querer* → **quis-**: quise, quisiste, quiso… (*no quise* — «я не захотел»)
+    - *venir* → **vin-**: vine, viniste, vino, vinimos, vinisteis, vinieron
+    - *decir* → **dij-**: dije, dijiste, dijo, dijimos, dijisteis, **dijeron**
+    - *traer* → **traj-**: traje, trajiste, trajo, trajimos, trajisteis, **trajeron**
+
+    После *j* — **-eron**, не «-ieron»: *dijeron, trajeron*.
+
+    **dar и ver** — короткие формы без знаков ударения:
+    - *dar*: **di, diste, dio, dimos, disteis, dieron**
+    - *ver*: **vi, viste, vio, vimos, visteis, vieron**
+
+    **Глаголы на -ir с чередованием** (в настоящем *pido, duermo*): в indefinido корень меняется только у **él / ella / usted** и **ellos**: e → **i**, o → **u**.
+    - *pedir*: pedí, pediste, **pidió**, pedimos, pedisteis, **pidieron**
+    - *dormir*: dormí, dormiste, **durmió**, dormimos, dormisteis, **durmieron**
+    - так же *morir* → **murió**, *divertirse* → **se divirtió**, *sentirse* → **se sintió**
+
+    **А эти — правильные**, хотя в настоящем у них особая форма *yo*: *nacer* → *nací, naciste, nació*; *crecer* → *crecí*; *conocer* → *conocí*; *salir* → *salí*.
+    - *Nací en Sevilla y crecí en Madrid.* — Я родился в Севилье и вырос в Мадриде.
+comparison:
+  ru: |
+    В прошедшем *conocer* и *saber* по-русски часто переводятся иначе, чем в настоящем: *Conocí a Ana en 2010.* — Я познакомился с Аной в 2010 году. *Lo supe ayer.* — Я узнал об этом вчера.
+    «Родиться» — обычный глагол *nacer* (я сам «родился»), не «был рождён»: *Nací en 1990.* — Я родился в 1990 году.
+examples:
+- text: "No pude dormir."
+  translation: "Я не мог спать."
+  source: "tatoeba:771912"
+- text: "Vinimos juntos."
+  translation: "Мы пришли вместе."
+  source: "tatoeba:3519980"
+- text: "Traje vino."
+  translation: "Я принёс вино."
+  source: "tatoeba:4772124"
+- text: "Vi un avión."
+  translation: "Я увидел самолёт."
+  source: "tatoeba:950771"
+- text: "Él me pidió ayuda."
+  translation: "Он попросил меня о помощи."
+  source: "tatoeba:558658"
+exercises:
+- type: "cloze"
+  text: "Ayer no ___ ir a la fiesta."
+  answer: "pude"
+  hint: "poder, yo"
+  translation: "Вчера я не смог пойти на вечеринку."
+- type: "cloze"
+  text: "Mis padres ___ a verme el domingo."
+  answer: "vinieron"
+  hint: "venir, ellos"
+  translation: "Мои родители приехали ко мне в воскресенье."
+- type: "cloze"
+  text: "¿Qué te ___ Ana?"
+  answer: "dijo"
+  hint: "decir, ella"
+  translation: "Что тебе сказала Ана?"
+- type: "cloze"
+  text: "Anoche ___ una película muy buena."
+  answer: "vi"
+  hint: "ver, yo"
+  translation: "Вчера вечером я посмотрел очень хороший фильм."
+- type: "cloze"
+  text: "Pablo ___ un café y un bocadillo."
+  answer: "pidió"
+  hint: "pedir, él"
+  translation: "Пабло заказал кофе и бутерброд."
+- type: "cloze"
+  text: "El niño ___ diez horas."
+  answer: "durmió"
+  hint: "dormir, él"
+  translation: "Ребёнок спал десять часов."
+- type: "cloze"
+  text: "Le ___ un regalo a mi madre."
+  answer: "di"
+  hint: "dar, yo"
+  translation: "Я подарил маме подарок."
+- type: "cloze"
+  text: "¿Dónde ___ las llaves?"
+  answer: "pusiste"
+  hint: "poner, tú"
+  translation: "Куда ты положил ключи?"

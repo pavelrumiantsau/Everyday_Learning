@@ -1,0 +1,91 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2038"
+cefr: "A2"
+order: 2038
+title: "Hace dos años: hace, desde, durante, después de; история жизни"
+explanation:
+  ru: |
+    **hace + время = «… назад»** (*hace* стоит впереди):
+    - *hace dos años* — два года назад, *hace una semana* — неделю назад, *hace un rato* — недавно (некоторое время назад)
+    - *Me casé hace ocho años.* — Я женился восемь лет назад.
+
+    **desde hace + время** с **настоящим** = «уже столько-то» (и продолжается):
+    - *Vivo en Madrid desde hace diez años.* — Я живу в Мадриде (уже) десять лет.
+    - *desde* + дата — «с»: *desde 2015* — с 2015 года, *desde enero* — с января.
+
+    **durante** — «в течение, во время»; с indefinido — то, что длилось и закончилось:
+    - *Viví en Madrid durante dos años.* — Я жил в Мадриде два года (и уехал). *durante* можно опустить: *Viví dos años en Madrid.*
+    - *durante la cena* — во время ужина.
+
+    **después de / antes de + инфинитив** — «после, перед»:
+    - *Después de terminar el colegio, empecé a trabajar.* — После школы я начал работать.
+    - *antes de cenar* — перед ужином.
+
+    **Годы и возраст:** *en* + год: *Nací en 1990* (*mil novecientos noventa*); возраст — *a los … años*: *Me casé a los treinta años.* — Я женился в тридцать лет.
+
+    **История жизни:**
+    *Nací en Sevilla en 1985. Crecí en un pueblo pequeño. A los dieciocho años me mudé a Madrid y estudié en la universidad. Después de terminar la universidad, empecé a trabajar en una empresa. Me casé hace diez años. Vivo en Barcelona desde hace cinco años.*
+comparison:
+  ru: |
+    «Два года назад» — порядок обратный: *hace dos años* (*hace* впереди, «назад» не нужно).
+    «Я живу здесь пять лет» (и сейчас живу) — настоящее время + *desde hace*: *Vivo aquí desde hace cinco años.* То же — *Hace cinco años que vivo aquí.* А «Я жил там пять лет» (больше не живу) — indefinido: *Viví allí cinco años.*
+examples:
+- text: "Fui allí hace tres años."
+  translation: "Я ездил туда три года назад."
+  source: "tatoeba:8780916"
+- text: "¿La conoces desde 1990?"
+  translation: "Ты знаешь её с 1990 года?"
+  source: "tatoeba:1368394"
+- text: "Canté durante dos horas."
+  translation: "Я пел два часа."
+  source: "tatoeba:2110485"
+- text: "Tom nació y creció en Ohio."
+  translation: "Том родился и вырос в Огайо."
+  source: "tatoeba:2153732"
+- text: "Después de comer me sentí mal."
+  translation: "После еды мне стало нехорошо."
+  source: "tatoeba:2239637"
+exercises:
+- type: "cloze"
+  text: "Me casé ___ diez años."
+  answer: "hace"
+  hint: "… назад"
+  translation: "Я женился десять лет назад."
+- type: "cloze"
+  text: "Vivo en Madrid desde ___ cinco años."
+  answer: "hace"
+  hint: "уже столько-то"
+  translation: "Я живу в Мадриде уже пять лет."
+- type: "cloze"
+  text: "Nací ___ 1990."
+  answer: "en"
+  hint: "в (году)"
+  translation: "Я родился в 1990 году."
+- type: "cloze"
+  text: "Mi abuelo trabajó en esa empresa ___ cuarenta años."
+  answer: "durante"
+  hint: "в течение"
+  translation: "Мой дедушка сорок лет проработал в этой компании."
+- type: "cloze"
+  text: "___ de terminar el colegio, empecé a trabajar."
+  answer: "Después"
+  hint: "после"
+  translation: "После школы я начал работать."
+- type: "cloze"
+  text: "Mi padre se jubiló a ___ sesenta y cinco años."
+  answer: "los"
+  hint: "в … лет"
+  translation: "Мой отец вышел на пенсию в шестьдесят пять лет."
+- type: "cloze"
+  text: "Mis padres se ___ en 1980."
+  answer: "casaron"
+  hint: "casarse, ellos"
+  translation: "Мои родители поженились в 1980 году."
+- type: "cloze"
+  text: "Ana ___ en un pueblo pequeño, pero ahora vive en Barcelona."
+  answer: "creció"
+  hint: "crecer, ella"
+  translation: "Ана выросла в маленькой деревне, а сейчас живёт в Барселоне."
