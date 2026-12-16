@@ -1,0 +1,52 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u18: irregular indefinido; hace / desde hace / durante; a life story.
+# Written with Claude Code (source: generated), checked line by line; glossary and notes in Russian.
+id: es-r-2018
+cefr: A2
+kind: bio
+title: "La vida de Carmen López"
+topic: "биография"
+source: generated
+text: |
+  Carmen López es escritora. Nació en mil novecientos cincuenta y dos en un pueblo pequeño cerca de Salamanca. Creció en una familia grande: tuvo cuatro hermanos.
+
+  A los dieciocho años se mudó a Madrid y empezó a estudiar en la universidad. Allí conoció a Luis, un pintor joven. Se enamoraron y se casaron en mil novecientos setenta y cinco.
+
+  Durante veinte años Carmen trabajó como profesora en un colegio. En esos años también escribió tres libros para niños. En dos mil once Carmen y Luis se jubilaron y volvieron a Salamanca. Viven allí desde hace quince años. Después de jubilarse, Carmen por fin pudo escribir todos los días.
+
+  Hace dos años su nieta Lucía vio sus libros y dijo: «Abuela, ¡quiero ser escritora como tú!»
+glossary:
+  - { word: "escritora", lemma: "escritor", meaning: "писатель", pos: noun, gender: f, note: "ж. р.: escritora — писательница", item: es-w-0571 }
+  - { word: "Nació", lemma: "nacer", meaning: "родиться", note: "indefinido, она (правильный: nací, naciste, nació)", item: es-w-0946 }
+  - { word: "pueblo", lemma: "pueblo", meaning: "деревня, посёлок, городок", pos: noun, gender: m, item: es-w-2149 }
+  - { word: "Creció", lemma: "crecer", meaning: "расти; вырасти", note: "indefinido, она", item: es-w-0419 }
+  - { word: "tuvo", lemma: "tener", meaning: "иметь", note: "indefinido, она: tuvo cuatro hermanos — у неё было четыре брата" }
+  - { word: "mudó", lemma: "mudarse", meaning: "переехать", note: "indefinido, она: se mudó a Madrid — переехала в Мадрид", item: es-w-1713 }
+  - { word: "empezó", lemma: "empezar", meaning: "начинать", note: "indefinido, она; empezar a + инфинитив — начать что-то делать" }
+  - { word: "conoció", lemma: "conocer", meaning: "знакомиться; знать", note: "indefinido, она: conoció a Luis — познакомилась с Луисом" }
+  - { word: "pintor", lemma: "pintor", meaning: "художник", pos: noun, gender: m, item: es-w-1457 }
+  - { word: "enamoraron", lemma: "enamorarse", meaning: "влюбиться", note: "indefinido, они: se enamoraron — влюбились (друг в друга)", item: es-w-2322 }
+  - { word: "casaron", lemma: "casarse", meaning: "жениться; выйти замуж", note: "indefinido, они: se casaron — поженились", item: es-w-2060 }
+  - { word: "Durante", lemma: "durante", meaning: "в течение, во время", pos: prep, note: "durante veinte años — двадцать лет (и это закончилось)", item: es-w-1961 }
+  - { word: "como", lemma: "como", meaning: "как; в качестве", pos: conj, note: "trabajó como profesora — работала учительницей; como tú — как ты" }
+  - { word: "colegio", lemma: "colegio", meaning: "школа", pos: noun, gender: m, item: es-w-0210 }
+  - { word: "escribió", lemma: "escribir", meaning: "писать", note: "indefinido, она" }
+  - { word: "jubilaron", lemma: "jubilarse", meaning: "выйти на пенсию", note: "indefinido, они", item: es-w-2266 }
+  - { word: "desde", lemma: "desde hace…", meaning: "уже (сколько-то времени)", pos: phrase, note: "viven allí desde hace quince años — живут там уже пятнадцать лет", item: es-p-6753 }
+  - { word: "jubilarse", lemma: "jubilarse", meaning: "выйти на пенсию", note: "después de + инфинитив: после того как вышла на пенсию" }
+  - { word: "fin", lemma: "por fin", meaning: "наконец", pos: phrase }
+  - { word: "pudo", lemma: "poder", meaning: "мочь", note: "indefinido, она (неправильный: pude, pudiste, pudo)" }
+  - { word: "Hace", lemma: "hacer", meaning: "(о времени) назад", note: "hace dos años — два года назад; desde hace quince años — уже пятнадцать лет" }
+  - { word: "nieta", lemma: "nieto", meaning: "внук", pos: noun, gender: f, note: "ж. р.: nieta — внучка", item: es-w-0761 }
+  - { word: "vio", lemma: "ver", meaning: "видеть", note: "indefinido, она: vi, viste, vio — без знака ударения" }
+  - { word: "dijo", lemma: "decir", meaning: "говорить, сказать", note: "indefinido, она: dije, dijiste, dijo" }
+questions:
+  - q: "¿Dónde nació Carmen?"
+    options: ["En Madrid", "En un pueblo cerca de Salamanca", "En Barcelona"]
+    answer: 1
+  - q: "¿Qué hizo Carmen durante veinte años?"
+    options: ["Trabajó como profesora", "Trabajó como pintora", "Vivió en Salamanca"]
+    answer: 0
+  - q: "¿Qué quiere ser Lucía?"
+    options: ["Profesora", "Pintora", "Escritora"]
+    answer: 2

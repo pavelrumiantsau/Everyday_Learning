@@ -1,0 +1,53 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u19: imperfecto (habits, description, había, soler); antes / ahora, ya no.
+# Written with Claude Code (source: generated), checked line by line; glossary and notes in Russian.
+id: es-r-2019
+cefr: A2
+kind: text
+title: "Cuando era niño"
+topic: "детство в деревне"
+source: generated
+text: |
+  Cuando era niño, vivía con mis padres y mi hermana en un pueblo pequeño. Nuestra casa tenía un jardín grande con un árbol muy alto. En el pueblo había un colegio, una iglesia y dos tiendas, pero no había cine.
+
+  Todos los días iba al colegio a pie con mi hermana. Mi maestra se llamaba Rosa y era muy simpática. En el recreo jugábamos al fútbol en el patio. Yo era un niño tímido, pero mi hermana era muy traviesa: siempre subía a los árboles.
+
+  En verano íbamos a la granja de mis abuelos. Allí había vacas, caballos y muchos otros animales. Por la tarde solíamos ir al lago, y por la noche mi abuela nos contaba cuentos.
+
+  Ahora vivo en Madrid y trabajo en una oficina. Ya no juego al fútbol y ya no subo a los árboles. A veces echo de menos el pueblo.
+glossary:
+  - { word: "era", lemma: "ser", meaning: "быть", note: "imperfecto, я / он / она: cuando era niño — когда я был ребёнком" }
+  - { word: "vivía", lemma: "vivir", meaning: "жить", note: "imperfecto, я (-ir → -ía)" }
+  - { word: "Nuestra", lemma: "nuestro", meaning: "наш", pos: pron, note: "ж. р.: nuestra casa" }
+  - { word: "tenía", lemma: "tener", meaning: "иметь", note: "imperfecto, она (la casa): у дома был сад" }
+  - { word: "árbol", lemma: "árbol", meaning: "дерево", pos: noun, gender: m, note: "мн. ч. — árboles", item: es-w-0206 }
+  - { word: "había", lemma: "haber", meaning: "был, была, были (= hay в прошлом)", note: "одна форма для ед. и мн. ч.: había dos tiendas" }
+  - { word: "iba", lemma: "ir", meaning: "идти, ехать", note: "imperfecto, я (неправильный: iba, ibas, iba…)" }
+  - { word: "maestra", lemma: "maestro", meaning: "учитель (в начальной школе)", pos: noun, gender: f, note: "ж. р.: maestra — учительница", item: es-w-2138 }
+  - { word: "llamaba", lemma: "llamarse", meaning: "называться", note: "imperfecto, она: se llamaba Rosa — её звали Роса" }
+  - { word: "recreo", lemma: "recreo", meaning: "перемена (в школе)", pos: noun, gender: m, item: es-w-6802 }
+  - { word: "jugábamos", lemma: "jugar", meaning: "играть", note: "imperfecto, мы (-ábamos — со знаком ударения)" }
+  - { word: "patio", lemma: "patio", meaning: "двор (школьный)", pos: noun, gender: m, item: es-w-6803 }
+  - { word: "tímido", lemma: "tímido", meaning: "застенчивый", pos: adj, item: es-w-1070 }
+  - { word: "traviesa", lemma: "travieso", meaning: "озорной, шаловливый", pos: adj, note: "ж. р.", item: es-w-6800 }
+  - { word: "subía", lemma: "subir", meaning: "подниматься; залезать", note: "imperfecto, она: siempre subía — всегда залезала", item: es-w-0163 }
+  - { word: "íbamos", lemma: "ir", meaning: "идти, ехать", note: "imperfecto, мы: каждое лето мы ездили" }
+  - { word: "granja", lemma: "granja", meaning: "ферма", pos: noun, gender: f, item: es-w-0359 }
+  - { word: "vacas", lemma: "vaca", meaning: "корова", pos: noun, gender: f, item: es-w-0551 }
+  - { word: "caballos", lemma: "caballo", meaning: "лошадь, конь", pos: noun, gender: m, item: es-w-0227 }
+  - { word: "solíamos", lemma: "soler", meaning: "обычно (делать)", note: "imperfecto, мы: solíamos ir — мы обычно ходили", item: es-w-2315 }
+  - { word: "lago", lemma: "lago", meaning: "озеро", pos: noun, gender: m, item: es-w-0349 }
+  - { word: "contaba", lemma: "contar", meaning: "рассказывать", note: "imperfecto, она: nos contaba — рассказывала нам" }
+  - { word: "cuentos", lemma: "cuento", meaning: "сказка; рассказ", pos: noun, gender: m, item: es-w-6801 }
+  - { word: "Ya", lemma: "ya no", meaning: "уже не, больше не", pos: phrase, note: "ya no juego — я больше не играю", item: es-p-6803 }
+  - { word: "echo", lemma: "echar de menos", meaning: "скучать (по чему-то)", pos: phrase, note: "наст. вр., я: echo de menos el pueblo — скучаю по деревне", item: es-p-6805 }
+questions:
+  - q: "¿Qué no había en el pueblo?"
+    options: ["Una iglesia", "Un colegio", "Un cine"]
+    answer: 2
+  - q: "¿Cómo era la hermana?"
+    options: ["Muy traviesa", "Muy tímida", "Muy seria"]
+    answer: 0
+  - q: "¿Adónde iban en verano?"
+    options: ["A Madrid", "A la granja de los abuelos", "A la playa"]
+    answer: 1
