@@ -150,3 +150,23 @@ es-w-1237:  # dejar
   presente: [dejo, dejas, deja, dejamos, dejáis, dejan]
 es-w-1981:  # enviar
   presente: [envío, envías, envía, enviamos, enviáis, envían]
+es-w-1990:  # descansar
+  presente: [descanso, descansas, descansa, descansamos, descansáis, descansan]
+es-w-0398:  # cuidar
+  presente: [cuido, cuidas, cuida, cuidamos, cuidáis, cuidan]
+es-w-2338:  # sentirse (Wiktionary table of sentir + me/te/se/nos/os/se)
+  presente: [me siento, te sientes, se siente, nos sentimos, os sentís, se sienten]
+es-w-1225:  # pasar
+  presente: [paso, pasas, pasa, pasamos, pasáis, pasan]
+es-w-6650:  # haber (auxiliary of pretérito perfecto; Wiktionary gives "ha, hay" for the 3rd person — the impersonal hay is left out)
+  presente: [he, has, ha, hemos, habéis, han]
+es-w-0143:  # abrir
+  presente: [abro, abres, abre, abrimos, abrís, abren]
+es-w-0299:  # romper
+  presente: [rompo, rompes, rompe, rompemos, rompéis, rompen]
+es-w-0110:  # perder
+  presente: [pierdo, pierdes, pierde, perdemos, perdéis, pierden]
+es-w-0162:  # sacar
+  presente: [saco, sacas, saca, sacamos, sacáis, sacan]
+es-w-2336:  # quedarse (Wiktionary table of quedar + me/te/se/nos/os/se)
+  presente: [me quedo, te quedas, se queda, nos quedamos, os quedáis, se quedan]
