@@ -661,3 +661,177 @@ es-w-2071:  # señora
   - { text: "Esa señora tiene más de ochenta años.", translation: "Этой сеньоре больше восьмидесяти лет.", source: "tatoeba:2819098" }
   - { text: "¿Quién es la señora del sombrero rojo?", translation: "Кто та женщина в красной шляпе?", source: "tatoeba:2270560" }
   - { text: "¿Conoces a esta señora?", translation: "Ты знаешь эту женщину?", source: "tatoeba:2163025" }
+es-p-0009:  # Quisiera un café con leche.
+  - { text: "Dos cafés con leche, por favor.", translation: "Два кофе с молоком, пожалуйста.", source: "tatoeba:602672" }
+es-p-0005:  # La cuenta, por favor.
+  - { text: "La cuenta, por favor.", translation: "Счёт, пожалуйста.", source: "tatoeba:2876" }
+  - { text: "Deme la cuenta, por favor.", translation: "Дайте мне счёт, пожалуйста.", source: "tatoeba:702724" }
+  - { text: "Camarero, la cuenta por favor.", translation: "Официант, счёт, пожалуйста.", source: "tatoeba:3045188" }
+es-p-6203:  # A mí también.
+  - { text: "Ahora a mí también me gusta.", translation: "Теперь мне тоже нравится.", source: "tatoeba:2110541" }
+es-p-6204:  # A mí tampoco.
+  - { text: "A mí tampoco me gusta Tom.", translation: "Мне тоже Том не нравится.", source: "tatoeba:2496483" }
+es-w-0067:  # comer
+  - { text: "Yo como en casa.", translation: "Я ем дома.", source: "tatoeba:2115509" }
+  - { text: "¿Comes pescado?", translation: "Ты ешь рыбу?", source: "tatoeba:4998290" }
+  - { text: "No como pan.", translation: "Я не ем хлеб.", source: "tatoeba:3873486" }
+es-w-0139:  # beber
+  - { text: "Yo no bebo café.", translation: "Я не пью кофе.", source: "tatoeba:1196005" }
+  - { text: "¿Bebes té?", translation: "Ты пьёшь чай?", source: "tatoeba:3674789" }
+  - { text: "Como y bebo.", translation: "Я ем и пью.", source: "tatoeba:13200853" }
+es-w-0061:  # tomar
+  - { text: "Él toma té.", translation: "Он пьёт чай.", source: "tatoeba:9712139" }
+  - { text: "¿Dónde tomas café?", translation: "Где ты пьёшь кофе?", source: "tatoeba:2412355" }
+  - { text: "¿Tomamos un café?", translation: "Выпьем по чашечке кофе?", source: "tatoeba:13698472" }
+es-w-0011:  # querer
+  - { text: "¿Quieres un café?", translation: "Хочешь кофе?", source: "tatoeba:3883676" }
+  - { text: "Quiero comer.", translation: "Я хочу поесть.", source: "tatoeba:731546" }
+  - { text: "Queremos hablar.", translation: "Мы хотим поговорить.", source: "tatoeba:2169635" }
+es-w-0035:  # gustar
+  - { text: "Me gusta el café.", translation: "Я люблю кофе.", source: "tatoeba:2002085" }
+  - { text: "¿Te gusta el queso?", translation: "Тебе нравится сыр?", source: "tatoeba:2108810" }
+  - { text: "¿Te gustan las fresas?", translation: "Тебе нравится клубника?", source: "tatoeba:982246" }
+es-w-0142:  # aprender
+  - { text: "Y así aprendo inglés.", translation: "Так я учу английский.", source: "tatoeba:1812156" }
+  - { text: "Él aprende muy rápido.", translation: "Он очень быстро учится.", source: "tatoeba:5011435" }
+  - { text: "Aprendo español para mi trabajo.", translation: "Я учу испанский для работы.", source: "tatoeba:10163210" }
+es-w-0256:  # desayuno
+  - { text: "¿Desayuno, almuerzo o cena?", translation: "Завтрак, обед или ужин?", source: "tatoeba:11654096" }
+  - { text: "Quiero mi desayuno.", translation: "Я хочу свой завтрак.", source: "tatoeba:1649497" }
+  - { text: "¿Está listo el desayuno?", translation: "Завтрак готов?", source: "tatoeba:1306256" }
+es-w-2184:  # desayunar
+  - { text: "¿A qué hora desayunas?", translation: "В какое время ты завтракаешь?", source: "tatoeba:651703" }
+  - { text: "Desayunamos a las ocho.", translation: "Мы завтракаем в восемь.", source: "tatoeba:1835708" }
+  - { text: "¿A qué hora desayunamos?", translation: "Во сколько завтрак?", source: "tatoeba:656133" }
+es-w-0078:  # comida
+  - { text: "La comida está lista.", translation: "Еда готова.", source: "tatoeba:2052064" }
+  - { text: "¿Dónde está mi comida?", translation: "Где моя еда?", source: "tatoeba:2522323" }
+  - { text: "¡Gracias por la comida!", translation: "Спасибо за еду!", source: "tatoeba:1555766" }
+es-w-0128:  # cena
+  - { text: "La cena está lista.", translation: "Ужин готов.", source: "tatoeba:702993" }
+  - { text: "¿Cuándo es la cena?", translation: "Когда ужин?", source: "tatoeba:1812355" }
+  - { text: "¿A qué hora es la cena?", translation: "Во сколько ужин?", source: "tatoeba:687421" }
+es-w-0156:  # cenar
+  - { text: "¿A qué hora cenas?", translation: "Во сколько ты ужинаешь?", source: "tatoeba:1697748" }
+  - { text: "Mañana ceno con Tom.", translation: "Завтра я ужинаю с Томом.", source: "tatoeba:2841187" }
+  - { text: "Yo ceno a las siete.", translation: "Я ужинаю в семь.", source: "tatoeba:2170560" }
+es-w-0115:  # café
+  - { text: "¿Qué tal un café?", translation: "Как насчет чашечки кофе?", source: "tatoeba:345487" }
+  - { text: "Este es el café.", translation: "Это кофе.", source: "tatoeba:853283" }
+  - { text: "Prefiero el café con leche.", translation: "Я предпочитаю кофе с молоком.", source: "tatoeba:1196712" }
+es-w-0175:  # té
+  - { text: "¿Qué tal un té?", translation: "Как насчёт чая?", source: "tatoeba:360346" }
+  - { text: "Bebo té con limón.", translation: "Я пью чай с лимоном.", source: "tatoeba:11142011" }
+  - { text: "Este té está bueno.", translation: "Этот чай хорош.", source: "tatoeba:1834760" }
+es-w-0039:  # agua
+  - { text: "El agua es vida.", translation: "Вода - это жизнь.", source: "tatoeba:5978146" }
+  - { text: "El hombre toma agua.", translation: "Человек пьёт воду.", source: "tatoeba:3805861" }
+  - { text: "Bebo agua.", translation: "Я пью воду.", source: "tatoeba:5745781" }
+es-w-0203:  # leche
+  - { text: "El gato bebe leche.", translation: "Кот пьёт молоко.", source: "tatoeba:958612" }
+  - { text: "Tom nunca toma leche.", translation: "Том вообще не пьёт молоко.", source: "tatoeba:12847258" }
+  - { text: "Nunca tomo té con leche.", translation: "Я никогда не пью чай с молоком.", source: "tatoeba:1811970" }
+es-w-1573:  # zumo
+  - { text: "Mi hermano bebe zumo.", translation: "Мой брат пьёт сок.", source: "tatoeba:13644853" }
+  - { text: "Quisiera zumo de fruta.", translation: "Я бы хотел фруктового сока.", source: "tatoeba:455796" }
+  - { text: "¿Quiere zumo de naranja?", translation: "Хотите апельсинового сока?", source: "tatoeba:13649122" }
+es-w-0169:  # cerveza
+  - { text: "Esa es mi cerveza.", translation: "Это моё пиво.", source: "tatoeba:4999490" }
+  - { text: "Quiero cerveza.", translation: "Я хочу пива.", source: "tatoeba:13358433" }
+  - { text: "¿Tienes cerveza?", translation: "У тебя есть пиво?", source: "tatoeba:1783211" }
+es-w-1262:  # vino
+  - { text: "Este es tu vino.", translation: "Это твоё вино.", source: "tatoeba:4010499" }
+  - { text: "Es un buen vino.", translation: "Это хорошее вино.", source: "tatoeba:5029064" }
+  - { text: "¿Bebes vino?", translation: "Ты пьёшь вино?", source: "tatoeba:1143582" }
+es-w-0211:  # pan
+  - { text: "Ya no hay pan.", translation: "Хлеба уже нет.", source: "tatoeba:12799657" }
+  - { text: "Hoy no hay pan.", translation: "Сегодня нет хлеба.", source: "tatoeba:10712148" }
+  - { text: "Quiero pan.", translation: "Я хочу хлеб.", source: "tatoeba:3885063" }
+es-w-0222:  # huevo
+  - { text: "¿Cuánto cuesta un huevo?", translation: "Сколько стоит яйцо?", source: "tatoeba:3697450" }
+  - { text: "Tengo un huevo.", translation: "У меня есть яйцо.", source: "tatoeba:791585" }
+  - { text: "¿Tienes huevos?", translation: "У тебя есть яйца?", source: "tatoeba:3241110" }
+es-w-0265:  # queso
+  - { text: "No tengo más queso.", translation: "У меня больше нет сыра.", source: "tatoeba:7957738" }
+  - { text: "El perro come queso.", translation: "Собака ест сыр.", source: "tatoeba:13370460" }
+  - { text: "¿Cuánto cuesta el queso?", translation: "Сколько стоит сыр?", source: "tatoeba:13254467" }
+es-w-0863:  # jamón
+  - { text: "El buen jamón tiene poca sal.", translation: "В хорошем хамоне мало соли.", source: "tatoeba:6669488" }
+  - { text: "Hazme un bocadillo de jamón.", translation: "Сделай мне бутерброд с хамоном.", source: "tatoeba:6669466" }
+es-w-1263:  # carne
+  - { text: "Tom no come carne.", translation: "Том не ест мясо.", source: "tatoeba:1386623" }
+  - { text: "Yo nunca como carne.", translation: "Я вообще не ем мяса.", source: "tatoeba:1173058" }
+  - { text: "El perro quiere carne.", translation: "Собака хочет мяса.", source: "tatoeba:462679" }
+es-w-0262:  # pollo
+  - { text: "Quisiera sopa de pollo.", translation: "Я бы хотел куриного супа.", source: "tatoeba:455790" }
+  - { text: "Me gusta el pollo.", translation: "Я люблю курицу.", source: "tatoeba:1258417" }
+  - { text: "Me encanta el pollo.", translation: "Я люблю курицу.", source: "tatoeba:620206" }
+es-w-0268:  # pescado
+  - { text: "Este pescado está bueno.", translation: "Эта рыба хороша.", source: "tatoeba:1941360" }
+  - { text: "Como pescado cada semana.", translation: "Я ем рыбу каждую неделю.", source: "tatoeba:1281510" }
+  - { text: "Me gusta el pescado.", translation: "Я люблю рыбу.", source: "tatoeba:750504" }
+es-w-0681:  # patata
+  - { text: "No quedan patatas.", translation: "Картошка кончилась.", source: "tatoeba:10245119" }
+  - { text: "A Yukiko le gustan las patatas.", translation: "Юкико нравится картошка.", source: "tatoeba:548182" }
+es-w-0719:  # ensalada
+  - { text: "¿Quieres ensalada?", translation: "Хочешь салата?", source: "tatoeba:856519" }
+  - { text: "¿Por qué no comes tu ensalada?", translation: "Почему ты свой салат не ешь?", source: "tatoeba:2887262" }
+  - { text: "¿Quieres un poco más de ensalada?", translation: "Хочешь ещё немного салата?", source: "tatoeba:637605" }
+es-w-0274:  # sopa
+  - { text: "Quisiera sopa de pollo.", translation: "Я бы хотел куриного супа.", source: "tatoeba:455790" }
+  - { text: "¿Quieres un poco de sopa?", translation: "Хочешь немного супа?", source: "tatoeba:4594487" }
+  - { text: "La sopa está muy caliente.", translation: "Суп очень горячий.", source: "tatoeba:449907" }
+es-w-1265:  # verdura
+  - { text: "¿Cómo se llama esta verdura en inglés?", translation: "Как этот овощ называется по-английски?", source: "tatoeba:360085" }
+es-w-0782:  # fruta
+  - { text: "Quiero esa fruta.", translation: "Я хочу этот фрукт.", source: "tatoeba:1612607" }
+  - { text: "Usted come fruta.", translation: "Вы едите фрукты.", source: "tatoeba:13215985" }
+  - { text: "¿Qué fruta quieres?", translation: "Какой тебе хочется фрукт?", source: "tatoeba:2442902" }
+es-w-0555:  # manzana
+  - { text: "Él come una manzana.", translation: "Он ест яблоко.", source: "tatoeba:1266439" }
+  - { text: "Yo como una manzana.", translation: "Я ем яблоко.", source: "tatoeba:2146127" }
+  - { text: "Esto es una manzana.", translation: "Это яблоко.", source: "tatoeba:7146660" }
+es-w-0283:  # azúcar
+  - { text: "Aquí no hay azúcar.", translation: "Тут нет сахара.", source: "tatoeba:907272" }
+  - { text: "¿Dónde está mi azúcar?", translation: "Где мой сахар?", source: "tatoeba:7468961" }
+  - { text: "¿Quiere azúcar o leche?", translation: "Вам сахару или молока?", source: "tatoeba:2142884" }
+es-w-0753:  # postre
+  - { text: "¿Qué hay de postre?", translation: "Что на десерт?", source: "tatoeba:1752543" }
+  - { text: "¿Quiere algo de postre?", translation: "Хотите что-то на десерт?", source: "tatoeba:2741714" }
+  - { text: "¿Queréis postre?", translation: "Хотите десерт?", source: "tatoeba:2717858" }
+es-w-2186:  # bocadillo
+  - { text: "Tengo carne, queso y tomates en mi bocadillo.", translation: "В моём бутерброде мясо, сыр и помидоры.", source: "tatoeba:454075" }
+  - { text: "Tom preparó un bocadillo.", translation: "Том сделал бутерброд.", source: "tatoeba:5778733" }
+  - { text: "Hazme un bocadillo de jamón.", translation: "Сделай мне бутерброд с хамоном.", source: "tatoeba:6669466" }
+es-w-0876:  # menú
+  - { text: "¿Tienen menú para niños?", translation: "У вас есть меню для детей?", source: "tatoeba:2343482" }
+  - { text: "¿Hay algo nuevo en el menú?", translation: "В меню есть что-нибудь новенькое?", source: "tatoeba:3269038" }
+  - { text: "Tráigame el menú, por favor.", translation: "Принесите, пожалуйста, меню.", source: "tatoeba:434331" }
+es-w-0295:  # plato
+  - { text: "Ya tengo un plato, gracias.", translation: "У меня уже есть тарелка, спасибо.", source: "tatoeba:12225797" }
+  - { text: "¿Qué hay hoy como plato del día?", translation: "Какое сегодня блюдо дня?", source: "tatoeba:2869188" }
+  - { text: "Es mi plato favorito.", translation: "Это моё любимое блюдо.", source: "tatoeba:1455939" }
+es-w-1288:  # cuenta
+  - { text: "Aquí está la cuenta.", translation: "Вот счёт.", source: "tatoeba:6076467" }
+  - { text: "Pagué la cuenta.", translation: "Я оплатил счёт.", source: "tatoeba:1090986" }
+  - { text: "Hay un error en la cuenta.", translation: "В счёте ошибка.", source: "tatoeba:463081" }
+es-w-0137:  # hambre
+  - { text: "Ya no tengo hambre.", translation: "Я уже не голоден.", source: "tatoeba:3603565" }
+  - { text: "Mi gato tiene hambre.", translation: "Мой кот хочет есть.", source: "tatoeba:4317670" }
+  - { text: "Ella no tiene hambre.", translation: "Она не голодна.", source: "tatoeba:5017112" }
+es-w-0556:  # sed
+  - { text: "No, no tengo sed.", translation: "Нет, я не хочу пить.", source: "tatoeba:6107931" }
+  - { text: "El niño tiene sed.", translation: "Мальчик хочет пить.", source: "tatoeba:1355691" }
+  - { text: "Los chicos tienen sed.", translation: "Мальчики хотят пить.", source: "tatoeba:2055580" }
+es-w-2006:  # rico
+  - { text: "El arroz está rico.", translation: "Рис вкусный.", source: "tatoeba:462903" }
+  - { text: "El pan está muy rico.", translation: "Хлеб очень вкусный.", source: "tatoeba:12021803" }
+  - { text: "La comida está rica.", translation: "Еда вкусная.", source: "tatoeba:3028047" }
+es-w-1193:  # tampoco
+  - { text: "Yo tampoco lo entiendo.", translation: "Я тоже этого не понимаю.", source: "tatoeba:1429384" }
+  - { text: "Yo tampoco entiendo.", translation: "Я тоже не понимаю.", source: "tatoeba:1934686" }
+  - { text: "Yo tampoco estoy casado.", translation: "Я тоже не женат.", source: "tatoeba:6835319" }
+es-w-1200:  # algo
+  - { text: "Quiero comer algo.", translation: "Я хочу чего-нибудь поесть.", source: "tatoeba:989343" }
+  - { text: "Tengo algo para Tom.", translation: "У меня кое-что есть для Тома.", source: "tatoeba:2062985" }
+  - { text: "¡Hay que hacer algo!", translation: "Надо что-то сделать!", source: "tatoeba:865396" }

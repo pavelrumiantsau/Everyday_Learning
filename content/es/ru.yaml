@@ -159,3 +159,49 @@ es-w-0117: "собака"
 es-w-0209: "кот, кошка"
 es-w-2359: "домашнее животное; талисман"
 es-w-1185: { meaning: "человек", note: "всегда женского рода, даже о мужчине: es buena persona" }
+
+# --- es-u07 Еда и кафе ---
+es-p-0005: "Счёт, пожалуйста."
+es-p-0009: { meaning: "Я бы хотел кофе с молоком.", note: "quisiera — вежливое «я бы хотел» (от querer); проще: Quiero un café con leche, por favor." }
+es-w-0067: { meaning: "есть; обедать", note: "глагол на -er: como, comes, come, comemos, coméis, comen. В Испании comer — это и «обедать»" }
+es-w-0139: { meaning: "пить", note: "в кафе чаще говорят tomar: ¿Qué vas a tomar?" }
+es-w-0061: { meaning: "брать; (о еде и напитках) есть, пить", note: "Tomo un café. — Я пью (беру) кофе. В кафе: ¿Qué va a tomar? — Что будете заказывать?" }
+es-w-0011: { meaning: "хотеть; любить (человека)", note: "e → ie: quiero, quieres, quiere, queremos, queréis, quieren. Te quiero. — Я тебя люблю." }
+es-w-0035: { meaning: "нравиться", note: "как русское «мне нравится»: me gusta el café (одно), me gustan las manzanas (много), me gusta leer" }
+es-w-0142: { meaning: "учить, учиться (узнавать новое)", note: "aprender a + инфинитив: aprender a nadar — учиться плавать" }
+es-w-0256: { meaning: "завтрак", note: "desayunar = завтракать" }
+es-w-2184: "завтракать"
+es-w-0078: { meaning: "еда; обед", note: "la comida — и еда вообще, и обед (главный приём пищи, в Испании около 14–15 ч)" }
+es-w-0128: { meaning: "ужин", note: "в Испании ужинают поздно, часто в 21–22 ч" }
+es-w-0156: "ужинать"
+es-w-0115: { meaning: "кофе; кафе", note: "мужской род: el café; café con leche — кофе с молоком; café solo — чёрный кофе" }
+es-w-0175: { meaning: "чай", note: "té с ударением = чай; te без ударения = тебя, тебе" }
+es-w-0039: { meaning: "вода", note: "женский род, но el agua (перед ударным a-): el agua fría; agua con gas / sin gas — с газом / без газа" }
+es-w-0203: { meaning: "молоко", note: "женский род: la leche" }
+es-w-1573: { meaning: "сок", note: "в Испании; в Латинской Америке — el jugo. zumo de naranja — апельсиновый сок" }
+es-w-0169: "пиво"
+es-w-1262: { meaning: "вино", note: "vino tinto — красное вино, vino blanco — белое" }
+es-w-0211: "хлеб"
+es-w-0222: "яйцо"
+es-w-0265: "сыр"
+es-w-0863: { meaning: "ветчина; хамон", note: "jamón serrano — испанский вяленый окорок" }
+es-w-1263: { meaning: "мясо", note: "женский род: la carne" }
+es-w-0262: { meaning: "курица (мясо)", note: "живая курица — la gallina" }
+es-w-0268: { meaning: "рыба (как еда)", note: "живая рыба — el pez" }
+es-w-0681: { meaning: "картофель, картошка", note: "в Испании; в Латинской Америке — la papa. patatas fritas — картофель фри; чипсы" }
+es-w-0719: "салат (блюдо)"
+es-w-0274: "суп"
+es-w-1265: { meaning: "овощи, зелень", note: "обычно во мн. ч.: las verduras" }
+es-w-0782: { meaning: "фрукты; фрукт", note: "о фруктах вообще — ед. ч.: la fruta" }
+es-w-0555: { meaning: "яблоко", note: "ещё — квартал (в городе)" }
+es-w-0283: "сахар"
+es-w-0753: { meaning: "десерт", note: "de postre — на десерт" }
+es-w-2186: { meaning: "бутерброд (из багета или булки)", note: "в Испании; из нарезного хлеба — un sándwich" }
+es-w-0876: { meaning: "меню; комплексный обед", note: "el menú del día — комплексный обед; меню со списком блюд в ресторане чаще называют la carta" }
+es-w-0295: { meaning: "тарелка; блюдо", note: "el primer plato — первое блюдо" }
+es-w-1288: { meaning: "счёт (в кафе, в банке)", note: "La cuenta, por favor. — Счёт, пожалуйста." }
+es-w-0137: { meaning: "голод", note: "tener hambre — быть голодным: Tengo hambre. — Я голоден. Женский род, но el hambre" }
+es-w-0556: { meaning: "жажда", note: "tener sed — хотеть пить: Tengo sed. — Я хочу пить." }
+es-w-2006: { meaning: "вкусный; богатый", note: "о еде — с estar: ¡Qué rico! / Está muy rico. — Очень вкусно. Ser rico — быть богатым" }
+es-w-1193: { meaning: "тоже не, также не", note: "после отрицания вместо también: — No como carne. — Yo tampoco. (Я тоже не ем.)" }
+es-w-1200: { meaning: "что-то, что-нибудь", note: "¿Algo más? — Что-нибудь ещё?" }

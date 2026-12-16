@@ -20,3 +20,17 @@ es-w-0140:  # leer
   presente: [leo, lees, lee, leemos, leéis, leen]
 es-w-0014:  # tener
   presente: [tengo, tienes, tiene, tenemos, tenéis, tienen]
+es-w-0067:  # comer
+  presente: [como, comes, come, comemos, coméis, comen]
+es-w-0139:  # beber
+  presente: [bebo, bebes, bebe, bebemos, bebéis, beben]
+es-w-0061:  # tomar
+  presente: [tomo, tomas, toma, tomamos, tomáis, toman]
+es-w-0011:  # querer
+  presente: [quiero, quieres, quiere, queremos, queréis, quieren]
+es-w-0142:  # aprender
+  presente: [aprendo, aprendes, aprende, aprendemos, aprendéis, aprenden]
+es-w-2184:  # desayunar
+  presente: [desayuno, desayunas, desayuna, desayunamos, desayunáis, desayunan]
+es-w-0156:  # cenar
+  presente: [ceno, cenas, cena, cenamos, cenáis, cenan]

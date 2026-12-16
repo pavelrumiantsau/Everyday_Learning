@@ -67,7 +67,16 @@ units:
     words: [es-w-1184, es-w-1180, es-w-1187, es-w-1188, es-w-2070, es-w-2071]
     can_do: ["Описываю человека: alto, simpático, joven — и согласую род и число", "Различаю ser и estar в простых случаях: es alto / está cansado", "Различаю muy и mucho; называю цвета"]
   - { id: es-u06, stage: A1, title: "Дом и квартира", can_do: ["Описываю квартиру и комнаты; называю этаж: primero, segundo", "Говорю, что где: hay / está; en, encima de, al lado de", "Показываю: esto, eso"] }
-  - { id: es-u07, stage: A1, title: "Еда и кафе", can_do: ["Спрягаю глаголы на -er / -ir: como, bebo, vivo", "Заказываю: Quiero un café, por favor. Прошу счёт", "Говорю, что люблю: Me gusta el pan. Me gustan las manzanas. A mí también / tampoco"] }
+  - id: es-u07
+    stage: A1
+    title: "Еда и кафе"
+    lessons: [es-g-2015, es-g-2016]
+    phrases: [es-p-6200, es-p-0009, es-p-6201, es-p-6202, es-p-0005, es-p-6203, es-p-6204, es-p-6205]
+    words: [es-w-0067, es-w-0139, es-w-0061, es-w-0011, es-w-0035, es-w-0142, es-w-0256, es-w-2184, es-w-0078, es-w-0128, es-w-0156, es-w-0115, es-w-0175, es-w-0039, es-w-0203, es-w-1573, es-w-0169, es-w-1262, es-w-0211, es-w-0222, es-w-0265, es-w-0863, es-w-1263, es-w-0262, es-w-0268, es-w-0681, es-w-0719, es-w-0274, es-w-1265, es-w-0782, es-w-0555, es-w-0283, es-w-0753, es-w-2186, es-w-0876, es-w-0295, es-w-1288, es-w-0137, es-w-0556, es-w-2006, es-w-1193, es-w-1200]
+    can_do:
+      - "Спрягаю глаголы на -er / -ir: como, bebo, vivo"
+      - "Заказываю: Quiero un café, por favor. Прошу счёт"
+      - "Говорю, что люблю: Me gusta el pan. Me gustan las manzanas. A mí también / tampoco"
   - { id: es-u08, stage: A1, title: "Мой день и время", can_do: ["Называю время и дни недели", "Рассказываю о своём дне: me levanto, me ducho…", "Спрягаю глаголы с чередованием: empiezo, quiero, puedo, juego"] }
   - { id: es-u09, stage: A1, title: "Свободное время", can_do: ["Говорю о хобби и спорте, как часто что-то делаю", "Знаю неправильные формы yo: hago, salgo, pongo", "Говорю, что могу и умею: puedo / sé + инфинитив"] }
   - { id: es-u10, stage: A1, title: "Город и дорога", can_do: ["Говорю, куда иду: voy al centro", "Понимаю, как пройти: siga, gire a la derecha", "Сравниваю места: más grande que, tan bonito como"] }
