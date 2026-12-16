@@ -99,8 +99,7 @@ async function learnedSince(d1: D1Database, from: number): Promise<Set<string>> 
   return new Set(results.map((r) => r.item_id));
 }
 
-/** Words, phrases and lessons of the Spanish units reached so far (course on). */
-export async function reachedContent(db: Db, d1: D1Database): Promise<string[]> {
+async function reachedEsUnits(db: Db, d1: D1Database) {
   const course = ES_COURSE!;
   const state = await unitState(db, d1, course);
   const progress = course.units.map((u) => unitProgress(u, state));
@@ -108,7 +107,23 @@ export async function reachedContent(db: Db, d1: D1Database): Promise<string[]> 
     .prepare("SELECT DISTINCT item_id FROM card_state WHERE lang = 'es' AND introduced_at >= ?")
     .bind(since)
     .all<{ item_id: string }>();
-  return unitContentIds(reachedUnits(course, progress, new Set(results.map((r) => r.item_id))));
+  return reachedUnits(course, progress, new Set(results.map((r) => r.item_id)));
+}
+
+/** Words, phrases and lessons of the Spanish units reached so far (course on). */
+export async function reachedContent(db: Db, d1: D1Database): Promise<string[]> {
+  return unitContentIds(await reachedEsUnits(db, d1));
+}
+
+/**
+ * Spanish course texts (the `texts` of units in basics.yaml) not to offer in «Чтение» / «Текст дня» yet: those of units
+ * the learner hasn't reached, or all of them while the course is off. They still open from their unit page.
+ */
+export async function hiddenEsTexts(db: Db, d1: D1Database): Promise<Set<string>> {
+  const all = ES_COURSE?.units.flatMap((u) => u.texts) ?? [];
+  if (!all.length) return new Set();
+  const reached = onEsBasics() ? new Set((await reachedEsUnits(db, d1)).flatMap((u) => u.texts)) : new Set<string>();
+  return new Set(all.filter((id) => !reached.has(id)));
 }
 
 /**
