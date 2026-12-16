@@ -1,0 +1,154 @@
+# Spanish from the basics (docs/ES-PLAN.md), units es-u05 «Люди, внешность, характер» and es-u06 «Дом и квартира»:
+# words and phrases the existing batches don't have. Ids es-w-/es-p-6100+ are explained in Russian.
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id
+# (scripts/tatoeba.py es-ru). Meanings and notes: written with Claude Code.
+
+# --- es-u05 ---
+- id: es-p-6100
+  type: phrase
+  cefr: A1
+  text: "¿Cómo es?"
+  pos: phrase
+  meaning: { ru: "Какой он / она? (внешность, характер)" }
+  note: { ru: "ser — какой человек вообще: ¿Cómo es tu hermano? — Es alto y simpático. А ¿Cómo está? — как он себя чувствует (estar)" }
+  examples:
+    - { text: "¿Cómo es él? ¿Viejo o joven?", translation: "Какой он? Старый или молодой?", source: "tatoeba:1396229" }
+- id: es-p-6101
+  type: phrase
+  cefr: A1
+  text: "¿De qué color es?"
+  pos: phrase
+  meaning: { ru: "Какого цвета?" }
+  note: { ru: "дословно «из какого цвета»; ответ: Es azul. — Синий." }
+  examples:
+    - { text: "¿De qué color es?", translation: "Какого он цвета?", source: "tatoeba:2980399" }
+    - { text: "¿De qué color es tu pelo?", translation: "Какого цвета твои волосы?", source: "tatoeba:464527" }
+- id: es-p-6102
+  type: phrase
+  cefr: A1
+  text: "Estoy cansado."
+  pos: phrase
+  meaning: { ru: "Я устал." }
+  note: { ru: "женщина говорит: Estoy cansada. Состояние — поэтому estar, а не ser" }
+  examples:
+    - { text: "Estoy cansado.", translation: "Я устал.", source: "tatoeba:436444" }
+    - { text: "Estoy cansada.", translation: "Я устала.", source: "tatoeba:455960" }
+- id: es-p-6103
+  type: phrase
+  cefr: A1
+  text: "¿Qué te pasa?"
+  pos: phrase
+  meaning: { ru: "Что с тобой? Что случилось?" }
+  note: { ru: "вежливо: ¿Qué le pasa?" }
+  examples:
+    - { text: "¿Qué te pasa?", translation: "Что с тобой?", source: "tatoeba:1618010" }
+- id: es-p-6104
+  type: phrase
+  cefr: A1
+  text: "¿Estás bien?"
+  pos: phrase
+  meaning: { ru: "Ты в порядке? У тебя всё хорошо?" }
+  note: { ru: "ответ: Sí, estoy bien. Здесь estar: bien — наречие, с ним всегда estar" }
+  examples:
+    - { text: "\"¿Estás bien?\" \"Sí, estoy bien.\"", translation: "\"У тебя всё хорошо?\" - \"Да, всё хорошо\".", source: "tatoeba:10680561" }
+- id: es-p-6105
+  type: phrase
+  cefr: A1
+  text: "Tiene los ojos azules."
+  pos: phrase
+  meaning: { ru: "У него (у неё) голубые глаза." }
+  note: { ru: "о внешности — tener + артикль: Tiene el pelo largo. — У неё длинные волосы. Прилагательное после существительного и в его роде и числе" }
+  examples:
+    - { text: "Él tiene los ojos azules.", translation: "У него голубые глаза.", source: "tatoeba:856870" }
+    - { text: "Tengo los ojos azules.", translation: "У меня голубые глаза.", source: "tatoeba:855233" }
+- id: es-w-6114
+  type: word
+  cefr: A1
+  text: "antipático"
+  pos: adj
+  meaning: { ru: "неприятный, несимпатичный (о человеке)" }
+  note: { ru: "противоположность simpático; о женщине — antipática" }
+  examples:
+    - { text: "Es un hombre muy antipático.", translation: "Он очень неприятный человек.", source: "tatoeba:2258586" }
+
+# --- es-u06 ---
+- id: es-p-6106
+  type: phrase
+  cefr: A1
+  text: "¿Qué es esto?"
+  pos: phrase
+  meaning: { ru: "Что это?" }
+  note: { ru: "о том, что дальше от меня: ¿Qué es eso?" }
+  examples:
+    - { text: "¿Qué es esto?", translation: "Что это?", source: "tatoeba:449942" }
+    - { text: "¿Qué es esto? Es una rosa.", translation: "Что это? Это роза.", source: "tatoeba:13117616" }
+- id: es-p-6107
+  type: phrase
+  cefr: A1
+  text: "¿En qué piso vives?"
+  pos: phrase
+  meaning: { ru: "На каком этаже ты живёшь?" }
+  note: { ru: "ответ: Vivo en el tercer piso. (primer, tercer — без -o перед существительным м. р.)" }
+  examples:
+    - { text: "¿En qué piso vives?", translation: "На каком этаже ты живёшь?", source: "tatoeba:1408394" }
+    - { text: "¿En qué piso estamos?", translation: "На каком мы этаже?", source: "tatoeba:2181555" }
+- id: es-p-6108
+  type: phrase
+  cefr: A1
+  text: "¿Hay ascensor?"
+  pos: phrase
+  meaning: { ru: "Есть лифт?" }
+  note: { ru: "¿Hay…? — «есть ли…?» для любого предмета: ¿Hay wifi? ¿Hay una farmacia cerca?" }
+  examples:
+    - { text: "¿Hay ascensor?", translation: "Лифт есть?", source: "tatoeba:456066" }
+- id: es-p-6109
+  type: phrase
+  cefr: A1
+  text: "¿Está lejos?"
+  pos: phrase
+  meaning: { ru: "Это далеко?" }
+  note: { ru: "ответ: No, está cerca. — Нет, близко. Где что находится — всегда estar" }
+  examples:
+    - { text: "¿Está lejos?", translation: "Это далеко?", source: "tatoeba:1308724" }
+    - { text: "Está cerca.", translation: "Он рядом.", source: "tatoeba:1896149" }
+- id: es-p-6110
+  type: phrase
+  cefr: A1
+  text: "Vivo solo."
+  pos: phrase
+  meaning: { ru: "Я живу один." }
+  note: { ru: "женщина говорит: Vivo sola." }
+  examples:
+    - { text: "Vivo solo en un apartamento pequeño.", translation: "Я живу один в небольшой квартире.", source: "tatoeba:10689542" }
+- id: es-w-6111
+  type: word
+  cefr: A1
+  text: "hay"
+  pos: verb
+  meaning: { ru: "есть, имеется (где-то)" }
+  note: { ru: "одна форма для ед. и мн. ч.: hay una mesa, hay dos sillas. Нет — no hay. после hay — un / una, число или слово без артикля, но не el / la" }
+  examples:
+    - { text: "Hay una mesa.", translation: "Есть стол.", source: "tatoeba:3241250" }
+    - { text: "Hay un libro aquí.", translation: "Здесь есть книга.", source: "tatoeba:945704" }
+    - { text: "No hay nadie en casa.", translation: "Дома никого нет.", source: "tatoeba:6628986" }
+- id: es-w-6112
+  type: word
+  cefr: A1
+  text: "esto"
+  pos: pron
+  meaning: { ru: "это (вот это, рядом со мной)" }
+  note: { ru: "не меняется по роду: о предмете, названия которого не знаешь или не называешь. Esto es un coche." }
+  examples:
+    - { text: "Esto es un coche.", translation: "Это машина.", source: "tatoeba:1070691" }
+    - { text: "Esto es tuyo.", translation: "Это твоё.", source: "tatoeba:2626543" }
+- id: es-w-6113
+  type: word
+  cefr: A1
+  text: "eso"
+  pos: pron
+  meaning: { ru: "это, то (подальше от меня, ближе к тебе; или то, что ты сказал)" }
+  note: { ru: "не меняется по роду; ¿Qué es eso? — Что это (у тебя)? Eso es. — Вот именно." }
+  examples:
+    - { text: "¿Qué es eso?", translation: "Что это?", source: "tatoeba:2484" }
+    - { text: "Eso es un perro.", translation: "Это собака.", source: "tatoeba:2075064" }
+    - { text: "Eso es malo.", translation: "Это плохо.", source: "tatoeba:1468359" }

@@ -1,0 +1,78 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2014"
+cefr: "A1"
+order: 2014
+title: "Primero, segundo: этажи; esto и eso"
+explanation:
+  ru: |
+    **Порядковые числа**: *primero, segundo, tercero, cuarto, quinto* — первый … пятый.
+    Они согласуются, как прилагательные: *el segundo piso, la segunda planta*.
+
+    *primero* и *tercero* перед существительным мужского рода теряют **-o**:
+    *el primer piso, el tercer piso* (но *la primera planta, la tercera planta*).
+
+    **Этаж** — *el piso* или *la planta*: *Vivo en el tercer piso.* = *Vivo en la tercera planta.*
+    В Испании нижний этаж — *la planta baja*, а *el primer piso* — следующий над ним (по-нашему второй).
+
+    **esto / eso** — «это» о вещи, которую не называем (часто — не знаем, как она называется). Не меняются по роду и числу:
+    - *esto* — рядом со мной: *¿Qué es esto?* — Что это (у меня)?
+    - *eso* — рядом с тобой или подальше: *¿Qué es eso?* — Что это (у тебя, там)?
+    - *eso* — ещё и «то, что ты сказал»: *Eso es.* — Вот именно.
+comparison:
+  ru: |
+    По-русски «это» одно; в испанском выбираем по расстоянию: *esto* — «вот это», *eso* — «вон то, это у тебя». Как *aquí* (здесь) и *ahí* (там, у тебя).
+examples:
+- text: "Vivo en el quinto piso."
+  translation: "Я живу на пятом этаже."
+  source: "tatoeba:1184059"
+- text: "Estamos en el tercer piso."
+  translation: "Мы на третьем этаже."
+  source: "tatoeba:7745768"
+- text: "¿Qué es esto?"
+  translation: "Что это?"
+  source: "tatoeba:449942"
+- text: "¿Qué es eso?"
+  translation: "Что это?"
+  source: "tatoeba:2484"
+- text: "Esto es un coche."
+  translation: "Это машина."
+  source: "tatoeba:1070691"
+exercises:
+- type: "cloze"
+  text: "Vivo en el ___ piso."
+  answer: "tercer"
+  hint: "tercero"
+  translation: "Я живу на третьем этаже."
+- type: "cloze"
+  text: "Mi oficina está en la ___ planta."
+  answer: "segunda"
+  hint: "segundo"
+  translation: "Мой офис на втором этаже."
+- type: "cloze"
+  text: "El baño está en el ___ piso."
+  answer: "primer"
+  hint: "primero"
+  translation: "Туалет на первом этаже."
+- type: "cloze"
+  text: "Mis abuelos viven en la ___ planta."
+  answer: "primera"
+  hint: "primero"
+  translation: "Мои бабушка и дедушка живут на первом этаже."
+- type: "cloze"
+  text: "Juan vive en el ___ piso, y yo en el quinto."
+  answer: "cuarto"
+  hint: "четвёртый"
+  translation: "Хуан живёт на четвёртом этаже, а я — на пятом."
+- type: "cloze"
+  text: "¿Qué es ___? — Es una llave."
+  answer: "esto"
+  hint: "это (рядом со мной)"
+  translation: "Что это (у меня)? — Это ключ."
+- type: "cloze"
+  text: "¿Qué es ___? — ¿Esto? Es mi móvil."
+  answer: "eso"
+  hint: "это (рядом с тобой)"
+  translation: "Что это (у тебя)? — Это? Это мой мобильный."
