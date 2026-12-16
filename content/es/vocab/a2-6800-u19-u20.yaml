@@ -1,0 +1,117 @@
+# Spanish from the basics (docs/ES-PLAN.md): words and phrases for units es-u19 «Когда я был ребёнком» and es-u20
+# «Услуги, звонки, проблемы» that the frequency batches never had. Ids es-w-/es-p-6800+ are explained in Russian
+# (packages/core/src/schema.ts → explanationLangOf). Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and
+# Russian translation copied verbatim by sentence id (scripts/tatoeba.py es-ru). Meanings and notes: written with Claude Code.
+
+# --- es-u19 Когда я был ребёнком ---
+- id: es-p-6800
+  type: phrase
+  cefr: A2
+  text: "Cuando era niño…"
+  pos: phrase
+  meaning: { ru: "Когда я был ребёнком… В детстве…" }
+  note: { ru: "о себе-девочке — Cuando era niña… era — прошедшее (imperfecto) от ser; дальше тоже imperfecto — что бывало обычно: Cuando era niño, vivía en un pueblo. — В детстве я жил в деревне" }
+  examples:
+    - { text: "Cuando era niño sabía nadar bien.", translation: "Я хорошо плавал, когда был ребёнком.", source: "tatoeba:2349296" }
+    - { text: "Cuando era niño tenía miedo de las ranas.", translation: "В детстве я боялся лягушек.", source: "tatoeba:13446514" }
+    - { text: "Cuando era niño, me gustaba caminar bajo la lluvia.", translation: "Когда я был ребёнком, мне нравилось гулять под дождём.", source: "tatoeba:5414370" }
+- id: es-p-6801
+  type: phrase
+  cefr: A2
+  text: "de niño"
+  pos: phrase
+  meaning: { ru: "в детстве, ребёнком" }
+  note: { ru: "короче, чем cuando era niño; о девочке — de niña. То же — de pequeño (de pequeña): De pequeño vivía en Sevilla. — В детстве я жил в Севилье" }
+  examples:
+    - { text: "Esta es la casa donde yo vivía de niño.", translation: "Это дом, где я жил ребёнком.", source: "tatoeba:329836" }
+    - { text: "De niño le encantaba trepar a los árboles.", translation: "Ребёнком он любил лазить по деревьям.", source: "tatoeba:9964848" }
+    - { text: "De niño adoraba a su padre.", translation: "В детстве он обожал отца.", source: "tatoeba:4852259" }
+- id: es-p-6802
+  type: phrase
+  cefr: A2
+  text: "cuando tenía … años"
+  pos: phrase
+  meaning: { ru: "когда мне (ему, ей) было … лет" }
+  note: { ru: "возраст в прошлом — tenía (imperfecto от tener), как в настоящем tengo diez años: Cuando tenía diez años, vivía en Madrid. — Когда мне было десять лет, я жил в Мадриде. Нам было — teníamos. То же короче — a los diez años" }
+  examples:
+    - { text: "Cuando tenía cinco años no sabía leer.", translation: "Когда мне было пять лет, я не умел читать.", source: "tatoeba:10722138" }
+    - { text: "Empecé a cantar cuando tenía seis años.", translation: "Я начал петь, когда мне было шесть лет.", source: "tatoeba:2092195" }
+    - { text: "Él tenía 19 años entonces.", translation: "Ему тогда было девятнадцать.", source: "tatoeba:1640162" }
+- id: es-p-6803
+  type: phrase
+  cefr: A2
+  text: "ya no"
+  pos: phrase
+  meaning: { ru: "уже не, больше не" }
+  note: { ru: "стоит перед глаголом: Ya no vivo allí. — Я там больше не живу. Antes jugaba al fútbol, ahora ya no juego. Наоборот, «всё ещё» — todavía: Todavía vivo allí" }
+  examples:
+    - { text: "Él ya no vive ahí.", translation: "Он там уже не живёт.", source: "tatoeba:342864" }
+    - { text: "Él ya no es joven.", translation: "Он уже не молод.", source: "tatoeba:1698596" }
+    - { text: "Él ya no bebe.", translation: "Он уже не пьёт.", source: "tatoeba:10204353" }
+- id: es-p-6804
+  type: phrase
+  cefr: A2
+  text: "portarse bien"
+  pos: phrase
+  meaning: { ru: "хорошо себя вести" }
+  note: { ru: "плохо — portarse mal. me porto, te portas, se porta… ¡Pórtate bien! — Веди себя хорошо! De niño me portaba muy mal. — В детстве я очень плохо себя вёл" }
+  examples:
+    - { text: "Maryam se porta bien.", translation: "Марьям ведёт себя хорошо.", source: "tatoeba:1355659" }
+    - { text: "Si te portas bien, te llevaré al parque.", translation: "Если будешь хорошо себя вести, я отведу тебя в парк.", source: "tatoeba:5276557" }
+- id: es-p-6805
+  type: phrase
+  cefr: A2
+  text: "echar de menos"
+  pos: phrase
+  meaning: { ru: "скучать (по кому-то, чему-то)" }
+  note: { ru: "по кому — без предлога, но перед человеком a: Echo de menos a mis padres. — Я скучаю по родителям. Echo de menos mi pueblo. Te echo de menos. — Я скучаю по тебе. В Латинской Америке чаще extrañar" }
+  examples:
+    - { text: "Te echo de menos.", translation: "Я скучаю по тебе.", source: "tatoeba:454574" }
+    - { text: "Los echo de menos.", translation: "Я по ним скучаю.", source: "tatoeba:1793050" }
+    - { text: "Ya echo de menos el otoño.", translation: "Я уже скучаю по осени.", source: "tatoeba:5711293" }
+- id: es-w-6800
+  type: word
+  cefr: A2
+  text: "travieso"
+  pos: adj
+  meaning: { ru: "озорной, шаловливый, непослушный (о ребёнке)" }
+  note: { ru: "о девочке — traviesa. Era un niño muy travieso. — Я был очень озорным ребёнком" }
+  examples:
+    - { text: "Tom es travieso.", translation: "Том озорник.", source: "tatoeba:2429685" }
+    - { text: "Eres un travieso.", translation: "Ты озорник.", source: "tatoeba:4484440" }
+    - { text: "La niña traviesa puso cara de inocente.", translation: "Шаловливая девочка сделала невинное лицо.", source: "tatoeba:2487182" }
+- id: es-w-6801
+  type: word
+  cefr: A2
+  text: "cuento"
+  pos: noun
+  gender: m
+  meaning: { ru: "сказка; рассказ" }
+  note: { ru: "contar un cuento — рассказать сказку (contar и cuento — одного корня). Mi abuela me contaba cuentos. — Бабушка рассказывала мне сказки" }
+  examples:
+    - { text: "A los niños les gusta escuchar cuentos.", translation: "Дети любят слушать сказки.", source: "tatoeba:859355" }
+    - { text: "Son cuentos de hadas para niños.", translation: "Это сказки для детей.", source: "tatoeba:1712773" }
+    - { text: "Sé todos los cuentos.", translation: "Я знаю все сказки.", source: "tatoeba:3521659" }
+- id: es-w-6802
+  type: word
+  cefr: A2
+  text: "recreo"
+  pos: noun
+  gender: m
+  meaning: { ru: "перемена (в школе)" }
+  note: { ru: "en el recreo — на перемене: En el recreo jugábamos en el patio. — На перемене мы играли во дворе" }
+  examples:
+    - { text: "¿A qué hora es el recreo en esta escuela?", translation: "В котором часу в этой школе перемена?", source: "tatoeba:1299602" }
+    - { text: "Merendamos en la hora del recreo.", translation: "Мы полдничаем во время перерыва.", source: "tatoeba:1299601" }
+- id: es-w-6803
+  type: word
+  cefr: A2
+  text: "patio"
+  pos: noun
+  gender: m
+  meaning: { ru: "двор (внутренний, школьный)" }
+  note: { ru: "el patio del colegio — школьный двор; во дворе — en el patio" }
+  examples:
+    - { text: "El perro está en el patio.", translation: "Собака во дворе.", source: "tatoeba:5227163" }
+    - { text: "Helen está jugando en el patio.", translation: "Хелен играет во дворе.", source: "tatoeba:1259781" }
+    - { text: "La ventana da al patio.", translation: "Окно выходит во двор.", source: "tatoeba:600936" }

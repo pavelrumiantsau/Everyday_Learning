@@ -2525,3 +2525,107 @@ es-w-1303:  # ocurrir
   - { text: "¿Qué va a ocurrir mañana?", translation: "Что будет завтра?", source: "tatoeba:12136895" }
   - { text: "No podemos saber lo que va a ocurrir.", translation: "Мы не можем знать, что будет.", source: "tatoeba:338539" }
   - { text: "¿Cómo pudo ocurrir eso?", translation: "Как это могло случиться?", source: "tatoeba:1606381" }
+es-w-0741:  # juguete
+  - { text: "El niño quiere un juguete.", translation: "Мальчик хочет игрушку.", source: "tatoeba:462611" }
+  - { text: "Este juguete es para niños.", translation: "Это игрушка для детей.", source: "tatoeba:4791632" }
+  - { text: "El juguete amarillo es pequeño.", translation: "Жёлтая игрушка маленькая.", source: "tatoeba:463035" }
+es-w-0469:  # muñeca
+  - { text: "Esa es una muñeca.", translation: "Это кукла.", source: "tatoeba:1396201" }
+  - { text: "Esta muñeca es un regalo de mi tía.", translation: "Эта кукла - подарок моей тёти.", source: "tatoeba:977745" }
+es-w-0372:  # pelota
+  - { text: "Tom juega con la pelota.", translation: "Том играет с мячом.", source: "tatoeba:7209710" }
+  - { text: "Tom pateó la pelota.", translation: "Том ударил мяч ногой.", source: "tatoeba:1296938" }
+es-w-2082:  # juego
+  - { text: "Este juego es fácil.", translation: "Эта игра простая.", source: "tatoeba:2717731" }
+es-w-2138:  # maestro
+  - { text: "Tu maestro es viejo.", translation: "Твой учитель старый.", source: "tatoeba:11969551" }
+  - { text: "¿Quién es tu maestro?", translation: "Кто твой учитель?", source: "tatoeba:6741831" }
+es-w-0812:  # alumno
+  - { text: "Tom es mi alumno.", translation: "Том — мой ученик.", source: "tatoeba:2728178" }
+  - { text: "¿Es usted aquí profesor o alumno?", translation: "Вы здесь преподаёте или учитесь?", source: "tatoeba:962721" }
+es-w-0869:  # mochila
+  - { text: "¿Dónde está tu mochila?", translation: "Где твой рюкзак?", source: "tatoeba:1993822" }
+  - { text: "Tengo una mochila.", translation: "У меня есть рюкзак.", source: "tatoeba:13715447" }
+  - { text: "Lo tienes en la mochila.", translation: "Он у тебя в рюкзаке.", source: "tatoeba:1279819" }
+es-w-0872:  # lápiz
+  - { text: "Eso es un lápiz.", translation: "Это карандаш.", source: "tatoeba:336554" }
+  - { text: "¿Puedo usar tu lápiz?", translation: "Можно у тебя карандаш взять?", source: "tatoeba:1143504" }
+es-w-1643:  # dibujar
+  - { text: "Sabes dibujar bien.", translation: "Ты хорошо рисуешь.", source: "tatoeba:1709495" }
+  - { text: "Sé que él sabe dibujar.", translation: "Я знаю, что он умеет рисовать.", source: "tatoeba:1369852" }
+es-w-0668:  # pintar
+  - { text: "Voy a pintar la casa.", translation: "Я покрашу дом.", source: "tatoeba:6158003" }
+  - { text: "¡Ayuda a pintar la casa!", translation: "Помоги покрасить дом!", source: "tatoeba:1721587" }
+es-w-0433:  # enseñar
+  - { text: "¿Qué me puedes enseñar?", translation: "Чему ты можешь меня научить?", source: "tatoeba:1638624" }
+es-w-1070:  # tímido
+  - { text: "Soy un poco tímido.", translation: "Я немного застенчив.", source: "tatoeba:3377770" }
+  - { text: "Tom es tímido.", translation: "Том застенчив.", source: "tatoeba:2207001" }
+  - { text: "Soy muy tímido.", translation: "Я очень робкий.", source: "tatoeba:3113421" }
+es-w-1258:  # feliz
+  - { text: "Vas a ser feliz.", translation: "Ты будешь счастлив.", source: "tatoeba:5045115" }
+  - { text: "Él me hace feliz.", translation: "Он делает меня счастливым.", source: "tatoeba:2162998" }
+es-w-0446:  # alegre
+  - { text: "¿Por qué estás tan alegre?", translation: "Почему ты такой весёлый?", source: "tatoeba:3216189" }
+  - { text: "¿Por qué estás tan alegre hoy?", translation: "Почему ты сегодня такой радостный?", source: "tatoeba:1084891" }
+  - { text: "No tengo motivos para estar alegre.", translation: "У меня нет причин для радости.", source: "tatoeba:5261665" }
+es-w-1298:  # serio
+  - { text: "Esto es muy serio.", translation: "Это очень серьезно.", source: "tatoeba:4557099" }
+  - { text: "Te hablo en serio.", translation: "Я с тобой серьёзно разговариваю.", source: "tatoeba:13365215" }
+  - { text: "¿Dices eso en serio?", translation: "Ты это серьёзно говоришь?", source: "tatoeba:1535432" }
+es-w-0573:  # gafas
+  - { text: "Ella no tiene gafas.", translation: "У неё нет очков.", source: "tatoeba:4306218" }
+  - { text: "Puedo leer sin gafas.", translation: "Я могу читать без очков.", source: "tatoeba:627302" }
+  - { text: "El hombre lleva gafas.", translation: "Мужчина носит очки.", source: "tatoeba:1811501" }
+es-w-1245:  # miedo
+  - { text: "No me das miedo.", translation: "Ты меня не пугаешь.", source: "tatoeba:2857810" }
+  - { text: "Tom me da miedo.", translation: "Я боюсь Тома.", source: "tatoeba:3190889" }
+  - { text: "Eso no da miedo.", translation: "Это не пугает.", source: "tatoeba:4364619" }
+es-w-2063:  # reírse
+  - { text: "Él no puede parar de reírse.", translation: "Он не может перестать смеяться.", source: "tatoeba:1649134" }
+  - { text: "Todos empezaron a reírse.", translation: "Все засмеялись.", source: "tatoeba:3882766" }
+  - { text: "Dejó de reírse.", translation: "Он перестал смеяться.", source: "tatoeba:5571781" }
+es-w-2313:  # llorar
+  - { text: "¿Qué te hace llorar?", translation: "Из-за чего ты плачешь?", source: "tatoeba:7788703" }
+  - { text: "Voy a llorar.", translation: "Я буду плакать.", source: "tatoeba:5053140" }
+es-w-0287:  # saltar
+  - { text: "Voy a saltar.", translation: "Я прыгну.", source: "tatoeba:1612626" }
+  - { text: "Puedo saltar.", translation: "Я могу прыгать.", source: "tatoeba:1326189" }
+  - { text: "Deja de saltar encima de la cama.", translation: "Перестань прыгать на кровати.", source: "tatoeba:5008745" }
+es-w-0163:  # subir
+  - { text: "¿Puedes subir al árbol?", translation: "Ты можешь забраться на дерево?", source: "tatoeba:1019133" }
+  - { text: "Queremos subir a esa montaña.", translation: "Мы хотим забраться на ту гору.", source: "tatoeba:500653" }
+es-w-0206:  # árbol
+  - { text: "Eso es un árbol.", translation: "Это дерево.", source: "tatoeba:1098491" }
+  - { text: "El árbol es viejo.", translation: "Дерево старое.", source: "tatoeba:9456295" }
+es-w-0197:  # bosque
+  - { text: "Estoy en el bosque.", translation: "Я в лесу.", source: "tatoeba:13198759" }
+  - { text: "Estamos en el bosque.", translation: "Мы в лесу.", source: "tatoeba:1656333" }
+es-w-0349:  # lago
+  - { text: "El lago es grande.", translation: "Озеро большое.", source: "tatoeba:1595429" }
+  - { text: "¿Puedo nadar en el lago?", translation: "Могу я поплавать в озере?", source: "tatoeba:2628736" }
+  - { text: "A veces nadamos en el lago.", translation: "Иногда мы купаемся в озере.", source: "tatoeba:2881937" }
+es-w-0226:  # animal
+  - { text: "Es un animal grande.", translation: "Это крупное животное.", source: "tatoeba:5409467" }
+es-w-0227:  # caballo
+  - { text: "Eso es un caballo.", translation: "Это конь.", source: "tatoeba:1531311" }
+  - { text: "El caballo es negro.", translation: "Конь чёрный.", source: "tatoeba:3677208" }
+  - { text: "El caballo es blanco.", translation: "Конь белый.", source: "tatoeba:5257392" }
+es-w-0551:  # vaca
+  - { text: "Esta es mi vaca.", translation: "Это моя корова.", source: "tatoeba:4161153" }
+  - { text: "Tom tiene una vaca.", translation: "У Тома есть корова.", source: "tatoeba:3660166" }
+  - { text: "¿Dónde está la vaca?", translation: "Где корова?", source: "tatoeba:5227593" }
+es-w-0359:  # granja
+  - { text: "El caballo está en la granja.", translation: "Конь на ферме.", source: "tatoeba:5227159" }
+  - { text: "Mis padres también tienen una granja.", translation: "У моих родителей тоже есть ферма.", source: "tatoeba:744635" }
+  - { text: "La vaca también está en la granja.", translation: "Корова тоже на ферме.", source: "tatoeba:5227658" }
+es-w-0470:  # pájaro
+  - { text: "¿Qué pájaro es ese?", translation: "Что это за птица?", source: "tatoeba:2294200" }
+  - { text: "Es un pájaro.", translation: "Это птица.", source: "tatoeba:3203240" }
+es-w-0438:  # pez
+  - { text: "No es un pez.", translation: "Это не рыба.", source: "tatoeba:1513877" }
+  - { text: "Eso es un pez.", translation: "Это рыба.", source: "tatoeba:2183962" }
+es-w-2277:  # Navidad
+  - { text: "La Navidad está cerca.", translation: "Скоро Рождество.", source: "tatoeba:398293" }
+  - { text: "¡Feliz Navidad a todos!", translation: "Всех с Рождеством!", source: "tatoeba:9488910" }
+  - { text: "¿Qué quieres para Navidad?", translation: "Что ты хочешь на Рождество?", source: "tatoeba:7558450" }

@@ -1,0 +1,92 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2039"
+cefr: "A2"
+order: 2039
+title: "Jugaba, vivía, era: прошедшее время imperfecto"
+explanation:
+  ru: |
+    **Imperfecto** — прошедшее время для того, что **бывало обычно, длилось или описывается**. По-русски это чаще несовершенный вид: *играл, жил, ходил, был*.
+
+    **Правильные глаголы** — отбрасываем -ar / -er / -ir:
+    - **-ar → -aba**: *jugar* → jugaba, jugabas, jugaba, **jugábamos**, jugabais, jugaban
+    - **-er и -ir → -ía**: *tener* → tenía, tenías, tenía, teníamos, teníais, tenían; *vivir* → vivía, vivías, vivía, vivíamos, vivíais, vivían
+
+    Формы *yo* и *él / ella / usted* одинаковые: *jugaba* — «я играл» и «он играл». Если непонятно, кто, добавляют *yo, él, ella*.
+    Знак ударения: у -ar только в *-ábamos*; у -er/-ir — во всех формах (*-ía*).
+    Чередований и особых форм нет: *poder* → podía, *querer* → quería, *dormir* → dormía, *hacer* → hacía, *jugar* → jugaba.
+
+    **Неправильных глаголов всего три:**
+    - *ser*: **era, eras, era, éramos, erais, eran**
+    - *ir*: **iba, ibas, iba, íbamos, ibais, iban**
+    - *ver*: **veía, veías, veía, veíamos, veíais, veían**
+
+    **Привычки в прошлом** — что бывало обычно, много раз:
+    - *Cuando era niño, jugaba en la calle.* — Когда я был ребёнком, я играл на улице.
+    - *Todos los veranos íbamos al pueblo.* — Каждое лето мы ездили в деревню.
+    - *Mi abuela siempre me contaba cuentos.* — Бабушка всегда рассказывала мне сказки.
+
+    Слова-подсказки: *antes, siempre, a menudo, todos los días, normalmente, de niño, cuando era niño*.
+comparison:
+  ru: |
+    «Я играл в футбол» по-испански — два разных времени. Один раз, и всё закончилось — indefinido: *Ayer jugué al fútbol.* — Вчера я поиграл в футбол. Обычно, много раз — imperfecto: *De niño jugaba al fútbol.* — В детстве я играл в футбол.
+    Подсказка: если по-русски можно добавить «обычно» или «бывало» — нужен imperfecto.
+examples:
+- text: "Dos niños jugaban en la calle."
+  translation: "На улице играли двое детей."
+  source: "tatoeba:818807"
+- text: "Yo vivía en Roma."
+  translation: "Я жил в Риме."
+  source: "tatoeba:2184607"
+- text: "En aquel tiempo iba a la escuela a pie."
+  translation: "Я тогда ходил в школу пешком."
+  source: "tatoeba:1677193"
+- text: "A menudo jugaba al tenis con ella."
+  translation: "Я часто играл с ней в теннис."
+  source: "tatoeba:2158852"
+- text: "Mi padre era actor."
+  translation: "Мой отец был актёром."
+  source: "tatoeba:3628204"
+exercises:
+- type: "cloze"
+  text: "Cuando era niño, ___ en la calle con mis amigos."
+  answer: "jugaba"
+  hint: "jugar, yo"
+  translation: "Когда я был ребёнком, я играл на улице с друзьями."
+- type: "cloze"
+  text: "Mis abuelos ___ en un pueblo pequeño."
+  answer: "vivían"
+  hint: "vivir, ellos"
+  translation: "Мои бабушка и дедушка жили в маленькой деревне."
+- type: "cloze"
+  text: "De niña, Ana ___ muy tímida."
+  answer: "era"
+  hint: "ser, ella"
+  translation: "В детстве Ана была очень застенчивой."
+- type: "cloze"
+  text: "Todos los veranos ___ a la playa."
+  answer: "íbamos"
+  hint: "ir, nosotros"
+  translation: "Каждое лето мы ездили на море."
+- type: "cloze"
+  text: "Por la noche mi padre ___ la televisión."
+  answer: "veía"
+  hint: "ver, él"
+  translation: "По вечерам мой отец смотрел телевизор."
+- type: "cloze"
+  text: "Mi abuela siempre me ___ cuentos."
+  answer: "contaba"
+  hint: "contar, ella"
+  translation: "Бабушка всегда рассказывала мне сказки."
+- type: "cloze"
+  text: "¿Dónde ___ cuando eras niño?"
+  answer: "vivías"
+  hint: "vivir, tú"
+  translation: "Где ты жил, когда был ребёнком?"
+- type: "cloze"
+  text: "En el colegio no ___ deberes los viernes."
+  answer: "teníamos"
+  hint: "tener, nosotros"
+  translation: "В школе по пятницам нам не задавали домашнего задания."
