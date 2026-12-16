@@ -1284,7 +1284,6 @@ es-p-2287:  # a menudo
 es-p-2286:  # de vez en cuando
   - { text: "Lo veo de vez en cuando.", translation: "Я вижу его время от времени.", source: "tatoeba:2842255" }
   - { text: "Sí, pasa de vez en cuando.", translation: "Да, время от времени такое случается.", source: "tatoeba:1069990" }
-es-p-6304:  # ¿Sabes nadar?
 es-p-6305:  # No sé.
   - { text: "Yo ya no sé.", translation: "Я уже и не знаю.", source: "tatoeba:4527035" }
 es-w-0044:  # hacer
@@ -1434,7 +1433,6 @@ es-p-6312:  # ¿Cómo se va a…?
   - { text: "¿Cómo se va a la estación de policía?", translation: "Как добраться до полицейского участка?", source: "tatoeba:5898119" }
 es-p-2240:  # todo recto
   - { text: "Siga usted todo recto.", translation: "Продолжайте двигаться прямо.", source: "tatoeba:434465" }
-es-p-6314:  # Gire a la derecha.
 es-p-6315:  # a pie
   - { text: "Preferimos ir a pie.", translation: "Мы предпочитаем ходить пешком.", source: "tatoeba:3441214" }
 es-w-0041:  # ir
