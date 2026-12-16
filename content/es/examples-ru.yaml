@@ -2179,3 +2179,127 @@ es-w-1203:  # cada
   - { text: "Se hablan cada día.", translation: "Они разговаривают каждый день.", source: "tatoeba:7842077" }
   - { text: "Me baño cada mañana.", translation: "Я каждое утро принимаю ванну.", source: "tatoeba:436972" }
   - { text: "Estoy cada día mejor.", translation: "С каждым днём мне лучше.", source: "tatoeba:6705730" }
+es-p-2239:  # ida y vuelta
+  - { text: "¿Ida y vuelta o solo ida?", translation: "Туда-обратно или только туда?", source: "tatoeba:616046" }
+  - { text: "Compré un billete de ida y vuelta.", translation: "Я купила билет туда-обратно.", source: "tatoeba:1591613" }
+  - { text: "¿Ida y vuelta? Sólo ida.", translation: "Туда и обратно? Только туда.", source: "tatoeba:2760" }
+es-p-6659:  # ¡Buen viaje!
+  - { text: "¿Tuvo un buen viaje?", translation: "Он хорошо съездил?", source: "tatoeba:1698582" }
+es-w-0119:  # viaje
+  - { text: "Tu viaje empieza aquí.", translation: "Твоё путешествие начинается здесь.", source: "tatoeba:1228062" }
+  - { text: "Ese viaje es muy caro.", translation: "Это очень дорогая поездка.", source: "tatoeba:1225807" }
+es-w-0956:  # extranjero
+  - { text: "Me voy al extranjero.", translation: "Я еду за границу.", source: "tatoeba:5961225" }
+  - { text: "Está en el extranjero.", translation: "Он за границей.", source: "tatoeba:1290594" }
+  - { text: "Quiero ir al extranjero.", translation: "Я хочу поехать за границу.", source: "tatoeba:9468" }
+es-w-1226:  # mundo
+  - { text: "El mundo es grande.", translation: "Мир большой.", source: "tatoeba:2094517" }
+  - { text: "Es un pequeño mundo.", translation: "Этот мир тесен.", source: "tatoeba:4541293" }
+es-w-1464:  # turista
+  - { text: "Yo soy una turista.", translation: "Я туристка.", source: "tatoeba:1168531" }
+  - { text: "Soy un turista.", translation: "Я турист.", source: "tatoeba:514810" }
+es-w-0517:  # guía
+  - { text: "El museo necesita un nuevo guía.", translation: "Музею нужен новый гид.", source: "tatoeba:1825559" }
+es-w-0298:  # mapa
+  - { text: "Aquí está el mapa.", translation: "Вот карта.", source: "tatoeba:2112088" }
+  - { text: "Tom tiene un mapa.", translation: "У Тома есть карта.", source: "tatoeba:2843735" }
+  - { text: "Quiero comprar un mapa.", translation: "Я хочу купить карту.", source: "tatoeba:2122288" }
+es-w-0337:  # montaña
+  - { text: "La montaña es verde.", translation: "Гора зелёная.", source: "tatoeba:2137924" }
+  - { text: "Quiero ir a la montaña.", translation: "Я хочу в горы.", source: "tatoeba:3948749" }
+  - { text: "Prefiero la montaña al mar.", translation: "Горы я люблю больше, чем море.", source: "tatoeba:1333064" }
+es-w-0231:  # mar
+  - { text: "El mar es azul.", translation: "Море синее.", source: "tatoeba:3667145" }
+  - { text: "Vivo cerca del mar.", translation: "Я живу рядом с морем.", source: "tatoeba:1912566" }
+  - { text: "Él quiere ir al mar.", translation: "Он хочет на море.", source: "tatoeba:1706374" }
+es-w-0192:  # isla
+  - { text: "Vivimos en una isla.", translation: "Мы живём на острове.", source: "tatoeba:11172249" }
+  - { text: "Eso no es una isla.", translation: "Это не остров.", source: "tatoeba:4991624" }
+  - { text: "No hay vida en la isla.", translation: "На острове нет никакой жизни.", source: "tatoeba:726728" }
+es-w-0675:  # billete
+  - { text: "Ella no tiene billete.", translation: "У неё нет билета.", source: "tatoeba:1758125" }
+  - { text: "El billete, por favor.", translation: "Билет, пожалуйста.", source: "tatoeba:4561312" }
+  - { text: "¿Cuánto cuesta el billete?", translation: "Сколько стоит билет?", source: "tatoeba:1619556" }
+es-w-1439:  # reserva
+  - { text: "¿Tienen una reserva?", translation: "У вас есть бронь?", source: "tatoeba:3351439" }
+  - { text: "¿Ustedes tienen reserva en este restaurante?", translation: "У вас забронирован столик в этом ресторане?", source: "tatoeba:1274217" }
+  - { text: "Tom canceló su reserva en el hotel.", translation: "Том отменил бронь в отеле.", source: "tatoeba:1990751" }
+es-w-0132:  # tren
+  - { text: "Él vino en tren.", translation: "Он приехал на поезде.", source: "tatoeba:2975918" }
+  - { text: "Puedo ir en tren.", translation: "Я могу сесть на поезд.", source: "tatoeba:2946406" }
+  - { text: "Es el último tren.", translation: "Это последний поезд.", source: "tatoeba:5033527" }
+es-w-1278:  # avión
+  - { text: "Ese es mi avión.", translation: "Это мой самолёт.", source: "tatoeba:5714438" }
+  - { text: "¿Dónde está el avión?", translation: "Где самолёт?", source: "tatoeba:5227110" }
+  - { text: "Voy en avión.", translation: "Я лечу на самолёте.", source: "tatoeba:8324002" }
+es-w-0341:  # aeropuerto
+  - { text: "Estoy en el aeropuerto.", translation: "Я в аэропорту.", source: "tatoeba:3621617" }
+  - { text: "¿De qué aeropuerto salgo?", translation: "Из какого аэропорта я вылетаю?", source: "tatoeba:4600730" }
+  - { text: "¿Dónde está el aeropuerto?", translation: "Где аэропорт?", source: "tatoeba:995172" }
+es-w-0188:  # vuelo
+  - { text: "¿Este es tu vuelo?", translation: "Это твой рейс?", source: "tatoeba:3027607" }
+  - { text: "¡Qué vuelo tan largo!", translation: "Какой долгий полёт!", source: "tatoeba:2869495" }
+es-w-1279:  # barco
+  - { text: "Eso es un barco.", translation: "Это корабль.", source: "tatoeba:2405573" }
+  - { text: "¿Dónde está el barco?", translation: "Где корабль?", source: "tatoeba:5045066" }
+  - { text: "Volvemos al barco.", translation: "Мы возвращаемся на корабль.", source: "tatoeba:4435137" }
+es-w-0759:  # asiento
+  - { text: "Ahí hay un asiento.", translation: "Там есть место.", source: "tatoeba:4917002" }
+  - { text: "Ese asiento está ocupado.", translation: "Это место занято.", source: "tatoeba:462535" }
+  - { text: "¿Está libre este asiento?", translation: "Это место свободно?", source: "tatoeba:1602708" }
+es-w-2145:  # salida
+  - { text: "¿Hay otra salida?", translation: "Есть другой выход?", source: "tatoeba:4780463" }
+  - { text: "¿Por dónde está la salida?", translation: "Где выход?", source: "tatoeba:2270190" }
+es-w-0606:  # llegada
+  - { text: "Por favor, llama antes de tu llegada.", translation: "Позвони перед приходом, пожалуйста.", source: "tatoeba:13353853" }
+  - { text: "Yo le informé de mi llegada.", translation: "Я сообщил ей о своём приезде.", source: "tatoeba:6081263" }
+es-w-0811:  # retraso
+  - { text: "Voy con retraso.", translation: "Я задерживаюсь.", source: "tatoeba:4348343" }
+  - { text: "Llevamos una hora de retraso.", translation: "Мы отстаём на час.", source: "tatoeba:4557073" }
+  - { text: "Discúlpeme por el retraso.", translation: "Извините меня за задержку.", source: "tatoeba:1821200" }
+es-w-0639:  # equipaje
+  - { text: "Aquí está mi equipaje.", translation: "Вот мой багаж.", source: "tatoeba:435097" }
+  - { text: "Solo tengo este equipaje.", translation: "У меня с собой только этот багаж.", source: "tatoeba:3027591" }
+  - { text: "Quiero saber cuándo va a llegar mi equipaje.", translation: "Я хочу знать, когда прибудет мой багаж.", source: "tatoeba:2216276" }
+es-w-0526:  # maleta
+  - { text: "Esa es mi maleta.", translation: "Это мой чемодан.", source: "tatoeba:4608374" }
+  - { text: "Esa maleta no es de ellos.", translation: "Этот чемодан не их.", source: "tatoeba:1539905" }
+  - { text: "No puedo llevar esta maleta solo.", translation: "Я не могу нести этот чемодан один.", source: "tatoeba:1371521" }
+es-w-0703:  # pasaporte
+  - { text: "¿Puedo ver su pasaporte?", translation: "Могу я увидеть ваш паспорт?", source: "tatoeba:507364" }
+  - { text: "Su pasaporte, por favor.", translation: "Предъявите ваш паспорт, пожалуйста.", source: "tatoeba:545980" }
+  - { text: "Aquí tiene su pasaporte.", translation: "Вот ваш паспорт.", source: "tatoeba:2443444" }
+es-w-1216:  # ya
+  - { text: "Eso ya lo sé.", translation: "Это я уже знаю.", source: "tatoeba:1770973" }
+  - { text: "Él ya no bebe.", translation: "Он уже не пьёт.", source: "tatoeba:10204353" }
+es-w-0055:  # todavía
+  - { text: "Todavía no lo sé.", translation: "Этого я пока не знаю.", source: "tatoeba:747768" }
+  - { text: "¿Ya o todavía no?", translation: "Уже, или ещё нет?", source: "tatoeba:4430872" }
+es-w-0143:  # abrir
+  - { text: "Abre bien la boca.", translation: "Открой рот пошире.", source: "tatoeba:1678679" }
+  - { text: "Esta puerta no abre.", translation: "Эта дверь не открывается.", source: "tatoeba:1351399" }
+es-w-0299:  # romper
+  - { text: "¿Y si algo se rompe?", translation: "А если что-нибудь сломается?", source: "tatoeba:4954968" }
+es-w-0110:  # perder
+  - { text: "Nosotros no perdemos tiempo.", translation: "Мы не теряем времени.", source: "tatoeba:2125519" }
+  - { text: "Él pierde tiempo.", translation: "Он теряет время.", source: "tatoeba:3876365" }
+es-w-0162:  # sacar
+  - { text: "¿Sacas tú al perro?", translation: "Ты выгуливаешь собаку?", source: "tatoeba:7739342" }
+  - { text: "¿De dónde sacamos el dinero?", translation: "Где мы возьмём деньги?", source: "tatoeba:7915112" }
+  - { text: "Saca otra silla de la habitación.", translation: "Возьми ещё один стул из спальни.", source: "tatoeba:6816326" }
+es-w-2336:  # quedarse
+  - { text: "Tom se queda aquí.", translation: "Том останется здесь.", source: "tatoeba:2856608" }
+  - { text: "Me quedo con usted.", translation: "Я останусь с Вами.", source: "tatoeba:2532897" }
+  - { text: "Nos quedamos sin café.", translation: "Мы остались без кофе.", source: "tatoeba:3039930" }
+es-w-0187:  # carta
+  - { text: "¿Es esta tu carta?", translation: "Это твоё письмо?", source: "tatoeba:2368776" }
+  - { text: "Gracias por su carta.", translation: "Спасибо Вам за письмо.", source: "tatoeba:658729" }
+es-w-6651:  # postal
+  - { text: "Él me dio una postal.", translation: "Он дал мне открытку.", source: "tatoeba:6200056" }
+es-w-6652:  # querido
+  - { text: "¡Feliz cumpleaños, querido amigo!", translation: "С днём рождения, дорогой друг!", source: "tatoeba:2786698" }
+es-w-0574:  # abrazo
+  - { text: "Dame un fuerte abrazo.", translation: "Обними меня крепко.", source: "tatoeba:6961427" }
+  - { text: "Tom le dio un abrazo a Mary.", translation: "Том обнял Мэри.", source: "tatoeba:5809711" }
+es-w-6653:  # beso
+  - { text: "Tom quiere un beso.", translation: "Том хочет поцелуя.", source: "tatoeba:2260478" }

@@ -590,3 +590,39 @@ es-w-1225: { meaning: "происходить, случаться; проход�
 es-w-0740: { meaning: "совет", note: "dar un consejo — дать совет; мн. ч. consejos" }
 es-w-0564: { meaning: "упражнение; физические упражнения", note: "hacer ejercicio — заниматься спортом, двигаться" }
 es-w-1203: { meaning: "каждый", note: "не меняется: cada día, cada semana; cada ocho horas — каждые восемь часов" }
+
+# --- es-u16 Путешествия ---
+es-p-2239: { meaning: "туда и обратно (о билете)", note: "un billete de ida y vuelta — билет туда и обратно; в одну сторону — de ida, solo ida" }
+es-w-0119: { meaning: "поездка, путешествие", note: "мужской род: el viaje. ir de viaje — поехать в путешествие; hacer un viaje — съездить куда-то. ¡Buen viaje! — Счастливого пути!" }
+es-w-0675: { meaning: "билет (на поезд, автобус, самолёт); банкнота", note: "в кино, театр, на концерт — entrada. sacar (comprar) un billete — купить билет; un billete de 20 euros — купюра в 20 евро" }
+es-w-1278: { meaning: "самолёт", note: "en avión — на самолёте; мн. ч. aviones (без знака ударения)" }
+es-w-0132: { meaning: "поезд", note: "en tren — на поезде" }
+es-w-0341: "аэропорт"
+es-w-0188: { meaning: "рейс; полёт", note: "¿A qué hora sale el vuelo? — Во сколько вылет?" }
+es-w-0639: { meaning: "багаж, вещи", note: "только ед. ч.: el equipaje — весь багаж (одна вещь — una maleta)" }
+es-w-0526: { meaning: "чемодан", note: "hacer la maleta — собирать чемодан" }
+es-w-0703: "паспорт"
+es-w-2230: { meaning: "платформа (на вокзале, в метро)", note: "мн. ч. andenes. ¿De qué andén sale? — С какой платформы отправляется?" }
+es-w-1279: { meaning: "корабль; лодка", note: "en barco — на корабле, на лодке" }
+es-w-2145: { meaning: "выход; отправление (поезда, самолёта)", note: "на табло: salidas — отправление, llegadas — прибытие. Вход — entrada" }
+es-w-0606: { meaning: "прибытие, приезд", note: "от llegar; отправление — salida" }
+es-w-0811: { meaning: "опоздание, задержка", note: "con retraso — с опозданием: El tren llega con retraso. — Поезд опаздывает" }
+es-w-0759: { meaning: "место (сидячее), сиденье", note: "¿Está libre este asiento? — Это место свободно?" }
+es-w-1439: { meaning: "бронь, бронирование", note: "hacer una reserva — забронировать; Tengo una reserva. — У меня бронь" }
+es-w-1464: { meaning: "турист, туристка", note: "форма одна: el turista, la turista" }
+es-w-0517: { meaning: "гид, экскурсовод; путеводитель", note: "el guía, la guía — гид (мужчина, женщина); la guía — ещё и путеводитель" }
+es-w-0298: { meaning: "карта (географическая), план города", note: "мужской род, хотя на -a: el mapa" }
+es-w-0337: { meaning: "гора; горы (куда поехать)", note: "ir a la montaña — поехать в горы" }
+es-w-0231: { meaning: "море", note: "мужской род: el mar. ir a la playa — поехать на море (на пляж)" }
+es-w-0192: "остров"
+es-w-0956: { meaning: "иностранный; иностранец; заграница", note: "en el extranjero — за границей: ¿Has estado en el extranjero? — Ты был за границей?" }
+es-w-1226: { meaning: "мир (Земля, все страны)", note: "todo el mundo — все (люди): Todo el mundo lo sabe. — Все это знают. Мир (не война) — la paz" }
+es-w-1216: { meaning: "уже", note: "Ya he comido. — Я уже поел. ya no — уже не, больше не: Ya no trabajo aquí. — Я здесь больше не работаю" }
+es-w-0055: { meaning: "ещё; всё ещё", note: "todavía no — ещё не: Todavía no he comido. — Я ещё не ел. Todavía estoy aquí. — Я всё ещё здесь. «Ещё один» — otro, не todavía" }
+es-w-0187: { meaning: "письмо; меню (в ресторане)", note: "escribir una carta — написать письмо; e-mail — un correo. В ресторане: ¿Me trae la carta? — Принесите меню" }
+es-w-0574: { meaning: "объятие", note: "в конце письма другу: Un abrazo. — Обнимаю. Близким — Besos (целую)" }
+es-w-0143: { meaning: "открывать; открываться", note: "причастие неправильное — abierto: He abierto la ventana. — Я открыл окно. Закрывать — cerrar" }
+es-w-0299: { meaning: "ломать, разбивать", note: "причастие неправильное — roto: He roto el vaso. — Я разбил стакан. roto — ещё и «сломанный»: Está roto" }
+es-w-0110: { meaning: "терять; опаздывать (на поезд, самолёт)", note: "e → ie: pierdo, pierdes, pierde, perdemos, perdéis, pierden. He perdido el pasaporte. — Я потерял паспорт. perder el tren — опоздать на поезд" }
+es-w-0162: { meaning: "вынимать, доставать; получать", note: "sacar fotos — фотографировать; sacar un billete — купить билет; sacar dinero — снять деньги" }
+es-w-2336: { meaning: "оставаться; останавливаться (в гостинице)", note: "me quedo, te quedas, se queda… Me quedo en casa. — Я остаюсь дома. quedarse en un hotel — остановиться в гостинице. Без -se, quedar — договориться о встрече" }

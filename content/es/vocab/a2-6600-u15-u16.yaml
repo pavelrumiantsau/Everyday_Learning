@@ -88,3 +88,106 @@
   examples:
     - { text: "Que te mejores.", translation: "Поправляйся.", source: "tatoeba:10888674" }
     - { text: "Espero que te mejores pronto.", translation: "Надеюсь, ты скоро поправишься.", source: "tatoeba:798182" }
+
+# --- es-u16 Путешествия ---
+- id: es-w-6650
+  type: word
+  cefr: A2
+  text: "haber"
+  pos: verb
+  meaning: { ru: "вспомогательный глагол прошедшего времени (he, has, ha… + причастие)" }
+  note: { ru: "сам не переводится: he visto — я видел, ha llegado — он пришёл. Формы: he, has, ha, hemos, habéis, han. Безличная форма — hay (есть, имеется)" }
+  examples:
+    - { text: "He visto la película.", translation: "Фильм я видел.", source: "tatoeba:2351511" }
+    - { text: "¿Ya has comido?", translation: "Ты уже поел?", source: "tatoeba:524309" }
+    - { text: "Todavía no ha venido.", translation: "Он ещё не пришёл.", source: "tatoeba:863813" }
+- id: es-w-6651
+  type: word
+  cefr: A2
+  text: "postal"
+  pos: noun
+  gender: f
+  meaning: { ru: "открытка" }
+  note: { ru: "женский род: una postal (полностью — una tarjeta postal). mandar una postal — отправить открытку. código postal — почтовый индекс" }
+  examples:
+    - { text: "Envíame una postal.", translation: "Отправь мне открытку.", source: "tatoeba:683424" }
+    - { text: "Mis padres me mandaron una postal.", translation: "Родители прислали мне открытку.", source: "tatoeba:1334139" }
+- id: es-w-6652
+  type: word
+  cefr: A2
+  text: "querido"
+  pos: adj
+  meaning: { ru: "дорогой, милый (о человеке; в обращении)" }
+  note: { ru: "начало письма: Querido Pablo: / Querida Ana: / Queridos amigos: — после имени двоеточие, а не запятая. Дорогой (о цене) — caro" }
+  examples:
+    - { text: "¡Querido amigo mío!", translation: "Мой дорогой друг!", source: "tatoeba:1473833" }
+- id: es-w-6653
+  type: word
+  cefr: A2
+  text: "beso"
+  pos: noun
+  gender: m
+  meaning: { ru: "поцелуй" }
+  note: { ru: "в конце письма близким: Besos. / Un beso. — Целую. Другу: Un abrazo. — Обнимаю" }
+  examples:
+    - { text: "Dame un beso.", translation: "Поцелуй меня.", source: "tatoeba:2351638" }
+    - { text: "¿Me das un beso?", translation: "Поцелуешь меня?", source: "tatoeba:12297646" }
+- id: es-p-6654
+  type: phrase
+  cefr: A2
+  text: "¿Has estado en…?"
+  pos: phrase
+  meaning: { ru: "Ты был(а) в…? Ты бывал(а) в…?" }
+  note: { ru: "«бывать где-то» — estar en в pretérito perfecto: He estado en Madrid. — Я был в Мадриде. No he estado nunca en Italia. — Я никогда не был в Италии. На «вы» — ¿Ha estado en…?" }
+  examples:
+    - { text: "¿Has estado en Australia?", translation: "Ты был в Австралии?", source: "tatoeba:5755720" }
+    - { text: "¿Has estado en el extranjero?", translation: "Ты был за границей?", source: "tatoeba:776431" }
+    - { text: "¿Has estado alguna vez en Asia?", translation: "Ты когда-нибудь бывал в Азии?", source: "tatoeba:11857931" }
+- id: es-p-6655
+  type: phrase
+  cefr: A2
+  text: "alguna vez"
+  pos: phrase
+  meaning: { ru: "когда-нибудь, хоть раз (в вопросе об опыте)" }
+  note: { ru: "¿Has estado alguna vez en España? — Ты когда-нибудь был в Испании? Ответ: Sí, una vez. / Sí, dos veces. / No, nunca" }
+  examples:
+    - { text: "¿Has volado alguna vez?", translation: "Ты когда-нибудь летал?", source: "tatoeba:2694085" }
+    - { text: "¿Alguna vez has tomado ron?", translation: "Ты когда-нибудь пил ром?", source: "tatoeba:12296470" }
+- id: es-p-6656
+  type: phrase
+  cefr: A2
+  text: "Un billete de ida y vuelta para…, por favor."
+  pos: phrase
+  meaning: { ru: "Билет туда и обратно до…, пожалуйста." }
+  note: { ru: "«до» города — para: para Madrid. В одну сторону — un billete de ida (solo ida). Билет на транспорт — billete, в кино и театр — entrada" }
+  examples:
+    - { text: "Un billete de ida y vuelta para León, por favor.", translation: "Один билет туда и обратно до Леона, пожалуйста.", source: "tatoeba:434145" }
+    - { text: "Compré un billete de ida y vuelta.", translation: "Я купила билет туда-обратно.", source: "tatoeba:1591613" }
+- id: es-p-6657
+  type: phrase
+  cefr: A2
+  text: "¿A qué hora sale el tren?"
+  pos: phrase
+  meaning: { ru: "Во сколько отправляется поезд?" }
+  note: { ru: "salir — отправляться (о поезде, автобусе, самолёте); прибывать — llegar: ¿A qué hora llega el tren? — Во сколько прибывает поезд?" }
+  examples:
+    - { text: "¿A qué hora sale el tren?", translation: "Во сколько поезд отходит?", source: "tatoeba:970951" }
+    - { text: "¿A qué hora sale mi vuelo?", translation: "Во сколько вылетает мой рейс?", source: "tatoeba:687419" }
+    - { text: "¿A qué hora sale el último tren?", translation: "Во сколько отправляется последний поезд?", source: "tatoeba:508606" }
+- id: es-p-6658
+  type: phrase
+  cefr: A2
+  text: "¿De qué andén sale?"
+  pos: phrase
+  meaning: { ru: "С какой платформы отправляется (поезд)?" }
+  note: { ru: "el andén — платформа на вокзале. Ответ: Sale del andén tres. — Отправляется с третьей платформы (de + el = del)" }
+  examples: []
+- id: es-p-6659
+  type: phrase
+  cefr: A2
+  text: "¡Buen viaje!"
+  pos: phrase
+  meaning: { ru: "Счастливого пути! Хорошей поездки!" }
+  note: { ru: "buen — так bueno звучит перед существительным мужского рода: un buen viaje, un buen día" }
+  examples:
+    - { text: "¿Cómo estás? ¿Has tenido un buen viaje?", translation: "Как дела? Как съездил?", source: "tatoeba:2882" }

@@ -1,0 +1,91 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2034"
+cefr: "A2"
+order: 2034
+title: "¿Ya has comido? ya, todavía no, nunca; на вокзале и открытка"
+explanation:
+  ru: |
+    **С pretérito perfecto часто говорят:**
+    - *ya* — уже: *Ya he comido.* — Я уже поел. *¿Ya has terminado?* — Ты уже закончил?
+    - *todavía no* — ещё не: *Todavía no he comido.* — Я ещё не ел. Коротко: — *¿Has comido?* — *Todavía no.*
+    - *nunca* — никогда: *Nunca he estado en México.* = *No he estado nunca en México.* (если *nunca* после глагола, перед глаголом нужно *no*)
+    - *alguna vez* — когда-нибудь: *¿Has estado alguna vez en Italia?* — *Sí, una vez. / Sí, dos veces. / No, nunca.*
+
+    Эти слова стоят перед *haber* или после причастия, но никогда не между ними: *ya he comido* (не «he ya comido»).
+
+    **На вокзале:**
+    - *Un billete de ida y vuelta para Sevilla, por favor.* — Билет туда и обратно до Севильи. В одну сторону — *de ida*.
+    - *¿Cuánto cuesta?* — Сколько стоит?
+    - *¿A qué hora sale el tren?* — *A las diez y media.* *¿Y a qué hora llega?*
+    - *¿De qué andén sale?* — *Del andén cuatro.* — С четвёртой платформы.
+
+    Билет на поезд, автобус, самолёт — **billete**, в кино и театр — **entrada**.
+
+    **Открытка или короткое письмо:**
+    - начало: *Querida Ana:* / *Querido Pablo:* / *Queridos amigos:* — после обращения двоеточие
+    - текст: *Estoy en Barcelona. Hace sol y la ciudad es muy bonita. Hoy he visitado el museo Picasso. Todavía no he ido a la playa.*
+    - конец: *Un abrazo* (обнимаю — другу), *Besos* (целую — близким), потом имя.
+comparison:
+  ru: |
+    «Ещё не» — *todavía no*, а «ещё один», «ещё кофе» — *otro*: *otro café*. *todavía* — «ещё» только во времени.
+    «Я никогда не был» — двумя способами: *Nunca he estado…* или *No he estado nunca…* Если *nunca* после глагола, перед глаголом нужно *no* — двойное отрицание, как в русском «никогда **не**»: не «he estado nunca».
+examples:
+- text: "Ya he comido."
+  translation: "Я уже поел."
+  source: "tatoeba:1831957"
+- text: "Todavía no he comido."
+  translation: "Я ещё не ел."
+  source: "tatoeba:573187"
+- text: "Nunca he visto el mar."
+  translation: "Я никогда не видел море."
+  source: "tatoeba:13555924"
+- text: "¿Has volado alguna vez?"
+  translation: "Ты когда-нибудь летал?"
+  source: "tatoeba:2694085"
+- text: "Un billete de ida y vuelta para León, por favor."
+  translation: "Один билет туда и обратно до Леона, пожалуйста."
+  source: "tatoeba:434145"
+exercises:
+- type: "cloze"
+  text: "¿___ has comido?"
+  answer: "Ya"
+  hint: "уже"
+  translation: "Ты уже поел?"
+- type: "cloze"
+  text: "No, ___ no he comido."
+  answer: "todavía"
+  hint: "ещё (не)"
+  translation: "Нет, я ещё не ел."
+- type: "cloze"
+  text: "___ he estado en México."
+  answer: "Nunca"
+  hint: "никогда"
+  translation: "Я никогда не был в Мексике."
+- type: "cloze"
+  text: "¿Has estado alguna ___ en Italia?"
+  answer: "vez"
+  hint: "alguna ___ — когда-нибудь"
+  translation: "Ты когда-нибудь был в Италии?"
+- type: "cloze"
+  text: "Un billete de ida y ___ para Sevilla, por favor."
+  answer: "vuelta"
+  hint: "туда и обратно"
+  translation: "Билет туда и обратно до Севильи, пожалуйста."
+- type: "cloze"
+  text: "¿A qué hora ___ el tren?"
+  answer: "sale"
+  hint: "salir"
+  translation: "Во сколько отправляется поезд?"
+- type: "cloze"
+  text: "Necesito un ___ de tren para mañana."
+  answer: "billete"
+  hint: "билет на транспорт"
+  translation: "Мне нужен билет на поезд на завтра."
+- type: "cloze"
+  text: "Querida Ana: Estoy en Madrid. Hoy he visitado el museo. Un ___, Pablo."
+  answer: "abrazo"
+  hint: "обнимаю"
+  translation: "Дорогая Ана! Я в Мадриде. Сегодня я сходил в музей. Обнимаю, Пабло."
