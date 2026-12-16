@@ -1806,3 +1806,130 @@ es-w-0356:  # fecha
   - { text: "¿Cuál es la fecha de hoy?", translation: "Какое сегодня число?", source: "tatoeba:332137" }
   - { text: "¿Sabes por qué es importante esta fecha?", translation: "Ты знаешь, почему эта дата важна?", source: "tatoeba:962856" }
   - { text: "Me equivoqué de fecha.", translation: "Я перепутал дату.", source: "tatoeba:10188681" }
+es-p-6502:  # ¿Qué vas a hacer el fin de semana?
+  - { text: "¿Qué vas a hacer el fin de semana?", translation: "Что будешь делать в выходные?", source: "tatoeba:483718" }
+es-p-6503:  # la semana que viene
+  - { text: "Me voy la semana que viene.", translation: "Я уезжаю на следующей неделе.", source: "tatoeba:2747056" }
+es-p-6504:  # esta noche
+  - { text: "Nos vemos esta noche.", translation: "Увидимся вечером.", source: "tatoeba:2805751" }
+es-p-2281:  # pasado mañana
+  - { text: "Tom vuelve pasado mañana.", translation: "Том возвращается послезавтра.", source: "tatoeba:6144045" }
+  - { text: "Ven pasado mañana.", translation: "Приходи послезавтра.", source: "tatoeba:1873115" }
+  - { text: "Hasta pasado mañana.", translation: "До послезавтра.", source: "tatoeba:6588115" }
+es-p-6505:  # ¿Te apetece…?
+  - { text: "¿Te apetece pasear?", translation: "Хочешь прогуляться?", source: "tatoeba:5087849" }
+es-p-6507:  # De acuerdo.
+  - { text: "Yo estoy de acuerdo.", translation: "Я согласен.", source: "tatoeba:2842" }
+es-p-6510:  # Lo siento, no puedo.
+  - { text: "Lo siento, no puedo hacer esto.", translation: "Сожалею, я не могу этого сделать.", source: "tatoeba:4725537" }
+es-p-2304:  # felicidades
+  - { text: "Felicidades también a ustedes.", translation: "Вас я тоже поздравляю.", source: "tatoeba:6857998" }
+  - { text: "¡Felicidades por la fiesta!", translation: "Поздравляю с праздником!", source: "tatoeba:3297293" }
+  - { text: "Felicidades, chicos.", translation: "Поздравляю, ребята.", source: "tatoeba:6857993" }
+es-w-2037:  # próximo
+  - { text: "Eres el próximo.", translation: "Ты следующий.", source: "tatoeba:3926168" }
+  - { text: "¿Cuándo sale el próximo tren?", translation: "Когда отходит следующий поезд?", source: "tatoeba:857602" }
+  - { text: "¿Qué hacéis el próximo domingo?", translation: "Что вы делаете в следующее воскресенье?", source: "tatoeba:984073" }
+es-w-2117:  # plan
+  - { text: "¿Cuál es el plan?", translation: "Каков план?", source: "tatoeba:1211633" }
+  - { text: "Ya tengo un plan.", translation: "У меня уже есть план.", source: "tatoeba:2292564" }
+es-w-0092:  # pensar
+  - { text: "¿Qué piensas de él?", translation: "Что ты о нём думаешь?", source: "tatoeba:466083" }
+  - { text: "¿Tú no piensas así?", translation: "Ты так не думаешь?", source: "tatoeba:769706" }
+  - { text: "Pienso mucho en él.", translation: "Я много о нём думаю.", source: "tatoeba:2181466" }
+es-w-0059:  # venir
+  - { text: "Ahí viene el tren.", translation: "А вот и поезд.", source: "tatoeba:966257" }
+  - { text: "¿Por qué no viene?", translation: "Почему он не приходит?", source: "tatoeba:6589703" }
+es-w-6501:  # contigo
+  - { text: "No puedo ir contigo.", translation: "Я не могу пойти с тобой.", source: "tatoeba:2085994" }
+es-w-0037:  # juntos
+  - { text: "Vamos a estar juntos.", translation: "Мы будем вместе.", source: "tatoeba:6076378" }
+  - { text: "No pueden estar juntos.", translation: "Они не могут быть вместе.", source: "tatoeba:7715912" }
+  - { text: "Solo queremos estar juntos.", translation: "Мы просто хотим быть вместе.", source: "tatoeba:2081502" }
+es-w-2001:  # apetecer
+  - { text: "No me apetece.", translation: "Мне не хочется.", source: "tatoeba:7181427" }
+  - { text: "Me apetece comer fuera.", translation: "Мне хочется пообедать вне дома.", source: "tatoeba:6945504" }
+es-w-0901:  # invitar
+  - { text: "Te invito a cenar.", translation: "Приглашаю тебя на ужин.", source: "tatoeba:11802833" }
+  - { text: "Te invito a un café.", translation: "Приглашаю тебя на кофе.", source: "tatoeba:6618088" }
+es-w-0565:  # invitación
+  - { text: "Gracias por su invitación.", translation: "Спасибо за ваше приглашение.", source: "tatoeba:1332461" }
+  - { text: "Él rechazó mi invitación.", translation: "Он отклонил моё приглашение.", source: "tatoeba:4124501" }
+es-w-0340:  # invitado
+  - { text: "Usted es mi invitado.", translation: "Вы мой гость.", source: "tatoeba:5669651" }
+  - { text: "Es un invitado.", translation: "Он гость.", source: "tatoeba:13191922" }
+es-w-1234:  # quedar
+  - { text: "He quedado con él a las seis.", translation: "Я договорился с ним на шесть.", source: "tatoeba:1448545" }
+  - { text: "Ya no queda leche.", translation: "Молока больше нет.", source: "tatoeba:2114013" }
+es-w-0032:  # esperar
+  - { text: "Espera aquí un poco.", translation: "Подожди немного здесь.", source: "tatoeba:758546" }
+  - { text: "Te espero en la estación.", translation: "Я жду тебя на станции.", source: "tatoeba:2057265" }
+es-w-0028:  # pronto
+  - { text: "Siempre me levanto pronto.", translation: "Я всегда встаю рано.", source: "tatoeba:2136702" }
+  - { text: "¿Va a estar aquí pronto?", translation: "Он скоро тут будет?", source: "tatoeba:1544236" }
+  - { text: "Ella va a volver pronto.", translation: "Она скоро вернётся.", source: "tatoeba:1796521" }
+es-w-1949:  # quizás
+  - { text: "Quizás esa es la razón.", translation: "Наверное, причина в этом.", source: "tatoeba:5015352" }
+  - { text: "Él quizás es italiano o español.", translation: "Он, наверное, итальянец или испанец.", source: "tatoeba:1706328" }
+es-w-1297:  # seguro
+  - { text: "Tom no está seguro.", translation: "Том не уверен.", source: "tatoeba:3353688" }
+  - { text: "No estoy tan seguro.", translation: "Я не так уж уверен.", source: "tatoeba:5384039" }
+  - { text: "Estoy seguro de eso.", translation: "Я в этом уверен.", source: "tatoeba:13034936" }
+es-w-1236:  # idea
+  - { text: "Esa es mi idea.", translation: "Это моя идея.", source: "tatoeba:1007013" }
+  - { text: "Es idea de Tom.", translation: "Это идея Тома.", source: "tatoeba:2625291" }
+es-w-0109:  # perfecto
+  - { text: "Es un día perfecto.", translation: "Это идеальный день.", source: "tatoeba:1654574" }
+  - { text: "Tu inglés es perfecto.", translation: "Твой английский идеален.", source: "tatoeba:1460039" }
+es-w-1204:  # otro
+  - { text: "Él tiene otro hijo.", translation: "У него есть другой сын.", source: "tatoeba:409565" }
+  - { text: "¿Dónde está el otro?", translation: "Где другой?", source: "tatoeba:1993818" }
+  - { text: "Otro café, por favor.", translation: "Ещё кофе, пожалуйста.", source: "tatoeba:1713852" }
+es-w-0123:  # cita
+  - { text: "¿Tienes cita con él?", translation: "У тебя с ним встреча?", source: "tatoeba:2170133" }
+  - { text: "¿Tienes una cita?", translation: "У тебя встреча?", source: "tatoeba:1372923" }
+  - { text: "Tengo una cita con Tom.", translation: "У меня свидание с Томом.", source: "tatoeba:2464661" }
+es-w-2144:  # entrada
+  - { text: "¿Dónde está la entrada?", translation: "Где вход?", source: "tatoeba:687647" }
+  - { text: "¿Cuánto cuesta la entrada?", translation: "Сколько стоит вход?", source: "tatoeba:2656307" }
+  - { text: "La entrada es libre.", translation: "Вход свободный.", source: "tatoeba:2264616" }
+es-w-0322:  # teatro
+  - { text: "¿Qué teatro es ese?", translation: "Какой это театр?", source: "tatoeba:1503499" }
+  - { text: "¿Cómo llego al teatro?", translation: "Как мне доехать до театра?", source: "tatoeba:6703435" }
+  - { text: "Vamos al teatro.", translation: "Пойдём в театр.", source: "tatoeba:2097646" }
+es-w-1995:  # reservar
+  - { text: "Quiero reservar una habitación.", translation: "Я хочу забронировать номер.", source: "tatoeba:1513002" }
+  - { text: "Me gustaría reservar una mesa para dos.", translation: "Я бы хотел зарезервировать столик на двоих.", source: "tatoeba:3711232" }
+es-w-0216:  # playa
+  - { text: "Vamos a la playa.", translation: "Пошли на пляж!", source: "tatoeba:456302" }
+  - { text: "Estoy en la playa.", translation: "Я на пляже.", source: "tatoeba:2127446" }
+es-w-0223:  # paseo
+  - { text: "¿Nos vamos de paseo?", translation: "Мы идём гулять?", source: "tatoeba:1138591" }
+  - { text: "¿Queréis ir de paseo?", translation: "Хотите прогуляться?", source: "tatoeba:2389297" }
+es-w-1656:  # excursión
+  - { text: "Me voy de excursión.", translation: "Я еду на экскурсию.", source: "tatoeba:7865148" }
+  - { text: "La excursión durará al menos ocho horas.", translation: "Экскурсия будет длиться не менее восьми часов.", source: "tatoeba:1876195" }
+es-w-0413:  # visitar
+  - { text: "Lo visito a veces.", translation: "Я иногда его навещаю.", source: "tatoeba:1996054" }
+es-w-0198:  # vacaciones
+  - { text: "Ahora está de vacaciones.", translation: "Сейчас он на каникулах.", source: "tatoeba:2113874" }
+  - { text: "¿Está de vacaciones aquí?", translation: "Вы здесь в отпуске?", source: "tatoeba:5029418" }
+  - { text: "Todos están de vacaciones.", translation: "Все в отпуске.", source: "tatoeba:7137474" }
+es-w-0404:  # celebrar
+  - { text: "No celebro la Navidad.", translation: "Я не отмечаю Рождество.", source: "tatoeba:2994126" }
+  - { text: "¿En este país se celebra la Navidad?", translation: "В этой стране празднуют Рождество?", source: "tatoeba:2070521" }
+  - { text: "Mary celebra el Año Nuevo con su familia.", translation: "Мэри встречает Новый год с семьёй.", source: "tatoeba:1366113" }
+es-w-0131:  # regalo
+  - { text: "No es un regalo.", translation: "Это не подарок.", source: "tatoeba:4721923" }
+  - { text: "¿Es esto un regalo?", translation: "Это подарок?", source: "tatoeba:10787351" }
+es-w-0676:  # boda
+  - { text: "La boda es mañana.", translation: "Свадьба завтра.", source: "tatoeba:8187743" }
+  - { text: "¿Cuándo es la boda?", translation: "Когда свадьба?", source: "tatoeba:4637488" }
+es-w-1404:  # partido
+  - { text: "¿Cuándo empieza el partido?", translation: "Когда начинается матч?", source: "tatoeba:1881640" }
+  - { text: "Mañana hay un partido de fútbol.", translation: "Завтра состоится футбольный матч.", source: "tatoeba:2259420" }
+  - { text: "Tengo dos entradas para el partido.", translation: "У меня есть два билета на игру.", source: "tatoeba:1019266" }
+es-w-2185:  # preparar
+  - { text: "Yo preparo la cena.", translation: "Я готовлю ужин.", source: "tatoeba:1915014" }
+  - { text: "¿Te preparo la cena?", translation: "Я приготовлю тебе ужин?", source: "tatoeba:2246450" }
+  - { text: "¿Cómo preparas esta sopa?", translation: "Как готовить этот суп?", source: "tatoeba:5137885" }

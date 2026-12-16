@@ -478,3 +478,38 @@ es-w-0802: "ноябрь"
 es-w-0803: "декабрь"
 es-w-1248: { meaning: "месяц", note: "мн. ч. meses; cada mes — каждый месяц" }
 es-w-0356: { meaning: "дата, число", note: "¿Cuál es la fecha de hoy? — Какое сегодня число? «Свидание» — не fecha, а una cita" }
+
+# --- es-u13 Планы и приглашения ---
+es-p-2281: { meaning: "послезавтра", note: "без предлога: Pasado mañana voy a Madrid. Завтра — mañana" }
+es-p-2304: { meaning: "поздравляю!; с днём рождения!", note: "всегда мн. ч.; ¡Felicidades por…! — поздравляю с… В Испании за успех ещё: ¡Enhorabuena!" }
+es-w-2037: { meaning: "следующий; ближайший", note: "без предлога: el próximo lunes — в следующий понедельник; la próxima semana = la semana que viene; la próxima vez — в следующий раз" }
+es-w-2001: { meaning: "хотеться (мне хочется…)", note: "устроен как gustar: me apetece un café — мне хочется кофе; ¿Te apetece ir al cine? — Хочешь пойти в кино? Много вещей — apetecen. Говорят в основном в Испании" }
+es-w-1234: { meaning: "встречаться (по договорённости), договориться о встрече", note: "Quedamos a las ocho. — Встречаемся в восемь. quedar con Ana — договориться встретиться с Аной. Другие значения: оставаться (в наличии) — No queda leche. — Молока не осталось; находиться — ¿Dónde queda…? Остаться где-то — quedarse: Me quedo en casa" }
+es-w-0901: { meaning: "приглашать; угощать", note: "invitar a + куда / что делать: Te invito a cenar. — Приглашаю тебя на ужин (часто значит «я плачу»). Invito yo. — Я угощаю" }
+es-w-0565: { meaning: "приглашение", note: "aceptar una invitación — принять приглашение" }
+es-w-0340: { meaning: "гость (приглашённый)", note: "ж. р. — invitada; estar invitado — быть приглашённым: Estás invitado. — Ты приглашён" }
+es-w-2117: { meaning: "план", note: "мн. ч. planes: ¿Tienes planes para el fin de semana? — Есть планы на выходные?" }
+es-w-1236: { meaning: "идея, мысль", note: "женский род: una buena idea. No tengo ni idea. — Понятия не имею" }
+es-w-0059: { meaning: "приходить, приезжать (сюда, к говорящему)", note: "неправильный: vengo, vienes, viene, venimos, venís, vienen. venir — сюда, ir — туда: ¿Vienes a mi casa? — Придёшь ко мне? Voy a tu casa. — Я иду к тебе. ¿Vienes conmigo? — Пойдёшь со мной?" }
+es-w-0092: { meaning: "думать; собираться (+ инфинитив)", note: "e → ie: pienso, piensas, piensa, pensamos, pensáis, piensan. Pienso ir a Madrid. — Собираюсь поехать в Мадрид. pensar en — думать о: Pienso en ti" }
+es-w-0032: { meaning: "ждать; надеяться", note: "кого-то — с a: Espero a Ana. Te espero a las ocho. — Жду тебя в восемь. Что-то — без предлога: Espero el autobús. Espero que sí. — Надеюсь, что да" }
+es-w-0028: { meaning: "скоро; рано", note: "¡Hasta pronto! — До скорого! В Испании ещё и «рано»: Es pronto. — Ещё рано" }
+es-w-0037: { meaning: "вместе", note: "согласуется: juntos, juntas (о женщинах): Vamos juntos. — Пойдём вместе" }
+es-w-1949: { meaning: "может быть, возможно", note: "то же — quizá, tal vez. Короткий ответ: — ¿Vienes? — Quizás. — Придёшь? — Может быть" }
+es-w-0123: { meaning: "назначенная встреча; приём (у врача); свидание", note: "Tengo una cita con el médico. — Я записан к врачу. Встреча с друзьями — обычно quedar: Hoy quedo con amigos" }
+es-w-2144: { meaning: "билет (в кино, театр, на концерт); вход", note: "билет на поезд, автобус, самолёт — billete. Выход — salida" }
+es-w-0322: { meaning: "театр", note: "ir al teatro — пойти в театр" }
+es-w-0216: { meaning: "пляж; море (куда поехать)", note: "ir a la playa — пойти на пляж, поехать на море" }
+es-w-1656: { meaning: "экскурсия; поездка (за город), поход", note: "ir de excursión — поехать на экскурсию, в поход" }
+es-w-0404: { meaning: "праздновать, отмечать", note: "celebrar el cumpleaños — отмечать день рождения" }
+es-w-0131: { meaning: "подарок", note: "hacer un regalo — сделать подарок; дарить — regalar" }
+es-w-1297: { meaning: "уверенный; надёжный, безопасный", note: "estar seguro — быть уверенным: No estoy seguro. — Не уверен. ¿Seguro? — Точно? ser seguro — быть безопасным" }
+es-w-0109: { meaning: "идеальный, отличный; отлично!", note: "ответ на предложение: — ¿Quedamos a las ocho? — ¡Perfecto! — Отлично!" }
+es-w-0223: { meaning: "прогулка", note: "dar un paseo — прогуляться; ir de paseo — пойти погулять" }
+es-w-1995: { meaning: "бронировать, заказывать (заранее)", note: "reservar una mesa — заказать столик; reservar las entradas — забронировать билеты" }
+es-w-0198: { meaning: "отпуск; каникулы", note: "всегда мн. ч., женский род: las vacaciones. estar de vacaciones — быть в отпуске; ir de vacaciones — поехать в отпуск" }
+es-w-0676: { meaning: "свадьба", note: "ir a una boda — пойти на свадьбу" }
+es-w-1404: { meaning: "матч, игра; партия (политическая)", note: "un partido de fútbol — футбольный матч; ver el partido — смотреть матч" }
+es-w-0413: { meaning: "навещать; посещать (город, музей)", note: "человека — с a: visitar a mis padres; место — без a: visitar Madrid, visitar el museo" }
+es-w-2185: { meaning: "готовить (еду); подготавливать", note: "preparar la cena — готовить ужин; prepararse para el examen — готовиться к экзамену" }
+es-w-1204: { meaning: "другой; ещё один", note: "без un: otro café — ещё (один) кофе, otra vez — ещё раз; otro día — в другой раз (в другой день)" }

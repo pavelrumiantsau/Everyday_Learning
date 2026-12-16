@@ -1,0 +1,136 @@
+# Spanish from the basics (docs/ES-PLAN.md): words and phrases for units es-u13 «Планы и приглашения» and es-u14 «Работа
+# и учёба сейчас» (the first A2 units) that the frequency batches never had. Ids es-w-/es-p-6500+ are explained in Russian
+# (packages/core/src/schema.ts → explanationLangOf). Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and
+# Russian translation copied verbatim by sentence id (scripts/tatoeba.py es-ru); items without a fitting Tatoeba pair have
+# none. Meanings and notes: written with Claude Code.
+
+# --- es-u13 Планы и приглашения ---
+- id: es-w-6500
+  type: word
+  cefr: A2
+  text: "conmigo"
+  pos: pron
+  meaning: { ru: "со мной" }
+  note: { ru: "con + mí = conmigo (не «con mí»). С тобой — contigo; с ним, с ней, с вами — con él, con ella, con usted" }
+  examples:
+    - { text: "¿No quieres venir conmigo?", translation: "Не хочешь пойти со мной?", source: "tatoeba:998469" }
+    - { text: "¿Quieres comer conmigo?", translation: "Хочешь поесть со мной?", source: "tatoeba:3900299" }
+    - { text: "¿Por qué no vienes conmigo al cine?", translation: "Почему бы тебе не сходить со мной в кино?", source: "tatoeba:2209050" }
+- id: es-w-6501
+  type: word
+  cefr: A2
+  text: "contigo"
+  pos: pron
+  meaning: { ru: "с тобой" }
+  note: { ru: "con + ti = contigo (не «con ti»). Со мной — conmigo" }
+  examples:
+    - { text: "¿Puedo ir contigo?", translation: "Могу я пойти с тобой?", source: "tatoeba:867139" }
+    - { text: "Lo siento, no puedo cenar contigo.", translation: "Извини, я не могу с тобой поужинать.", source: "tatoeba:1831956" }
+- id: es-p-6502
+  type: phrase
+  cefr: A2
+  text: "¿Qué vas a hacer el fin de semana?"
+  pos: phrase
+  meaning: { ru: "Что ты будешь делать на выходных?" }
+  note: { ru: "ir a + инфинитив — о планах. Ответ: Voy a visitar a mis padres. — Я навещу родителей. О ближайших выходных — este fin de semana" }
+  examples:
+    - { text: "¿Qué va a hacer Tom este fin de semana?", translation: "Что Том будет делать в эти выходные?", source: "tatoeba:6586518" }
+    - { text: "¿Qué vas a hacer mañana?", translation: "Что ты будешь делать завтра?", source: "tatoeba:2676388" }
+- id: es-p-6503
+  type: phrase
+  cefr: A2
+  text: "la semana que viene"
+  pos: phrase
+  meaning: { ru: "на следующей неделе" }
+  note: { ru: "без предлога: La semana que viene voy a Madrid. То же — la próxima semana. Так же: el mes que viene, el año que viene" }
+  examples:
+    - { text: "La semana que viene voy a un concierto.", translation: "На следующей неделе я иду на концерт.", source: "tatoeba:1334175" }
+    - { text: "Te espero la semana que viene.", translation: "Жду тебя на следующей неделе.", source: "tatoeba:1105885" }
+- id: es-p-6504
+  type: phrase
+  cefr: A2
+  text: "esta noche"
+  pos: phrase
+  meaning: { ru: "сегодня вечером; сегодня ночью" }
+  note: { ru: "без предлога. Так же: esta mañana — сегодня утром, esta tarde — сегодня днём, вечером (пока светло)" }
+  examples:
+    - { text: "Estoy libre esta noche.", translation: "Я свободен сегодня вечером.", source: "tatoeba:2176875" }
+    - { text: "¿Qué haces esta noche?", translation: "Что ты делаешь сегодня вечером?", source: "tatoeba:700266" }
+- id: es-p-6505
+  type: phrase
+  cefr: A2
+  text: "¿Te apetece…?"
+  pos: phrase
+  meaning: { ru: "Хочешь…? Не хочешь…? (приглашение, предложение)" }
+  note: { ru: "apetecer устроен как gustar: дословно «тебе хочется?». + инфинитив: ¿Te apetece ir al cine? + существительное: ¿Te apetece un café? Говорят в основном в Испании" }
+  examples:
+    - { text: "¿Te apetece dar un paseo?", translation: "Хочешь прогуляться?", source: "tatoeba:338206" }
+    - { text: "¿Te apetece otra cerveza?", translation: "Не желаешь ещё пива?", source: "tatoeba:855975" }
+- id: es-p-6506
+  type: phrase
+  cefr: A2
+  text: "¿Por qué no…?"
+  pos: phrase
+  meaning: { ru: "Может, …? Почему бы не…? (предложение)" }
+  note: { ru: "¿Por qué no vamos al cine? — Может, сходим в кино? ¿Por qué no vienes? — Приходи! Это предложение, а не настоящий вопрос «почему»" }
+  examples:
+    - { text: "¿Por qué no vamos juntos a alguna parte?", translation: "Почему бы нам не сходить куда-нибудь вместе?", source: "tatoeba:1825547" }
+    - { text: "¿Por qué no vienes a visitarnos?", translation: "Почему ты не придешь навестить нас?", source: "tatoeba:2644" }
+- id: es-p-6507
+  type: phrase
+  cefr: A2
+  text: "De acuerdo."
+  pos: phrase
+  meaning: { ru: "Хорошо. Договорились. Согласен." }
+  note: { ru: "= vale. Estoy de acuerdo. — Я согласен. No estoy de acuerdo. — Я не согласен" }
+  examples:
+    - { text: "Vale. Estoy de acuerdo.", translation: "Хорошо. Я согласен.", source: "tatoeba:980689" }
+    - { text: "No estoy de acuerdo.", translation: "Не согласен.", source: "tatoeba:514850" }
+- id: es-p-6508
+  type: phrase
+  cefr: A2
+  text: "¡Claro!"
+  pos: phrase
+  meaning: { ru: "Конечно!" }
+  note: { ru: "Claro que sí. — Конечно (да). Claro que no. — Конечно, нет" }
+  examples:
+    - { text: "¡Claro!", translation: "Конечно!", source: "tatoeba:3865060" }
+    - { text: "Claro que voy a la fiesta.", translation: "Конечно, я пойду на праздник.", source: "tatoeba:10350450" }
+- id: es-p-6509
+  type: phrase
+  cefr: A2
+  text: "¡Qué buena idea!"
+  pos: phrase
+  meaning: { ru: "Отличная идея! Какая хорошая идея!" }
+  note: { ru: "idea — женского рода: una buena idea" }
+  examples:
+    - { text: "¡Qué buena idea!", translation: "Какая хорошая идея!", source: "tatoeba:831179" }
+    - { text: "Es una buena idea.", translation: "Это хорошая идея.", source: "tatoeba:1359762" }
+- id: es-p-6510
+  type: phrase
+  cefr: A2
+  text: "Lo siento, no puedo."
+  pos: phrase
+  meaning: { ru: "Извини, не могу." }
+  note: { ru: "вежливый отказ; дальше — причина: Tengo que trabajar. — Мне надо работать (tener que + инфинитив — «надо», подробно в теме «Здоровье и тело»). Можно предложить другое: ¿Otro día?" }
+  examples:
+    - { text: "Lo siento, pero no puedo.", translation: "Сожалею, но я не могу.", source: "tatoeba:8605737" }
+    - { text: "Lo siento mucho, pero no puedo.", translation: "Мне очень жаль, но я не могу.", source: "tatoeba:1539731" }
+- id: es-p-6511
+  type: phrase
+  cefr: A2
+  text: "¿Quedamos a las ocho?"
+  pos: phrase
+  meaning: { ru: "Встречаемся в восемь? Давай в восемь?" }
+  note: { ru: "quedar — договориться о встрече. ¿Quedamos? — Встретимся? ¿A qué hora quedamos? — Во сколько встречаемся? ¿Dónde quedamos? — Где встречаемся? — Quedamos en la plaza. — Встречаемся на площади" }
+- id: es-p-6512
+  type: phrase
+  cefr: A2
+  text: "Nos vemos."
+  pos: phrase
+  meaning: { ru: "Увидимся." }
+  note: { ru: "Nos vemos mañana / a las ocho / el sábado. — Увидимся завтра / в восемь / в субботу" }
+  examples:
+    - { text: "Nos vemos mañana.", translation: "Увидимся завтра.", source: "tatoeba:2216149" }
+    - { text: "Nos vemos a las tres.", translation: "Увидимся в три часа.", source: "tatoeba:964355" }
+    - { text: "Nos vemos el viernes.", translation: "Увидимся в пятницу.", source: "tatoeba:1278664" }

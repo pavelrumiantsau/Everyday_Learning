@@ -1,0 +1,90 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2027"
+cefr: "A2"
+order: 2027
+title: "Voy a estudiar: планы с ir a + инфинитив"
+explanation:
+  ru: |
+    О планах и о том, что скоро случится, говорят так: **ir a + инфинитив** — «собираюсь, буду».
+    Меняется только *ir*, инфинитив остаётся как есть:
+    - **voy a**, **vas a**, **va a** + *estudiar, comer, hacer…*
+    - **vamos a**, **vais a**, **van a** + *estudiar, comer, hacer…*
+
+    - *Voy a estudiar.* — Я буду заниматься (собираюсь заниматься).
+    - *¿Qué vas a hacer mañana?* — Что ты будешь делать завтра?
+    - *No voy a ir.* — Я не пойду. (*no* — перед *voy*)
+
+    **a** нужно всегда: *Voy a comer*, не «voy comer». То же *a*, что и в *Voy a Madrid*: куда иду — *a* + место, что собираюсь делать — *a* + инфинитив.
+    *Vamos a + инфинитив* — ещё и «давай(те)»: *¡Vamos a comer!* — Давайте есть!
+
+    **Когда** — эти слова ставят без предлога:
+    - *mañana* — завтра, *pasado mañana* — послезавтра, *mañana por la tarde* — завтра днём
+    - *esta tarde* — сегодня днём (после обеда), *esta noche* — сегодня вечером, *este fin de semana* — в эти выходные
+    - *la semana que viene* = *la próxima semana* — на следующей неделе; так же *el mes que viene*, *el año que viene*, *el próximo lunes*
+    - *pronto* — скоро
+
+    О твёрдо назначенном часто говорят и просто настоящим временем: *Mañana trabajo.* — Завтра я работаю.
+comparison:
+  ru: |
+    Русское будущее «буду делать» или «сделаю» в разговоре чаще всего передают через *ir a*: *Voy a llamar a Ana.* — Я позвоню Ане.
+    «В эти выходные», «на следующей неделе» — по-испански без предлога: *este fin de semana*, *la semana que viene* (не «en la semana»).
+examples:
+- text: "¿Qué vas a hacer mañana?"
+  translation: "Что ты будешь делать завтра?"
+  source: "tatoeba:2676388"
+- text: "Voy a leer."
+  translation: "Я почитаю."
+  source: "tatoeba:5057908"
+- text: "No voy a ir allí."
+  translation: "Я не собираюсь туда идти."
+  source: "tatoeba:6610284"
+- text: "¿Qué va a hacer Tom este fin de semana?"
+  translation: "Что Том будет делать в эти выходные?"
+  source: "tatoeba:6586518"
+- text: "Vamos a ver una película."
+  translation: "Давай посмотрим фильм."
+  source: "tatoeba:1357133"
+exercises:
+- type: "cloze"
+  text: "Mañana ___ a estudiar."
+  answer: "voy"
+  hint: "ir, yo"
+  translation: "Завтра я буду заниматься."
+- type: "cloze"
+  text: "¿Qué ___ a hacer el sábado?"
+  answer: "vas"
+  hint: "ir, tú"
+  translation: "Что ты будешь делать в субботу?"
+- type: "cloze"
+  text: "Mis padres ___ a cenar en un restaurante."
+  answer: "van"
+  hint: "ir, ellos"
+  translation: "Мои родители будут ужинать в ресторане."
+- type: "cloze"
+  text: "Este fin de semana ___ a visitar a nuestros abuelos."
+  answer: "vamos"
+  hint: "ir, nosotros"
+  translation: "В эти выходные мы навестим бабушку с дедушкой."
+- type: "cloze"
+  text: "Esta noche voy ___ ver una película."
+  answer: "a"
+  hint: "предлог"
+  translation: "Сегодня вечером я буду смотреть фильм."
+- type: "cloze"
+  text: "La semana que ___ voy a Madrid."
+  answer: "viene"
+  hint: "venir"
+  translation: "На следующей неделе я еду в Мадрид."
+- type: "cloze"
+  text: "El ___ año voy a vivir en España."
+  answer: "próximo"
+  hint: "следующий"
+  translation: "В следующем году я буду жить в Испании."
+- type: "cloze"
+  text: "Hoy es jueves, ___ mañana es sábado."
+  answer: "pasado"
+  hint: "послезавтра"
+  translation: "Сегодня четверг, послезавтра суббота."

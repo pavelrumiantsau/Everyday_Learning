@@ -136,7 +136,16 @@ units:
       - "Называю месяцы, даты и годы: mil novecientos noventa"
 
   # --- A2 ---
-  - { id: es-u13, stage: A2, title: "Планы и приглашения", can_do: ["Говорю о планах: voy a + инфинитив", "Приглашаю, соглашаюсь и вежливо отказываюсь: ¿Quieres…? ¿Te apetece…? Lo siento, no puedo"] }
+  - id: es-u13
+    stage: A2
+    title: "Планы и приглашения"
+    lessons: [es-g-2027, es-g-2028]
+    phrases: [es-p-6502, es-p-6503, es-p-6504, es-p-2281, es-p-6505, es-p-6506, es-p-6507, es-p-6508, es-p-6509, es-p-6510, es-p-6511, es-p-6512, es-p-2304]
+    words: [es-w-2037, es-w-2117, es-w-0092, es-w-0059, es-w-6500, es-w-6501, es-w-0037, es-w-2001, es-w-0901, es-w-0565, es-w-0340, es-w-1234, es-w-0032, es-w-0028, es-w-1949, es-w-1297, es-w-1236, es-w-0109, es-w-1204, es-w-0123, es-w-2144, es-w-0322, es-w-1995, es-w-0216, es-w-0223, es-w-1656, es-w-0413, es-w-0198, es-w-0404, es-w-0131, es-w-0676, es-w-1404, es-w-2185]
+    can_do:
+      - "Говорю о планах: voy a + инфинитив; mañana, esta noche, la semana que viene"
+      - "Приглашаю, соглашаюсь и вежливо отказываюсь: ¿Quieres…? ¿Te apetece…? Lo siento, no puedo"
+      - "Договариваюсь о встрече: ¿Quedamos a las ocho? ¿Dónde quedamos?"
   - { id: es-u14, stage: A2, title: "Работа и учёба сейчас", can_do: ["Говорю, что происходит сейчас: estoy trabajando", "Рассказываю о работе и учёбе; разговариваю по телефону"] }
   - { id: es-u15, stage: A2, title: "Здоровье и тело", can_do: ["Говорю, что болит: me duele la cabeza", "Даю совет: tienes que…, hay que…, bebe agua, descansa"] }
   - { id: es-u16, stage: A2, title: "Путешествия", can_do: ["Рассказываю, что уже сделал: he visitado…, ya / todavía no", "Покупаю билет, спрашиваю о транспорте", "Пишу открытку или короткое письмо"] }
