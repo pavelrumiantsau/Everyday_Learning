@@ -126,7 +126,7 @@
   text: "hay"
   pos: verb
   meaning: { ru: "есть, имеется (где-то)" }
-  note: { ru: "одна форма для ед. и мн. ч.: hay una mesa, hay dos sillas. Нет — no hay. после hay — un / una, число или слово без артикля, но не el / la" }
+  note: { ru: "одна форма для ед. и мн. ч.: hay una mesa, hay dos sillas. Нет — no hay. После hay — un / una, число или слово без артикля, но не el / la" }
   examples:
     - { text: "Hay una mesa.", translation: "Есть стол.", source: "tatoeba:3241250" }
     - { text: "Hay un libro aquí.", translation: "Здесь есть книга.", source: "tatoeba:945704" }
