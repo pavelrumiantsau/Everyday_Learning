@@ -1,4 +1,4 @@
-import { buildQuiz, CONJ_TENSE_IDS, CONJ_TENSES, conjKind, courseItemIds, ctxExamples, formatNewItem, inWindow, langOf, localClock, newCard, pickNewItems, type CardJson, type ConjKind, type Item } from "@el/core";
+import { buildQuiz, CONJ_TENSE_IDS, CONJ_TENSES, conjKind, courseItemIds, ctxExamples, dictable, formatNewItem, inWindow, langOf, localClock, newCard, pickNewItems, type CardJson, type ConjKind, type Item } from "@el/core";
 import { ES_COURSE, ITEM_BY_ID } from "./content";
 import { getPrefs } from "./prefs";
 import type { Db } from "./db";
@@ -10,7 +10,7 @@ import { onEsBasics, syncEsParking } from "./es-course";
 const MORNING_WINDOW_MIN = 180; // if the morning cron is missed, still send until 3 h later
 const EVENING_WINDOW_MIN = 120;
 
-export type CardKind = "recog" | "forms" | "prod" | "ctx" | ConjKind;
+export type CardKind = "recog" | "forms" | "prod" | "ctx" | "dict" | ConjKind;
 export const cardIdFor = (itemId: string, kind: CardKind = "recog") => `${itemId}:${kind}`;
 
 /** Cards to create when an item is introduced: meaning, plus principal forms for verbs that have them. */
@@ -52,6 +52,8 @@ export async function ensureCards(db: Db, now = new Date()): Promise<number> {
     const kinds: CardKind[] = [...cardsForItem(item)];
     if (prefs.reverse[langOf(item)] && knownMeaning.has(id)) kinds.push("prod");
     if (ctxWords.has(id) && knownMeaning.has(id) && ctxExamples(item).length) kinds.push("ctx");
+    // «🎧 Напиши, что слышишь»: course phrases, once their meaning is known.
+    if (ctxWords.has(id) && knownMeaning.has(id) && dictable(item)) kinds.push("dict");
     if (item.conj && pastSteps.has(id)) kinds.push(...conjKinds.filter((k) => item.conj![k.slice(5)]));
     return kinds.filter((k) => !existing.has(cardIdFor(id, k))).map((k) => ({ item, k }));
   });

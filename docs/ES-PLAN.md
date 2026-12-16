@@ -104,7 +104,7 @@ Owner's default behaviour stays as it is until the switch is turned on, so `lega
 | 8 | After the course: unpark, B1 path (old lessons, tuned FSRS) | ⏳ |
 
 **From the coverage review (to do with the steps above):**
-- Listening is missing: after E6, a «listen and type» card (numbers, phone numbers, the unit's phrases); read-aloud step per unit.
+- Listening: «🎧 Напиши, что слышишь» ✅ 2026-12-16 — review card `dict` for course phrases (≤ 8 words, no «…» templates) once their meaning is known; device voice, normal and 🐢 slow, checked like a cloze (`dictable` in core/ctx.ts, `DictReview.tsx`). Still to do: numbers / phone numbers, read-aloud step per unit.
 - Every lesson gets 1–2 sentence-building exercises from Russian (*Я из Литвы* → *Soy de Lituania*), not only one-word cloze.
 - Recycling: later units' exercises and texts reuse earlier words; a mixed check every 4 units; contrast drills (ser/estar,
   hay/está, perfecto/indefinido).

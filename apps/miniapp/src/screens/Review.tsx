@@ -5,6 +5,7 @@ import { Play } from "../Audio";
 import { ClozeReview } from "../features/Grammar";
 import { ConjReview } from "./ConjReview";
 import { CtxReview } from "./CtxReview";
+import { DictReview } from "./DictReview";
 import { ExampleLine, exampleIndex } from "../Examples";
 import { FixReview } from "./FixReview";
 import { FLAG } from "../flags";
@@ -68,6 +69,10 @@ export function Review({ initial, onDone }: { initial: QueueCard[]; onDone: () =
   if (card.kind === "cloze") {
     const position = `${index + 1} / ${cards.length}`;
     return <ClozeReview key={`${card.cardId}-${answered}`} card={card} position={position} progress={index / cards.length} onAnswer={(r) => void answer(r)} />;
+  }
+
+  if (card.kind === "dict") {
+    return <DictReview key={`${card.cardId}-${answered}`} card={card} position={`${index + 1} / ${cards.length}`} progress={index / cards.length} onAnswer={(r) => void answer(r)} />;
   }
 
   if (card.kind === "ctx") {
