@@ -43,7 +43,7 @@ units:
   - id: es-u03
     stage: A1
     title: "Числа, возраст, телефон"
-    lessons: [es-g-2007, es-g-2008]
+    lessons: [es-g-2008, es-g-2007]
     phrases: [es-p-6023]
     words: [es-w-6016, es-w-1153, es-w-1154, es-w-1155, es-w-1156, es-w-1157, es-w-1158, es-w-1159, es-w-1160, es-w-1161, es-w-1162, es-w-1163, es-w-1164, es-w-1601, es-w-1743, es-w-1165, es-w-6017, es-w-6018, es-w-6019, es-w-6020, es-w-1166, es-w-6021, es-w-0532, es-w-2305, es-w-0679, es-w-2306, es-w-2307, es-w-2308, es-w-2309, es-w-0315, es-w-0014, es-w-0033, es-w-0124, es-w-1143, es-w-0102, es-w-0081, es-w-0353, es-w-0321, es-w-0125, es-w-0129]
     can_do:

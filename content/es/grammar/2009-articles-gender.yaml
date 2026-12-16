@@ -19,7 +19,7 @@ explanation:
 
     *Tengo un perro. El perro se llama Max.* — У меня есть собака. Собаку зовут Макс.
 
-    **a + el = al**, **de + el = del**: *el padre del niño* — отец мальчика.
+    **a + el = al**, **de + el = del**: *Voy al centro.* — Я иду в центр. *el padre del niño* — отец мальчика.
 comparison:
   ru: |
     В русском артиклей нет, но смысл похож на английские *a / the*: **un** = *a*, **el** = *the*. Новое слово лучше учить сразу с артиклем: *la casa*, *el idioma* — так запоминается и род.
@@ -27,9 +27,9 @@ examples:
 - text: "Es un perro."
   translation: "Это собака."
   source: "tatoeba:2075065"
-- text: "Tengo un gato."
-  translation: "У меня есть кошка."
-  source: "tatoeba:4587632"
+- text: "Tengo un hermano."
+  translation: "У меня есть брат."
+  source: "tatoeba:508421"
 - text: "La familia es importante."
   translation: "Семья - это важно."
   source: "tatoeba:6538823"

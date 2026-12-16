@@ -44,7 +44,7 @@
   cefr: A1
   text: "ustedes"
   pos: pron
-  meaning: { ru: "вы (вежливо, несколько человек)" }
+  meaning: { ru: "вы (несколько человек; в Испании — вежливо, в Латинской Америке — всегда)" }
   note: { ru: "глагол как с ellos: ustedes son, ustedes hablan" }
   examples:
     - { text: "¿Y ustedes?", translation: "А вы?", source: "tatoeba:4621017" }
@@ -90,7 +90,7 @@
   text: "¿Qué tal?"
   pos: phrase
   meaning: { ru: "Как дела?" }
-  note: { ru: "ответ: Bien, gracias. ¿Y tú?" }
+  note: { ru: "ответ: Bien, gracias. ¿Y tú?; то же — ¿Cómo estás?" }
   examples:
     - { text: "¿Qué tal?", translation: "Как дела?", source: "tatoeba:436132" }
 - id: es-p-6011
@@ -126,7 +126,7 @@
   pos: noun
   gender: m
   meaning: { ru: "русский язык; русский (человек)" }
-  note: { ru: "рус(ская) женщина — rusa; языки и национальности пишутся с маленькой буквы" }
+  note: { ru: "русская (о женщине) — rusa; языки и национальности пишутся с маленькой буквы" }
   examples:
     - { text: "Hablo ruso.", translation: "Я говорю по-русски.", source: "tatoeba:3265698" }
 - id: es-w-6015
@@ -186,7 +186,7 @@
   text: "veintiuno"
   pos: num
   meaning: { ru: "двадцать один" }
-  note: { ru: "21–29 одним словом: veintidós, veintitrés…; перед существительным veintiún: veintiún años" }
+  note: { ru: "21–29 одним словом: veintidós, veintitrés…; перед существительным м. р. — veintiún (veintiún años), ж. р. — veintiuna (veintiuna personas)" }
   examples:
     - { text: "Siete veces tres es veintiuno.", translation: "Семью три — двадцать один.", source: "tatoeba:2061422" }
 - id: es-p-6022

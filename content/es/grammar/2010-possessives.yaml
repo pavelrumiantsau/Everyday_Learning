@@ -11,16 +11,16 @@ explanation:
     Притяжательные слова стоят **перед** существительным и согласуются с ним в числе:
     - **mi / mis** — мой, моя, мои: *mi hermano, mis padres*
     - **tu / tus** — твой: *tu casa, tus hijos* (без ударения! *tú* = ты)
-    - **su / sus** — его, её, ваш (usted), их: *su madre* = его / её / ваша / их мать
+    - **su / sus** — его, её, ваш (usted, ustedes), их: *su madre* = его / её / ваша / их мать
     - **nuestro / nuestra / nuestros / nuestras** — наш (согласуется и в роде): *nuestra casa, nuestros hijos*
-    - **vuestro / vuestra / vuestros / vuestras** — ваш (vosotros)
+    - **vuestro / vuestra / vuestros / vuestras** — ваш (vosotros; только в Испании)
 
     Артикль с ними не ставят: *mi madre*, а не *la mi madre*.
 
     *su* многозначно; если непонятно, чьё, говорят *de él, de ella, de usted*: *la casa de ella* — её дом.
 comparison:
   ru: |
-    В русском есть «свой», в испанском — нет: «Он любит свою маму» = *Quiere a su madre*. *su* работает и как «его», и как «свой».
+    В русском есть «свой», в испанском — нет: «Он любит свою маму» = *Quiere a su madre*. *su* работает и как «его», и как «свой». А «свой» для я / ты / мы — это *mi / tu / nuestro*: «Я люблю свою маму» = *Quiero a mi madre*, не *su madre*.
 examples:
 - text: "Es mi perro."
   translation: "Это моя собака."
@@ -31,9 +31,9 @@ examples:
 - text: "Mis padres se aman."
   translation: "Мои родители любят друг друга."
   source: "tatoeba:5027619"
-- text: "Su padre murió."
-  translation: "Её отец умер."
-  source: "tatoeba:1032754"
+- text: "Su padre es físico."
+  translation: "Его отец - физик."
+  source: "tatoeba:1242630"
 - text: "Nuestra casa es tu casa."
   translation: "Наш дом — твой дом."
   source: "tatoeba:1008480"
