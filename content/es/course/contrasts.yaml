@@ -1,0 +1,90 @@
+# «⚖️ Трудные пары»: contrast drills of the Spanish course «Испанский с нуля» (docs/ES-PLAN.md).
+# Format: packages/core/src/contrast.ts → Contrast. Each contrast unlocks with its unit of content/es/course/basics.yaml
+# and uses only words and grammar taught up to that unit. Spain Spanish.
+# Sentences, translations and explanations are written by hand with Claude Code (not from Tatoeba) and checked line by line;
+# exactly one option fits each sentence.
+- id: "es-c-01"
+  title: "Ser или estar?"
+  unit: "es-u05"
+  rule: "ser — кто или что это по сути: профессия, откуда, внешность, характер, цвет. estar — где находится и как себя чувствует (состояние). bien и mal — всегда с estar."
+  items:
+    - text: "Mi hermana ___ médica."
+      options: ["es", "está"]
+      answer: 0
+      translation: "Моя сестра врач."
+      why: "профессия → ser"
+    - text: "Pablo ___ en el hospital."
+      options: ["es", "está"]
+      answer: 1
+      translation: "Пабло в больнице."
+      why: "где находится → estar"
+    - text: "Mis abuelos ___ de Sevilla."
+      options: ["están", "son"]
+      answer: 1
+      translation: "Мои бабушка и дедушка из Севильи."
+      why: "откуда человек → ser"
+    - text: "Mi padre ___ muy bien."
+      options: ["está", "es"]
+      answer: 0
+      translation: "Мой отец чувствует себя очень хорошо."
+      why: "bien — всегда с estar"
+    - text: "La casa de mi tío ___ azul."
+      options: ["está", "es"]
+      answer: 1
+      translation: "Дом моего дяди синий."
+      why: "цвет предмета → ser"
+    - text: "Mi hermano ___ enfermo y no trabaja."
+      options: ["está", "es"]
+      answer: 0
+      translation: "Мой брат болеет и не работает."
+      why: "болеет сейчас — состояние → estar"
+    - text: "Yo ___ estudiante."
+      options: ["soy", "estoy"]
+      answer: 0
+      translation: "Я студент."
+      why: "кто я, занятие → ser"
+    - text: "Mis padres ___ en casa."
+      options: ["son", "están"]
+      answer: 1
+      translation: "Мои родители дома."
+      why: "где находятся → estar"
+    - text: "Ana ___ muy inteligente."
+      options: ["es", "está"]
+      answer: 0
+      translation: "Ана очень умная."
+      why: "черта характера → ser"
+    - text: "Mi madre ___ muy contenta."
+      options: ["es", "está"]
+      answer: 1
+      translation: "Моя мама очень довольна."
+      why: "как себя чувствует → estar"
+    - text: "Nosotros ___ lituanos."
+      options: ["estamos", "somos"]
+      answer: 1
+      translation: "Мы литовцы."
+      why: "национальность → ser"
+    - text: "Mi gato ___ en casa de mi abuela."
+      options: ["está", "es"]
+      answer: 0
+      translation: "Мой кот у бабушки."
+      why: "где находится → estar"
+    - text: "Mi profesor ___ alto y delgado."
+      options: ["está", "es"]
+      answer: 1
+      translation: "Мой преподаватель высокий и худой."
+      why: "внешность → ser"
+    - text: "¿___ ocupado? — Sí, un poco."
+      options: ["Estás", "Eres"]
+      answer: 0
+      translation: "Ты занят? — Да, немного."
+      why: "занят сейчас — состояние → estar"
+    - text: "¿___ de aquí?"
+      options: ["Estás", "Eres"]
+      answer: 1
+      translation: "Ты отсюда?"
+      why: "откуда человек → ser"
+    - text: "Mi amiga ___ mal."
+      options: ["está", "es"]
+      answer: 0
+      translation: "Моей подруге плохо."
+      why: "mal — всегда с estar"
