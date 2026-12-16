@@ -7,11 +7,12 @@
 // Parking (learner's decision, ES-PLAN §2): while on, Spanish cards outside the units reached so far get due = ES_PARKED
 // (FSRS JSON untouched, «отложено» in «Мои слова»). When their unit is reached they come back due now — a check of a word
 // met before the course. Switching off puts every parked card back to its FSRS due date.
-import { courseLang, reachedUnits, unitContentIds, unitProgress, type Course, type CourseLang, type UnitState } from "@el/core";
+import { courseLang, localClock, reachedUnits, unitContentIds, unitProgress, type Course, type CourseLang, type UnitState } from "@el/core";
 import { COURSE, ES_COURSE } from "./content";
 import type { Db } from "./db";
 import { examsPassed } from "./features/exams";
 import { getPrefs, updatePrefs } from "./prefs";
+import { timezone } from "./profile";
 
 const KEY = "es_course";
 /** Start of the owner's course: 2026-12-17 00:00 in Vilnius. */
@@ -137,6 +138,31 @@ export async function esRuleLessonIds(db: Db, d1: D1Database): Promise<Set<strin
 
 /** Spanish course content: words, phrases and lessons (their cloze cards). Mistake cards and own words are never parked. */
 const PARKABLE = "(item_id LIKE 'es-w-%' OR item_id LIKE 'es-p-%' OR item_id LIKE 'es-g-%')";
+
+/** «Уже знаю» / placement words checked per day (docs/ES-PLAN.md P5). */
+export const SPOT_CHECKS = 3;
+const SPOT_KEY = "es_spot_check_day";
+/** A meaning card whose only answer was «Уже знаю» / placement «знаю» (Easy on a new card): in Review after one answer. */
+export const SKIPPED_SQL = "card_id LIKE '%:recog' AND json_extract(fsrs, '$.state') = 2 AND json_extract(fsrs, '$.reps') = 1";
+
+/**
+ * Spot-check of known words (ES-PLAN P5): once a local day (the first time there is one to check), while the course is on, up to SPOT_CHECKS Spanish words the
+ * learner skipped as known (and not parked) are made due now, so they come in «Повторить» marked «🎯 Проверка». FSRS JSON
+ * is untouched: a "Помню" is an ordinary early review; a miss is Again, and the word is learned like any other.
+ */
+export async function spotCheckKnown(db: Db, d1: D1Database, now = Date.now()): Promise<void> {
+  if (!onEsBasics()) return;
+  const { day } = localClock(new Date(now), timezone());
+  if ((await db.getSetting<string>(SPOT_KEY)) === day) return;
+  const picked = await d1
+    .prepare(
+      `UPDATE card_state SET due = ? WHERE card_id IN (SELECT card_id FROM card_state WHERE lang = 'es' AND ${SKIPPED_SQL}
+       AND due > ? AND due < ? ORDER BY RANDOM() LIMIT ?)`,
+    )
+    .bind(now, now, ES_PARKED, SPOT_CHECKS)
+    .run();
+  if (picked.meta.changes > 0) await db.setSetting(SPOT_KEY, day).run();
+}
 
 /**
  * Brings card due dates in line with the switch: on → cards outside the reached units parked, cards of reached units that

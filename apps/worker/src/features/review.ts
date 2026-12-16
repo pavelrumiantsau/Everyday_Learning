@@ -4,7 +4,7 @@ import { Hono } from "hono";
 import { ITEM_BY_ID } from "../content";
 import { ensureCards } from "../daily";
 import { Db, type CardRow } from "../db";
-import { onEsBasics, syncEsParking } from "../es-course";
+import { onEsBasics, spotCheckKnown, syncEsParking } from "../es-course";
 import type { Feature } from "../feature";
 import { grammarQueueCard } from "./grammar";
 import { ensureMistakeCards, mistakeQueueCards } from "./mistakes";
@@ -18,6 +18,7 @@ api.get("/session", async (c) => {
   const now = new Date();
   const { day } = localClock(now, timezone());
   await syncEsParking(db, c.env.DB);
+  await spotCheckKnown(db, c.env.DB);
   const [today, due, learning, known] = await Promise.all([db.getDay(day), db.countDue(now.getTime()), db.countLearning(), db.countCards()]);
   const p = currentProfile();
   // langs: the languages this learner studies (all three in the original plan); needsSetup: a copy before the wizard.
@@ -34,6 +35,7 @@ api.get("/queue", async (c) => {
   await ensureCards(db);
   await ensureMistakeCards(db, c.env.DB);
   await syncEsParking(db, c.env.DB); // after ensureCards: new reverse cards of parked words are parked too
+  await spotCheckKnown(db, c.env.DB);
   const rows = await db.dueCards(Date.now(), limit);
   return c.json({ cards: await queueCards(c.env.DB, rows) });
 });
@@ -60,10 +62,17 @@ export async function queueCards(d1: D1Database, rows: CardRow[]): Promise<objec
     if (own) return [{ cardId: r.card_id, kind: r.card_id.slice(r.card_id.lastIndexOf(":") + 1), lang: r.item_id.slice(2, 4), item: own }];
     const item = ITEM_BY_ID.get(r.item_id);
     const kind = r.card_id.slice(r.card_id.lastIndexOf(":") + 1);
-    if (item) return [{ cardId: r.card_id, kind, lang: langOf(item), item }];
+    // check: a Spanish word skipped as known, here as a spot-check (ES-PLAN P5); the Mini App marks it «🎯 Проверка».
+    if (item) return [{ cardId: r.card_id, kind, lang: langOf(item), item, ...(spotCheck(r) && { check: true }) }];
     const cloze = grammarQueueCard(r.card_id); // grammar exercise card (lt-g-0001:cloze1)
     return cloze ? [cloze] : []; // skip items removed from content
   });
+}
+
+function spotCheck(r: CardRow): boolean {
+  if (!onEsBasics() || !r.item_id.startsWith("es-") || !r.card_id.endsWith(":recog")) return false;
+  const f = JSON.parse(r.fsrs) as { state?: number; reps?: number };
+  return f.state === 2 && f.reps === 1;
 }
 
 type ReviewIn = { id: string; cardId: string; rating: 1 | 2 | 3 | 4; reviewedAt: number };

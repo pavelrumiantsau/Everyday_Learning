@@ -47,6 +47,15 @@ export default async function (t: Smoke) {
   check(more.items.every((i) => learn.cards.some((c) => c.cardId === `${i.id}:recog`)), "the new course words are in «Учить новые слова»");
   check(!learn.cards.some((c) => c.cardId.startsWith("es-") && !courseIds.has(c.cardId.split(":")[0]!)), "«Учить новые слова» has no parked Spanish word");
 
+  // Spot-check (ES-PLAN P5): a word skipped with «Уже знаю» comes back in «Повторить» the same day, marked as a check.
+  const skipped = more.items[0]!.id;
+  await post("/reviews", { reviews: [{ id: `smoke-known-${Date.now()}`, cardId: `${skipped}:recog`, rating: 4, reviewedAt: Date.now() }] });
+  const spot = (await get<{ cards: { cardId: string; check?: boolean }[] }>("/queue?limit=200")).cards.find((c) => c.cardId === `${skipped}:recog`);
+  check(spot?.check === true, `«Уже знаю» word ${skipped} → spot-check in «Повторить» (${spot ? "check: " + spot.check : "not in the queue"})`);
+  await post("/reviews", { reviews: [{ id: `smoke-known-ok-${Date.now()}`, cardId: `${skipped}:recog`, rating: 3, reviewedAt: Date.now() }] });
+  const again = (await get<{ cards: { cardId: string }[] }>("/queue?limit=200")).cards.some((c) => c.cardId === `${skipped}:recog`);
+  check(!again, "after «Помню» the spot-checked word leaves the queue, and no second check comes the same day");
+
   // Rules keep pace with the units: the next Spanish rule is a lesson of a reached unit, never an old (English) one.
   const reachedLessons = new Set<string>();
   for (const u of course.units) {

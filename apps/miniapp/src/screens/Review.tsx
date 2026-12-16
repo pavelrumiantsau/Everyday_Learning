@@ -97,6 +97,7 @@ export function Review({ initial, onDone }: { initial: QueueCard[]; onDone: () =
       <p className="hint small top-line">
         <span>
           {FLAG[card.lang]} {index + 1} / {cards.length}
+          {"check" in card && card.check && " · 🎯 Проверка: ты отметил это слово как знакомое"}
         </span>
         {revealed && <ReportButton key={card.cardId} itemId={item.id} cardId={card.cardId} />}
       </p>
