@@ -443,3 +443,38 @@ es-w-0303: { meaning: "короткий", note: "о росте человека 
 es-w-0040: { meaning: "лучше; лучший", note: "от bueno и bien: mejor que — лучше, чем; el mejor, la mejor — самый лучший. Не «más bueno»" }
 es-w-1302: { meaning: "хуже; худший", note: "от malo и mal: peor que — хуже, чем; el peor, la peor — самый плохой" }
 es-w-1167: { meaning: "тысяча", note: "без un: mil euros. dos mil, tres mil — mil не меняется. 1500 — mil quinientos" }
+
+# --- es-u12 Погода, месяцы, даты ---
+es-w-0136: { meaning: "холод; холодный", note: "о погоде — hace frío (холодно); мне холодно — tengo frío; о предмете — estar frío: el agua está fría. Очень холодно — hace mucho frío (не muy)" }
+es-w-0196: { meaning: "жара, тепло", note: "мужской род: el calor. hace calor — жарко (о погоде); мне жарко — tengo calor. Очень жарко — hace mucho calor" }
+es-w-0229: { meaning: "солнце", note: "hace sol — солнечно" }
+es-w-0219: { meaning: "ветер", note: "hace viento — ветрено" }
+es-w-0402: { meaning: "прохладный; свежий", note: "hace fresco — прохладно; pan fresco — свежий хлеб" }
+es-w-0230: { meaning: "дождь", note: "это существительное; «идёт дождь» — llueve (llover)" }
+es-w-1325: { meaning: "идти (о дожде)", note: "o → ue, только в 3-м лице: llueve — идёт дождь; llueve mucho — часто идут дожди" }
+es-w-0355: { meaning: "снег", note: "«идёт снег» — nieva (nevar)" }
+es-w-1326: { meaning: "идти (о снеге)", note: "e → ie, только в 3-м лице: nieva — идёт снег" }
+es-w-0689: { meaning: "облако, туча", note: "женский род: la nube" }
+es-w-2259: { meaning: "облачный, пасмурный", note: "está nublado — облачно, пасмурно (с estar, не с hace)" }
+es-w-0953: { meaning: "туман", note: "hay niebla — туман (с hay, не с hace)" }
+es-w-2150: { meaning: "небо", note: "el cielo está nublado — небо затянуто облаками" }
+es-w-1294: "температура"
+es-w-1698: { meaning: "зонт", note: "мужской род, во мн. ч. то же: el paraguas, los paraguas" }
+es-w-0483: { meaning: "весна", note: "en primavera — весной" }
+es-w-0189: { meaning: "лето", note: "мужской род: el verano; en verano — летом" }
+es-w-0827: { meaning: "осень", note: "мужской род: el otoño; en otoño — осенью" }
+es-w-0382: { meaning: "зима", note: "мужской род: el invierno; en invierno — зимой" }
+es-w-0857: { meaning: "январь", note: "месяцы пишутся с маленькой буквы и мужского рода; в январе — en enero" }
+es-w-0859: "февраль"
+es-w-0800: "март"
+es-w-0801: "апрель"
+es-w-1249: "май"
+es-w-0738: "июнь"
+es-w-0494: "июль"
+es-w-0799: "август"
+es-w-0723: "сентябрь"
+es-w-0760: "октябрь"
+es-w-0802: "ноябрь"
+es-w-0803: "декабрь"
+es-w-1248: { meaning: "месяц", note: "мн. ч. meses; cada mes — каждый месяц" }
+es-w-0356: { meaning: "дата, число", note: "¿Cuál es la fecha de hoy? — Какое сегодня число? «Свидание» — не fecha, а una cita" }

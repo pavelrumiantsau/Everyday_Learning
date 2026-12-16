@@ -1692,3 +1692,119 @@ es-w-6406:  # quinientos
 es-w-1167:  # mil
   - { text: "Tiene dos mil libros.", translation: "У неё две тысячи книг.", source: "tatoeba:11245996" }
   - { text: "Feliz dos mil trece.", translation: "Счастливого 2013 года!", source: "tatoeba:2082411" }
+es-p-6440:  # ¿Qué tiempo hace?
+  - { text: "¿Qué tiempo hace en Nueva York?", translation: "Какая погода в Нью-Йорке?", source: "tatoeba:357536" }
+es-p-6441:  # Hace buen tiempo.
+  - { text: "Hoy hace buen tiempo.", translation: "Сегодня хорошая погода.", source: "tatoeba:13920275" }
+  - { text: "¿Hace buen tiempo?", translation: "Погода хорошая?", source: "tatoeba:2096343" }
+es-p-6442:  # Hace mal tiempo.
+  - { text: "Hoy hace mal tiempo.", translation: "Сегодня плохая погода.", source: "tatoeba:2403340" }
+  - { text: "Hace mal tiempo. Hace frío y llueve.", translation: "Погода плохая. Холодно и идёт дождь.", source: "tatoeba:463089" }
+es-p-6443:  # ¿Qué día es hoy?
+  - { text: "¿Sabes qué día es hoy?", translation: "Ты знаешь, какой сегодня день?", source: "tatoeba:1987433" }
+es-w-0136:  # frío
+  - { text: "El café está frío.", translation: "Кофе холодный.", source: "tatoeba:462655" }
+  - { text: "¡Qué frío que hace!", translation: "Как же холодно!", source: "tatoeba:7276472" }
+es-w-0196:  # calor
+  - { text: "Va a hacer calor.", translation: "Будет жарко.", source: "tatoeba:12021830" }
+  - { text: "Hace calor hoy, ¿no?", translation: "Жарко сегодня, правда?", source: "tatoeba:817004" }
+  - { text: "¿Tú no tienes calor?", translation: "Тебе не жарко?", source: "tatoeba:4487590" }
+es-w-0229:  # sol
+  - { text: "El sol es rojo.", translation: "Солнце красное.", source: "tatoeba:1185872" }
+es-w-0219:  # viento
+  - { text: "No hay viento hoy.", translation: "Сегодня нет ветра.", source: "tatoeba:5074306" }
+  - { text: "Hoy no hace viento.", translation: "Сегодня безветренно.", source: "tatoeba:1201879" }
+es-w-0402:  # fresco
+  - { text: "El pan está fresco.", translation: "Хлеб свежий.", source: "tatoeba:2429745" }
+  - { text: "Hoy hace más fresco.", translation: "Сегодня прохладнее.", source: "tatoeba:7114877" }
+es-w-0230:  # lluvia
+  - { text: "Otra vez lluvia.", translation: "Опять дождь.", source: "tatoeba:4477328" }
+  - { text: "Mi hijo juega bajo la lluvia.", translation: "Мой сын играет под дождём.", source: "tatoeba:1502962" }
+es-w-1325:  # llover
+  - { text: "Hoy va a llover.", translation: "Сегодня будет дождь.", source: "tatoeba:10651318" }
+  - { text: "Mañana va a llover.", translation: "Завтра будет дождь.", source: "tatoeba:709227" }
+es-w-0355:  # nieve
+  - { text: "La nieve no para.", translation: "Снег не перестаёт идти.", source: "tatoeba:6674845" }
+es-w-1326:  # nevar
+  - { text: "No para de nevar.", translation: "Снег не прекращается.", source: "tatoeba:6672140" }
+  - { text: "Va a nevar.", translation: "Будет снег.", source: "tatoeba:723311" }
+  - { text: "¿Va a nevar hoy por la noche?", translation: "Сегодня ночью будет снег?", source: "tatoeba:864356" }
+es-w-0689:  # nube
+  - { text: "La nube es gris.", translation: "Облако серое.", source: "tatoeba:3326077" }
+  - { text: "No había una nube en el cielo.", translation: "На небе не было ни облачка.", source: "tatoeba:1604986" }
+es-w-2259:  # nublado
+  - { text: "Es un día nublado.", translation: "День облачный.", source: "tatoeba:747665" }
+  - { text: "Está nublado.", translation: "Облачно.", source: "tatoeba:1306029" }
+  - { text: "Hoy está más nublado que ayer.", translation: "Сегодня более облачно, чем вчера.", source: "tatoeba:1086929" }
+es-w-0953:  # niebla
+  - { text: "La niebla no levanta.", translation: "Туман не поднимается.", source: "tatoeba:6711446" }
+  - { text: "A esta hora ya no hay niebla.", translation: "В это время уже нет тумана.", source: "tatoeba:6692059" }
+  - { text: "Se mantiene la niebla.", translation: "Туман стоит.", source: "tatoeba:6711445" }
+es-w-2150:  # cielo
+  - { text: "El cielo es azul.", translation: "Небо синее.", source: "tatoeba:539388" }
+  - { text: "¿Ves el cielo?", translation: "Видишь небо?", source: "tatoeba:6028349" }
+es-w-1294:  # temperatura
+  - { text: "¿Cuál es la temperatura?", translation: "Какая температура?", source: "tatoeba:8016918" }
+  - { text: "Su temperatura es normal.", translation: "У неё нормальная температура.", source: "tatoeba:1446456" }
+es-w-1698:  # paraguas
+  - { text: "Ese es mi paraguas.", translation: "Это мой зонт.", source: "tatoeba:2295361" }
+  - { text: "Este es mi paraguas.", translation: "Это мой зонтик.", source: "tatoeba:2269720" }
+  - { text: "¿Dónde está mi paraguas?", translation: "Где мой зонт?", source: "tatoeba:1496007" }
+es-w-0483:  # primavera
+  - { text: "La primavera termina hoy.", translation: "Сегодня кончается весна.", source: "tatoeba:13965509" }
+  - { text: "¿Cuándo empieza la primavera?", translation: "Когда наступает весна?", source: "tatoeba:4725520" }
+es-w-0189:  # verano
+  - { text: "Ya es verano ahora.", translation: "Сейчас уже лето.", source: "tatoeba:1718395" }
+  - { text: "Ya estamos en verano.", translation: "Уже лето.", source: "tatoeba:1201255" }
+  - { text: "Es verano, no invierno.", translation: "Сейчас лето, а не зима.", source: "tatoeba:3096182" }
+es-w-0827:  # otoño
+  - { text: "El otoño termina hoy.", translation: "Сегодня кончается осень.", source: "tatoeba:13965519" }
+  - { text: "Es otoño otra vez.", translation: "Снова осень.", source: "tatoeba:2744190" }
+es-w-0382:  # invierno
+  - { text: "En invierno hace frío.", translation: "Зимой холодно.", source: "tatoeba:8323879" }
+  - { text: "Ya estamos en invierno.", translation: "Уже зима.", source: "tatoeba:7359669" }
+  - { text: "El invierno termina hoy.", translation: "Сегодня кончается зима.", source: "tatoeba:13965504" }
+es-w-0857:  # enero
+  - { text: "Tenemos nieve en enero.", translation: "У нас в январе снег.", source: "tatoeba:2998489" }
+  - { text: "Ya es enero.", translation: "Сейчас январь.", source: "tatoeba:12883938" }
+es-w-0859:  # febrero
+  - { text: "Ya es febrero.", translation: "Сейчас февраль.", source: "tatoeba:12883944" }
+  - { text: "El mes de febrero termina hoy.", translation: "Сегодня кончается февраль.", source: "tatoeba:13965205" }
+es-w-0800:  # marzo
+  - { text: "Ya es marzo.", translation: "Сейчас март.", source: "tatoeba:12883945" }
+  - { text: "Hoy es cinco de marzo.", translation: "Сегодня пятое марта.", source: "tatoeba:656171" }
+es-w-0801:  # abril
+  - { text: "Ya es abril.", translation: "Сейчас апрель.", source: "tatoeba:12883950" }
+  - { text: "El mes de abril termina hoy.", translation: "Сегодня кончается апрель.", source: "tatoeba:13965225" }
+es-w-1249:  # mayo
+  - { text: "Ya es mayo.", translation: "Сейчас май.", source: "tatoeba:12883954" }
+  - { text: "El mes de mayo termina hoy.", translation: "Сегодня кончается май.", source: "tatoeba:13965243" }
+es-w-0738:  # junio
+  - { text: "Ya es junio.", translation: "Сейчас июнь.", source: "tatoeba:12883958" }
+  - { text: "El mes de junio termina hoy.", translation: "Сегодня кончается июнь.", source: "tatoeba:13958944" }
+es-w-0494:  # julio
+  - { text: "Ahora es julio.", translation: "Сейчас июль.", source: "tatoeba:10191148" }
+  - { text: "Mi cumpleaños es en julio.", translation: "Мой день рождения в июле.", source: "tatoeba:1464248" }
+  - { text: "El mes de julio termina hoy.", translation: "Сегодня кончается июль.", source: "tatoeba:13965253" }
+es-w-0799:  # agosto
+  - { text: "Ya es agosto.", translation: "Сейчас август.", source: "tatoeba:10132889" }
+  - { text: "En agosto no hay clases.", translation: "В августе нет уроков.", source: "tatoeba:336522" }
+es-w-0723:  # septiembre
+  - { text: "Ya es septiembre.", translation: "Сейчас сентябрь.", source: "tatoeba:12883978" }
+  - { text: "El otoño empieza en septiembre.", translation: "Осень начинается в сентябре.", source: "tatoeba:9736897" }
+es-w-0760:  # octubre
+  - { text: "Ya es octubre.", translation: "Сейчас октябрь.", source: "tatoeba:12883981" }
+  - { text: "Hoy es once de octubre.", translation: "Сегодня одиннадцатое октября.", source: "tatoeba:1529510" }
+es-w-0802:  # noviembre
+  - { text: "Ya es noviembre.", translation: "Сейчас ноябрь.", source: "tatoeba:12883983" }
+  - { text: "Mi cumpleaños es en noviembre.", translation: "У меня день рождения в ноябре.", source: "tatoeba:856907" }
+es-w-0803:  # diciembre
+  - { text: "Ya es diciembre.", translation: "Сейчас декабрь.", source: "tatoeba:12883927" }
+  - { text: "El mes de diciembre termina hoy.", translation: "Сегодня кончается декабрь.", source: "tatoeba:13965369" }
+es-w-1248:  # mes
+  - { text: "Vuelve en un mes.", translation: "Возвращайся через месяц.", source: "tatoeba:3187546" }
+  - { text: "¿Cuánto te pagan por mes?", translation: "Сколько тебе платят в месяц?", source: "tatoeba:12930913" }
+es-w-0356:  # fecha
+  - { text: "¿Cuál es la fecha de hoy?", translation: "Какое сегодня число?", source: "tatoeba:332137" }
+  - { text: "¿Sabes por qué es importante esta fecha?", translation: "Ты знаешь, почему эта дата важна?", source: "tatoeba:962856" }
+  - { text: "Me equivoqué de fecha.", translation: "Я перепутал дату.", source: "tatoeba:10188681" }

@@ -1,0 +1,88 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2026"
+cefr: "A1"
+order: 2026
+title: "Месяцы, даты и годы"
+explanation:
+  ru: |
+    **Месяцы**: *enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre* —
+    с маленькой буквы, мужского рода. «В январе» — **en**: *en enero*.
+
+    **Дата** — **el** + число + **de** + месяц: *el cinco de mayo* — пятое мая, пятого мая.
+    - число — обычное, не порядковое: *el veintidós de marzo* (дословно «двадцать два марта»)
+    - первое число — *el uno de enero* (так обычно в Испании) или *el primero de enero*
+    - предлог «в» не нужен: *Mi cumpleaños es el 22 de marzo.* — У меня день рождения 22 марта.
+    - полная дата: *el 5 de mayo de 2024*
+
+    **Какой сегодня день?**
+    - *¿Qué día es hoy?* — *Hoy es lunes.* / *Hoy es el cinco de mayo.* (*el* после *hoy es* часто опускают: *Hoy es cinco de mayo.*)
+    - *¿A qué fecha estamos?* — *Estamos **a** cinco de mayo.* (здесь без *el*)
+
+    **Годы** читаются как обычное число:
+    - 1990 — *mil novecientos noventa*
+    - 2024 — *dos mil veinticuatro*
+    - «в 1990 году» — *en 1990* или *en el año 1990*
+comparison:
+  ru: |
+    По-русски «пятого мая», «в девяностом году» — порядковые числа. В испанском — обычные: *el cinco de mayo*, *en mil novecientos noventa*. Только для первого числа можно сказать и *el primero*.
+examples:
+- text: "Hoy es lunes, nueve de octubre."
+  translation: "Сегодня понедельник, девятое октября."
+  source: "tatoeba:6373339"
+- text: "Su cumpleaños es el cinco de mayo."
+  translation: "У него день рождения 5 мая."
+  source: "tatoeba:861684"
+- text: "Estamos a 28 de mayo."
+  translation: "Сегодня у нас 28 мая."
+  source: "tatoeba:456246"
+- text: "Nieva en enero."
+  translation: "В январе идёт снег."
+  source: "tatoeba:950964"
+- text: "Nací en mil novecientos setenta y siete."
+  translation: "Я родился в тысяча девятьсот семьдесят седьмом."
+  source: "tatoeba:1834212"
+exercises:
+- type: "cloze"
+  text: "Mi cumpleaños es el cinco ___ mayo."
+  answer: "de"
+  hint: "предлог"
+  translation: "Мой день рождения пятого мая."
+- type: "cloze"
+  text: "La fiesta es ___ veinte de abril."
+  answer: "el"
+  hint: "артикль"
+  translation: "Вечеринка двадцатого апреля."
+- type: "cloze"
+  text: "Estamos ___ diez de octubre."
+  answer: "a"
+  hint: "предлог"
+  translation: "Сегодня десятое октября."
+- type: "cloze"
+  text: "Hoy es el ___ de enero."
+  answer: "uno"
+  also: ["primero"]
+  hint: "1"
+  translation: "Сегодня первое января."
+- type: "cloze"
+  text: "Nieva mucho ___ enero."
+  answer: "en"
+  hint: "предлог"
+  translation: "В январе часто идёт снег."
+- type: "cloze"
+  text: "1990 — mil ___ noventa."
+  answer: "novecientos"
+  hint: "900"
+  translation: "1990 — тысяча девятьсот девяносто."
+- type: "cloze"
+  text: "2024 — dos ___ veinticuatro."
+  answer: "mil"
+  hint: "1000"
+  translation: "2024 — две тысячи двадцать четыре."
+- type: "cloze"
+  text: "El año tiene doce ___."
+  answer: "meses"
+  hint: "mes"
+  translation: "В году двенадцать месяцев."

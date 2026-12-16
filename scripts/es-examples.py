@@ -32,7 +32,7 @@ FUNCTION_WORDS = set(
 )
 # Course ids whose picks were all rejected by hand: the script must not add them again (keep this list when reviewing).
 REJECTED = set(
-    "es-p-6104 es-w-2348 es-p-6106 es-p-6201 es-p-6205 es-p-6208 es-p-6209 es-p-6304 es-p-6314 es-p-6411 es-w-2247 es-w-6402".split()
+    "es-p-6104 es-w-2348 es-p-6106 es-p-6201 es-p-6205 es-p-6208 es-p-6209 es-p-6304 es-p-6314 es-p-6411 es-w-2247 es-w-6402 es-w-6430".split()
 )
 TOKEN = re.compile(r"[\wáéíóúüñ]+", re.I)
 

@@ -176,3 +176,74 @@
   examples:
     - { text: "Sólo estoy mirando, gracias.", translation: "Я просто смотрю, спасибо.", source: "tatoeba:726497" }
     - { text: "No, gracias. Sólo estoy mirando.", translation: "Нет, спасибо, я просто смотрю.", source: "tatoeba:561856" }
+
+# --- es-u12 Погода, месяцы, даты ---
+- id: es-w-6430
+  type: word
+  cefr: A1
+  text: "grado"
+  pos: noun
+  gender: m
+  meaning: { ru: "градус" }
+  note: { ru: "¿Cuántos grados hace? — Сколько градусов? Hace veinte grados. Ниже нуля — bajo cero" }
+  examples:
+    - { text: "¿Cuántos grados hace hoy?", translation: "Сколько сегодня градусов?", source: "tatoeba:1710871" }
+    - { text: "Hay diez grados bajo cero.", translation: "Сейчас десять градусов ниже нуля.", source: "tatoeba:1449666" }
+- id: es-p-6440
+  type: phrase
+  cefr: A1
+  text: "¿Qué tiempo hace?"
+  pos: phrase
+  meaning: { ru: "Какая погода?" }
+  note: { ru: "дословно «какое время делает»: о погоде — hacer. Ответ: Hace frío. Hace sol. Llueve." }
+  examples:
+    - { text: "¿Qué tiempo hace hoy?", translation: "Какая сегодня погода?", source: "tatoeba:687357" }
+    - { text: "¿Qué tiempo hace en tu país ahora?", translation: "Какая сейчас погода в твоей стране?", source: "tatoeba:687483" }
+- id: es-p-6441
+  type: phrase
+  cefr: A1
+  text: "Hace buen tiempo."
+  pos: phrase
+  meaning: { ru: "Хорошая погода." }
+  note: { ru: "buen — bueno перед существительным м. р.; плохая погода — Hace mal tiempo." }
+  examples:
+    - { text: "Hace buen tiempo.", translation: "Погода хорошая.", source: "tatoeba:1215730" }
+- id: es-p-6442
+  type: phrase
+  cefr: A1
+  text: "Hace mal tiempo."
+  pos: phrase
+  meaning: { ru: "Плохая погода." }
+  note: { ru: "mal — malo перед существительным м. р." }
+  examples:
+    - { text: "Hace mal tiempo.", translation: "Погода плохая.", source: "tatoeba:456104" }
+- id: es-p-6443
+  type: phrase
+  cefr: A1
+  text: "¿Qué día es hoy?"
+  pos: phrase
+  meaning: { ru: "Какой сегодня день?" }
+  note: { ru: "ответ — день недели или дата: Hoy es lunes. Hoy es el cinco de mayo." }
+  examples:
+    - { text: "\"¿Qué día es hoy?\" \"Miércoles\".", translation: "\"Какой сегодня день?\" - \"Среда\".", source: "tatoeba:4633281" }
+    - { text: "Hoy es el cinco de marzo.", translation: "Сегодня пятое марта.", source: "tatoeba:1684374" }
+- id: es-p-6444
+  type: phrase
+  cefr: A1
+  text: "¿A qué fecha estamos?"
+  pos: phrase
+  meaning: { ru: "Какое сегодня число?" }
+  note: { ru: "ответ: Estamos a 28 de mayo (без el). То же — ¿Cuál es la fecha de hoy?" }
+  examples:
+    - { text: "Estamos a 28 de mayo.", translation: "Сегодня у нас 28 мая.", source: "tatoeba:456246" }
+    - { text: "¿Cuál es la fecha de hoy?", translation: "Какое сегодня число?", source: "tatoeba:332137" }
+- id: es-p-6445
+  type: phrase
+  cefr: A1
+  text: "¿Cuándo es tu cumpleaños?"
+  pos: phrase
+  meaning: { ru: "Когда у тебя день рождения?" }
+  note: { ru: "ответ: Mi cumpleaños es el 22 de marzo. — У меня день рождения 22 марта (без предлога, с el)" }
+  examples:
+    - { text: "¿Cuándo es tu cumpleaños?", translation: "Когда твой день рождения?", source: "tatoeba:476055" }
+    - { text: "Mi cumpleaños es el 22 de marzo.", translation: "У меня день рождения двадцать второго марта.", source: "tatoeba:1534391" }

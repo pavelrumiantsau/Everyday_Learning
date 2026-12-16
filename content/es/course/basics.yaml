@@ -125,7 +125,15 @@ units:
       - "Спрашиваю цену и размер; числа до 1000"
       - "Использую este / ese и lo, la: ¿Lo tiene en azul? Me lo llevo."
       - "Сравниваю: más barato que, mejor, peor"
-  - { id: es-u12, stage: A1, title: "Погода, месяцы, даты", can_do: ["Говорю о погоде: hace frío, llueve, está nublado", "Называю месяцы, даты и годы: mil novecientos noventa"] }
+  - id: es-u12
+    stage: A1
+    title: "Погода, месяцы, даты"
+    lessons: [es-g-2025, es-g-2026]
+    phrases: [es-p-6440, es-p-6441, es-p-6442, es-p-6443, es-p-6444, es-p-6445]
+    words: [es-w-0136, es-w-0196, es-w-0229, es-w-0219, es-w-0402, es-w-0230, es-w-1325, es-w-0355, es-w-1326, es-w-0689, es-w-2259, es-w-0953, es-w-2150, es-w-1294, es-w-6430, es-w-1698, es-w-0483, es-w-0189, es-w-0827, es-w-0382, es-w-0857, es-w-0859, es-w-0800, es-w-0801, es-w-1249, es-w-0738, es-w-0494, es-w-0799, es-w-0723, es-w-0760, es-w-0802, es-w-0803, es-w-1248, es-w-0356]
+    can_do:
+      - "Говорю о погоде: hace frío, llueve, está nublado"
+      - "Называю месяцы, даты и годы: mil novecientos noventa"
 
   # --- A2 ---
   - { id: es-u13, stage: A2, title: "Планы и приглашения", can_do: ["Говорю о планах: voy a + инфинитив", "Приглашаю, соглашаюсь и вежливо отказываюсь: ¿Quieres…? ¿Te apetece…? Lo siento, no puedo"] }
