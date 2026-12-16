@@ -173,3 +173,88 @@
       answer: 0
       translation: "На балконе два стула и стол."
       why: "что есть (число, una) → hay"
+- id: "es-c-03"
+  title: "Hablo или estoy hablando?"
+  unit: "es-u14"
+  rule: "Обычное настоящее (trabajo) — что бывает обычно, всегда, вообще. estar + герундий (estoy trabajando) — что происходит прямо сейчас. Подсказки: ahora, ahora mismo, en este momento → estoy trabajando; siempre, normalmente, todos los días, los lunes → trabajo."
+  items:
+    - text: "Normalmente ___ a las ocho."
+      options: ["desayuno", "estoy desayunando"]
+      answer: 0
+      translation: "Обычно я завтракаю в восемь."
+      why: "normalmente — обычно → настоящее"
+    - text: "En este momento mi jefe ___ con un cliente."
+      options: ["habla", "está hablando"]
+      answer: 1
+      translation: "Сейчас мой начальник разговаривает с клиентом."
+      why: "en este momento — прямо сейчас → estar + герундий"
+    - text: "Los lunes ___ a mi madre."
+      options: ["estoy llamando", "llamo"]
+      answer: 1
+      translation: "По понедельникам я звоню маме."
+      why: "los lunes — каждый понедельник, привычка → настоящее"
+    - text: "Ahora mismo los niños ___ la televisión."
+      options: ["están viendo", "ven"]
+      answer: 0
+      translation: "Дети сейчас смотрят телевизор."
+      why: "ahora mismo — прямо сейчас → estar + герундий"
+    - text: "Siempre ___ café por la mañana."
+      options: ["estoy tomando", "tomo"]
+      answer: 1
+      translation: "Я всегда пью кофе утром."
+      why: "siempre — привычка → настоящее"
+    - text: "No puedo salir ahora: ___ los deberes."
+      options: ["estoy haciendo", "hago"]
+      answer: 0
+      translation: "Я не могу сейчас выйти: я делаю уроки."
+      why: "занят этим в эту минуту → estar + герундий"
+    - text: "Mi madre ___ la comida todos los días."
+      options: ["prepara", "está preparando"]
+      answer: 0
+      translation: "Моя мама каждый день готовит обед."
+      why: "todos los días — каждый день → настоящее"
+    - text: "En este momento Pablo ___ música en su habitación."
+      options: ["escucha", "está escuchando"]
+      answer: 1
+      translation: "Сейчас Пабло слушает музыку у себя в комнате."
+      why: "en este momento — прямо сейчас → estar + герундий"
+    - text: "A veces ___ en casa los viernes."
+      options: ["trabajo", "estoy trabajando"]
+      answer: 0
+      translation: "Иногда по пятницам я работаю дома."
+      why: "a veces, los viernes — бывает регулярно → настоящее"
+    - text: "En este momento mis amigos ___ al fútbol en el parque."
+      options: ["juegan", "están jugando"]
+      answer: 1
+      translation: "Сейчас мои друзья играют в футбол в парке."
+      why: "en este momento — прямо сейчас → estar + герундий"
+    - text: "Mi hijo ___ el piano dos veces a la semana."
+      options: ["está tocando", "toca"]
+      answer: 1
+      translation: "Мой сын играет на пианино два раза в неделю."
+      why: "dos veces a la semana — регулярно → настоящее"
+    - text: "Te llamo luego, ahora mismo ___."
+      options: ["estoy comiendo", "como"]
+      answer: 0
+      translation: "Я тебе потом позвоню, я сейчас ем."
+      why: "ahora mismo — прямо сейчас → estar + герундий"
+    - text: "Normalmente mi hermana ___ a casa en metro."
+      options: ["está volviendo", "vuelve"]
+      answer: 1
+      translation: "Обычно моя сестра возвращается домой на метро."
+      why: "normalmente — обычно → настоящее"
+    - text: "En este momento los estudiantes ___ un examen."
+      options: ["están haciendo", "hacen"]
+      answer: 0
+      translation: "Сейчас студенты пишут экзамен."
+      why: "en este momento — прямо сейчас → estar + герундий"
+    - text: "Los domingos ___ con mis padres."
+      options: ["estoy cenando", "ceno"]
+      answer: 1
+      translation: "По воскресеньям я ужинаю с родителями."
+      why: "los domingos — каждое воскресенье → настоящее"
+    - text: "— ¿Está Pablo? — Sí, pero ahora mismo ___."
+      options: ["se está duchando", "se ducha"]
+      answer: 0
+      translation: "— Пабло можно? — Да, но он сейчас в душе."
+      why: "ahora mismo — прямо сейчас → estar + герундий"
