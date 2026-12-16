@@ -99,6 +99,27 @@ async function learnedSince(d1: D1Database, from: number): Promise<Set<string>> 
   return new Set(results.map((r) => r.item_id));
 }
 
+/** Words, phrases and lessons of the Spanish units reached so far (course on). */
+async function reachedContent(db: Db, d1: D1Database): Promise<string[]> {
+  const course = ES_COURSE!;
+  const state = await unitState(db, d1, course);
+  const progress = course.units.map((u) => unitProgress(u, state));
+  const { results } = await d1
+    .prepare("SELECT DISTINCT item_id FROM card_state WHERE lang = 'es' AND introduced_at >= ?")
+    .bind(since)
+    .all<{ item_id: string }>();
+  return unitContentIds(reachedUnits(course, progress, new Set(results.map((r) => r.item_id))));
+}
+
+/**
+ * Spanish lessons a rule may come from while the course is on: only those of the units reached so far, so rules keep
+ * pace with the words and never run into the old (English, B1) lessons. Null when the course is off (no limit).
+ */
+export async function esRuleLessonIds(db: Db, d1: D1Database): Promise<Set<string> | null> {
+  if (!onEsBasics()) return null;
+  return new Set((await reachedContent(db, d1)).filter((id) => id.startsWith("es-g-")));
+}
+
 /** Spanish course content: words, phrases and lessons (their cloze cards). Mistake cards and own words are never parked. */
 const PARKABLE = "(item_id LIKE 'es-w-%' OR item_id LIKE 'es-p-%' OR item_id LIKE 'es-g-%')";
 
@@ -114,14 +135,7 @@ export async function syncEsParking(db: Db, d1: D1Database, now = Date.now()): P
       .run();
     return;
   }
-  const course = ES_COURSE!;
-  const state = await unitState(db, d1, course);
-  const progress = course.units.map((u) => unitProgress(u, state));
-  const { results } = await d1
-    .prepare("SELECT DISTINCT item_id FROM card_state WHERE lang = 'es' AND introduced_at >= ?")
-    .bind(since)
-    .all<{ item_id: string }>();
-  const active = JSON.stringify(unitContentIds(reachedUnits(course, progress, new Set(results.map((r) => r.item_id)))));
+  const active = JSON.stringify(await reachedContent(db, d1));
   await d1.batch([
     d1.prepare(`UPDATE card_state SET due = ? WHERE lang = 'es' AND due < ? AND ${PARKABLE} AND item_id NOT IN (SELECT value FROM json_each(?))`).bind(ES_PARKED, ES_PARKED, active),
     d1.prepare("UPDATE card_state SET due = ? WHERE due = ? AND item_id IN (SELECT value FROM json_each(?))").bind(now, ES_PARKED, active),

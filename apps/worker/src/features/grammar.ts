@@ -6,12 +6,19 @@ import { Db } from "../db";
 import type { BotContext, Feature } from "../feature";
 import { getPrefs } from "../prefs";
 import { currentProfile, learnerLessons, timezone } from "../profile";
-import { onEsBasics } from "../es-course";
+import { esRuleLessonIds, onEsBasics } from "../es-course";
 
 /** Rule-of-the-day languages; with the Spanish course on, Lithuanian days become Spanish days (LT on reviews only). */
 function ruleLangs(day: string, p: ReturnType<typeof currentProfile>): Lang[] {
   const langs = ruleLangsForDay(day, p);
   return onEsBasics() ? [...new Set(langs.map((l) => (l === "lt" ? "es" : l)))] : langs;
+}
+
+/** Lessons a rule may come from: the learner's, and with the Spanish course on only the reached units' Spanish ones. */
+async function ruleLessons(d1: D1Database): Promise<Lesson[]> {
+  const allowed = await esRuleLessonIds(new Db(d1), d1);
+  const lessons = learnerLessons();
+  return allowed ? lessons.filter((l) => langOfLesson(l) !== "es" || allowed.has(l.id)) : lessons;
 }
 
 const MORNING_WINDOW_MIN = 180; // same window as the morning lesson (daily.ts)
@@ -54,7 +61,7 @@ export async function todayLesson(d1: D1Database, now: Date, anyDay = false): Pr
   if (!langs.length && anyDay) langs.push(p?.main ?? "lt");
   if (!langs.length) return { day, lesson: null };
   const done = await doneLessonIds(d1);
-  const lessons = learnerLessons();
+  const lessons = await ruleLessons(d1);
   const lesson = langs.map((lang) => pickLesson(lessons, lang, done, holdsFrenchGrammar(p) ? day : undefined)).find((l) => l) ?? null;
   if (!lesson) return { day, lesson: null };
   await d1.prepare("INSERT OR IGNORE INTO grammar_day (day, lesson_id) VALUES (?, ?)").bind(day, lesson.id).run();
@@ -73,7 +80,7 @@ export async function nextLesson(d1: D1Database, now: Date, lang?: Lang): Promis
   const p = currentProfile();
   const order: readonly Lang[] = p ? chosenLangs(p) : onEsBasics() ? ["es", "lt", "fr"] : ["lt", "es", "fr"];
   const langs = lang ? [lang] : [...new Set<Lang>([...ruleLangs(day, p), ...order])];
-  const lessons = learnerLessons();
+  const lessons = await ruleLessons(d1);
   return langs.map((l) => pickLesson(lessons, l, done, holdsFrenchGrammar(p) ? day : undefined)).find((l) => l) ?? null;
 }
 

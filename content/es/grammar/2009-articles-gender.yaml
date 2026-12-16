@@ -11,7 +11,9 @@ explanation:
     У каждого существительного есть род — **мужской** или **женский** (среднего нет).
     - на **-o** — обычно мужской: *el hermano, el perro*
     - на **-a**, **-ción**, **-dad** — обычно женский: *la casa, la dirección, la ciudad*
-    - исключения учим вместе с артиклем: *el día, el idioma, el mapa*; *la mano, la foto*
+    - на **-e** или на согласную — род угадать нельзя, учим слово с артиклем: *el coche, la noche, la leche, el hotel, la flor*
+    - исключения тоже учим вместе с артиклем: *el día, el mapa*; *la mano, la foto*
+    - многие слова на **-ma** греческого происхождения — мужского рода: *el idioma, el problema, el tema*
     - о людях — по полу: *el padre, la madre*
 
     **Определённый артикль** («тот самый, известный»): **el** (м. р.), **la** (ж. р.), **los** (м. р. мн. ч.), **las** (ж. р. мн. ч.).
@@ -19,7 +21,7 @@ explanation:
 
     *Tengo un perro. El perro se llama Max.* — У меня есть собака. Собаку зовут Макс.
 
-    **a + el = al**, **de + el = del**: *el padre del niño* — отец мальчика.
+    **a + el = al**, **de + el = del**: *Voy al centro.* — Я иду в центр. *el padre del niño* — отец мальчика.
 comparison:
   ru: |
     В русском артиклей нет, но смысл похож на английские *a / the*: **un** = *a*, **el** = *the*. Новое слово лучше учить сразу с артиклем: *la casa*, *el idioma* — так запоминается и род.
@@ -27,9 +29,9 @@ examples:
 - text: "Es un perro."
   translation: "Это собака."
   source: "tatoeba:2075065"
-- text: "Tengo un gato."
-  translation: "У меня есть кошка."
-  source: "tatoeba:4587632"
+- text: "Tengo un hermano."
+  translation: "У меня есть брат."
+  source: "tatoeba:508421"
 - text: "La familia es importante."
   translation: "Семья - это важно."
   source: "tatoeba:6538823"

@@ -3,17 +3,19 @@
 # batch files. Every word in content/es/course/basics.yaml needs an entry (or its own meaning.ru, ids es-*-6001+).
 
 # --- es-u01 Привет! Знакомство ---
+es-p-0007: "Не понимаю."
+es-p-0008: "Повторите, пожалуйста."
 es-p-1152: "привет, здравствуйте"
 es-p-2298: { meaning: "до свидания, пока", note: "попрощаться = decir adiós; проще: hasta luego, chao" }
 es-p-1151: { meaning: "спасибо", note: "muchas gracias = большое спасибо" }
 es-p-2299: "пожалуйста (просьба)"
-es-p-2300: { meaning: "не за что, пожалуйста (в ответ на «спасибо»)", note: "ответ на gracias" }
+es-p-2300: "не за что, пожалуйста (в ответ на «спасибо»)"
 es-p-2301: { meaning: "мне жаль; извините", note: "от sentir; за мелочь чаще: perdón, perdone" }
 es-p-2295: { meaning: "доброе утро; добрый день", note: "до обеда (в Испании примерно до 14:00); так здороваются и в магазине" }
 es-p-2296: { meaning: "добрый день; добрый вечер", note: "с обеда до темноты" }
 es-p-2297: { meaning: "добрый вечер; спокойной ночи", note: "когда уже темно — и при встрече, и при прощании" }
 es-p-2302: { meaning: "хорошо, ладно, окей", note: "очень частое слово в Испании" }
-es-w-1129: { meaning: "я", note: "часто опускается: soy = я есть, я" }
+es-w-1129: { meaning: "я", note: "часто опускается: soy = я (есть)" }
 es-w-1130: { meaning: "ты", note: "tú с ударением = ты; tu без ударения = твой" }
 es-w-1133: { meaning: "он; его, ним (после предлога)", note: "él с ударением = он; el без ударения = артикль" }
 es-w-1134: { meaning: "она; её, ней (после предлога)", note: "de ella = её (принадлежит ей)" }
@@ -32,7 +34,7 @@ es-w-1188: "девочка, девушка"
 es-w-0048: { meaning: "друг", note: "подруга — amiga" }
 es-w-1214: { meaning: "хорошо", note: "está bien = ладно, всё в порядке" }
 es-w-1215: "плохо; неправильно"
-es-w-1191: { meaning: "очень", note: "перед прилагательным и наречием: muy bien; «очень много» = mucho" }
+es-w-1191: { meaning: "очень", note: "перед прилагательным и наречием: muy bien; с глаголом «очень» = mucho: me gusta mucho" }
 es-w-1147: { meaning: "и", note: "перед i-/hi- становится e: padres e hijos" }
 es-w-1138: { meaning: "что; какой", note: "в вопросе с ударением: ¿qué?; que без ударения = что (союз), который" }
 es-w-1142: { meaning: "как", note: "¿Cómo estás? = Как ты? Как дела?" }
@@ -40,6 +42,15 @@ es-w-1139: { meaning: "кто", note: "¿de quién es? = чьё это?; мн. �
 es-w-2119: { meaning: "извините, простите; прощение", note: "¡Perdón! = извините!; pedir perdón = просить прощения" }
 
 # --- es-u02 Страны, языки, профессии ---
+es-w-1206: { meaning: "с", note: "со мной — conmigo, с тобой — contigo" }
+es-w-1273: "больница"
+es-w-0084: "школа"
+es-w-0126: "магазин"
+es-w-0204: "ресторан"
+es-w-1275: "университет"
+es-w-1196: { meaning: "много; очень (с глаголом)", note: "mucho trabajo — много работы; me gusta mucho — очень нравится. «Очень» перед словом — muy" }
+es-w-0069: { meaning: "большой", note: "одна форма для мужского и женского рода: una casa grande" }
+es-w-0065: "маленький"
 es-w-2090: "страна"
 es-w-0042: "город"
 es-w-1140: { meaning: "где", note: "¿adónde? = куда; ¿de dónde? = откуда" }
@@ -48,7 +59,7 @@ es-w-0038: { meaning: "говорить, разговаривать", note: "hab
 es-w-0074: { meaning: "работать", note: "trabajo, trabajas, trabaja" }
 es-w-0266: { meaning: "учиться, изучать", note: "estudio, estudias, estudia" }
 es-w-0018: "работа"
-es-w-0781: { meaning: "язык (иностранный)", note: "мужской род, хотя на -a: el idioma" }
+es-w-0781: { meaning: "язык (русский, испанский…)", note: "мужской род, хотя на -a: el idioma; язык во рту — la lengua" }
 es-w-0529: { meaning: "испанский язык; испанец", note: "испанка — española; ещё говорят castellano" }
 es-w-0201: { meaning: "английский язык; англичанин", note: "языки — мужского рода и с маленькой буквы: el inglés" }
 es-w-0343: { meaning: "французский язык; француз", note: "француженка — francesa" }
@@ -57,16 +68,16 @@ es-w-1290: { meaning: "учитель, преподаватель", note: "уч�
 es-w-0134: { meaning: "врач", note: "о профессии без артикля: soy médico; женщина — médica" }
 es-w-0354: { meaning: "студент, студентка", note: "одна форма: el / la estudiante" }
 es-w-0792: { meaning: "инженер", note: "женщина — ingeniera" }
-es-w-0734: { meaning: "официант", note: "так в Испании; в Латинской Америке el mesero" }
+es-w-0734: { meaning: "официант", note: "так в Испании; в Мексике — el mesero" }
 es-w-1292: { meaning: "адвокат, юрист", note: "женщина — la abogada" }
 es-w-1291: { meaning: "медбрат", note: "медсестра — la enfermera" }
-es-w-1293: { meaning: "полицейский; (la policía) полиция", note: "el / la policía — о человеке" }
+es-w-1293: { meaning: "полицейский; (la policía) полиция", note: "el / la policía — полицейский; la policía — ещё и полиция" }
 es-w-1113: { meaning: "повар", note: "женщина — la cocinera" }
 es-w-0561: { meaning: "журналист, журналистка", note: "одна форма: el / la periodista" }
 es-w-0105: "офис"
 es-w-0202: "компания, фирма"
 es-w-0111: "улица"
-es-w-0012: { meaning: "дом; квартира, жильё", note: "a casa = домой; en casa = дома" }
+es-w-0012: { meaning: "дом; жильё (и квартира, где живёшь)", note: "a casa = домой; en casa = дома; сама квартира — el piso, el apartamento" }
 es-w-0141: "писать"
 es-w-0140: "читать"
 es-w-1221: "здесь, тут"
@@ -74,6 +85,12 @@ es-w-1192: { meaning: "тоже, также", note: "yo también = я тоже" 
 es-w-1149: "но"
 
 # --- es-u03 Числа, возраст, телефон ---
+es-w-1144: { meaning: "какой? который?", note: "выбор из нескольких: ¿Cuál es tu número? Перед существительным обычно qué" }
+es-w-1141: "когда?"
+es-p-1145: { meaning: "почему?", note: "два слова с ударением; ответ: porque…" }
+es-w-1146: { meaning: "потому что", note: "одно слово без ударения" }
+es-w-0068: { meaning: "машина, автомобиль", note: "мужской род: el coche. В Латинской Америке — el carro, el auto" }
+es-w-0024: { meaning: "день", note: "мужской род, хотя на -a: el día, buenos días" }
 es-w-1153: { meaning: "один", note: "перед существительным м. р. — un (un libro), ж. р. — una (una casa)" }
 es-w-1154: "два"
 es-w-1155: { meaning: "три", note: "son las tres = сейчас три часа" }
@@ -97,7 +114,7 @@ es-w-2306: "шестьдесят"
 es-w-2307: "семьдесят"
 es-w-2308: { meaning: "восемьдесят", note: "los años ochenta = восьмидесятые" }
 es-w-2309: { meaning: "девяносто", note: "noventa y un años — uno перед существительным становится un" }
-es-w-0315: { meaning: "сто", note: "cien — одно или перед существительным; в составе — ciento: ciento dos (102)" }
+es-w-0315: { meaning: "сто", note: "cien — отдельно и перед существительным (cien euros, cien mil); в составе — ciento: ciento dos (102)" }
 es-w-0014: { meaning: "иметь; у меня есть = tengo", note: "tengo, tienes, tiene; возраст: tengo 30 años = мне 30 лет; tener que + инфинитив = должен" }
 es-w-0033: { meaning: "год", note: "cada año = каждый год" }
 es-w-0124: { meaning: "возраст", note: "¿Qué edad tienes? = Сколько тебе лет?" }
@@ -114,9 +131,9 @@ es-w-0045: "семья"
 es-w-1171: { meaning: "мать", note: "мама — mamá" }
 es-w-0096: { meaning: "отец", note: "папа — papá; los padres = родители" }
 es-w-1172: { meaning: "родители", note: "мн. ч. от padre: отец + мать" }
-es-w-1173: { meaning: "брат", note: "hermanos = братья и сёстры" }
+es-w-1173: { meaning: "брат", note: "hermanos = братья; братья и сёстры" }
 es-w-0099: "сестра"
-es-w-0093: { meaning: "сын", note: "los hijos = дети (сыновья и дочери)" }
+es-w-0093: { meaning: "сын", note: "los hijos = сыновья; дети (сыновья и дочери)" }
 es-w-1174: "дочь"
 es-w-1175: { meaning: "дедушка", note: "abuelos = бабушка и дедушка" }
 es-w-1176: "бабушка"

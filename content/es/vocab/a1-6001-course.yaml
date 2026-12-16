@@ -44,7 +44,7 @@
   cefr: A1
   text: "ustedes"
   pos: pron
-  meaning: { ru: "вы (вежливо, несколько человек)" }
+  meaning: { ru: "вы (несколько человек; в Испании — вежливо, в Латинской Америке — всегда)" }
   note: { ru: "глагол как с ellos: ustedes son, ustedes hablan" }
   examples:
     - { text: "¿Y ustedes?", translation: "А вы?", source: "tatoeba:4621017" }
@@ -90,7 +90,7 @@
   text: "¿Qué tal?"
   pos: phrase
   meaning: { ru: "Как дела?" }
-  note: { ru: "ответ: Bien, gracias. ¿Y tú?" }
+  note: { ru: "ответ: Bien, gracias. ¿Y tú?; то же — ¿Cómo estás?" }
   examples:
     - { text: "¿Qué tal?", translation: "Как дела?", source: "tatoeba:436132" }
 - id: es-p-6011
@@ -126,7 +126,7 @@
   pos: noun
   gender: m
   meaning: { ru: "русский язык; русский (человек)" }
-  note: { ru: "рус(ская) женщина — rusa; языки и национальности пишутся с маленькой буквы" }
+  note: { ru: "русская (о женщине) — rusa; языки и национальности пишутся с маленькой буквы" }
   examples:
     - { text: "Hablo ruso.", translation: "Я говорю по-русски.", source: "tatoeba:3265698" }
 - id: es-w-6015
@@ -186,7 +186,7 @@
   text: "veintiuno"
   pos: num
   meaning: { ru: "двадцать один" }
-  note: { ru: "21–29 одним словом: veintidós, veintitrés…; перед существительным veintiún: veintiún años" }
+  note: { ru: "21–29 одним словом: veintidós, veintitrés…; перед существительным м. р. — veintiún (veintiún años), ж. р. — veintiuna (veintiuna personas)" }
   examples:
     - { text: "Siete veces tres es veintiuno.", translation: "Семью три — двадцать один.", source: "tatoeba:2061422" }
 - id: es-p-6022
@@ -207,3 +207,179 @@
   note: { ru: "дословно «сколько лет ты имеешь»; ответ: Tengo treinta años." }
   examples:
     - { text: "¿Cuántos años tienes?", translation: "Сколько тебе лет?", source: "tatoeba:2851" }
+# --- added after the coverage review (2026-12-16): prepositions, greetings, survival phrases, questions about the other person ---
+- id: es-w-6024
+  type: word
+  cefr: A1
+  text: "a"
+  pos: prep
+  meaning: { ru: "в, на (куда); к" }
+  note: { ru: "куда? — a: Voy a la escuela. a + el = al: Voy al centro." }
+  examples:
+    - { text: "Voy a la escuela.", translation: "Я иду в школу.", source: "tatoeba:473450" }
+- id: es-w-6025
+  type: word
+  cefr: A1
+  text: "en"
+  pos: prep
+  meaning: { ru: "в, на (где)" }
+  note: { ru: "где? — en: Vivo en Vilna. Куда? — a" }
+  examples:
+    - { text: "Vivo en Roma.", translation: "Я живу в Риме.", source: "tatoeba:4685021" }
+    - { text: "Trabajo en un banco.", translation: "Я работаю в банке.", source: "tatoeba:5026844" }
+- id: es-w-6026
+  type: word
+  cefr: A1
+  text: "de"
+  pos: prep
+  meaning: { ru: "из; (чей, чего) — как родительный падеж" }
+  note: { ru: "Soy de Rusia. — Я из России. el hermano de Ana — брат Анны. de + el = del" }
+  examples:
+    - { text: "Soy de Rusia.", translation: "Я из России.", source: "tatoeba:436346" }
+    - { text: "Es de Lisboa.", translation: "Он из Лиссабона.", source: "tatoeba:2112482" }
+- id: es-p-6027
+  type: phrase
+  cefr: A1
+  text: "¿Cómo estás?"
+  pos: phrase
+  meaning: { ru: "Как дела? Как ты?" }
+  note: { ru: "на «вы»: ¿Cómo está usted? Здесь estar (состояние), а не ser" }
+  examples:
+    - { text: "¿Cómo estás?", translation: "Как поживаешь?", source: "tatoeba:397688" }
+    - { text: "¿Cómo estás, Tom?", translation: "Как дела, Том?", source: "tatoeba:1289280" }
+- id: es-p-6028
+  type: phrase
+  cefr: A1
+  text: "Estoy bien, ¿y tú?"
+  pos: phrase
+  meaning: { ru: "Хорошо, а ты?" }
+  note: { ru: "часто короче: Bien, ¿y tú? На «вы»: ¿y usted?" }
+  examples:
+    - { text: "Estoy bien, ¿y tú?", translation: "У меня всё хорошо, а у тебя?", source: "tatoeba:560757" }
+    - { text: "Yo bien, ¿y tú?", translation: "Я хорошо, а ты?", source: "tatoeba:858170" }
+- id: es-w-6029
+  type: word
+  cefr: A1
+  text: "igualmente"
+  pos: adv
+  meaning: { ru: "взаимно; и вам (тебе) тоже" }
+  note: { ru: "ответ на Mucho gusto или на пожелание" }
+  examples:
+    - { text: "\"¡Feliz año nuevo!\" \"¡Igualmente!\"", translation: "\"Счастливого Нового года!\" - \"И тебе тоже!\"", source: "tatoeba:1015136" }
+- id: es-p-6030
+  type: phrase
+  cefr: A1
+  text: "Muchas gracias."
+  pos: phrase
+  meaning: { ru: "Большое спасибо." }
+  note: { ru: "ответ: De nada." }
+  examples:
+    - { text: "Muchas gracias.", translation: "Большое спасибо.", source: "tatoeba:3301993" }
+    - { text: "Muchas gracias por todo.", translation: "Большое спасибо за всё.", source: "tatoeba:615484" }
+- id: es-p-6031
+  type: phrase
+  cefr: A1
+  text: "Más despacio, por favor."
+  pos: phrase
+  meaning: { ru: "Помедленнее, пожалуйста." }
+  examples:
+    - { text: "Más despacio, por favor.", translation: "Помедленнее, пожалуйста.", source: "tatoeba:1547201" }
+    - { text: "Hable más despacio, por favor.", translation: "Пожалуйста, говорите медленнее.", source: "tatoeba:357257" }
+- id: es-p-6032
+  type: phrase
+  cefr: A1
+  text: "¿Cómo se dice…?"
+  pos: phrase
+  meaning: { ru: "Как сказать…? Как будет…?" }
+  note: { ru: "¿Cómo se dice «кошка» en español? — Как по-испански «кошка»?" }
+  examples:
+    - { text: "¿Cómo se dice...?", translation: "Как будет...?", source: "tatoeba:602234" }
+    - { text: "¿Cómo se dice eso en ruso?", translation: "Как это будет по-русски?", source: "tatoeba:10984718" }
+- id: es-p-6033
+  type: phrase
+  cefr: A1
+  text: "¿Qué significa…?"
+  pos: phrase
+  meaning: { ru: "Что значит…?" }
+  examples:
+    - { text: "¿Qué significa eso?", translation: "Что это значит?", source: "tatoeba:1239157" }
+- id: es-p-6034
+  type: phrase
+  cefr: A1
+  text: "¿Dónde vives?"
+  pos: phrase
+  meaning: { ru: "Где ты живёшь?" }
+  note: { ru: "ответ: Vivo en Vilna." }
+  examples:
+    - { text: "¿Dónde vives?", translation: "Где ты живёшь?", source: "tatoeba:6144" }
+    - { text: "¿Dónde vives ahora?", translation: "Где ты сейчас живёшь?", source: "tatoeba:886073" }
+- id: es-p-6035
+  type: phrase
+  cefr: A1
+  text: "¿Dónde trabajas?"
+  pos: phrase
+  meaning: { ru: "Где ты работаешь?" }
+  note: { ru: "ответ: Trabajo en un hospital. О профессии: ¿Qué haces? / ¿A qué te dedicas?" }
+  examples:
+    - { text: "¿Dónde trabajas?", translation: "Где ты работаешь?", source: "tatoeba:535150" }
+    - { text: "¿Estudias o trabajas?", translation: "Ты учишься или работаешь?", source: "tatoeba:668818" }
+- id: es-p-6036
+  type: phrase
+  cefr: A1
+  text: "¿Hablas español?"
+  pos: phrase
+  meaning: { ru: "Ты говоришь по-испански?" }
+  note: { ru: "языки пишутся с маленькой буквы: español, ruso, inglés" }
+  examples:
+    - { text: "¿Hablas español?", translation: "Ты говоришь по-испански?", source: "tatoeba:1550980" }
+    - { text: "¿Hablas ucraniano o ruso?", translation: "Ты говоришь по-украински или по-русски?", source: "tatoeba:10696473" }
+- id: es-p-6037
+  type: phrase
+  cefr: A1
+  text: "un poco"
+  pos: phrase
+  meaning: { ru: "немного" }
+  note: { ru: "немного по-испански — un poco de español" }
+  examples:
+    - { text: "Hablo un poco de español.", translation: "Я немного говорю по-испански.", source: "tatoeba:541290" }
+- id: es-p-6038
+  type: phrase
+  cefr: A1
+  text: "¿Cuál es tu número de teléfono?"
+  pos: phrase
+  meaning: { ru: "Какой у тебя номер телефона?" }
+  note: { ru: "«какой?» из нескольких — cuál, а не qué" }
+  examples:
+    - { text: "¿Cuál es tu número de teléfono?", translation: "Какой у тебя телефон?", source: "tatoeba:687373" }
+    - { text: "¿Cuál es tu número?", translation: "Какой у тебя номер?", source: "tatoeba:1406135" }
+- id: es-p-6039
+  type: phrase
+  cefr: A1
+  text: "¿Tienes hermanos?"
+  pos: phrase
+  meaning: { ru: "У тебя есть братья и сёстры?" }
+  note: { ru: "hermanos — и «братья», и «братья и сёстры»" }
+  examples:
+    - { text: "¿Tienes hermanos?", translation: "У тебя есть братья?", source: "tatoeba:1562917" }
+    - { text: "¿Tienes hermanos o hermanas?", translation: "У тебя есть братья или сёстры?", source: "tatoeba:667176" }
+- id: es-p-6040
+  type: phrase
+  cefr: A1
+  text: "Estoy casado."
+  pos: phrase
+  meaning: { ru: "Я женат." }
+  note: { ru: "женщина: Estoy casada. — Я замужем. Здесь estar, а не ser — пока запомните как готовую фразу" }
+  examples:
+    - { text: "Estoy casado.", translation: "Я женат.", source: "tatoeba:585500" }
+    - { text: "Estoy casada.", translation: "Я замужем.", source: "tatoeba:585501" }
+    - { text: "Estoy casado y tengo una hija.", translation: "Я женат, и у меня есть дочь.", source: "tatoeba:2109822" }
+- id: es-w-6041
+  type: word
+  cefr: A1
+  text: "ucraniano"
+  pos: adj
+  meaning: { ru: "украинский; украинец" }
+  note: { ru: "украинка — ucraniana; украинский язык — el ucraniano" }
+  examples:
+    - { text: "Soy ucraniano.", translation: "Я украинец.", source: "tatoeba:5125127" }
+    - { text: "Soy ucraniana.", translation: "Я украинка.", source: "tatoeba:5125128" }
