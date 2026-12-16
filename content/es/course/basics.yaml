@@ -115,7 +115,16 @@ units:
       - "Говорю, куда иду и на чём: voy al centro en autobús, voy a pie"
       - "Спрашиваю дорогу и понимаю ответ: ¿Cómo se va a…? Siga todo recto, gire a la derecha"
       - "Сравниваю места: más grande que, tan bonito como, la plaza más bonita"
-  - { id: es-u11, stage: A1, title: "Покупки и одежда", can_do: ["Спрашиваю цену и размер; числа до 1000", "Использую este / ese и lo, la: ¿Lo tiene en azul? Me lo llevo.", "Сравниваю: más barato que, mejor, peor"] }
+  - id: es-u11
+    stage: A1
+    title: "Покупки и одежда"
+    lessons: [es-g-2023, es-g-2024]
+    phrases: [es-p-0004, es-p-6411, es-p-6412, es-p-6413, es-p-6414, es-p-6415, es-p-6416, es-p-6417]
+    words: [es-w-0120, es-w-0307, es-w-0636, es-w-0200, es-w-0890, es-w-0724, es-w-0181, es-w-2221, es-w-0888, es-w-0304, es-w-0301, es-w-2220, es-w-2223, es-w-2222, es-w-0077, es-w-0302, es-w-0185, es-w-0247, es-w-0246, es-w-1287, es-w-0021, es-w-0080, es-w-0190, es-w-1286, es-w-2225, es-w-0159, es-w-0101, es-w-2247, es-w-6400, es-w-6401, es-w-2004, es-w-0303, es-w-0040, es-w-1302, es-w-6402, es-w-6403, es-w-6404, es-w-6405, es-w-6406, es-w-6407, es-w-6408, es-w-6409, es-w-6410, es-w-1167]
+    can_do:
+      - "Спрашиваю цену и размер; числа до 1000"
+      - "Использую este / ese и lo, la: ¿Lo tiene en azul? Me lo llevo."
+      - "Сравниваю: más barato que, mejor, peor"
   - { id: es-u12, stage: A1, title: "Погода, месяцы, даты", can_do: ["Говорю о погоде: hace frío, llueve, está nublado", "Называю месяцы, даты и годы: mil novecientos noventa"] }
 
   # --- A2 ---

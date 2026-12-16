@@ -1,0 +1,88 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2023"
+cefr: "A1"
+order: 2023
+title: "Este, ese и числа до 1000: сколько стоит?"
+explanation:
+  ru: |
+    **este / ese** — «этот» перед существительным. Как *esto / eso*: *este* — рядом со мной, *ese* — рядом с тобой или чуть дальше.
+    Но, в отличие от *esto / eso*, они согласуются с существительным:
+
+    - рядом со мной: *este jersey, esta falda, estos zapatos, estas botas*
+    - рядом с тобой, там: *ese abrigo, esa camisa, esos pantalones, esas camisetas*
+
+    Внимание: мн. ч. м. р. — *estos, esos* (а не «estes»).
+
+    **Сколько стоит?** *costar* меняет **o → ue**: *¿Cuánto **cuesta** esta camisa?* (одна вещь) — *¿Cuánto **cuestan** estos zapatos?* (много).
+    Ответ: *Cuesta cuarenta euros. Cuestan cien euros.*
+
+    **Сотни:**
+    - 100 — **cien** (ровно сто: *cien euros*), но 101–199 — **ciento**: *ciento uno, ciento veinte*
+    - 200–900: *doscientos, trescientos, cuatrocientos, quinientos, seiscientos, setecientos, ochocientos, novecientos*
+    - неправильные — **500, 700, 900**: *quinientos* (не «cincocientos»), *setecientos*, *novecientos*
+    - 1000 — **mil** (без *un*), 2000 — *dos mil*
+    - после сотни **без y**: *ciento veinte, trescientos cuarenta y cinco* (*y* — только между десятками и единицами)
+    - сотни согласуются в роде: *doscientos euros*, но *doscientas personas*
+comparison:
+  ru: |
+    По-русски «эти» одно, а по-испански четыре формы по роду и числу. И «сто двадцать» — *ciento veinte*, а не «cien veinte»: *cien* — только ровно сто (и *cien mil*).
+examples:
+- text: "¿Cuánto cuestan estos pantalones?"
+  translation: "Сколько стоят эти брюки?"
+  source: "tatoeba:436170"
+- text: "Esa falda es larga."
+  translation: "Эта юбка длинная."
+  source: "tatoeba:3789598"
+- text: "Esa falda cuesta doscientos dólares."
+  translation: "Эта юбка стоит двести долларов."
+  source: "tatoeba:7251979"
+- text: "Dos horas son ciento veinte minutos."
+  translation: "Два часа — это сто двадцать минут."
+  source: "tatoeba:1431507"
+- text: "Esas casas tienen quinientos años."
+  translation: "Этим домам по пятьсот лет."
+  source: "tatoeba:2224844"
+exercises:
+- type: "cloze"
+  text: "¿Cuánto cuesta ___ camisa?"
+  answer: "esta"
+  hint: "этот (рядом со мной)"
+  translation: "Сколько стоит эта рубашка?"
+- type: "cloze"
+  text: "Me gustan ___ zapatos."
+  answer: "estos"
+  hint: "этот (рядом со мной), мн. ч."
+  translation: "Мне нравятся эти туфли."
+- type: "cloze"
+  text: "¿Cuánto cuesta ___ abrigo? — ¿Este? Cien euros."
+  answer: "ese"
+  hint: "этот (рядом с тобой)"
+  translation: "Сколько стоит это пальто (у вас)? — Это? Сто евро."
+- type: "cloze"
+  text: "¿Cuánto ___ estos pantalones?"
+  answer: "cuestan"
+  hint: "costar"
+  translation: "Сколько стоят эти брюки?"
+- type: "cloze"
+  text: "La chaqueta cuesta ___ euros."
+  answer: "doscientos"
+  hint: "200"
+  translation: "Куртка стоит двести евро."
+- type: "cloze"
+  text: "Las botas cuestan ___ veinte euros."
+  answer: "ciento"
+  hint: "120"
+  translation: "Сапоги стоят сто двадцать евро."
+- type: "cloze"
+  text: "En el concierto hay ___ personas."
+  answer: "quinientas"
+  hint: "500"
+  translation: "На концерте пятьсот человек."
+- type: "cloze"
+  text: "El vestido cuesta ___ euros."
+  answer: "mil"
+  hint: "1000"
+  translation: "Платье стоит тысячу евро."

@@ -407,3 +407,39 @@ es-w-0961: "современный"
 es-w-0279: "известный, знаменитый"
 es-w-0100: { meaning: "тихий, спокойный", note: "un barrio tranquilo — тихий район" }
 es-w-0228: { meaning: "люди", note: "единственное число, женский род: la gente es simpática; hay mucha gente — много народу" }
+
+# --- es-u11 Покупки и одежда ---
+es-p-0004: { meaning: "Сколько стоит?", note: "о нескольких вещах — ¿Cuánto cuestan? (costar: o → ue)" }
+es-w-0120: { meaning: "одежда", note: "единственное число, как по-русски: la ropa es bonita" }
+es-w-0307: "рубашка"
+es-w-0636: "футболка"
+es-w-0200: { meaning: "брюки, штаны", note: "обычно во мн. ч.: los pantalones, unos pantalones" }
+es-w-0890: "юбка"
+es-w-0724: { meaning: "платье", note: "мужской род: el vestido" }
+es-w-0181: { meaning: "туфля, ботинок", note: "обычно мн. ч.: los zapatos — туфли, обувь. Размер обуви — el número, а не la talla" }
+es-w-2221: { meaning: "сапог", note: "обычно мн. ч.: las botas" }
+es-w-0888: { meaning: "носок", note: "мн. ч. calcetines" }
+es-w-0304: "пальто"
+es-w-0301: { meaning: "куртка; пиджак, жакет", note: "женский род: la chaqueta" }
+es-w-2220: { meaning: "свитер, джемпер", note: "так говорят в Испании; мн. ч. jerséis" }
+es-w-2223: { meaning: "шапка (вязаная)", note: "кепка — la gorra, шляпа — el sombrero" }
+es-w-2222: "шарф"
+es-w-0077: { meaning: "покупать", note: "правильный: compro, compras, compra…" }
+es-w-0302: { meaning: "стоить", note: "o → ue: cuesta, cuestan. ¿Cuánto cuesta? — Сколько стоит? ¿Cuánto cuestan? — Сколько стоят?" }
+es-w-0185: { meaning: "цена", note: "мужской род: el precio" }
+es-w-0247: { meaning: "дорогой (по цене)", note: "Es muy caro. — Это очень дорого. «Дорогой» о человеке — querido" }
+es-w-0246: "дешёвый"
+es-w-1287: { meaning: "евро", note: "мужской род, есть мн. ч.: un euro, dos euros" }
+es-w-0021: { meaning: "деньги", note: "единственное число: el dinero; mucho dinero — много денег" }
+es-w-0080: { meaning: "платить", note: "pagar con tarjeta — картой; pagar en efectivo — наличными" }
+es-w-0190: { meaning: "карта, карточка", note: "банковская карта — la tarjeta (de crédito): pagar con tarjeta" }
+es-w-1286: { meaning: "наличные (деньги)", note: "pagar en efectivo — платить наличными" }
+es-w-2225: { meaning: "размер (одежды)", note: "размер обуви — el número: ¿Qué número tiene?" }
+es-w-0159: { meaning: "пробовать; примерять", note: "o → ue: pruebo, pruebas, prueba… Примерить одежду — probarse: ¿Puedo probármelo?" }
+es-w-0101: { meaning: "носить (одежду); нести, везти; брать с собой", note: "Llevo un abrigo negro. — Я в чёрном пальто. llevarse — забрать себе: Me lo llevo. — Беру." }
+es-w-2247: { meaning: "продавец (в магазине)", note: "продавщица — la dependienta" }
+es-w-2004: { meaning: "длинный; долгий", note: "ложный друг: не «большой» (это grande). una falda larga — длинная юбка" }
+es-w-0303: { meaning: "короткий", note: "о росте человека — bajo" }
+es-w-0040: { meaning: "лучше; лучший", note: "от bueno и bien: mejor que — лучше, чем; el mejor, la mejor — самый лучший. Не «más bueno»" }
+es-w-1302: { meaning: "хуже; худший", note: "от malo и mal: peor que — хуже, чем; el peor, la peor — самый плохой" }
+es-w-1167: { meaning: "тысяча", note: "без un: mil euros. dos mil, tres mil — mil не меняется. 1500 — mil quinientos" }
