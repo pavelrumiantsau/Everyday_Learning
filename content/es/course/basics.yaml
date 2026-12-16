@@ -64,9 +64,17 @@ units:
   - id: es-u05
     stage: A1
     title: "Какой он? Люди, внешность, характер"
-    words: [es-w-1184, es-w-1180, es-w-1187, es-w-1188, es-w-2070, es-w-2071]
+    lessons: [es-g-2011, es-g-2012]
+    phrases: [es-p-6100, es-p-6105, es-p-6101, es-p-6104, es-p-6102, es-p-6103]
+    words: [es-w-1184, es-w-1180, es-w-1187, es-w-1188, es-w-2070, es-w-2071, es-w-2002, es-w-2003, es-w-1100, es-w-0306, es-w-0258, es-w-0411, es-w-0091, es-w-1252, es-w-0070, es-w-0596, es-w-2348, es-w-2012, es-w-6114, es-w-2015, es-w-0897, es-w-2017, es-w-0261, es-w-1189, es-w-1190, es-w-1132, es-w-0241, es-w-0252, es-w-0106, es-w-0239, es-w-1260, es-w-0240, es-w-0182, es-w-0244, es-w-0243, es-w-0245, es-w-0617, es-w-2025, es-w-2026, es-w-0635, es-w-1074]
     can_do: ["Описываю человека: alto, simpático, joven — и согласую род и число", "Различаю ser и estar в простых случаях: es alto / está cansado", "Различаю muy и mucho; называю цвета"]
-  - { id: es-u06, stage: A1, title: "Дом и квартира", can_do: ["Описываю квартиру и комнаты; называю этаж: primero, segundo", "Говорю, что где: hay / está; en, encima de, al lado de", "Показываю: esto, eso"] }
+  - id: es-u06
+    stage: A1
+    title: "Дом и квартира"
+    lessons: [es-g-2013, es-g-2014]
+    phrases: [es-p-6110, es-p-6107, es-p-6108, es-p-0006, es-p-6109, es-p-2242, es-p-6106]
+    words: [es-w-1267, es-w-2153, es-w-0090, es-w-0553, es-w-1269, es-w-0133, es-w-1268, es-w-1531, es-w-0253, es-w-1270, es-w-0177, es-w-0215, es-w-1271, es-w-0378, es-w-0562, es-w-0374, es-w-6111, es-w-0127, es-w-0214, es-w-0108, es-w-0466, es-w-0380, es-w-2195, es-w-0886, es-w-0383, es-w-1334, es-w-0471, es-w-0176, es-w-1284, es-w-1285, es-w-1282, es-w-1283, es-w-1213, es-w-0034, es-w-0088, es-w-1222, es-w-1168, es-w-1169, es-w-1170, es-w-2311, es-w-2312, es-w-2360, es-w-6112, es-w-6113]
+    can_do: ["Описываю квартиру и комнаты; называю этаж: primero, segundo", "Говорю, что где: hay / está; en, encima de, al lado de", "Показываю: esto, eso"]
   - id: es-u07
     stage: A1
     title: "Еда и кафе"

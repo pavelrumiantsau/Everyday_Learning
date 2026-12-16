@@ -160,6 +160,86 @@ es-w-0209: "кот, кошка"
 es-w-2359: "домашнее животное; талисман"
 es-w-1185: { meaning: "человек", note: "всегда женского рода, даже о мужчине: es buena persona" }
 
+# --- es-u05 Какой он? Люди, внешность, характер ---
+es-w-1132: { meaning: "быть, находиться (где); быть (в каком состоянии)", note: "estoy, estás, está, estamos, estáis, están. Где? Как себя чувствует? — estar: Estoy en casa. Estoy cansado." }
+es-w-2002: { meaning: "высокий; громкий", note: "Es alto. — Он высокий. en voz alta = вслух, громко" }
+es-w-2003: { meaning: "низкий, невысокий (о человеке); тихий (о звуке)", note: "Es bajo. — Он невысокого роста. Ещё предлог «под»: bajo la lluvia = под дождём" }
+es-w-0306: { meaning: "толстый", note: "о человеке звучит резко, как и по-русски" }
+es-w-1100: "худой, стройный"
+es-w-0258: { meaning: "красивый (о человеке)", note: "о женщине — guapa; о вещах и местах — bonito" }
+es-w-0411: { meaning: "некрасивый, страшный", note: "ещё о погоде, ситуации: «скверный, неприятный»" }
+es-w-0091: { meaning: "красивый, симпатичный (о вещах, местах)", note: "¡Qué bonito! — Как красиво! О человеке чаще guapo" }
+es-w-0596: { meaning: "светловолосый, блондин", note: "rubia — блондинка; темноволосый — moreno" }
+es-w-2348: { meaning: "темноволосый, брюнет; смуглый", note: "estar moreno = быть загорелым (после отпуска); светловолосый — rubio" }
+es-w-1252: { meaning: "волосы", note: "в испанском — ед. ч.: Tengo el pelo largo. — У меня длинные волосы." }
+es-w-0070: { meaning: "глаз", note: "los ojos = глаза: Tiene los ojos verdes. — У неё зелёные глаза. ¡Ojo! — Осторожно!" }
+es-w-2012: { meaning: "приятный, милый, дружелюбный (о человеке)", note: "это о характере, а не о внешности (красивый — guapo); противоположность — antipático" }
+es-w-2015: { meaning: "умный", note: "одна форма для м. и ж. р.: Él es inteligente. Ella es inteligente." }
+es-w-0897: { meaning: "любезный, добрый, вежливый", note: "одна форма для м. и ж. р.; Es usted muy amable. — Вы очень любезны." }
+es-w-2017: { meaning: "весёлый, забавный; интересный (о занятии)", note: "Es divertido. — Это весело. / Он забавный." }
+es-w-0261: { meaning: "скучный; скучающий", note: "es aburrido = он скучный (такой человек); está aburrido = ему скучно (сейчас)" }
+es-w-1189: { meaning: "хороший; добрый", note: "перед существительным м. р. — buen: un buen amigo. Es buena persona. — Он хороший человек." }
+es-w-1190: { meaning: "плохой", note: "перед существительным м. р. — mal: un mal día. estar malo = болеть" }
+es-w-0241: { meaning: "уставший", note: "Estoy cansado / cansada. — Я устал / устала. Состояние — estar" }
+es-w-0252: { meaning: "довольный, радостный", note: "состояние — estar: Estoy contento. — Я доволен." }
+es-w-0106: { meaning: "грустный", note: "одна форма для м. и ж. р.; Estoy triste. — Мне грустно." }
+es-w-0239: { meaning: "больной", note: "Estoy enfermo / enferma. — Я болею. Состояние — estar" }
+es-w-1260: { meaning: "нервный; взволнованный", note: "estoy nervioso = я волнуюсь (сейчас); soy nervioso = я нервный (по характеру)" }
+es-w-0240: { meaning: "занятый; занято (о месте)", note: "Estoy ocupado. — Я занят." }
+es-w-0182: { meaning: "цвет", note: "мужского рода: el color. ¿De qué color es? — Какого цвета?" }
+es-w-0244: "красный"
+es-w-0243: { meaning: "синий; голубой", note: "одно слово для обоих; одна форма для м. и ж. р.: el coche azul, la casa azul; мн. ч. azules" }
+es-w-0245: { meaning: "зелёный", note: "одна форма для м. и ж. р.; мн. ч. verdes" }
+es-w-0617: "жёлтый"
+es-w-2025: "белый"
+es-w-2026: "чёрный"
+es-w-0635: { meaning: "серый", note: "одна форма для м. и ж. р.; мн. ч. grises" }
+es-w-1074: { meaning: "коричневый", note: "одна форма для м. и ж. р.; мн. ч. marrones (без ´). Каштановые волосы — el pelo castaño" }
+
+# --- es-u06 Дом и квартира ---
+es-p-0006: { meaning: "Где туалет?", note: "дословно «Где ванная?»; так спрашивают и в кафе. Где что находится — всегда estar" }
+es-p-2242: { meaning: "рядом с", note: "al lado de la ventana — рядом с окном; de + el = del: al lado del sofá" }
+es-w-1267: { meaning: "квартира (в Испании); этаж", note: "в Испании этажи считают от planta baja (наш первый): el primer piso — это наш второй этаж" }
+es-w-0090: { meaning: "комната; спальня; номер (в гостинице)", note: "un piso de tres habitaciones — квартира с тремя спальнями" }
+es-w-0553: { meaning: "спальня", note: "не «общежитие» (это residencia de estudiantes)" }
+es-w-1269: "гостиная"
+es-w-0133: { meaning: "кухня; плита", note: "и комната, и кулинария: la cocina española; cocinar = готовить" }
+es-w-1268: { meaning: "ванная; туалет", note: "¿Dónde está el baño? — Где туалет?" }
+es-w-0253: "сад (у дома)"
+es-w-1531: "балкон"
+es-w-0177: "окно"
+es-w-1270: "дверь"
+es-w-0215: { meaning: "стена", note: "женского рода: la pared; en la pared = на стене" }
+es-w-1271: { meaning: "пол; земля (под ногами)", note: "en el suelo = на полу" }
+es-w-2360: { meaning: "растение; этаж", note: "planta baja = первый (нижний) этаж; la primera planta = наш второй этаж" }
+es-w-0378: { meaning: "лестница", note: "и в доме, и приставная" }
+es-w-0562: "лифт"
+es-w-2153: "здание"
+es-w-0374: { meaning: "сосед", note: "соседка — la vecina" }
+es-w-0127: "стол"
+es-w-0214: "стул"
+es-w-0108: { meaning: "кровать", note: "ir a la cama = идти спать" }
+es-w-0466: { meaning: "диван", note: "мужского рода: el sofá" }
+es-w-0380: "шкаф"
+es-w-2195: { meaning: "стеллаж, полки", note: "одна полка — el estante" }
+es-w-0886: "лампа"
+es-w-0383: "зеркало"
+es-w-1334: { meaning: "холодильник", note: "то же: el frigorífico; в Латинской Америке — el refrigerador" }
+es-w-0471: { meaning: "душ", note: "женского рода: la ducha" }
+es-w-0176: { meaning: "ключ", note: "женского рода: la llave" }
+es-w-1284: { meaning: "сверху; encima de = на, над", note: "encima de la mesa = на столе" }
+es-w-1285: { meaning: "внизу; debajo de = под", note: "debajo de la cama = под кроватью" }
+es-w-1282: { meaning: "впереди; delante de = перед", note: "delante de la casa = перед домом" }
+es-w-1283: { meaning: "сзади; detrás de = за, позади", note: "detrás de la puerta = за дверью" }
+es-w-1213: { meaning: "между; среди", note: "entre la mesa y la ventana = между столом и окном; entre tú y yo (не ti)" }
+es-w-0034: { meaning: "близко, рядом; cerca de = около, недалеко от", note: "Vivo cerca. — Я живу рядом. cerca del centro — недалеко от центра" }
+es-w-0088: { meaning: "далеко; lejos de = далеко от", note: "¿Está lejos? — Это далеко?" }
+es-w-1222: { meaning: "там", note: "aquí — здесь; ahí — там (рядом с тобой); allí — там (далеко от нас обоих)" }
+es-w-1168: { meaning: "первый", note: "перед существительным м. р. — primer: el primer piso; ж. р. — primera: la primera planta" }
+es-w-1169: { meaning: "второй; секунда", note: "el segundo piso, la segunda planta; un segundo = секунда" }
+es-w-1170: { meaning: "третий", note: "перед существительным м. р. — tercer: el tercer piso; ж. р. — tercera" }
+es-w-2311: { meaning: "четвёртый; четверть; комната", note: "el cuarto piso = четвёртый этаж; cuarto de baño = ванная" }
+es-w-2312: "пятый"
 # --- es-u07 Еда и кафе ---
 es-p-0005: "Счёт, пожалуйста."
 es-p-0009: { meaning: "Я бы хотел кофе с молоком.", note: "quisiera — вежливое «я бы хотел» (от querer); проще: Quiero un café con leche, por favor." }

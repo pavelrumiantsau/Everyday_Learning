@@ -20,6 +20,8 @@ es-w-0140:  # leer
   presente: [leo, lees, lee, leemos, leéis, leen]
 es-w-0014:  # tener
   presente: [tengo, tienes, tiene, tenemos, tenéis, tienen]
+es-w-1132:  # estar
+  presente: [estoy, estás, está, estamos, estáis, están]
 es-w-0067:  # comer
   presente: [como, comes, come, comemos, coméis, comen]
 es-w-0139:  # beber
