@@ -5,7 +5,7 @@ import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, relative as relativePath } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parse } from "yaml";
-import { Course, Exam, ItemFile, Lesson, ListeningFile, Milestones, ReadingText, Schedule, Sources, TaskFile, UkBlock, UkCheatSheet, type Exam as ExamT, type Item, type Listening, type Task, type UkCheatSheet as UkCheatSheetT } from "../packages/core/src/index.ts";
+import { Course, courseItemIds, esStressed, Exam, ItemFile, Lesson, ListeningFile, Milestones, ReadingText, Schedule, Sources, TaskFile, UkBlock, UkCheatSheet, type Exam as ExamT, type Item, type Listening, type Task, type UkCheatSheet as UkCheatSheetT } from "../packages/core/src/index.ts";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const checkOnly = process.argv.includes("--check");
@@ -293,6 +293,15 @@ function loadCourse(file: string, expectedId: Course["id"]): Course | null {
 }
 const course = loadCourse("content/lt/course/foundation.yaml", "lt-foundation");
 const esCourse = loadCourse("content/es/course/basics.yaml", "es-basics");
+// Spanish course words show their stress (underlined vowel, packages/core/src/es-stress.ts) — the learner is a beginner.
+if (esCourse) {
+  const byId = new Map(items.map((i) => [i.id, i]));
+  for (const id of courseItemIds(esCourse)) {
+    const item = byId.get(id);
+    const marked = item && esStressed(item.text);
+    if (item && marked !== item.text) item.stress ??= marked;
+  }
+}
 
 // Ukrainian grammar blocks: content/uk/blocks/<part>/<id>-<slug>.yaml, one block per file (docs/UK-GRAMMAR-PLAN.md §5).
 const ukBlocks: UkBlock[] = [];
