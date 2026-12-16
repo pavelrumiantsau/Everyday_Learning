@@ -1,0 +1,53 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u20: le / les; polite requests (¿Me puede…?, ¿Podría…?, Quería…); imperfecto vs indefinido.
+# Written with Claude Code (source: generated), checked line by line; glossary and notes in Russian.
+id: es-r-2020
+cefr: A2
+kind: dialogue
+title: "Un problema en el hotel"
+topic: "проблема в гостинице"
+source: generated
+text: |
+  Ayer por la noche Laura llegó a un hotel de Valencia. Cuando abrió la puerta de su habitación, vio que hacía mucho frío: la calefacción no funcionaba. Y en el baño el grifo estaba roto. Laura fue a recepción.
+
+  — Buenas noches. ¿Me puede ayudar? La calefacción de mi habitación no funciona y el grifo del baño está roto. Quería otra habitación, por favor.
+  — Lo siento mucho. ¿Qué habitación es?
+  — La doscientos doce.
+  — El técnico no trabaja por la noche, pero le doy la trescientos cinco. Es más grande y tiene balcón. Aquí tiene la llave.
+  — Muchas gracias. ¿Podría también pedir un taxi para mañana a las siete?
+  — Claro. ¿Algo más?
+  — No, nada más, gracias.
+
+  Por la mañana Laura les escribió un mensaje a sus padres: «Estoy bien. El hotel es bonito y la habitación nueva tiene un balcón precioso».
+glossary:
+  - { word: "llegó", lemma: "llegar", meaning: "приезжать, прибывать", note: "indefinido, она (событие)" }
+  - { word: "abrió", lemma: "abrir", meaning: "открывать", note: "indefinido, она (событие)", item: es-w-0143 }
+  - { word: "vio", lemma: "ver", meaning: "видеть", note: "indefinido, она: vio que… — увидела, что…" }
+  - { word: "hacía", lemma: "hacer", meaning: "делать", note: "imperfecto (фон): hacía frío — было холодно" }
+  - { word: "calefacción", lemma: "calefacción", meaning: "отопление", pos: noun, gender: f, item: es-w-2201 }
+  - { word: "funcionaba", lemma: "funcionar", meaning: "работать (о технике)", note: "imperfecto (фон): no funcionaba — не работало", item: es-w-2326 }
+  - { word: "grifo", lemma: "grifo", meaning: "кран (водопроводный)", pos: noun, gender: m, item: es-w-2166 }
+  - { word: "estaba", lemma: "estar", meaning: "быть, находиться", note: "imperfecto (фон): estaba roto — был сломан" }
+  - { word: "roto", lemma: "roto", meaning: "сломанный", pos: adj, item: es-w-2345 }
+  - { word: "recepción", lemma: "recepción", meaning: "стойка регистрации, ресепшен", pos: noun, gender: f, note: "ir a recepción — пойти на ресепшен", item: es-w-0713 }
+  - { word: "ayudar", lemma: "ayudar", meaning: "помогать", pos: verb, note: "¿Me puede ayudar? — Вы можете мне помочь?", item: es-w-0114 }
+  - { word: "funciona", lemma: "funcionar", meaning: "работать (о технике)", note: "наст. вр.: no funciona — не работает" }
+  - { word: "Quería", lemma: "querer", meaning: "хотеть", note: "imperfecto, но здесь — вежливо: «я хотела бы»" }
+  - { word: "técnico", lemma: "técnico", meaning: "техник, мастер (по ремонту)", pos: noun, gender: m, item: es-w-1121 }
+  - { word: "le", lemma: "le", meaning: "ему, ей, вам (usted)", pos: pron, note: "le doy — я даю вам (кому? — usted)" }
+  - { word: "Podría", lemma: "poder", meaning: "мочь", note: "¿Podría…? — Не могли бы вы…? (вежливая просьба)" }
+  - { word: "pedir", lemma: "pedir", meaning: "просить; заказывать", pos: verb, note: "pedir un taxi — вызвать такси", item: es-w-0146 }
+  - { word: "les", lemma: "les", meaning: "им, вам (ustedes)", pos: pron, note: "les escribió … a sus padres — написала родителям" }
+  - { word: "escribió", lemma: "escribir", meaning: "писать", note: "indefinido, она" }
+  - { word: "mensaje", lemma: "mensaje", meaning: "сообщение", pos: noun, gender: m, item: es-w-2081 }
+  - { word: "precioso", lemma: "precioso", meaning: "очень красивый, чудесный", pos: adj, item: es-w-1611 }
+questions:
+  - q: "¿Qué problema había en la habitación?"
+    options: ["No había luz", "La calefacción no funcionaba", "No había cama"]
+    answer: 1
+  - q: "¿Qué habitación le da el hotel a Laura?"
+    options: ["La trescientos cinco", "La doscientos doce", "La ciento siete"]
+    answer: 0
+  - q: "¿A quién le escribió Laura un mensaje?"
+    options: ["Al técnico", "A sus amigos", "A sus padres"]
+    answer: 2

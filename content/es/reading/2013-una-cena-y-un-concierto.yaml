@@ -1,0 +1,55 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u13: ir a + infinitive; inviting, accepting, refusing; quedar.
+# Written with Claude Code (source: generated), checked line by line; glossary and notes in Russian.
+id: es-r-2013
+cefr: A2
+kind: sms
+title: "Una cena y un concierto"
+topic: "приглашение и планы"
+source: generated
+text: |
+  ¡Hola, Carlos! ¿Qué vas a hacer el sábado por la noche? Es mi cumpleaños y voy a preparar una cena en casa con unos amigos. ¿Te apetece venir? Lucía
+
+  ¡Felicidades, Lucía! ¡Claro! ¿A qué hora? Carlos
+
+  A las nueve. Y el domingo vamos a ir juntos a la playa. ¿Vienes con nosotros? Lucía
+
+  Lo siento, el domingo no puedo: mis padres vienen a comer a casa. Otra idea: la semana que viene hay un concierto de guitarra en el teatro. ¿Por qué no vamos juntos? Las entradas no son caras. Carlos
+
+  ¡Qué buena idea! De acuerdo. ¿Vas a reservar tú las entradas? Lucía
+
+  Sí, voy a reservar dos entradas para el jueves. ¿Quedamos a las ocho delante del teatro? Carlos
+
+  Perfecto. ¡Nos vemos el sábado! Lucía
+glossary:
+  - { word: "vas", lemma: "ir", meaning: "идти, ехать", note: "¿Qué vas a hacer? — Что ты будешь делать? (ir a + инфинитив)" }
+  - { word: "voy", lemma: "ir", meaning: "идти, ехать", note: "voy a preparar — я собираюсь приготовить" }
+  - { word: "preparar", lemma: "preparar", meaning: "готовить (еду); подготавливать", pos: verb, item: es-w-2185 }
+  - { word: "apetece", lemma: "apetecer", meaning: "хотеться", note: "как gustar: ¿Te apetece venir? — Не хочешь прийти?", item: es-w-2001 }
+  - { word: "venir", lemma: "venir", meaning: "приходить, приезжать (сюда)", pos: verb, note: "наст. вр.: vengo, vienes, viene… vienen", item: es-w-0059 }
+  - { word: "Felicidades", lemma: "felicidades", meaning: "поздравляю!; с днём рождения!", pos: phrase, item: es-p-2304 }
+  - { word: "Claro", lemma: "¡Claro!", meaning: "конечно", item: es-p-6508 }
+  - { word: "vamos", lemma: "ir", meaning: "идти, ехать", note: "vamos a ir — мы поедем; ¿Por qué no vamos…? — Может, сходим…?" }
+  - { word: "juntos", lemma: "juntos", meaning: "вместе", pos: adv, item: es-w-0037 }
+  - { word: "playa", lemma: "playa", meaning: "пляж; море", pos: noun, gender: f, item: es-w-0216 }
+  - { word: "Vienes", lemma: "venir", meaning: "приходить, приезжать", note: "наст. вр., ты: ¿Vienes con nosotros? — Поедешь с нами?" }
+  - { word: "vienen", lemma: "venir", meaning: "приходить, приезжать", note: "наст. вр., они" }
+  - { word: "Otra", lemma: "otro", meaning: "другой; ещё один", pos: adj, note: "без un: otra idea — другая идея", item: es-w-1204 }
+  - { word: "idea", lemma: "idea", meaning: "идея, мысль", pos: noun, gender: f, item: es-w-1236 }
+  - { word: "teatro", lemma: "teatro", meaning: "театр", pos: noun, gender: m, item: es-w-0322 }
+  - { word: "entradas", lemma: "entrada", meaning: "билет (в кино, театр, на концерт)", pos: noun, gender: f, item: es-w-2144 }
+  - { word: "acuerdo", lemma: "De acuerdo.", meaning: "хорошо, договорились", pos: phrase, item: es-p-6507 }
+  - { word: "reservar", lemma: "reservar", meaning: "бронировать, заказывать заранее", pos: verb, item: es-w-1995 }
+  - { word: "Quedamos", lemma: "quedar", meaning: "встречаться (по договорённости)", note: "¿Quedamos a las ocho? — Встречаемся в восемь?", item: es-w-1234 }
+  - { word: "Perfecto", lemma: "perfecto", meaning: "отлично!", item: es-w-0109 }
+  - { word: "vemos", lemma: "Nos vemos.", meaning: "увидимся", note: "¡Nos vemos! — Увидимся!", item: es-p-6512 }
+questions:
+  - q: "¿Qué va a hacer Lucía el sábado?"
+    options: ["Una cena en casa", "Un concierto", "Una excursión"]
+    answer: 0
+  - q: "¿Por qué no puede ir Carlos a la playa?"
+    options: ["Tiene que trabajar", "Está enfermo", "Sus padres vienen a comer"]
+    answer: 2
+  - q: "¿Dónde quedan Carlos y Lucía el jueves?"
+    options: ["En la playa", "Delante del teatro", "En casa de Lucía"]
+    answer: 1

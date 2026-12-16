@@ -1,0 +1,58 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u15: doler; tener que / hay que; tú imperative for advice.
+# Written with Claude Code (source: generated), checked line by line; glossary and notes in Russian.
+id: es-r-2015
+cefr: A2
+kind: dialogue
+title: "Javier está enfermo"
+topic: "в аптеке и совет мамы"
+source: generated
+text: |
+  Javier no se siente bien. Le duele la cabeza, le duele la garganta y tiene fiebre: treinta y ocho grados. Hoy no puede ir a trabajar.
+
+  Por la mañana va a la farmacia.
+
+  — Buenos días. ¿Tiene algo para el dolor de garganta?
+  — Sí, estas pastillas. Tome una cada ocho horas. ¿Tiene fiebre?
+  — Sí, y estoy muy cansado.
+  — Con fiebre hay que ir al médico.
+
+  Por la tarde su madre lo llama por teléfono.
+
+  — ¿Qué te pasa, hijo?
+  — Estoy enfermo, mamá. Me duele todo el cuerpo.
+  — Tienes que descansar. Bebe mucha agua, come fruta y duerme mucho. Y mañana ve al médico.
+  — Sí, mamá. Tengo cita a las diez.
+  — Muy bien. ¡Que te mejores!
+glossary:
+  - { word: "siente", lemma: "sentirse", meaning: "чувствовать себя", note: "наст. вр., он: e → ie; no se siente bien — ему нехорошо", item: es-w-2338 }
+  - { word: "duele", lemma: "doler", meaning: "болеть (о части тела)", note: "как gustar: le duele la cabeza — у него болит голова", item: es-w-1999 }
+  - { word: "cabeza", lemma: "cabeza", meaning: "голова", pos: noun, gender: f, item: es-w-1250 }
+  - { word: "garganta", lemma: "garganta", meaning: "горло", pos: noun, gender: f, item: es-w-0482 }
+  - { word: "fiebre", lemma: "fiebre", meaning: "(высокая) температура, жар", pos: noun, gender: f, note: "tener fiebre — иметь температуру", item: es-w-0509 }
+  - { word: "dolor", lemma: "dolor", meaning: "боль", pos: noun, gender: m, note: "algo para el dolor de garganta — что-нибудь от боли в горле", item: es-w-1289 }
+  - { word: "pastillas", lemma: "pastilla", meaning: "таблетка", pos: noun, gender: f, item: es-w-0522 }
+  - { word: "Tome", lemma: "tomar", meaning: "принимать (лекарство)", note: "вежливая просьба на usted: «примите» (как siga, gire)" }
+  - { word: "cada", lemma: "cada", meaning: "каждый", note: "cada ocho horas — каждые восемь часов", item: es-w-1203 }
+  - { word: "hay", lemma: "hay que…", meaning: "надо, нужно (вообще, всем)", note: "hay que + инфинитив: hay que ir — надо идти", item: es-p-6605 }
+  - { word: "lo", lemma: "lo", meaning: "его", pos: pron, note: "lo llama — звонит ему (по-испански «звонит его»)" }
+  - { word: "mamá", lemma: "mamá", meaning: "мама", pos: noun, gender: f }
+  - { word: "cuerpo", lemma: "cuerpo", meaning: "тело", pos: noun, gender: m, note: "todo el cuerpo — всё тело", item: es-w-2088 }
+  - { word: "Tienes", lemma: "tener", meaning: "иметь", note: "tienes que + инфинитив — тебе надо" }
+  - { word: "descansar", lemma: "descansar", meaning: "отдыхать", pos: verb, item: es-w-1990 }
+  - { word: "Bebe", lemma: "beber", meaning: "пить", note: "повелит. накл., ты: пей (= форма él)" }
+  - { word: "come", lemma: "comer", meaning: "есть", note: "повелит. накл., ты: ешь" }
+  - { word: "duerme", lemma: "dormir", meaning: "спать", note: "повелит. накл., ты: спи (o → ue)" }
+  - { word: "ve", lemma: "ir", meaning: "идти, ехать", note: "повелит. накл., ты (неправильная форма): ve al médico — сходи к врачу" }
+  - { word: "cita", lemma: "cita", meaning: "назначенная встреча; приём (у врача)", pos: noun, gender: f, note: "tengo cita — я записан (на приём)", item: es-w-0123 }
+  - { word: "mejores", lemma: "¡Que te mejores!", meaning: "поправляйся!", pos: phrase, item: es-p-6607 }
+questions:
+  - q: "¿Cuánta fiebre tiene Javier?"
+    options: ["Treinta y seis grados", "Treinta y ocho grados", "Cuarenta grados"]
+    answer: 1
+  - q: "¿Qué tiene que tomar Javier?"
+    options: ["Una pastilla cada ocho horas", "Un café", "Una sopa"]
+    answer: 0
+  - q: "¿A qué hora tiene cita Javier mañana?"
+    options: ["A las ocho", "A las nueve", "A las diez"]
+    answer: 2
