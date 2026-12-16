@@ -104,7 +104,7 @@ Owner's default behaviour stays as it is until the switch is turned on, so `lega
 | 8 | After the course: unpark, B1 path (old lessons, tuned FSRS) | ⏳ |
 
 **From the coverage review (to do with the steps above):**
-- Listening: «🎧 Напиши, что слышишь» ✅ 2026-12-16 — review card `dict` for course phrases (≤ 8 words, no «…» templates) once their meaning is known; device voice, normal and 🐢 slow, checked like a cloze (`dictable` in core/ctx.ts, `DictReview.tsx`). Still to do: numbers / phone numbers, read-aloud step per unit.
+- Listening: «🎧 Напиши, что слышишь» ✅ 2026-12-16 — review card `dict` for course phrases (≤ 8 words, no «…» templates) once their meaning is known; device voice, normal and 🐢 slow, checked like a cloze (`dictable` in core/ctx.ts, `DictReview.tsx`). «🔢 Числа на слух» ✅ 2026-12-16 in «Курс» from u03: the device voice says a number (0–100; prices to 1000 from u11; years from u12) or a Spanish mobile number (digit by digit or in pairs), typed in digits, then shown with its words (`esNumber` in core/numbers.ts); practice only. Still to do: read-aloud step per unit.
 - Every lesson gets 1–2 sentence-building exercises from Russian (*Я из Литвы* → *Soy de Lituania*), not only one-word cloze. ✅ 2026-12-16: 2 per course lesson (es-g-2001…2042, 84), a cloze whose text is just `___` typed whole from the Russian («Переведи»), with accepted variants in `also`; up to 2 on top of the 8 cloze exercises.
 - Recycling: later units' exercises and texts reuse earlier words; a mixed check every 4 units (✅ 2026-12-16: «🔀 Смешанная проверка» after u04/u08/…/u20 in «Курс», 20 questions on words met in those 4 units, both directions, practice only, missed words listed); contrast drills (ser/estar,
   hay/está, perfecto/indefinido).

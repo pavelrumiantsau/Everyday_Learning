@@ -7,6 +7,7 @@ import type { MiniFeature } from "../features";
 import { haptic, tg } from "../telegram";
 import { ExamScreen } from "./Exam";
 import { ConjDrill } from "../screens/ConjReview";
+import { NumbersDrill, type NumberLevel } from "../screens/NumbersDrill";
 import { Reader } from "./Reading";
 
 const STAGE: Record<string, string> = { sounds: "Звуки и буквы", A1: "Уровень A1", A2: "Уровень A2", exam: "Экзамен" };
@@ -48,6 +49,7 @@ function Screen({ close }: { close: () => void }) {
   const [verbs, setVerbs] = useState<ConjVerb[]>([]);
   const [drill, setDrill] = useState(false);
   const [mixed, setMixed] = useState<string[] | null>(null); // unit ids of a «🔀 Смешанная проверка»
+  const [numbers, setNumbers] = useState<NumberLevel[] | null>(null); // «🔢 Числа на слух»
   const reload = () => getCourse(lang).then(setCourse, (e) => setError(String(e)));
   useEffect(() => {
     void reload();
@@ -56,6 +58,7 @@ function Screen({ close }: { close: () => void }) {
 
   if (drill) return <ConjDrill verbs={verbs} back={() => setDrill(false)} />;
   if (mixed) return <MixedCheck ids={mixed} back={() => setMixed(null)} />;
+  if (numbers) return <NumbersDrill levels={numbers} back={() => setNumbers(null)} />;
 
   if (unitId) return <UnitScreen id={unitId} passPercent={course?.passPercent ?? 80} checkSize={course?.checkSize ?? 10} back={() => { setUnitId(null); void reload(); }} />;
   if (error) return <main className="screen center hint">{error}</main>;
@@ -63,6 +66,14 @@ function Screen({ close }: { close: () => void }) {
 
   const stages = [...new Set(course.units.map((u) => u.stage))];
   const currentAt = course.units.findIndex((u) => u.id === course.current);
+  const reached = (id: string) => {
+    const at = course.units.findIndex((u) => u.id === id);
+    return at >= 0 && (currentAt < 0 || at <= currentAt);
+  };
+  // «🔢 Числа на слух» once the numbers unit is reached; prices up to 1000 with u11, years with u12.
+  const numberLevels: NumberLevel[] | null = lang === "es" && reached("es-u03")
+    ? (["basic", ...(reached("es-u11") ? ["hundreds"] : []), ...(reached("es-u12") ? ["years"] : [])] as NumberLevel[])
+    : null;
   return (
     <main className="screen">
       <div className="top-line">
@@ -74,6 +85,14 @@ function Screen({ close }: { close: () => void }) {
         <button className="secondary row" onClick={() => { haptic("tap"); setDrill(true); }}>
           <span>🔁 Спряжение: 10 вопросов</span>
           <span className="hint small">глаголы, которые уже встречались: {verbs.map((v) => v.text).join(", ")} · тренировка, повторения не меняются</span>
+        </button>
+      )}
+      {numberLevels && (
+        <button className="secondary row" onClick={() => { haptic("tap"); setNumbers(numberLevels); }}>
+          <span>🔢 Числа на слух: 10 вопросов</span>
+          <span className="hint small">
+            числа до 100 и телефоны{numberLevels.includes("hundreds") ? ", цены до 1000" : ""}{numberLevels.includes("years") ? ", годы" : ""} · пиши цифрами · тренировка
+          </span>
         </button>
       )}
       {stages.map((stage) => (
