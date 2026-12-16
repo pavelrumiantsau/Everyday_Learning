@@ -343,3 +343,88 @@
       answer: 1
       translation: "Позавчера Пабло позвонил родителям."
       why: "anteayer — время закончилось → llamó"
+- id: "es-c-05"
+  title: "Comía или comí?"
+  unit: "es-u20"
+  rule: "imperfecto (comía) — фон и описание (что было вокруг, какой была обстановка) и привычки в прошлом: siempre, de niño, antes, todos los días, mientras. indefinido (comí) — событие, что случилось: ayer, anoche, el lunes, el año pasado, en 2015."
+  items:
+    - text: "De niña ___ todas las noches con mi madre."
+      options: ["leí", "leía"]
+      answer: 1
+      translation: "В детстве я каждый вечер читала с мамой."
+      why: "de niña, todas las noches — привычка → imperfecto"
+    - text: "Ayer ___ un paquete de mi hermano."
+      options: ["recibía", "recibí"]
+      answer: 1
+      translation: "Вчера я получил посылку от брата."
+      why: "ayer, один раз — событие → indefinido"
+    - text: "Mientras yo ___, mi marido preparaba la cena."
+      options: ["trabajaba", "trabajé"]
+      answer: 0
+      translation: "Пока я работала, мой муж готовил ужин."
+      why: "mientras — что длилось, фон → imperfecto"
+    - text: "El lunes me ___ el móvil en el metro."
+      options: ["robaron", "robaban"]
+      answer: 0
+      translation: "В понедельник у меня украли телефон в метро."
+      why: "что случилось в понедельник — событие → indefinido"
+    - text: "El patio de mi colegio ___ muy grande."
+      options: ["fue", "era"]
+      answer: 1
+      translation: "Двор моей школы был очень большим."
+      why: "описание места в прошлом → imperfecto"
+    - text: "Anoche ___ a casa a las once."
+      options: ["llegué", "llegaba"]
+      answer: 0
+      translation: "Вчера вечером я пришёл домой в одиннадцать."
+      why: "anoche, один раз — событие → indefinido"
+    - text: "Cuando salí de casa, ___."
+      options: ["llovía", "llovió"]
+      answer: 0
+      translation: "Когда я вышел из дома, шёл дождь."
+      why: "погода вокруг — фон → imperfecto"
+    - text: "Ayer ___ el técnico y arregló la calefacción."
+      options: ["venía", "vino"]
+      answer: 1
+      translation: "Вчера пришёл мастер и починил отопление."
+      why: "что случилось вчера — событие → indefinido"
+    - text: "El restaurante ___ lleno y no había mesas."
+      options: ["estaba", "estuvo"]
+      answer: 0
+      translation: "Ресторан был полон, и свободных столиков не было."
+      why: "обстановка, что было вокруг → imperfecto"
+    - text: "Estaba en el supermercado cuando ___ a mi profesor."
+      options: ["vi", "veía"]
+      answer: 0
+      translation: "Я был в супермаркете, когда увидел своего учителя."
+      why: "что случилось на фоне (estaba) → indefinido"
+    - text: "Mi maestra ___ los ojos azules."
+      options: ["tuvo", "tenía"]
+      answer: 1
+      translation: "У моей учительницы были голубые глаза."
+      why: "описание человека в прошлом → imperfecto"
+    - text: "El año pasado ___ un accidente con el coche."
+      options: ["tuve", "tenía"]
+      answer: 0
+      translation: "В прошлом году я попал в аварию на машине."
+      why: "что случилось один раз → indefinido"
+    - text: "Cuando vivía en Madrid, ___ al gimnasio todos los días."
+      options: ["fui", "iba"]
+      answer: 1
+      translation: "Когда я жил в Мадриде, я каждый день ходил в спортзал."
+      why: "todos los días — привычка → imperfecto"
+    - text: "En 2015 me ___ a Barcelona."
+      options: ["mudé", "mudaba"]
+      answer: 0
+      translation: "В 2015 году я переехал в Барселону."
+      why: "en 2015, один раз — событие → indefinido"
+    - text: "Cuando era pequeño, no me ___ la verdura."
+      options: ["gustó", "gustaba"]
+      answer: 1
+      translation: "Когда я был маленьким, я не любил овощи."
+      why: "cuando era pequeño — что было обычно → imperfecto"
+    - text: "Ayer ___ mis llaves en el bar."
+      options: ["perdí", "perdía"]
+      answer: 0
+      translation: "Вчера я потерял ключи в баре."
+      why: "ayer, один раз — событие → indefinido"
