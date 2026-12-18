@@ -64,7 +64,7 @@ jobs:
         run: |
           git add apps/miniapp/public/img
           if git diff --cached --quiet; then echo "Nothing new to push."; exit 0; fi
-          n=$(git diff --cached --name-only -- 'apps/miniapp/public/img/*.webp' | wc -l)
+          n=$(git diff --cached --name-only --diff-filter=AM -- 'apps/miniapp/public/img/*.webp' | wc -l)
           git commit -m "Word pictures: $n more (Workers AI)"
           git push origin "$BRANCH"
           if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')" ]; then
