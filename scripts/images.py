@@ -68,14 +68,19 @@ def prompt_hash(scene: str) -> str:
     return hashlib.sha256(f"{MODEL}|{STEPS}|{SIZE}|{full_prompt(scene)}".encode()).hexdigest()[:10]
 
 
-def plan(prompts: dict, manifest: dict, drawn: dict, redo: set[str] = frozenset()) -> tuple[dict, list[tuple[str, str]], list[str]]:
+def plan(
+    prompts: dict, manifest: dict, drawn: dict, redo: set[str] = frozenset(), on_disk: frozenset[str] = frozenset()
+) -> tuple[dict, list[tuple[str, str]], list[str]]:
     """Returns (wanted generated entries, jobs [(id, scene)] to draw, relative files to delete).
 
     `drawn` is {id: manifest entry} of the hand-drawn files: those items are not generated.
+    `on_disk` is the ids of generated (.webp) files on disk: one no longer wanted is deleted even when the manifest
+    does not list it (after a merge the manifest can already point at a new hand-drawn SVG for that id).
     """
     wanted = {i: entry(i, "webp", prompt_hash(scene)) for i, scene in prompts.items() if scene and i not in drawn}
     jobs = [(i, prompts[i]) for i, e in wanted.items() if manifest.get(i) != e or i in redo]
     stale = [file_name(i) for i, e in manifest.items() if ".webp?" in e and i not in wanted]
+    stale += [file_name(i) for i in sorted(on_disk) if i not in wanted and file_name(i) not in stale]
     return wanted, jobs, stale
 
 
@@ -234,7 +239,8 @@ def main() -> int:
         sheets(prompts, manifest, items)
         return 0
 
-    wanted, jobs, stale = plan(prompts, manifest, drawn, set(args.redo))
+    on_disk = frozenset(p.stem for p in OUT.glob("*/*.webp"))
+    wanted, jobs, stale = plan(prompts, manifest, drawn, set(args.redo), on_disk)
     if args.local:
         jobs = []
     elif args.limit:
@@ -285,6 +291,8 @@ def self_test() -> int:
     w4, jobs4, stale4 = plan(prompts, wanted, drawn)
     assert "es-w-0012" not in w4 and jobs4 == [] and stale4 == ["es/es-w-0012.webp"], (w4, jobs4, stale4)
     assert plan(prompts, wanted | drawn, drawn)[2] == []
+    # ...also when a merge already put the SVG into the manifest but the old .webp file is still on disk.
+    assert plan(prompts, wanted | drawn, drawn, on_disk=frozenset({"es-w-0012", "lt-w-0001"}))[2] == ["es/es-w-0012.webp"]
 
     assert file_name("es-w-0012") == "es/es-w-0012.webp" and entry("es-w-0012", "svg", "abc") == "es/es-w-0012.svg?v=abc"
     assert full_prompt("A clock.").startswith("A clock. Flat") and prompt_hash("a") != prompt_hash("b")
