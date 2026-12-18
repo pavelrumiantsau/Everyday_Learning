@@ -1,0 +1,95 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2003"
+cefr: "A1"
+order: 2003
+title: "Я, ты, он: местоимения и глагол ser"
+explanation:
+  ru: |
+    Личные местоимения:
+    - **yo** — я, **tú** — ты, **él / ella** — он / она, **usted** — вы (вежливо, одному)
+    - **nosotros / nosotras** — мы, **vosotros / vosotras** — вы (неофициально, нескольким), **ellos / ellas** — они, **ustedes** — вы (вежливо, нескольким)
+
+    Глагол **ser** — «быть» (кто ты, что это, откуда, какой по сути):
+    - yo **soy**, tú **eres**, él / ella / usted **es**
+    - nosotros **somos**, vosotros **sois**, ellos / ellas / ustedes **son**
+
+    Глагол меняется по лицу, поэтому местоимение обычно **опускают**: *Soy estudiante.* — Я студент. Его говорят, только чтобы выделить или противопоставить: *Yo soy Ana, y él es Pablo.*
+
+    **usted** и **ustedes** — это «вы», но глагол с ними как с «он» и «они»: *Usted es…*, *Ustedes son…*
+
+В Латинской Америке *vosotros* не используют: там *ustedes* — любое «вы» для нескольких человек.
+comparison:
+  ru: |
+    В русском «быть» в настоящем времени пропадает («Я студент»), а в испанском глагол нужен всегда: *Soy estudiante* — без *soy* фраза неправильная.
+examples:
+- text: "Soy estudiante."
+  translation: "Я студент."
+  source: "tatoeba:574254"
+- text: "Eres muy bueno."
+  translation: "Ты очень хороший."
+  source: "tatoeba:1110877"
+- text: "Es mi amigo."
+  translation: "Он мой друг."
+  source: "tatoeba:456124"
+- text: "Somos amigos."
+  translation: "Мы друзья."
+  source: "tatoeba:4910834"
+- text: "Ellas son rusas."
+  translation: "Они русские."
+  source: "tatoeba:1529477"
+exercises:
+- type: "cloze"
+  text: "Yo ___ Ana."
+  answer: "soy"
+  hint: "ser"
+  translation: "Я Ана."
+- type: "cloze"
+  text: "Tú ___ mi amigo."
+  answer: "eres"
+  hint: "ser"
+  translation: "Ты мой друг."
+- type: "cloze"
+  text: "Ella ___ Marta."
+  answer: "es"
+  hint: "ser"
+  translation: "Она Марта."
+- type: "cloze"
+  text: "Nosotros ___ amigos."
+  answer: "somos"
+  hint: "ser"
+  translation: "Мы друзья."
+- type: "cloze"
+  text: "Vosotros ___ estudiantes."
+  answer: "sois"
+  hint: "ser"
+  translation: "Вы студенты."
+- type: "cloze"
+  text: "Ellos ___ hermanos."
+  answer: "son"
+  hint: "ser"
+  translation: "Они братья."
+- type: "cloze"
+  text: "Usted ___ el señor García, ¿verdad?"
+  answer: "es"
+  hint: "ser (usted)"
+  translation: "Вы сеньор Гарсия, верно?"
+- type: "cloze"
+  text: "Ana y yo ___ de Lituania."
+  answer: "somos"
+  hint: "ser"
+  translation: "Мы с Аной из Литвы."
+- type: "cloze"
+  text: "___"
+  answer: "Somos estudiantes."
+  also:
+  - "Nosotros somos estudiantes."
+  translation: "Мы студенты."
+- type: "cloze"
+  text: "___"
+  answer: "Yo soy Ana y ella es Marta."
+  also:
+  - "Soy Ana y ella es Marta."
+  translation: "Я Ана, а она Марта."

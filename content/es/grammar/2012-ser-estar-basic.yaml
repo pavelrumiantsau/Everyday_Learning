@@ -1,0 +1,100 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2012"
+cefr: "A1"
+order: 2012
+title: "Ser и estar: es alto / está cansado"
+explanation:
+  ru: |
+    В испанском два глагола «быть».
+
+    **ser** — какой человек или предмет **по сути**: кто, откуда, профессия, внешность, характер, цвет.
+    *Es alto. Es simpática. Soy de Lituania. La casa es azul.*
+
+    **estar** — **где** находится и **как себя чувствует** сейчас (состояние).
+    *Estoy en casa. Está cansado. Estamos bien.*
+
+    Спряжение *estar*: *estoy, estás, está, estamos, estáis, están* (ударение на окончании: *está*).
+
+    Вопросы: *¿Cómo es?* — Какой он? (внешность, характер). *¿Cómo está?* — Как он? (как себя чувствует).
+
+    Одно и то же прилагательное может меняться по смыслу:
+    - *Es aburrido.* — Он скучный (такой человек). *Está aburrido.* — Ему скучно (сейчас).
+    - *Es nervioso.* — Он нервный по характеру. *Está nervioso.* — Он волнуется.
+
+    *bien / mal* — всегда с *estar*: *Estoy bien.*
+comparison:
+  ru: |
+    В русском одно «быть», и в настоящем времени его не произносят: «Он высокий», «Он устал». В испанском глагол нужен всегда, и надо выбрать: *Es alto*, но *Está cansado*.
+    Проверка: если можно добавить «сейчас» и речь о состоянии или месте — *estar*.
+examples:
+- text: "Tom es bajo."
+  translation: "Том низкий."
+  source: "tatoeba:2137823"
+- text: "Él está cansado."
+  translation: "Он устал."
+  source: "tatoeba:1410099"
+- text: "Estoy en casa."
+  translation: "Я дома."
+  source: "tatoeba:1013884"
+- text: "Tom es aburrido."
+  translation: "Том скучный."
+  source: "tatoeba:2436012"
+- text: "Tom está aburrido."
+  translation: "Том скучает."
+  source: "tatoeba:2580796"
+exercises:
+- type: "cloze"
+  text: "Mi padre ___ alto."
+  answer: "es"
+  hint: "ser / estar"
+  translation: "Мой отец высокий."
+- type: "cloze"
+  text: "Yo ___ cansada."
+  answer: "estoy"
+  hint: "ser / estar"
+  translation: "Я устала."
+- type: "cloze"
+  text: "¿Dónde ___ Ana? — En casa."
+  answer: "está"
+  hint: "ser / estar"
+  translation: "Где Ана? — Дома."
+- type: "cloze"
+  text: "Mis hermanos ___ simpáticos."
+  answer: "son"
+  hint: "ser / estar"
+  translation: "Мои братья приятные люди."
+- type: "cloze"
+  text: "Mi madre ___ enferma."
+  answer: "está"
+  hint: "ser / estar"
+  translation: "Моя мама болеет."
+- type: "cloze"
+  text: "Nosotros ___ en Madrid."
+  answer: "estamos"
+  hint: "ser / estar"
+  translation: "Мы в Мадриде."
+- type: "cloze"
+  text: "¿Cómo ___ tu novia? — Es rubia y muy guapa."
+  answer: "es"
+  hint: "ser / estar"
+  translation: "Какая у тебя девушка? — Светловолосая и очень красивая."
+- type: "cloze"
+  text: "Juan ___ triste: su perro está enfermo."
+  answer: "está"
+  hint: "ser / estar"
+  translation: "Хуану грустно: его собака болеет."
+- type: "cloze"
+  text: "___"
+  answer: "Mi hermano es médico, está en el hospital."
+  also:
+  - "Mi hermano es médico y está en el hospital."
+  translation: "Мой брат врач, он в больнице."
+- type: "cloze"
+  text: "___"
+  answer: "¿Cómo está tu madre?"
+  also:
+  - "¿Cómo está tu mamá?"
+  translation: "Как твоя мама?"

@@ -1,0 +1,104 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2040"
+cefr: "A2"
+order: 2040
+title: "Antes y ahora: описание прошлого, возраст, había, soler"
+explanation:
+  ru: |
+    **Описание в прошлом** — тоже imperfecto: какими были люди, места, вещи, погода.
+    - *Mi abuela era muy alta y tenía el pelo blanco.* — Моя бабушка была очень высокой, у неё были седые волосы.
+    - *La casa tenía un jardín.* — У дома был сад.
+    - *Hacía frío.* — Было холодно. *Estaba cansado.* — Я был уставшим.
+
+    **hay → había** — «был, была, были» (одна форма для единственного и множественного числа):
+    - *En mi pueblo había una escuela y dos tiendas.* — В моей деревне были школа и два магазина.
+
+    **Возраст и время в прошлом** — только imperfecto:
+    - *Cuando tenía diez años…* — Когда мне было десять лет…
+    - *Eran las ocho.* — Было восемь часов. Но *Era la una.* — Был час.
+
+    **Antes / ahora** — раньше и теперь:
+    - *Antes vivía en un pueblo, ahora vivo en Madrid.* — Раньше я жил в деревне, теперь живу в Мадриде.
+    - *ya no* — «больше не»: *Antes jugaba al fútbol, pero ya no juego.* — Раньше я играл в футбол, но больше не играю.
+
+    **soler + инфинитив** — «обычно (делать)»: в настоящем *suelo*, в прошлом **solía**:
+    - *De niño solía ir al colegio a pie.* — В детстве я обычно ходил в школу пешком.
+    - Можно и без *soler*: *De niño iba al colegio a pie.*
+
+    **Мне нравилось** — тоже imperfecto: *me gustaba, me encantaba*: *De niño me gustaban los caballos.* — В детстве мне нравились лошади.
+comparison:
+  ru: |
+    Возраст — как в настоящем, через *tener*: «мне было десять лет» — *tenía diez años* (не «era»).
+    «Раньше» в начале фразы — *antes* (без *de*); *antes de* — «перед»: *antes de comer* — перед едой.
+examples:
+- text: "Él antes vivía aquí."
+  translation: "Он тут раньше жил."
+  source: "tatoeba:1266234"
+- text: "Antes mi mujer se quedaba en casa, pero ahora trabaja."
+  translation: "Раньше моя жена сидела дома, но сейчас она работает."
+  source: "tatoeba:928091"
+- text: "Mi madre era muy guapa cuando era joven."
+  translation: "В молодости мама была очень красива."
+  source: "tatoeba:507313"
+- text: "Había mucha gente en el parque."
+  translation: "В парке было много народу."
+  source: "tatoeba:585089"
+- text: "Eran las ocho de la tarde."
+  translation: "Было восемь вечера."
+  source: "tatoeba:5084244"
+exercises:
+- type: "cloze"
+  text: "Mi abuelo ___ muy alto y serio."
+  answer: "era"
+  hint: "ser, él"
+  translation: "Мой дедушка был очень высоким и серьёзным."
+- type: "cloze"
+  text: "La casa de mis abuelos ___ un jardín muy grande."
+  answer: "tenía"
+  hint: "tener, ella"
+  translation: "У дома моих бабушки и дедушки был очень большой сад."
+- type: "cloze"
+  text: "En mi pueblo ___ una escuela y dos tiendas."
+  answer: "había"
+  hint: "hay → прошедшее"
+  translation: "В моей деревне были школа и два магазина."
+- type: "cloze"
+  text: "Cuando ___ diez años, vivía en Sevilla."
+  answer: "tenía"
+  hint: "tener, yo"
+  translation: "Когда мне было десять лет, я жил в Севилье."
+- type: "cloze"
+  text: "___ las ocho cuando llegué a casa."
+  answer: "Eran"
+  hint: "ser"
+  translation: "Было восемь часов, когда я пришёл домой."
+- type: "cloze"
+  text: "Antes vivía en un pueblo, ___ vivo en Madrid."
+  answer: "ahora"
+  hint: "теперь"
+  translation: "Раньше я жил в деревне, теперь живу в Мадриде."
+- type: "cloze"
+  text: "Antes jugaba al fútbol, pero ya ___ juego."
+  answer: "no"
+  hint: "больше не"
+  translation: "Раньше я играл в футбол, но больше не играю."
+- type: "cloze"
+  text: "De niño ___ ir al colegio a pie."
+  answer: "solía"
+  hint: "soler, yo"
+  translation: "В детстве я обычно ходил в школу пешком."
+- type: "cloze"
+  text: "___"
+  answer: "Antes aquí había un parque."
+  also:
+  - "Antes había un parque aquí."
+  - "Aquí antes había un parque."
+  - "Aquí había un parque antes."
+  translation: "Раньше здесь был парк."
+- type: "cloze"
+  text: "___"
+  answer: "Mi abuelo ya no trabaja."
+  translation: "Мой дедушка больше не работает."

@@ -1,0 +1,80 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2002"
+cefr: "A1"
+order: 2002
+title: "Ударение, знак ударения и ¿ ¡"
+explanation:
+  ru: |
+    Где ударение, почти всегда видно по слову:
+    - слово кончается на **гласную, n или s** → ударение на **предпоследний** слог: *ca*sa, *ha*blan, a*mi*gos.
+    - кончается на **другую согласную** → на **последний** слог: ha*blar*, ciu*dad*, espa*ñol*.
+    - если ударение не по правилу, его пишут знаком **´**: ca*fé*, *mó*vil, te*lé*fono, in*glés*.
+
+    Знак ударения ставится только над гласной (á é í ó ú). Он ещё различает слова: *sí* (да) — *si* (если), *tú* (ты) — *tu* (твой), *él* (он) — *el* (артикль).
+
+    В вопросе (прямом и косвенном) вопросительные слова пишутся со знаком: **qué, quién, cómo, dónde, cuándo, cuánto, cuál**. Без вопроса — без знака: *¿Dónde vives?* — но *Vivo donde trabajo.*
+
+    **Слоги.** a, e, o — «сильные» гласные: две рядом — это два слога: i-*de*-a, eu-ro-*pe*-o. i, u — «слабые»: рядом с другой гласной они сливаются в один слог: *li*-tua-no → li*tua*no, ciu-*dad*, *fa*-mi-lia → fa*mi*lia.
+
+    В словах курса ударная гласная **подчёркнута**: ca̲sa, litua̲no, ciuda̲d. Это только подсказка — так не пишут; если в слове есть знак ´, он сам показывает ударение.
+
+    Вопрос и восклицание в испанском открываются перевёрнутым знаком: **¿**Cómo te llamas**?**, **¡**Hola**!**
+examples:
+- text: "¿Hablas inglés?"
+  translation: "Ты говоришь по-английски?"
+  source: "tatoeba:1388480"
+- text: "¿Dónde vives?"
+  translation: "Где ты живёшь?"
+  source: "tatoeba:6144"
+- text: "El café es negro."
+  translation: "Кофе чёрный."
+  source: "tatoeba:10658900"
+exercises:
+- type: "cloze"
+  text: "Me gusta el ___."
+  answer: "café"
+  hint: "кофе (cafe): ударение на последнем слоге — где знак?"
+  translation: "Я люблю кофе."
+- type: "cloze"
+  text: "¿___ te llamas?"
+  answer: "Cómo"
+  hint: "как (como): в вопросе — со знаком"
+  translation: "Как тебя зовут?"
+- type: "cloze"
+  text: "¿___ vives?"
+  answer: "Dónde"
+  hint: "где (donde): в вопросе — со знаком"
+  translation: "Где ты живёшь?"
+- type: "cloze"
+  text: "Hablo ___."
+  answer: "inglés"
+  hint: "английский (ingles): где знак?"
+  translation: "Я говорю по-английски."
+- type: "cloze"
+  text: "___, soy Ana."
+  answer: "Sí"
+  hint: "да (si): со знаком или без?"
+  translation: "Да, я Ана."
+- type: "cloze"
+  text: "¿Cuál es tu número de ___?"
+  answer: "teléfono"
+  hint: "телефон (telefono): где знак?"
+  translation: "Какой у тебя номер телефона?"
+- type: "cloze"
+  text: "¿Y ___? — Bien, gracias."
+  answer: "tú"
+  hint: "ты (tu): со знаком или без?"
+  translation: "А ты? — Хорошо, спасибо."
+- type: "cloze"
+  text: "___"
+  answer: "Hablo inglés y francés."
+  also:
+  - "Yo hablo inglés y francés."
+  translation: "Я говорю по-английски и по-французски."
+- type: "cloze"
+  text: "___"
+  answer: "¿Quién es él?"
+  translation: "Кто он?"

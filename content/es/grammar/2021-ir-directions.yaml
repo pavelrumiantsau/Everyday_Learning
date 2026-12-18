@@ -1,0 +1,102 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2021"
+cefr: "A1"
+order: 2021
+title: "Voy al centro: ir, a / al и как пройти"
+explanation:
+  ru: |
+    **ir** (идти, ехать) — неправильный глагол:
+    - **voy**, **vas**, **va**
+    - **vamos**, **vais**, **van**
+
+    **Куда** — с *a*: *Voy a Madrid. Voy a casa. Voy a la farmacia.*
+    **a + el = al**: *Voy al centro, al cine, al museo* (не *a el*). С *la* не сливается: *a la estación*.
+    Спросить «куда?» — *¿Adónde?*: *¿Adónde vas?*
+
+    **На чём** — с *en*: *en autobús, en metro, en taxi, en coche, en bicicleta*. Но пешком — **a pie**.
+
+    **Где это?** *Está cerca / lejos.* — Близко / далеко. *a la derecha, a la izquierda* — справа, слева (и направо, налево); *enfrente de* — напротив; *en la esquina* — на углу.
+
+    **Как объясняют дорогу.** Прохожий говорит вежливо (на *usted*). Эти формы пока запоминаем как готовые фразы:
+    - *Siga todo recto.* — Идите прямо.
+    - *Gire a la derecha / a la izquierda.* — Поверните направо / налево.
+    - *Cruce la calle.* — Перейдите улицу.
+
+    Спросить самому: *Perdone, ¿hay un banco por aquí? ¿Cómo se va a la estación? ¿Está lejos?*
+comparison:
+  ru: |
+    По-русски «идти» и «ехать» — разные глаголы, в испанском одно *ir*: *Voy al trabajo en autobús* — Я **еду** на работу на автобусе; *Voy a pie* — Я **иду** пешком.
+    И «в кино», и «на рынок» — одно *a*: *al cine, al mercado*.
+examples:
+- text: "Voy al trabajo en autobús."
+  translation: "Я еду на работу на автобусе."
+  source: "tatoeba:2096533"
+- text: "Vamos al parque."
+  translation: "Мы идём в парк."
+  source: "tatoeba:8323918"
+- text: "¿Vas allí en autobús o en coche?"
+  translation: "Ты едешь туда на автобусе или на машине?"
+  source: "tatoeba:2047434"
+- text: "La estación está cerca."
+  translation: "Станция рядом."
+  source: "tatoeba:2462732"
+- text: "Gire a la izquierda en la próxima esquina."
+  translation: "На следующем углу поверните налево."
+  source: "tatoeba:1751771"
+exercises:
+- type: "cloze"
+  text: "Yo ___ al trabajo en metro."
+  answer: "voy"
+  hint: "ir (yo)"
+  translation: "Я езжу на работу на метро."
+- type: "cloze"
+  text: "¿Adónde ___?"
+  answer: "vas"
+  hint: "ir (tú)"
+  translation: "Куда ты идёшь?"
+- type: "cloze"
+  text: "Los sábados ___ al mercado."
+  answer: "vamos"
+  hint: "ir (nosotros)"
+  translation: "По субботам мы ходим на рынок."
+- type: "cloze"
+  text: "Mis padres van ___ museo."
+  answer: "al"
+  hint: "a + el"
+  translation: "Мои родители идут в музей."
+- type: "cloze"
+  text: "Voy ___ la farmacia."
+  answer: "a"
+  hint: "куда"
+  translation: "Я иду в аптеку."
+- type: "cloze"
+  text: "No voy en autobús, voy a ___."
+  answer: "pie"
+  hint: "пешком"
+  translation: "Я не еду на автобусе, я иду пешком."
+- type: "cloze"
+  text: "Siga todo recto y gire a la ___."
+  answer: "derecha"
+  hint: "направо"
+  translation: "Идите прямо и поверните направо."
+- type: "cloze"
+  text: "El banco está ___ del supermercado."
+  answer: "enfrente"
+  hint: "напротив"
+  translation: "Банк напротив супермаркета."
+- type: "cloze"
+  text: "___"
+  answer: "Vamos al centro a pie."
+  also:
+  - "Nosotros vamos al centro a pie."
+  - "Vamos a pie al centro."
+  translation: "Мы идём в центр пешком."
+- type: "cloze"
+  text: "___"
+  answer: "Ana y Pablo van a la estación en taxi."
+  also:
+  - "Ana y Pablo van en taxi a la estación."
+  translation: "Ана и Пабло едут на вокзал на такси."

@@ -1,0 +1,103 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2031"
+cefr: "A2"
+order: 2031
+title: "Me duele la cabeza: doler и как сказать, что болеешь"
+explanation:
+  ru: |
+    **doler** — «болеть» (о части тела) — устроен как *gustar*: то, что болит, — подлежащее, а у кого болит — *me, te, le, nos, os, les*.
+    - *Me duele la cabeza.* — У меня болит голова.
+    - *¿Te duele la espalda?* — У тебя болит спина?
+    - болит несколько — **duelen**: *Me duelen los pies.* — У меня болят ноги.
+    - кто-то третий: *A Ana le duele el estómago.* — У Аны болит живот.
+
+    В корне o → ue: *duele, duelen* — других форм почти не нужно.
+
+    С частями тела — **артикль, а не «мой»**: *Me duele la cabeza* (не «mi cabeza»). *Me duele el brazo.*
+
+    **Что с тобой?**
+    - *¿Qué te pasa?* — Что с тобой? Врач или незнакомый человек: *¿Qué le pasa?*
+    - *¿Dónde te duele?* — Где болит? — *Me duele aquí.* — Болит здесь.
+
+    **Как ответить:**
+    - с *estar* (состояние): *Estoy enfermo / enferma.* — Я болен / больна. *Estoy cansado.* — Я устал. *Estoy resfriado.* — Я простужен.
+    - с *tener*: *Tengo fiebre.* — У меня температура. *Tengo tos.* — Я кашляю. *Tengo gripe.* — У меня грипп. *Tengo un resfriado.* — Я простудился.
+    - *Me siento mal / mejor.* — Мне плохо / лучше.
+
+    **В аптеке:** *¿Tiene algo para la tos?* — У вас есть что-нибудь от кашля? («от» — *para*). Фармацевт: *Tome una pastilla cada ocho horas.* — Принимайте по таблетке каждые восемь часов.
+comparison:
+  ru: |
+    «У меня болит голова» — по-испански «мне болит голова»: *me duele*, как *me gusta*. Не «yo duelo». Можно сказать и *Tengo dolor de cabeza* — «у меня головная боль», но *me duele* — самое обычное.
+    «Болеть» в смысле «быть больным» — другое: *estar enfermo*. *Estoy enfermo.* — Я болею.
+examples:
+- text: "Me duele la cabeza."
+  translation: "У меня болит голова."
+  source: "tatoeba:339837"
+- text: "Me duelen las piernas."
+  translation: "У меня болят ноги."
+  source: "tatoeba:4718889"
+- text: "¿Dónde te duele?"
+  translation: "Где болит?"
+  source: "tatoeba:345728"
+- text: "¿Qué te pasa?"
+  translation: "Что с тобой?"
+  source: "tatoeba:1618010"
+- text: "¿Tienes fiebre?"
+  translation: "У тебя температура?"
+  source: "tatoeba:977643"
+exercises:
+- type: "cloze"
+  text: "Me ___ la cabeza."
+  answer: "duele"
+  hint: "doler"
+  translation: "У меня болит голова."
+- type: "cloze"
+  text: "Me ___ los pies."
+  answer: "duelen"
+  hint: "doler, болит много"
+  translation: "У меня болят ноги."
+- type: "cloze"
+  text: "¿Te ___ la espalda?"
+  answer: "duele"
+  hint: "doler"
+  translation: "У тебя болит спина?"
+- type: "cloze"
+  text: "A mi madre ___ duele el estómago."
+  answer: "le"
+  hint: "кому? — ей"
+  translation: "У моей мамы болит живот."
+- type: "cloze"
+  text: "Tengo ___. No puedo ir a trabajar."
+  answer: "fiebre"
+  hint: "температура"
+  translation: "У меня температура. Не могу пойти на работу."
+- type: "cloze"
+  text: "Hoy ___ resfriado."
+  answer: "estoy"
+  hint: "estar"
+  translation: "Сегодня я простужен."
+- type: "cloze"
+  text: "¿Qué te ___?"
+  answer: "pasa"
+  hint: "pasar"
+  translation: "Что с тобой?"
+- type: "cloze"
+  text: "¿Tiene algo ___ la tos?"
+  answer: "para"
+  hint: "«от»"
+  translation: "У вас есть что-нибудь от кашля?"
+- type: "cloze"
+  text: "___"
+  answer: "Me duelen los dientes."
+  also:
+  - "A mí me duelen los dientes."
+  translation: "У меня болят зубы."
+- type: "cloze"
+  text: "___"
+  answer: "A Ana le duele la garganta, tiene fiebre."
+  also:
+  - "A Ana le duele la garganta y tiene fiebre."
+  translation: "У Аны болит горло, у неё температура."

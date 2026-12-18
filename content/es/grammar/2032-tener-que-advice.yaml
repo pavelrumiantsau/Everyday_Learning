@@ -1,0 +1,105 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2032"
+cefr: "A2"
+order: 2032
+title: "Tienes que descansar: tener que, hay que и совет на «ты»"
+explanation:
+  ru: |
+    **tener que + инфинитив** — «надо, должен» (конкретному человеку). Меняется только *tener*: **tengo, tienes, tiene, tenemos, tenéis, tienen** + *que* + инфинитив.
+    - *Tengo que trabajar.* — Мне надо работать.
+    - *Tienes que ir al médico.* — Тебе надо сходить к врачу.
+    - *que* обязательно: *tengo que ir* (не «tengo ir»).
+
+    **hay que + инфинитив** — «надо» вообще, всем, без лица. Форма всегда одна.
+    - *Hay que beber mucha agua.* — Надо пить много воды.
+    - *Para aprobar el examen hay que estudiar.* — Чтобы сдать экзамен, надо заниматься.
+
+    **Совет на «ты» — повелительное наклонение.** У правильных глаголов (и с изменением корня) это та же форма, что *él / ella* в настоящем времени:
+    - *descansar → descansa*: *Descansa un poco.* — Отдохни немного.
+    - *beber → bebe*: *Bebe mucha agua.* — Пей много воды.
+    - *tomar → toma*: *Toma esta pastilla.* — Прими эту таблетку.
+    - *comer → come*, *dormir → duerme*: *Come fruta y duerme más.* — Ешь фрукты и больше спи.
+
+    Несколько частых глаголов — короткие неправильные формы:
+    - *venir → ven*: *Ven aquí.* — Иди сюда.
+    - *hacer → haz*: *Haz ejercicio.* — Занимайся спортом.
+    - *ir → ve*: *Ve al médico.* — Сходи к врачу.
+    - *tener → ten, poner → pon, salir → sal, decir → di*
+
+    Готовая фраза: *¡Cuídate!* — Береги себя! (*te* пишется слитно в конце).
+comparison:
+  ru: |
+    *No tienes que…* — «тебе **не обязательно**…», а не «тебе нельзя»: *No tienes que venir.* — Можешь не приходить. «Нельзя» — *no puedes*: *Aquí no puedes fumar.* — Здесь нельзя курить.
+    Запрет на «ты» («не пей», «не ешь») строится по-другому — его разберём позже.
+examples:
+- text: "Tengo que trabajar."
+  translation: "Мне надо работать."
+  source: "tatoeba:1786356"
+- text: "Estás enferma. Tienes que descansar."
+  translation: "Ты больна. Тебе надо отдохнуть."
+  source: "tatoeba:12346195"
+- text: "Hay que estudiar para aprobar el examen."
+  translation: "Чтобы сдать экзамен, нужно заниматься."
+  source: "tatoeba:6583226"
+- text: "Descansa un poco."
+  translation: "Отдохни немного."
+  source: "tatoeba:1748264"
+- text: "Haz deporte."
+  translation: "Занимайся спортом."
+  source: "tatoeba:6703405"
+exercises:
+- type: "cloze"
+  text: "Mañana tengo ___ trabajar."
+  answer: "que"
+  hint: "tener ___ + инфинитив"
+  translation: "Завтра мне надо работать."
+- type: "cloze"
+  text: "Estás enfermo: ___ que ir al médico."
+  answer: "tienes"
+  hint: "tener, tú"
+  translation: "Ты болен: тебе надо сходить к врачу."
+- type: "cloze"
+  text: "Nosotros ___ que estudiar para el examen."
+  answer: "tenemos"
+  hint: "tener, nosotros"
+  translation: "Нам надо готовиться к экзамену."
+- type: "cloze"
+  text: "Para estar sano, ___ que hacer ejercicio."
+  answer: "hay"
+  hint: "надо (всем)"
+  translation: "Чтобы быть здоровым, надо заниматься спортом."
+- type: "cloze"
+  text: "Estás cansado: ___ un poco."
+  answer: "descansa"
+  hint: "descansar, совет на «ты»"
+  translation: "Ты устал: отдохни немного."
+- type: "cloze"
+  text: "Tienes fiebre: ___ mucha agua."
+  answer: "bebe"
+  hint: "beber, совет на «ты»"
+  translation: "У тебя температура: пей много воды."
+- type: "cloze"
+  text: "Por favor, ___ esta pastilla cada ocho horas."
+  answer: "toma"
+  hint: "tomar, совет на «ты»"
+  translation: "Пожалуйста, принимай эту таблетку каждые восемь часов."
+- type: "cloze"
+  text: "Ana, ___ aquí, por favor."
+  answer: "ven"
+  hint: "venir, на «ты»"
+  translation: "Ана, иди сюда, пожалуйста."
+- type: "cloze"
+  text: "___"
+  answer: "Tienes que dormir más."
+  also:
+  - "Tú tienes que dormir más."
+  translation: "Тебе надо больше спать."
+- type: "cloze"
+  text: "___"
+  answer: "Ve al médico y descansa."
+  also:
+  - "Vete al médico y descansa."
+  translation: "Сходи к врачу и отдохни."

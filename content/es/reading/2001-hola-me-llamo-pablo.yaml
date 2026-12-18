@@ -1,0 +1,47 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u01: glossary and topic in Russian.
+# Written with Claude Code (source: generated), only grammar and words taught up to this unit.
+id: es-r-2001
+cefr: A1
+kind: dialogue
+title: "Hola, me llamo Pablo"
+topic: "знакомство"
+source: generated
+text: |
+  Pablo: ¡Hola! ¿Qué tal?
+  Marta: Bien, gracias. ¿Y tú?
+  Pablo: Muy bien. Me llamo Pablo. ¿Cómo te llamas?
+  Marta: Me llamo Marta. Mucho gusto.
+  Pablo: Encantado. ¿Y quién es ella?
+  Marta: Es Lucía. Es mi amiga.
+  Lucía: Hola. ¿Eres Pablo Ruiz?
+  Pablo: No, no soy Pablo Ruiz. Mi apellido es García.
+  Lucía: ¡Ah, perdón!
+  Pablo: ¿Cómo estás, Lucía?
+  Lucía: Estoy muy bien, gracias.
+  Marta: Bueno, Pablo, hasta mañana.
+  Pablo: ¡Adiós! ¡Hasta mañana!
+glossary:
+  - { word: llamo, lemma: llamarse, pos: verb, meaning: "называться; me llamo — меня зовут", item: es-w-6006, note: "наст. вр., я: me llamo" }
+  - { word: llamas, lemma: llamarse, pos: verb, meaning: "называться; ¿Cómo te llamas? — Как тебя зовут?", item: es-w-6006, note: "наст. вр., ты: te llamas" }
+  - { word: gusto, lemma: mucho gusto, pos: phrase, meaning: "очень приятно (при знакомстве)", item: es-p-6008 }
+  - { word: encantado, lemma: encantado, pos: adj, meaning: "приятно познакомиться", item: es-w-6009, note: "женщина говорит encantada" }
+  - { word: es, lemma: ser, pos: verb, meaning: "быть; это", item: es-w-1131, note: "наст. вр., он / она: es" }
+  - { word: amiga, lemma: amigo, pos: noun, gender: f, meaning: "подруга", item: es-w-0048, note: "ж. р. от amigo" }
+  - { word: mi, lemma: mi, pos: pron, meaning: "мой, моя", note: "подробно — в юните «Семья»" }
+  - { word: eres, lemma: ser, pos: verb, meaning: "быть", item: es-w-1131, note: "наст. вр., ты: eres" }
+  - { word: soy, lemma: ser, pos: verb, meaning: "быть", item: es-w-1131, note: "наст. вр., я: soy" }
+  - { word: apellido, lemma: apellido, pos: noun, gender: m, meaning: "фамилия", item: es-w-0552 }
+  - { word: perdón, lemma: perdón, meaning: "извините, простите", item: es-w-2119 }
+  - { word: estoy, lemma: estar, pos: verb, meaning: "быть (как себя чувствуешь)", item: es-w-1132, note: "наст. вр., я: estoy bien — у меня всё хорошо" }
+  - { word: bueno, lemma: bueno, meaning: "ну, ладно (в начале фразы)", item: es-w-1189, note: "дословно «хороший»" }
+questions:
+  - q: "¿Quién es Lucía?"
+    options: ["Es amiga de Marta", "Es amiga de Pablo Ruiz", "Es Marta"]
+    answer: 0
+  - q: "El apellido de Pablo es…"
+    options: ["Ruiz", "Marta", "García"]
+    answer: 2
+  - q: "¿Cómo está Lucía?"
+    options: ["Mal", "Muy bien", "No muy bien"]
+    answer: 1

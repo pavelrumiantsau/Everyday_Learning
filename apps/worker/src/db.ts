@@ -2,13 +2,18 @@ import type { CardJson } from "@el/core";
 
 export interface CardRow { card_id: string; item_id: string; fsrs: string }
 
-/** FSRS state New (0) or Learning (1): a word not yet learned in «Учить новые слова». */
-const LEARNING = "json_extract(fsrs, '$.state') IN (0, 1)";
+/** FSRS state New (0) or Learning (1): a word not yet learned in «Учить новые слова» — unless moved out (parked, year 2100+). */
+const LEARNING = `json_extract(fsrs, '$.state') IN (0, 1) AND due < ${Date.UTC(2100, 0, 1)}`;
 /** Excludes every card of a word whose meaning card is still being learned: those are practised in «Учить новые слова». */
 const NOT_LEARNING = `NOT EXISTS (SELECT 1 FROM card_state w WHERE w.card_id = card_state.item_id || ':recog' AND json_extract(w.fsrs, '$.state') IN (0, 1))`;
 
 export class Db {
   constructor(private readonly d1: D1Database) {}
+
+  /** The D1 binding, for modules that run their own statements (es-course.ts). */
+  get raw(): D1Database {
+    return this.d1;
+  }
 
   async introducedItemIds(): Promise<Set<string>> {
     const { results } = await this.d1.prepare("SELECT DISTINCT item_id FROM card_state").all<{ item_id: string }>();

@@ -1,12 +1,29 @@
 import { z } from "zod";
 import { principalFormsLine } from "./labels";
 import { normalizeWord, wordsOf } from "./reading";
+import { isWholeSentence } from "./grammar";
 
 export const LANGS = ["lt", "es", "fr"] as const;
 export type Lang = (typeof LANGS)[number];
 
 /** Explanation language per target language (PLAN §6.1). */
 export const EXPLANATION_LANG = { lt: "ru", es: "en", fr: "en" } as const satisfies Record<Lang, "ru" | "en">;
+
+/**
+ * Explanation language of one content id. Spanish course content (docs/ES-PLAN.md §2) is explained in Russian: lessons and
+ * texts es-g-/es-r-2001…5999, new words and phrases es-w-/es-p-6001+. Older Spanish content stays English (course words
+ * among it get `meaning.ru` next to `en`).
+ */
+export function explanationLangOf(id: string): "ru" | "en" {
+  const lang = id.slice(0, 2) as Lang;
+  const m = /^es-([gr]|[wp])-(\d{4})$/.exec(id);
+  if (m) {
+    const n = Number(m[2]);
+    if ((m[1] === "g" || m[1] === "r") && n >= 2001 && n <= 5999) return "ru";
+    if ((m[1] === "w" || m[1] === "p") && n >= 6001) return "ru";
+  }
+  return EXPLANATION_LANG[lang];
+}
 
 const Example = z.object({
   text: z.string().min(1),
@@ -36,6 +53,10 @@ export const Item = z
     gen: z.string().min(1).optional(),
     /** Plural-only noun (santykiai, duomenys): `gen` is then the genitive plural. */
     plural_only: z.boolean().optional(),
+    /** Spanish course verbs: conjugation tables, tense → [yo, tú, él, nosotros, vosotros, ellos] (content/es/conjugations.yaml, merged at build). */
+    conj: z.record(z.string(), z.array(z.string().min(1)).length(6)).optional(),
+    /** false: the first example changed after its audio was made (content/es/examples-ru.yaml), so its mp3 is not used. */
+    ex_audio: z.literal(false).optional(),
     meaning: Localized,
     note: Localized.optional(),
     examples: z.array(Example).default([]),
@@ -43,7 +64,7 @@ export const Item = z
   })
   .superRefine((item, ctx) => {
     const lang = item.id.slice(0, 2) as Lang;
-    const expl = EXPLANATION_LANG[lang];
+    const expl = explanationLangOf(item.id);
     if (!item.meaning[expl]) {
       ctx.addIssue({ code: "custom", path: ["meaning", expl], message: `${lang} items need meaning.${expl}` });
     }
@@ -68,7 +89,10 @@ export const ItemFile = z.array(Item);
 const ClozeExercise = z
   .object({
     type: z.literal("cloze"),
-    /** Sentence with exactly one blank: "Vaikystėje aš dažnai ___ kaime." */
+    /**
+     * Sentence with exactly one blank: "Vaikystėje aš dažnai ___ kaime." Just "___" = build the whole sentence from its
+     * translation («Я из Литвы.» → "Soy de Lituania.", docs/ES-PLAN.md): the translation is the task, shown before answering.
+     */
     text: z.string().min(1),
     /** Expected answer for the blank. */
     answer: z.string().trim().min(1, "exercise answer must not be empty"),
@@ -101,11 +125,15 @@ export const Lesson = z
     /** Comparison with Russian/Ukrainian (LT) or English (ES/FR), only where it helps. */
     comparison: Localized.optional(),
     examples: z.array(Example).min(3).max(5),
-    exercises: z.array(Exercise).min(4).max(8),
+    /** Up to 8 cloze exercises plus up to 2 whole sentences (text "___"). */
+    exercises: z.array(Exercise).min(4).max(10),
   })
   .superRefine((lesson, ctx) => {
+    const whole = lesson.exercises.filter(isWholeSentence).length;
+    if (whole > 2) ctx.addIssue({ code: "custom", path: ["exercises"], message: `at most 2 whole-sentence exercises (text "___"), got ${whole}` });
+    if (lesson.exercises.length - whole > 8) ctx.addIssue({ code: "custom", path: ["exercises"], message: `at most 8 cloze exercises, got ${lesson.exercises.length - whole}` });
     const lang = lesson.id.slice(0, 2) as Lang;
-    const expl = EXPLANATION_LANG[lang];
+    const expl = explanationLangOf(lesson.id);
     if (!lesson.explanation[expl]) {
       ctx.addIssue({ code: "custom", path: ["explanation", expl], message: `${lang} lessons need explanation.${expl}` });
     }
@@ -186,7 +214,9 @@ export const ReadingText = z
   .superRefine((t, ctx) => {
     const lang = t.id.slice(0, 2) as Lang;
     const words = wordsOf(t.text);
-    const shortOk = t.track === "foundation" && (t.cefr === "A1" || t.cefr === "A2");
+    // Short texts are fine for the beginner courses: the Lithuanian foundation track and the Spanish course (es-r-2001+).
+    const beginnerCourse = t.track === "foundation" || (lang === "es" && explanationLangOf(t.id) === "ru");
+    const shortOk = beginnerCourse && (t.cefr === "A1" || t.cefr === "A2");
     const [min, max] = shortOk ? FOUNDATION_READING_WORDS : READING_WORDS[t.cefr];
     if (words.length < min || words.length > max) {
       ctx.addIssue({ code: "custom", path: ["text"], message: `${t.cefr} texts need ${min}–${max} words (has ${words.length})` });
@@ -198,10 +228,10 @@ export const ReadingText = z
       if (!inText.has(key)) ctx.addIssue({ code: "custom", path: ["glossary", i, "word"], message: `"${g.word}" is not a word of the text` });
       if (seen.has(key)) ctx.addIssue({ code: "custom", path: ["glossary", i, "word"], message: `"${g.word}" is in the glossary twice` });
       seen.add(key);
-      if (EXPLANATION_LANG[lang] === "ru" && !CYRILLIC.test(g.meaning)) {
+      if (explanationLangOf(t.id) === "ru" && !CYRILLIC.test(g.meaning)) {
         ctx.addIssue({ code: "custom", path: ["glossary", i, "meaning"], message: `${lang} glossary meanings must be in Russian` });
       }
-      if (EXPLANATION_LANG[lang] === "en" && CYRILLIC.test(g.meaning)) {
+      if (explanationLangOf(t.id) === "en" && CYRILLIC.test(g.meaning)) {
         ctx.addIssue({ code: "custom", path: ["glossary", i, "meaning"], message: `${lang} glossary meanings must be in English` });
       }
       if (g.item && !g.item.startsWith(`${lang}-`)) {
@@ -244,8 +274,9 @@ export function principalForms(item: Pick<Item, "text" | "stress" | "forms" | "g
   return principalFormsLine(item);
 }
 
+/** The meaning shown to the learner: Russian when the item has it (Lithuanian, Spanish course words), else English. */
 export function meaningOf(item: Item): string {
-  return item.meaning[EXPLANATION_LANG[langOf(item)]]!;
+  return item.meaning.ru ?? item.meaning[explanationLangOf(item.id)]!;
 }
 
 const CanDo = z.array(z.string().min(3).max(100)).max(10);

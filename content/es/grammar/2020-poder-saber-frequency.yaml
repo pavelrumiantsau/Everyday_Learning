@@ -1,0 +1,103 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2020"
+cefr: "A1"
+order: 2020
+title: "Puedo или sé? Siempre, a veces, nunca"
+explanation:
+  ru: |
+    **saber + инфинитив** — «уметь» (знаю как, научился): *Sé nadar.* — Я умею плавать. *¿Sabes cocinar?*
+    **poder + инфинитив** — «мочь» (есть возможность, время, разрешение): *Hoy no puedo nadar, estoy cansado.* *¿Puedes venir?*
+
+    *Sé nadar* — умею вообще; *no puedo nadar* — сейчас не получается (нет времени, болит рука, закрыт бассейн).
+
+    «Знать» тоже два глагола:
+    - *saber* — факт, информацию: *No sé.* *¿Sabes dónde está?*
+    - *conocer* — быть знакомым с человеком, местом: *Conozco a Ana.* *Conozco Madrid.* (людей — с *a*)
+
+    **Как часто?**
+    - *siempre* — всегда; *todos los días* — каждый день
+    - *a menudo* — часто
+    - *a veces* — иногда; *de vez en cuando* — время от времени
+    - *una vez a la semana* — раз в неделю; *dos veces al mes* — два раза в месяц
+    - *nunca* — никогда
+
+    Обычно в начале или в конце: *A veces salgo con amigos. Juego al tenis una vez a la semana.*
+    *nunca* перед глаголом — **без** *no*: *Nunca veo la tele.* После глагола — с *no*: *No veo nunca la tele.*
+comparison:
+  ru: |
+    По-русски «никогда» всегда идёт с «не»: «я никогда **не** смотрю». В испанском *no* нужно, только если *nunca* стоит после глагола.
+    «Я умею плавать» — *Sé nadar*, а не *Puedo nadar*: *puedo* — «могу» сейчас, в этих условиях.
+examples:
+- text: "Sé nadar."
+  translation: "Я умею плавать."
+  source: "tatoeba:1248530"
+- text: "¿Puedes venir?"
+  translation: "Можешь прийти?"
+  source: "tatoeba:1306060"
+- text: "No puedo ir al cine."
+  translation: "Я не могу пойти в кино."
+  source: "tatoeba:1976639"
+- text: "A veces escucho jazz."
+  translation: "Я иногда слушаю джаз."
+  source: "tatoeba:2700738"
+- text: "Nunca bebo té con leche."
+  translation: "Я никогда не пью чай с молоком."
+  source: "tatoeba:1818017"
+exercises:
+- type: "cloze"
+  text: "¿___ cocinar?"
+  answer: "Sabes"
+  hint: "уметь (tú)"
+  translation: "Ты умеешь готовить?"
+- type: "cloze"
+  text: "Hoy no ___ salir, tengo mucho trabajo."
+  answer: "puedo"
+  hint: "мочь (yo)"
+  translation: "Сегодня я не могу пойти погулять, у меня много работы."
+- type: "cloze"
+  text: "Mi hermana ___ tocar el piano."
+  answer: "sabe"
+  hint: "уметь (ella)"
+  translation: "Моя сестра умеет играть на пианино."
+- type: "cloze"
+  text: "¿___ jugar al fútbol mañana?"
+  answer: "Puedes"
+  hint: "мочь (tú)"
+  translation: "Ты можешь поиграть в футбол завтра?"
+- type: "cloze"
+  text: "___ veo la tele."
+  answer: "Nunca"
+  hint: "никогда"
+  translation: "Я никогда не смотрю телевизор."
+- type: "cloze"
+  text: "No bailo ___."
+  answer: "nunca"
+  hint: "никогда"
+  translation: "Я никогда не танцую."
+- type: "cloze"
+  text: "Juego al tenis una ___ a la semana."
+  answer: "vez"
+  hint: "раз"
+  translation: "Я играю в теннис раз в неделю."
+- type: "cloze"
+  text: "A ___ como en un restaurante."
+  answer: "veces"
+  hint: "иногда = a …"
+  translation: "Иногда я ем в ресторане."
+- type: "cloze"
+  text: "___"
+  answer: "No sé bailar."
+  also:
+  - "Yo no sé bailar."
+  translation: "Я не умею танцевать."
+- type: "cloze"
+  text: "___"
+  answer: "Hoy no puedo jugar al tenis."
+  also:
+  - "No puedo jugar al tenis hoy."
+  - "Hoy yo no puedo jugar al tenis."
+  - "Yo hoy no puedo jugar al tenis."
+  translation: "Сегодня я не могу играть в теннис."

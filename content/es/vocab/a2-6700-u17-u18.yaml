@@ -1,0 +1,222 @@
+# Spanish from the basics (docs/ES-PLAN.md): words and phrases for units es-u17 «Прошлые выходные» and es-u18
+# «История жизни» that the frequency batches never had. Ids es-w-/es-p-6700+ are explained in Russian
+# (packages/core/src/schema.ts → explanationLangOf). Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and
+# Russian translation copied verbatim by sentence id (scripts/tatoeba.py es-ru). Meanings and notes: written with Claude Code.
+
+# --- es-u17 Прошлые выходные ---
+- id: es-p-6700
+  type: phrase
+  cefr: A2
+  text: "¿Qué tal el fin de semana?"
+  pos: phrase
+  meaning: { ru: "Как прошли выходные?" }
+  note: { ru: "в понедельник — обычный вопрос коллеге или другу. Ответ: Muy bien, fui a la playa. / Bien, tranquilo. / Nada especial. Так же: ¿Qué tal las vacaciones? — Как отпуск?" }
+  examples:
+    - { text: "¿Qué tal tu fin de semana?", translation: "Как твои выходные?", source: "tatoeba:4627056" }
+    - { text: "¿Cómo fue tu fin de semana?", translation: "Как прошли твои выходные?", source: "tatoeba:469651" }
+- id: es-p-6701
+  type: phrase
+  cefr: A2
+  text: "¿Qué hiciste ayer?"
+  pos: phrase
+  meaning: { ru: "Что ты делал(а) вчера?" }
+  note: { ru: "hiciste — от hacer (неправильная форма: hice, hiciste, hizo…). На «вы» (несколько человек) — ¿Qué hicisteis? Про сегодня в Испании спрашивают иначе: ¿Qué has hecho hoy?" }
+  examples:
+    - { text: "¿Qué hiciste ayer?", translation: "Что вчера делал?", source: "tatoeba:725656" }
+    - { text: "¿Qué hiciste el domingo pasado?", translation: "Что ты делал в прошлое воскресенье?", source: "tatoeba:541311" }
+    - { text: "¿Qué hicisteis?", translation: "Что вы делали?", source: "tatoeba:1878539" }
+- id: es-p-6702
+  type: phrase
+  cefr: A2
+  text: "Lo pasé muy bien."
+  pos: phrase
+  meaning: { ru: "Я очень хорошо провёл (провела) время. Мне было очень весело." }
+  note: { ru: "pasarlo bien — хорошо провести время, lo не меняется. В Испании часто с me: Me lo pasé muy bien. Плохо — Lo pasé mal; ужасно (разг.) — Lo pasé fatal. Мы — Lo pasamos bien" }
+  examples:
+    - { text: "Lo pasé bien.", translation: "Я хорошо провёл время.", source: "tatoeba:7865150" }
+    - { text: "Nos lo pasamos muy bien en la playa.", translation: "Мы очень хорошо провели время на пляже.", source: "tatoeba:2061878" }
+- id: es-p-6703
+  type: phrase
+  cefr: A2
+  text: "¿Adónde fuiste?"
+  pos: phrase
+  meaning: { ru: "Куда ты ходил (ездил)?" }
+  note: { ru: "fui, fuiste, fue… — прошедшее и от ir (ходить, ехать), и от ser (быть): Fui al cine. — Я ходил в кино. Fue genial. — Было здорово. Какой глагол — понятно по смыслу: adónde, a + место — это ir" }
+  examples:
+    - { text: "¿Adónde fuiste ayer?", translation: "Куда ты вчера ходил?", source: "tatoeba:1023033" }
+    - { text: "¿Cuándo fuiste a Roma?", translation: "Когда ты ездил в Рим?", source: "tatoeba:1809339" }
+- id: es-p-6704
+  type: phrase
+  cefr: A2
+  text: "nada especial"
+  pos: phrase
+  meaning: { ru: "ничего особенного" }
+  note: { ru: "ответ на ¿Qué hiciste? — Nada especial. Целиком: No hice nada especial. — Ничего особенного не делал. Перед глаголом нужно no: no hice nada" }
+  examples:
+    - { text: "No sucedió nada especial.", translation: "Не произошло ничего особенного.", source: "tatoeba:1609092" }
+    - { text: "No veo nada especial.", translation: "Не вижу ничего особенного.", source: "tatoeba:5033332" }
+- id: es-p-6705
+  type: phrase
+  cefr: A2
+  text: "ir de compras"
+  pos: phrase
+  meaning: { ru: "ходить по магазинам, за покупками" }
+  note: { ru: "Ayer fui de compras. — Вчера я ходил по магазинам. Купить продукты на день — hacer la compra" }
+  examples:
+    - { text: "Ayer fuimos de compras.", translation: "Мы вчера ездили за покупками.", source: "tatoeba:6565595" }
+    - { text: "¿Vas de compras a menudo?", translation: "Ты часто ходишь за покупками?", source: "tatoeba:1458210" }
+    - { text: "Ella fue de compras.", translation: "Она пошла за покупками.", source: "tatoeba:855574" }
+- id: es-p-6706
+  type: phrase
+  cefr: A2
+  text: "tomar algo"
+  pos: phrase
+  meaning: { ru: "выпить чего-нибудь, посидеть (в баре, кафе)" }
+  note: { ru: "¿Vamos a tomar algo? — Пойдём посидим где-нибудь? Обычное приглашение в Испании: кофе, пиво, вино — всё «tomar algo»" }
+  examples:
+    - { text: "¿Quieres tomar algo?", translation: "Хочешь что-нибудь выпить?", source: "tatoeba:434721" }
+    - { text: "Vamos a tomar algo.", translation: "Давайте чего-нибудь выпьем.", source: "tatoeba:1289970" }
+- id: es-w-6700
+  type: word
+  cefr: A2
+  text: "pasado"
+  pos: adj
+  meaning: { ru: "прошлый" }
+  note: { ru: "ставится после слова: la semana pasada — на прошлой неделе, el año pasado — в прошлом году, el fin de semana pasado — в прошлые выходные (без предлога, «в», «на» не нужно). Ещё и причастие от pasar: ¿Qué ha pasado? — Что случилось?" }
+  examples:
+    - { text: "¿Qué hiciste el fin de semana pasado?", translation: "Что ты делал в прошлые выходные?", source: "tatoeba:3034796" }
+    - { text: "Fuimos a Boston la semana pasada.", translation: "На прошлой неделе мы ездили в Бостон.", source: "tatoeba:2740163" }
+    - { text: "El año pasado fui a China.", translation: "В прошлом году я был в Китае.", source: "tatoeba:1000050" }
+- id: es-w-6701
+  type: word
+  cefr: A2
+  text: "genial"
+  pos: adj
+  meaning: { ru: "отличный, классный; здорово!" }
+  note: { ru: "одна форма для мужского и женского рода: un día genial, una idea genial. ¡Genial! — Отлично! Здорово! О прошедшем: Fue genial. — Было здорово" }
+  examples:
+    - { text: "El concierto estuvo genial.", translation: "Концерт был замечательный.", source: "tatoeba:969673" }
+    - { text: "Tengo una idea genial.", translation: "У меня отличная идея.", source: "tatoeba:3053324" }
+    - { text: "¡Suena genial!", translation: "Звучит здорово!", source: "tatoeba:4557785" }
+- id: es-w-6702
+  type: word
+  cefr: A2
+  text: "bar"
+  pos: noun
+  gender: m
+  meaning: { ru: "бар; кафе-бар" }
+  note: { ru: "в Испании bar — обычное кафе, куда ходят все: утром кофе с тостом, днём тапас, вечером пиво или вино. ir al bar — пойти в бар; мн. ч. bares" }
+  examples:
+    - { text: "Tom está en el bar.", translation: "Том в баре.", source: "tatoeba:2223638" }
+    - { text: "El bar está cerrado.", translation: "Бар закрыт.", source: "tatoeba:3393394" }
+    - { text: "Estoy buscando un bar.", translation: "Я ищу бар.", source: "tatoeba:1632631" }
+
+# --- es-u18 История жизни ---
+- id: es-p-6750
+  type: phrase
+  cefr: A2
+  text: "¿Dónde naciste?"
+  pos: phrase
+  meaning: { ru: "Где ты родился (родилась)?" }
+  note: { ru: "ответ: Nací en Vilna. — Я родился в Вильнюсе. По-испански «родиться» — один глагол nacer, не «был рождён». На «вы» — ¿Dónde nació?" }
+  examples:
+    - { text: "¿Dónde naciste?", translation: "Где ты родился?", source: "tatoeba:706932" }
+    - { text: "Nací en Moscú.", translation: "Я родился в Москве.", source: "tatoeba:9978165" }
+- id: es-p-6751
+  type: phrase
+  cefr: A2
+  text: "¿Cuándo naciste?"
+  pos: phrase
+  meaning: { ru: "Когда ты родился (родилась)?" }
+  note: { ru: "ответ — с en перед годом: Nací en 1985. — Я родился в 1985 году. С датой: Nací el 3 de mayo de 1985" }
+  examples:
+    - { text: "¿Cuándo naciste?", translation: "Когда ты родился?", source: "tatoeba:692693" }
+    - { text: "Nací en 1979.", translation: "Я родился в 1979 году.", source: "tatoeba:579785" }
+    - { text: "¿Cuándo nació ella?", translation: "Когда она родилась?", source: "tatoeba:475516" }
+- id: es-p-6752
+  type: phrase
+  cefr: A2
+  text: "hace dos años"
+  pos: phrase
+  meaning: { ru: "два года назад" }
+  note: { ru: "hace + время = «… назад», hace стоит ПЕРЕД временем: hace tres días — три дня назад, hace una semana — неделю назад, hace un rato — недавно. Me casé hace ocho años. — Я женился восемь лет назад. ¿Cuánto tiempo hace? — Как давно?" }
+  examples:
+    - { text: "Ocurrió hace dos años.", translation: "Это случилось два года назад.", source: "tatoeba:1715956" }
+    - { text: "Se casaron hace dos años.", translation: "Они поженились два года назад.", source: "tatoeba:6686378" }
+    - { text: "Me casé hace ocho años.", translation: "Я женился восемь лет назад.", source: "tatoeba:5157381" }
+- id: es-p-6753
+  type: phrase
+  cefr: A2
+  text: "desde hace…"
+  pos: phrase
+  meaning: { ru: "уже (сколько-то времени) — о том, что длится до сих пор" }
+  note: { ru: "с настоящим временем: Vivo aquí desde hace diez años. — Я живу здесь (уже) десять лет. Не путать: hace diez años (без desde, с прошедшим) — десять лет назад. desde + дата — с: desde 2015" }
+  examples:
+    - { text: "Vivo aquí desde hace diez años.", translation: "Я живу здесь десять лет.", source: "tatoeba:838821" }
+    - { text: "Lo conozco desde hace diez años.", translation: "Я знаю его уже десять лет.", source: "tatoeba:1240480" }
+    - { text: "Te conozco desde hace años.", translation: "Я знаю тебя много лет.", source: "tatoeba:2486142" }
+- id: es-p-6754
+  type: phrase
+  cefr: A2
+  text: "a los … años"
+  pos: phrase
+  meaning: { ru: "в … лет (в каком возрасте)" }
+  note: { ru: "Me casé a los treinta años. — Я женился в тридцать лет. Без слова años тоже можно: a los sesenta. То же — cuando tenía treinta años" }
+  examples:
+    - { text: "Tom se casó a los treinta años.", translation: "Том женился в тридцать лет.", source: "tatoeba:6991401" }
+    - { text: "Mi padre se jubiló a los 65 años.", translation: "Мой отец вышел на пенсию в 65 лет.", source: "tatoeba:1992832" }
+    - { text: "Él murió a los 70 años.", translation: "Он умер в 70 лет.", source: "tatoeba:2051974" }
+- id: es-p-6755
+  type: phrase
+  cefr: A2
+  text: "después de…"
+  pos: phrase
+  meaning: { ru: "после (+ инфинитив или существительное)" }
+  note: { ru: "после de — инфинитив, хотя по-русски часто «после того как» или существительное: después de cenar — после ужина, después de terminar el colegio — после школы. Просто «потом» — después (без de)" }
+  examples:
+    - { text: "Tomo café después de cenar.", translation: "Я пью кофе после ужина.", source: "tatoeba:436570" }
+    - { text: "Tomamos café después de cenar.", translation: "После ужина мы выпили кофе.", source: "tatoeba:10124533" }
+    - { text: "Él estudió después de la cena.", translation: "Он позанимался после ужина.", source: "tatoeba:2943093" }
+- id: es-p-6756
+  type: phrase
+  cefr: A2
+  text: "antes de…"
+  pos: phrase
+  meaning: { ru: "перед, до (+ инфинитив или существительное)" }
+  note: { ru: "antes de comer — перед едой, antes de salir — перед выходом, antes de las ocho — до восьми. Просто «раньше» — antes (без de)" }
+  examples:
+    - { text: "Él lee un libro antes de dormir.", translation: "Он читает книгу перед сном.", source: "tatoeba:875131" }
+    - { text: "Lávate las manos antes de comer.", translation: "Мой руки перед едой.", source: "tatoeba:507166" }
+    - { text: "Cierra la ventana antes de salir.", translation: "Закрой окно, перед тем как уходить.", source: "tatoeba:1415917" }
+- id: es-p-6757
+  type: phrase
+  cefr: A2
+  text: "empezar a…"
+  pos: phrase
+  meaning: { ru: "начать (+ инфинитив)" }
+  note: { ru: "перед инфинитивом нужно a: Empecé a trabajar a los veinte años. — Я начал работать в двадцать лет. Empezó a llover. — Пошёл дождь. В прошедшем: empecé (c перед e), empezaste, empezó…" }
+  examples:
+    - { text: "La semana pasada empecé a aprender chino.", translation: "На прошлой неделе я начал учить китайский.", source: "tatoeba:449321" }
+    - { text: "Empezó a llover.", translation: "Начался дождь.", source: "tatoeba:775690" }
+    - { text: "Él empezó a comer.", translation: "Он начал есть.", source: "tatoeba:881575" }
+- id: es-w-6750
+  type: word
+  cefr: A2
+  text: "cuando"
+  pos: conj
+  meaning: { ru: "когда (не в вопросе)" }
+  note: { ru: "без знака ударения: Me casé cuando tenía 19 años. — Я женился, когда мне было 19 лет. В вопросе — cuándo с ударением: ¿Cuándo naciste?" }
+  examples:
+    - { text: "Me casé cuando tenía 19 años.", translation: "Я женился в 19 лет.", source: "tatoeba:2067134" }
+    - { text: "Tom sonrió cuando vio a Mary.", translation: "Том улыбнулся, увидев Мэри.", source: "tatoeba:4438800" }
+    - { text: "Cuando llegó hice café.", translation: "Когда он пришёл, я приготовил кофе.", source: "tatoeba:622352" }
+- id: es-w-6751
+  type: word
+  cefr: A2
+  text: "jubilado"
+  pos: adj
+  meaning: { ru: "на пенсии; пенсионер" }
+  note: { ru: "estar jubilado — быть на пенсии; женщина — jubilada; мн. ч. jubilados. Выйти на пенсию — jubilarse: Se jubiló el año pasado" }
+  examples:
+    - { text: "Yo también estoy jubilado.", translation: "Я тоже на пенсии.", source: "tatoeba:4974725" }
+    - { text: "Mis padres son jubilados.", translation: "Мои родители на пенсии.", source: "tatoeba:2935387" }

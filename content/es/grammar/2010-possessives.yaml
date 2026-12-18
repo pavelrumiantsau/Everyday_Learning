@@ -1,0 +1,92 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2010"
+cefr: "A1"
+order: 2010
+title: "Mi, tu, su: мой, твой, его"
+explanation:
+  ru: |
+    Притяжательные слова стоят **перед** существительным и согласуются с ним в числе:
+    - **mi / mis** — мой, моя, мои: *mi hermano, mis padres*
+    - **tu / tus** — твой: *tu casa, tus hijos* (без ударения! *tú* = ты)
+    - **su / sus** — его, её, ваш (usted, ustedes), их: *su madre* = его / её / ваша / их мать
+    - **nuestro / nuestra / nuestros / nuestras** — наш (согласуется и в роде): *nuestra casa, nuestros hijos*
+    - **vuestro / vuestra / vuestros / vuestras** — ваш (vosotros; только в Испании)
+
+    Артикль с ними не ставят: *mi madre*, а не *la mi madre*.
+
+    *su* многозначно; если непонятно, чьё, говорят *de él, de ella, de usted*: *la casa de ella* — её дом.
+comparison:
+  ru: |
+    В русском есть «свой», в испанском — нет: «Он любит свою маму» = *Quiere a su madre*. *su* работает и как «его», и как «свой». А «свой» для я / ты / мы — это *mi / tu / nuestro*: «Я люблю свою маму» = *Quiero a mi madre*, не *su madre*.
+examples:
+- text: "Es mi perro."
+  translation: "Это моя собака."
+  source: "tatoeba:1502203"
+- text: "Mi madre es bella."
+  translation: "Моя мама красивая."
+  source: "tatoeba:5014158"
+- text: "Mis padres se aman."
+  translation: "Мои родители любят друг друга."
+  source: "tatoeba:5027619"
+- text: "Su padre es físico."
+  translation: "Его отец - физик."
+  source: "tatoeba:1242630"
+- text: "Nuestra casa es tu casa."
+  translation: "Наш дом — твой дом."
+  source: "tatoeba:1008480"
+exercises:
+- type: "cloze"
+  text: "___ madre se llama Elena."
+  answer: "Mi"
+  hint: "мой"
+  translation: "Мою маму зовут Елена."
+- type: "cloze"
+  text: "¿Cómo se llama ___ hermano?"
+  answer: "tu"
+  hint: "твой"
+  translation: "Как зовут твоего брата?"
+- type: "cloze"
+  text: "Ana vive con ___ marido."
+  answer: "su"
+  hint: "её"
+  translation: "Ана живёт с мужем."
+- type: "cloze"
+  text: "___ padres son de Lituania."
+  answer: "Mis"
+  hint: "мой"
+  translation: "Мои родители из Литвы."
+- type: "cloze"
+  text: "¿Son ___ hijos?"
+  answer: "tus"
+  hint: "твой"
+  translation: "Это твои дети?"
+- type: "cloze"
+  text: "Pedro y María viven con ___ abuela."
+  answer: "su"
+  hint: "их"
+  translation: "Педро и Мария живут со своей бабушкой."
+- type: "cloze"
+  text: "___ casa es grande."
+  answer: "Nuestra"
+  hint: "наш"
+  translation: "Наш дом большой."
+- type: "cloze"
+  text: "Mis abuelos tienen cinco ___."
+  answer: "nietos"
+  hint: "nieto"
+  translation: "У моих бабушки и дедушки пятеро внуков."
+- type: "cloze"
+  text: "___"
+  answer: "Nuestros hijos viven en Madrid."
+  also:
+  - "Nuestros niños viven en Madrid."
+  translation: "Наши дети живут в Мадриде."
+- type: "cloze"
+  text: "___"
+  answer: "Su casa es muy grande."
+  also:
+  - "La casa de ellos es muy grande."
+  translation: "Их дом очень большой."

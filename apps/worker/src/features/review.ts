@@ -4,6 +4,7 @@ import { Hono } from "hono";
 import { ITEM_BY_ID } from "../content";
 import { ensureCards } from "../daily";
 import { Db, type CardRow } from "../db";
+import { onEsBasics, spotCheckKnown, syncEsParking } from "../es-course";
 import type { Feature } from "../feature";
 import { grammarQueueCard } from "./grammar";
 import { ensureMistakeCards, mistakeQueueCards } from "./mistakes";
@@ -16,12 +17,14 @@ api.get("/session", async (c) => {
   const db = new Db(c.env.DB);
   const now = new Date();
   const { day } = localClock(now, timezone());
+  await syncEsParking(db, c.env.DB);
+  await spotCheckKnown(db, c.env.DB);
   const [today, due, learning, known] = await Promise.all([db.getDay(day), db.countDue(now.getTime()), db.countLearning(), db.countCards()]);
   const p = currentProfile();
   // langs: the languages this learner studies (all three in the original plan); needsSetup: a copy before the wizard.
   return c.json({ day, reviewsToday: today.reviews, newToday: today.new_cards, due, learning, known, langs: p ? chosenLangs(p) : LANGS, needsSetup: needsSetup(c.env),
     // course: the Lithuanian foundation course is on; strictLetters: exam practice (a for ą is wrong), with an A2 exam goal.
-    course: onFoundation(), strictLetters: onFoundation() && !!p?.languages.lt?.exam });
+    course: onFoundation(), esCourse: onEsBasics(), strictLetters: onFoundation() && !!p?.languages.lt?.exam });
 });
 
 const QUEUE_MAX = 200;
@@ -31,6 +34,8 @@ api.get("/queue", async (c) => {
   const limit = Math.min(Number(c.req.query("limit") ?? 100) || 100, QUEUE_MAX);
   await ensureCards(db);
   await ensureMistakeCards(db, c.env.DB);
+  await syncEsParking(db, c.env.DB); // after ensureCards: new reverse cards of parked words are parked too
+  await spotCheckKnown(db, c.env.DB);
   const rows = await db.dueCards(Date.now(), limit);
   return c.json({ cards: await queueCards(c.env.DB, rows) });
 });
@@ -41,12 +46,13 @@ const LEARN_MAX = 100;
 api.get("/learn", async (c) => {
   const db = new Db(c.env.DB);
   const limit = Math.min(Number(c.req.query("limit") ?? 5) || 5, LEARN_MAX);
+  await syncEsParking(db, c.env.DB);
   const [rows, total] = await Promise.all([db.learningCards(limit), db.countLearning()]);
   return c.json({ cards: await queueCards(c.env.DB, rows), total });
 });
 
 /** Card rows → what the Mini App shows: course words, the learner's own words, grammar cloze and mistake cards. */
-async function queueCards(d1: D1Database, rows: CardRow[]): Promise<object[]> {
+export async function queueCards(d1: D1Database, rows: CardRow[]): Promise<object[]> {
   const fixes = await mistakeQueueCards(d1, rows.map((r) => r.item_id)); // "✏️ Как правильно?" cards from the learner's mistakes
   const mine = await learnerItems(d1, rows.map((r) => r.item_id)); // words added from reading
   return rows.flatMap((r): object[] => {
@@ -56,10 +62,17 @@ async function queueCards(d1: D1Database, rows: CardRow[]): Promise<object[]> {
     if (own) return [{ cardId: r.card_id, kind: r.card_id.slice(r.card_id.lastIndexOf(":") + 1), lang: r.item_id.slice(2, 4), item: own }];
     const item = ITEM_BY_ID.get(r.item_id);
     const kind = r.card_id.slice(r.card_id.lastIndexOf(":") + 1);
-    if (item) return [{ cardId: r.card_id, kind, lang: langOf(item), item }];
+    // check: a Spanish word skipped as known, here as a spot-check (ES-PLAN P5); the Mini App marks it «🎯 Проверка».
+    if (item) return [{ cardId: r.card_id, kind, lang: langOf(item), item, ...(spotCheck(r) && { check: true }) }];
     const cloze = grammarQueueCard(r.card_id); // grammar exercise card (lt-g-0001:cloze1)
     return cloze ? [cloze] : []; // skip items removed from content
   });
+}
+
+function spotCheck(r: CardRow): boolean {
+  if (!onEsBasics() || !r.item_id.startsWith("es-") || !r.card_id.endsWith(":recog")) return false;
+  const f = JSON.parse(r.fsrs) as { state?: number; reps?: number };
+  return f.state === 2 && f.reps === 1;
 }
 
 type ReviewIn = { id: string; cardId: string; rating: 1 | 2 | 3 | 4; reviewedAt: number };

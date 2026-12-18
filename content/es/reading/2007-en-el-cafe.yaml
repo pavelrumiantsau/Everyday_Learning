@@ -1,0 +1,59 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u07: glossary and topic in Russian.
+# Written with Claude Code (source: generated), only grammar and words taught up to this unit.
+id: es-r-2007
+cefr: A1
+kind: dialogue
+title: "En el café"
+topic: "в кафе"
+source: generated
+text: |
+  Camarero: Buenos días. ¿Qué quieren tomar?
+  Ana: Yo quiero un café con leche y un bocadillo de jamón, por favor.
+  Pablo: Quisiera un té y un zumo de naranja.
+  Camarero: ¿Algo más?
+  Pablo: Sí, una ensalada. No como carne.
+  Camarero: ¿Y pescado? Tenemos una ensalada de pescado muy rica.
+  Pablo: Vale. Me gusta mucho el pescado.
+  Camarero: Muy bien.
+
+  Camarero: Aquí tienen. ¡Buen provecho!
+  Ana: ¿Qué tal la ensalada?
+  Pablo: Muy rica. ¿Y el bocadillo?
+  Ana: Muy bueno. El pan aquí es muy rico. ¿Quieres un postre?
+  Pablo: No, gracias. No tengo hambre.
+  Ana: Pues yo sí. Me gustan mucho los postres de aquí.
+  Pablo: ¿Quieres otro café?
+  Ana: No, gracias. Camarero, la cuenta, por favor.
+glossary:
+  - { word: camarero, lemma: camarero, pos: noun, gender: m, meaning: "официант", item: es-w-0734 }
+  - { word: quieren, lemma: querer, pos: verb, meaning: "хотеть", item: es-w-0011, note: "наст. вр., ustedes (вы): e → ie" }
+  - { word: tomar, lemma: tomar, pos: verb, meaning: "брать; есть, пить (в кафе)", item: es-w-0061 }
+  - { word: quiero, lemma: querer, pos: verb, meaning: "хотеть", item: es-w-0011, note: "наст. вр., я: e → ie" }
+  - { word: bocadillo, lemma: bocadillo, pos: noun, gender: m, meaning: "бутерброд (из багета)", item: es-w-2186 }
+  - { word: jamón, lemma: jamón, pos: noun, gender: m, meaning: "ветчина, хамон", item: es-w-0863 }
+  - { word: quisiera, lemma: querer, pos: verb, meaning: "я бы хотел (вежливо)", item: es-w-0011, note: "готовая вежливая форма" }
+  - { word: zumo, lemma: zumo, pos: noun, gender: m, meaning: "сок", item: es-w-1573 }
+  - { word: naranja, lemma: naranja, pos: noun, gender: f, meaning: "апельсин", item: es-w-0696, note: "zumo de naranja — апельсиновый сок" }
+  - { word: algo, lemma: algo, pos: pron, meaning: "что-нибудь", item: es-w-1200, note: "¿Algo más? — Что-нибудь ещё?" }
+  - { word: como, lemma: comer, pos: verb, meaning: "есть", item: es-w-0067, note: "наст. вр., я" }
+  - { word: tenemos, lemma: tener, pos: verb, meaning: "иметь; tenemos — у нас есть", item: es-w-0014, note: "наст. вр., мы" }
+  - { word: rica, lemma: rico, pos: adj, meaning: "вкусная", item: es-w-2006, note: "ж. р. — к la ensalada" }
+  - { word: gusta, lemma: gustar, pos: verb, meaning: "нравиться", item: es-w-0035, note: "me gusta + ед. ч.: me gusta el pescado" }
+  - { word: tienen, lemma: tener, pos: verb, meaning: "иметь", item: es-w-0014, note: "aquí tienen — вот, пожалуйста (когда подают)" }
+  - { word: provecho, lemma: "¡Buen provecho!", pos: phrase, meaning: "приятного аппетита!", item: es-p-6205 }
+  - { word: quieres, lemma: querer, pos: verb, meaning: "хотеть", item: es-w-0011, note: "наст. вр., ты" }
+  - { word: hambre, lemma: hambre, pos: noun, gender: f, meaning: "голод", item: es-w-0137, note: "tengo hambre — я голоден; no tengo hambre — я не голоден" }
+  - { word: pues, lemma: pues, meaning: "ну, а (в начале ответа)" }
+  - { word: gustan, lemma: gustar, pos: verb, meaning: "нравиться", item: es-w-0035, note: "me gustan + мн. ч.: me gustan los postres" }
+  - { word: otro, lemma: otro, pos: adj, meaning: "ещё один, другой", item: es-w-1204, note: "без артикля: otro café — ещё кофе" }
+questions:
+  - q: "¿Qué quiere Ana?"
+    options: ["Un té y un zumo", "Un café con leche y un bocadillo", "Una ensalada de pescado"]
+    answer: 1
+  - q: "¿Por qué Pablo no quiere postre?"
+    options: ["Porque no le gusta el postre", "Porque no come azúcar", "Porque no tiene hambre"]
+    answer: 2
+  - q: "¿Qué no come Pablo?"
+    options: ["Carne", "Pescado", "Pan"]
+    answer: 0

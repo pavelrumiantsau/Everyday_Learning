@@ -4,8 +4,9 @@ import { tg } from "./telegram";
 export type Lang = "lt" | "es" | "fr";
 /** `learning`: new words not learned yet («Учить новые слова»); they are not part of `due`. */
 /** `langs`: the languages this learner studies; `needsSetup`: a personal copy whose setup wizard isn't answered yet. */
-export interface Session { day: string; reviewsToday: number; newToday: number; due: number; learning: number; known: Partial<Record<Lang, number>>; langs: Lang[]; needsSetup: boolean; course: boolean; strictLetters: boolean }
-export interface WordCard { cardId: string; kind: "recog" | "forms" | "prod"; lang: Lang; item: Item }
+export interface Session { day: string; reviewsToday: number; newToday: number; due: number; learning: number; known: Partial<Record<Lang, number>>; langs: Lang[]; needsSetup: boolean; course: boolean; esCourse?: boolean; strictLetters: boolean }
+/** check: a Spanish word skipped as known («Уже знаю» / placement), here as a spot-check (docs/ES-PLAN.md P5). */
+export interface WordCard { cardId: string; kind: "recog" | "forms" | "prod" | "ctx" | "dict" | `conj-${string}`; lang: Lang; item: Item; check?: boolean }
 /** Grammar exercise card (lt-g-0001:cloze1), created when a lesson is marked done. */
 export interface ClozeCard { cardId: string; kind: "cloze"; lang: Lang; lessonId: string; lessonTitle: string; exercise: Exercise }
 /** A learner's own mistake (saved by the AI tutor/feedback), reviewed as "how is it right?". */
@@ -187,6 +188,8 @@ export interface WordInfo {
   added: boolean;
 }
 export const getReading = () => call<ReadingList>("/reading");
+/** «🗣 Прочитать вслух» (Spanish course texts): the text goes to the bot chat; the next voice message is compared with it. */
+export const readAloud = (id: string) => call<{ ok: boolean }>(`/reading/${encodeURIComponent(id)}/aloud`, { method: "POST" });
 export const getText = (id: string) => call<{ text: ReadingTextFull; read: boolean }>(`/reading/texts/${encodeURIComponent(id)}`);
 const markTextReadNow = (r: ReadResult) =>
   call<{ ok: true; nextLevel: string }>(`/reading/texts/${encodeURIComponent(r.id)}/done`, { method: "POST", body: JSON.stringify(r) }, 15_000);
@@ -255,7 +258,8 @@ export const getProfile = () => call<ProfileState>("/profile");
 export const saveProfile = (answers: { profile: LearnerProfile; morning: string; evening: string; min_day_answers: number }) =>
   call<{ ok: true }>("/profile", { method: "POST", body: JSON.stringify(answers) });
 
-// --- Lithuanian foundation course (personal copies) ---
+// --- «Курс»: Lithuanian foundation course (personal copies) and Spanish from the basics (docs/ES-PLAN.md) ---
+export type CourseLang = "lt" | "es";
 export interface UnitProgress {
   id: string;
   words: { total: number; learned: number; introduced: number };
@@ -267,7 +271,7 @@ export interface UnitProgress {
   complete: boolean;
 }
 export interface CourseUnitSummary { id: string; stage: "sounds" | "A1" | "A2" | "exam"; title: string; topic: number | null; can_do: string[]; progress: UnitProgress }
-export interface CourseOverview { units: CourseUnitSummary[]; current: string | null; passPercent: number; checkSize: number }
+export interface CourseOverview { lang: CourseLang; units: CourseUnitSummary[]; current: string | null; passPercent: number; checkSize: number }
 export interface UnitDetail {
   unit: { id: string; stage: string; title: string; can_do: string[] };
   words: { id: string; text: string; stress: string | null; meaning: string; introduced: boolean; learned: boolean }[];
@@ -288,7 +292,15 @@ export interface ListeningItem {
   questions: { q: string; options: string[]; answer: number }[];
 }
 export const getListening = (id: string) => call<ListeningItem>(`/course/listening/${id}`);
-export const getCourse = () => call<CourseOverview>("/course");
+export const getCourse = (lang: CourseLang) => call<CourseOverview>(`/course?lang=${lang}`);
+/** Spanish from the basics: the switch. Off → parked Spanish cards come back and new words per day are restored. */
+export const getEsCourse = () => call<{ on: boolean; since: number | null }>("/es-course");
+export interface ConjVerb { id: string; text: string; stress: string | null; meaning: string; conj: Record<string, string[]> }
+/** «⚖️ Трудные пары» unlocked so far (Spanish course). */
+export interface ContrastSet { id: string; title: string; unit: string; rule: string; items: { text: string; options: string[]; answer: number; translation: string; why: string }[] }
+export const getContrasts = () => call<{ contrasts: ContrastSet[] }>("/es-course/contrasts").then((r) => r.contrasts);
+export const getConjVerbs = () => call<{ verbs: ConjVerb[] }>("/es-course/conj").then((r) => r.verbs);
+export const setEsCourse = (on: boolean) => call<{ on: boolean; since: number | null }>("/es-course", { method: "PUT", body: JSON.stringify({ on }) });
 export const getUnit = (id: string) => call<UnitDetail>(`/course/units/${id}`);
 export const saveUnitCheck = (id: string, correct: number, total: number) =>
   call<{ score: number; passed: boolean }>(`/course/units/${id}/check`, { method: "POST", body: JSON.stringify({ correct, total }) });
@@ -331,12 +343,23 @@ export const submitExamListening = (id: string, answers: (number | null)[][]) =>
 /** Sends the speaking situations to the bot chat one by one; the learner answers by voice. */
 export const startExamSpeaking = (id: string) => call<{ ok: true }>(`/exams/${id}/speaking`, { method: "POST" });
 
+/** «✍️ Напиши 3–5 предложений» (Spanish units, ES-PLAN P6): AI feedback in Russian; `used` = unit words found in the text. */
+export interface UnitPracticeResult {
+  feedback: { is_target_language: boolean; corrected: string; mistakes: { original: string; corrected: string; explanation: string }[]; comment: string };
+  used: string[];
+}
+export const practiseUnit = (id: string, text: string) =>
+  call<UnitPracticeResult>(`/course/units/${id}/practice`, { method: "POST", body: JSON.stringify({ text }) });
 export const markUnitKnown = (id: string) => call<{ progress: UnitProgress }>(`/course/units/${id}/known`, { method: "POST" });
 
 // --- «Мои слова» ---
 /** `due`: next review (epoch ms), null = moved out of reviews; `fromReading`: added from a text. */
-export interface MyWord { id: string; text: string; stress: string | null; meaning: string; learned: boolean; due: number | null; fromReading: boolean }
+/** lapses: how many times a learned word was forgotten (FSRS); HARD_LAPSES or more = «😣 трудное». */
+export interface MyWord { id: string; text: string; stress: string | null; meaning: string; learned: boolean; due: number | null; fromReading: boolean; lapses: number }
+export const HARD_LAPSES = 3;
 export const getWords = (lang: Lang) => call<{ words: MyWord[] }>(`/words?lang=${lang}`).then((r) => r.words);
+/** «Трудные слова»: meaning cards of the most forgotten words, for a practice drill (answers don't go to FSRS). */
+export const getHardWords = (lang: Lang) => call<{ cards: WordCard[] }>(`/words/hard?lang=${lang}`).then((r) => r.cards);
 /** A learned word back into «Повторить»: "relearn" = «Плохо помню» (intervals start again), "now" = due now, schedule kept. */
 export const wordAgain = (id: string, mode: "relearn" | "now") =>
   call<{ updated: number }>("/words/again", { method: "POST", body: JSON.stringify({ id, mode }) });

@@ -1,0 +1,43 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u04: glossary and topic in Russian.
+# Written with Claude Code (source: generated), only grammar and words taught up to this unit.
+id: es-r-2004
+cefr: A1
+kind: text
+title: "Mi familia"
+topic: "семья"
+source: generated
+text: |
+  Me llamo Laura. Tengo treinta años y soy soltera. Vivo en Sevilla con mi gato, Tom.
+
+  Mis padres viven en Málaga. Mi padre se llama Luis y es médico. Mi madre, Carmen, es profesora.
+
+  Tengo un hermano y una hermana. Mi hermano Pedro es el mayor: tiene treinta y cinco años. Está casado y tiene dos hijos, Leo y Sara. Son mis sobrinos. Mi hermana Ana es la menor. Tiene veinticinco años y tiene novio. Su novio se llama Marc y es francés.
+
+  ¿Y tú? ¿Tienes hermanos?
+glossary:
+  - { word: soltera, lemma: soltero, pos: adj, meaning: "незамужняя", item: es-w-0648, note: "ж. р. от soltero" }
+  - { word: gato, lemma: gato, pos: noun, gender: m, meaning: "кот", item: es-w-0209 }
+  - { word: mis, lemma: mi, pos: pron, meaning: "мои", note: "мн. ч. от mi: mis padres — мои родители" }
+  - { word: padres, lemma: padres, pos: noun, gender: m, meaning: "родители", item: es-w-1172 }
+  - { word: viven, lemma: vivir, pos: verb, meaning: "жить", item: es-w-0063, note: "наст. вр., они" }
+  - { word: profesora, lemma: profesor, pos: noun, gender: f, meaning: "учительница, преподавательница", item: es-w-1290, note: "ж. р. от profesor" }
+  - { word: mayor, lemma: mayor, pos: adj, meaning: "старший", item: es-w-2034, note: "el mayor — старший (из братьев и сестёр)" }
+  - { word: está, lemma: estar, pos: verb, meaning: "быть (в каком состоянии)", item: es-w-1132, note: "наст. вр., он: está casado — он женат" }
+  - { word: casado, lemma: casado, pos: adj, meaning: "женатый", item: es-w-0242 }
+  - { word: hijos, lemma: hijo, pos: noun, gender: m, meaning: "дети (сын и дочь); сыновья", item: es-w-0093, note: "мн. ч.: los hijos — и сыновья, и дети вообще" }
+  - { word: sobrinos, lemma: sobrino, pos: noun, gender: m, meaning: "племянники (племянник и племянница)", item: es-w-0575, note: "мн. ч. м. р. — для смешанной группы" }
+  - { word: menor, lemma: menor, pos: adj, meaning: "младший", item: es-w-2035, note: "la menor — младшая (из братьев и сестёр)" }
+  - { word: veinticinco, lemma: veinticinco, pos: num, meaning: "двадцать пять" }
+  - { word: novio, lemma: novio, pos: noun, gender: m, meaning: "парень (в отношениях)", item: es-w-1182, note: "tiene novio — без артикля: у неё есть парень" }
+  - { word: su, lemma: su, pos: pron, meaning: "его, её, их", note: "su novio — её парень" }
+questions:
+  - q: "¿Dónde viven los padres de Laura?"
+    options: ["En Sevilla", "En Málaga", "En Francia"]
+    answer: 1
+  - q: "¿Cuántos años tiene Pedro?"
+    options: ["Treinta y cinco", "Veinticinco", "Treinta"]
+    answer: 0
+  - q: "¿Quién es Marc?"
+    options: ["El hermano de Laura", "El sobrino de Laura", "El novio de Ana"]
+    answer: 2

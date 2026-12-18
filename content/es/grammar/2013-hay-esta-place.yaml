@@ -1,0 +1,101 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2013"
+cefr: "A1"
+order: 2013
+title: "Hay и está: что где находится"
+explanation:
+  ru: |
+    **hay** — «есть, имеется»: сообщаем, что что-то **есть** (это новое для собеседника).
+    После *hay* — *un / una*, число, *mucho* или слово без артикля:
+    *En mi piso hay dos habitaciones. Hay una mesa. ¿Hay ascensor?*
+    Одна форма для ед. и мн. ч.; «нет» — *no hay*: *No hay ascensor.*
+
+    **está / están** — «находится»: предмет **уже известен** (с *el / la*, *mi*, имя) и мы говорим, **где** он.
+    *¿Dónde está el baño? — Está al lado de la cocina. Las llaves están en la mesa.*
+
+    Не говорят *hay el libro* и *está un libro*.
+
+    **Где?** (после *estar* и *hay*):
+    - *en* — в, на: *en la cocina* — на кухне, *en la mesa* — на столе
+    - *encima de* — на, над; *debajo de* — под
+    - *delante de* — перед; *detrás de* — за, позади
+    - *al lado de* — рядом с; *entre … y …* — между
+    - *cerca de* — недалеко от; *lejos de* — далеко от
+
+    *de + el = del*: *al lado del sofá, cerca del centro*.
+comparison:
+  ru: |
+    По-русски «На столе книга» и «Книга на столе» отличаются только порядком слов. В испанском — глаголом: новое → *hay* (*En la mesa hay un libro*), известное → *está* (*El libro está en la mesa*).
+    Как в английском: *there is a book* — *hay un libro*; *the book is on the table* — *el libro está en la mesa*.
+examples:
+- text: "Hay un gato en la cocina."
+  translation: "На кухне кот."
+  source: "tatoeba:490858"
+- text: "El libro está en la mesa."
+  translation: "Книга на столе."
+  source: "tatoeba:2345994"
+- text: "Hay un gato debajo de la mesa."
+  translation: "Под столом кот."
+  source: "tatoeba:994911"
+- text: "La silla no está al lado de la ventana."
+  translation: "Стул не у окна."
+  source: "tatoeba:1328196"
+- text: "¿Dónde está el gato?"
+  translation: "Где кот?"
+  source: "tatoeba:1681346"
+exercises:
+- type: "cloze"
+  text: "En mi piso ___ tres habitaciones."
+  answer: "hay"
+  hint: "hay / está"
+  translation: "В моей квартире три комнаты."
+- type: "cloze"
+  text: "¿Dónde ___ el baño?"
+  answer: "está"
+  hint: "hay / está"
+  translation: "Где туалет?"
+- type: "cloze"
+  text: "Las llaves ___ en la mesa."
+  answer: "están"
+  hint: "hay / está"
+  translation: "Ключи на столе."
+- type: "cloze"
+  text: "¿___ ascensor en el edificio?"
+  answer: "Hay"
+  hint: "hay / está"
+  translation: "В здании есть лифт?"
+- type: "cloze"
+  text: "El gato está ___ de la cama."
+  answer: "debajo"
+  hint: "под"
+  translation: "Кот под кроватью."
+- type: "cloze"
+  text: "La silla está al ___ de la ventana."
+  answer: "lado"
+  hint: "рядом с"
+  translation: "Стул рядом с окном."
+- type: "cloze"
+  text: "El jardín está ___ de la casa."
+  answer: "detrás"
+  hint: "за, позади"
+  translation: "Сад за домом."
+- type: "cloze"
+  text: "La mesa está ___ el sofá y la ventana."
+  answer: "entre"
+  hint: "между"
+  translation: "Стол между диваном и окном."
+- type: "cloze"
+  text: "___"
+  answer: "En la cocina hay una mesa y dos sillas."
+  also:
+  - "Hay una mesa y dos sillas en la cocina."
+  translation: "На кухне есть стол и два стула."
+- type: "cloze"
+  text: "___"
+  answer: "El espejo está encima del sofá."
+  also:
+  - "El espejo está sobre el sofá."
+  translation: "Зеркало над диваном."

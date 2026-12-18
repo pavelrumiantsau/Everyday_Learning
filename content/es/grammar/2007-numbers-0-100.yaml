@@ -1,0 +1,85 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2007"
+cefr: "A1"
+order: 2007
+title: "Числа от 0 до 100"
+explanation:
+  ru: |
+    - **0–15** — отдельные слова: cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez, once, doce, trece, catorce, quince.
+    - **16–19** — одним словом из «десять и …»: dieci**séis**, dieci**siete**, dieci**ocho**, dieci**nueve**.
+    - **20–29** — тоже одним словом: veinte, veinti**uno**, veinti**dós**, veinti**trés**… veinti**nueve**.
+    - **30–99** — десятки + **y** + единицы, раздельно: treinta **y** uno, cuarenta **y** cinco, noventa **y** nueve. Десятки: treinta, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa.
+    - **100** — **cien**.
+
+    **uno** перед существительным становится **un** (м. р.) или **una** (ж. р.): *veintiún años*, *veintiuna personas*, *treinta y una personas*.
+
+    Номер телефона обычно диктуют по одной цифре или парами: *seis, cero, ocho…* или *sesenta, ochenta…*
+examples:
+- text: "Tengo dieciséis años."
+  translation: "Мне шестнадцать лет."
+  source: "tatoeba:536304"
+- text: "Siete veces tres es veintiuno."
+  translation: "Семью три — двадцать один."
+  source: "tatoeba:2061422"
+- text: "Tengo treinta y cuatro años."
+  translation: "Мне тридцать четыре года."
+  source: "tatoeba:2082931"
+- text: "El cero es un número par."
+  translation: "Ноль — чётное число."
+  source: "tatoeba:2900980"
+exercises:
+- type: "cloze"
+  text: "Dos y dos son ___."
+  answer: "cuatro"
+  hint: "4"
+  translation: "Два плюс два — четыре."
+- type: "cloze"
+  text: "Diez y cinco son ___."
+  answer: "quince"
+  hint: "15"
+  translation: "Десять плюс пять — пятнадцать."
+- type: "cloze"
+  text: "Mi hermano tiene ___ años."
+  answer: "diecisiete"
+  hint: "17"
+  translation: "Моему брату семнадцать лет."
+- type: "cloze"
+  text: "Tengo ___ años."
+  answer: "veintidós"
+  hint: "22"
+  translation: "Мне двадцать два года."
+- type: "cloze"
+  text: "Mi padre tiene cincuenta y ___ años."
+  answer: "tres"
+  hint: "53"
+  translation: "Моему отцу пятьдесят три года."
+- type: "cloze"
+  text: "Una hora tiene ___ minutos."
+  answer: "sesenta"
+  hint: "60"
+  translation: "В часе шестьдесят минут."
+- type: "cloze"
+  text: "Mi abuela tiene ___ años."
+  answer: "noventa"
+  hint: "90"
+  translation: "Моей бабушке девяносто лет."
+- type: "cloze"
+  text: "Tengo ___ euros."
+  answer: "cien"
+  hint: "100"
+  translation: "У меня сто евро."
+- type: "cloze"
+  text: "___"
+  answer: "Tengo cuarenta y cinco años."
+  also:
+  - "Yo tengo cuarenta y cinco años."
+  translation: "Мне сорок пять лет."
+- type: "cloze"
+  text: "___"
+  answer: "Tiene treinta y un años."
+  also:
+  - "Ella tiene treinta y un años."
+  translation: "Ей тридцать один год."

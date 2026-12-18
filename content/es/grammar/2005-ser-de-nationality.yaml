@@ -1,0 +1,97 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2005"
+cefr: "A1"
+order: 2005
+title: "Soy de Lituania: откуда ты, национальность и профессия"
+explanation:
+  ru: |
+    **Откуда:** *ser de* + страна или город: *Soy de Lituania. ¿De dónde eres? — Soy de Vilna.*
+
+    **Национальность и профессия** — после *ser*, **без артикля**: *Soy ruso. Soy médico.* (не *un médico*).
+
+    **Мужской и женский род.** Прилагательные национальности и многие профессии меняются:
+    - **-o → -a**: ruso → **rusa**, lituano → **lituana**, médico → **médica**
+    - **согласная → + a**: español → **española**, profesor → **profesora**; знак ударения при этом пропадает: inglés → **inglesa**, alemán → **alemana**, francés → **francesa**
+    - на **-e** и **-ista** — обычно одна форма: *el / la estudiante*, *el / la periodista*
+
+    **Множественное число** — **+s** после гласной, **+es** после согласной: *rusos, rusas, españoles, alemanes*. Для смешанной группы — мужской род: *Ana y Pablo son españoles.*
+
+    **Три главных предлога:**
+    - **de** — «из» и «чей»: *Soy de Rusia.* — Я из России. *el hermano de Ana* — брат Анны
+    - **en** — «где»: *Vivo en Vilna. Trabajo en un hospital.*
+    - **a** — «куда»: *Voy a Madrid.* — Я еду в Мадрид.
+comparison:
+  ru: |
+    Национальности и языки по-испански пишутся с маленькой буквы, как в русском: *español*, *ruso*. А страны и города — с большой: *España*, *Lituania*.
+examples:
+- text: "Soy de Rusia."
+  translation: "Я из России."
+  source: "tatoeba:436346"
+- text: "Soy ruso."
+  translation: "Я русский."
+  source: "tatoeba:12883025"
+- text: "Ella es profesora."
+  translation: "Она учитель."
+  source: "tatoeba:453867"
+- text: "Ellas son rusas."
+  translation: "Они русские."
+  source: "tatoeba:1529477"
+exercises:
+- type: "cloze"
+  text: "Yo ___ de Lituania."
+  answer: "soy"
+  hint: "ser"
+  translation: "Я из Литвы."
+- type: "cloze"
+  text: "Ana es ___."
+  answer: "española"
+  hint: "español"
+  translation: "Ана испанка."
+- type: "cloze"
+  text: "María es ___."
+  answer: "rusa"
+  hint: "ruso"
+  translation: "Мария русская."
+- type: "cloze"
+  text: "Ella es ___."
+  answer: "profesora"
+  hint: "profesor"
+  translation: "Она учительница."
+- type: "cloze"
+  text: "Ellos son ___."
+  answer: "alemanes"
+  hint: "alemán"
+  translation: "Они немцы."
+- type: "cloze"
+  text: "Marta es ___."
+  answer: "lituana"
+  hint: "lituano"
+  translation: "Марта литовка."
+- type: "cloze"
+  text: "Soy ___. Trabajo en un hospital."
+  answer: "médico"
+  also:
+  - "médica"
+  hint: "врач"
+  translation: "Я врач. Я работаю в больнице."
+- type: "cloze"
+  text: "¿De ___ eres?"
+  answer: "dónde"
+  hint: "где"
+  translation: "Откуда ты?"
+- type: "cloze"
+  text: "___"
+  answer: "Ella es médica y él es profesor."
+  also:
+  - "Ella es médica y él profesor."
+  translation: "Она врач, а он учитель."
+- type: "cloze"
+  text: "___"
+  answer: "¿Eres española?"
+  also:
+  - "¿Tú eres española?"
+  - "¿Eres tú española?"
+  translation: "Ты испанка?"

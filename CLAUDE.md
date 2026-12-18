@@ -30,6 +30,11 @@ sentences are written, not from Tatoeba (exception for `content/uk/` only); chec
 `uk` is **not** in `LANGS`: own tables (`uk_*`, migrations 0014–0015), own Worker feature (`features/ukrainian.ts`, API only) —
 never write to `card_state` / `activity_day` from it.
 
+## Spanish from the basics (since Dec 2026)
+Spanish is now the priority; the learner rates their level as ~0. Plan, decisions and status: **`docs/ES-PLAN.md`** (A0 → A2
+course `es-basics` on the «Курс» machinery, old Spanish cards parked, course explanations and meanings in **Russian**,
+~20 min/day + one «➕ Ещё» button). Default behaviour is unchanged until the `es.course: basics` switch is on.
+
 ## Conventions that matter
 - **Explanation language:** Lithuanian → **Russian**; Spanish/French → **English**. **Bot and Mini App UI strings: Russian.**
 - **Accuracy over volume** for all learning content. Every form, translation and rule is learned as correct by a real person.
@@ -37,7 +42,7 @@ never write to `card_state` / `activity_day` from it.
   for vocabulary). Reading texts are written (`source: generated`) and checked line by line.
 - Lithuanian verbs need `forms: {pres, past}` (3rd person), Lithuanian nouns need `gen` (plural-only nouns: genitive plural +
   `plural_only`). `pnpm content:validate` enforces this, plus duplicate words, glossary↔item links and lesson limits
-  (≤ 5 examples, ≤ 8 exercises), and words that mix Latin and Cyrillic letters (a common typo when switching keyboard layouts).
+  (≤ 5 examples, ≤ 8 cloze exercises + ≤ 2 whole-sentence ones with text `"___"`), and words that mix Latin and Cyrillic letters (a common typo when switching keyboard layouts).
 - Content rules in detail: `prompts/content/_common.md`, recipes `prompts/content/lt-vocab.md`, `es-vocab.md`; formats in PLAN §6.4–§6.6.
 
 ## Repository map
@@ -48,10 +53,10 @@ never write to `card_state` / `activity_day` from it.
   onPollAnswer, api, onTick) and one line in `src/features/index.ts` (**`tutor` must stay last**: it takes plain text). Migrations in
   `migrations/` (next: **0016**). Settings at runtime: `src/prefs.ts` (config/schedule.yaml defaults + D1 overrides).
 - `apps/miniapp` — React 19 + Vite. Features in `src/features/*.tsx` (`HomeEntry` + `Screen`), listed in `src/features.tsx`;
-  review screen `src/screens/Review.tsx` (card kinds: recog, forms, prod, cloze, fix). Telegram theme CSS variables in `styles.css`.
+  review screen `src/screens/Review.tsx` (card kinds: recog, forms, prod, cloze, fix, conj-<tense>, ctx). Telegram theme CSS variables in `styles.css`.
 - `content/<lang>/{vocab,phrasebook,grammar,reading}/*.yaml`, `config/*.yaml` (schedule, llm, milestones, sources), `prompts/**`.
 - `scripts/` — content build/validate, sources, candidates, batches (`scripts/batches/*.py`), audio (`tts.py`), smoke test
-  (`scripts/smoke.ts` + `scripts/smoke/NN-*.ts`, next: **22**), setup scripts.
+  (`scripts/smoke.ts` + `scripts/smoke/NN-*.ts`, next: **24**), setup scripts.
 
 ## Commands
 ```bash
@@ -69,6 +74,7 @@ pnpm content:images   # word pictures (pilot, Nov 2026) in apps/miniapp/public/i
                       # win; the rest is generated from scripts/images/*.yaml (id → scene, or ~ for none) by Workers AI, which needs
                       # CLOUDFLARE_API_TOKEN. After adding SVG files: `python3 scripts/images.py --local` (manifest only); check by eye
                       # with `--sheet`
+python3 scripts/es-conj.py es-w-0014 …  # Spanish conjugation tables from Wiktionary → content/es/conjugations.yaml (course verbs)
 python3 scripts/tatoeba.py lt 'regex'   # find Tatoeba examples (also es/fr; --words w1 w2 to auto-pick per word)
 pnpm content:stress   # LT stress marks from Wiktionary → content/lt/stress.yaml (cached, ~1 req/s); run after new LT words
 pnpm content:reports  # open "report a mistake" entries from the live DB

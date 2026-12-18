@@ -1,0 +1,100 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2024"
+cefr: "A1"
+order: 2024
+title: "Lo, la, los, las; mejor и peor"
+explanation:
+  ru: |
+    **lo, la, los, las** — «его, её, их» вместо уже названной вещи или человека (кого? что?):
+    - **lo** — м. р.: *¿El abrigo? **Lo** compro.* — Пальто? Я его покупаю.
+    - **la** — ж. р.: *¿La falda? **La** compro.*
+    - **los / las** — мн. ч.: *¿Los zapatos? **Los** compro. ¿Las botas? **Las** compro.*
+
+    Ставятся **перед** глаголом, *no* — ещё раньше: *No lo tengo.* — У меня его нет.
+    Род — по испанскому слову, а не по русскому: *¿El coche? **Lo** veo.* — Машину? Я её вижу.
+    С usted: *¿Lo tiene en azul?* — У вас есть такой же синий?
+
+    Две готовые фразы (как устроены *me + lo*, будет позже):
+    - *Me lo llevo.* — Беру. (*Me la llevo* — о вещи ж. р.)
+    - *¿Puedo probármelo?* — Можно примерить? (*probármela* — о вещи ж. р.)
+
+    **mejor, peor** — особые формы, как русские «лучше», «хуже»:
+    - *bueno / bien* → **mejor**: *Esta camisa es mejor que esa.* (не «más buena»)
+    - *malo / mal* → **peor**: *Este jersey es peor que ese.*
+    - самый лучший / худший — *el mejor, la mejor, los mejores; el peor, la peor*
+    - про возраст — **mayor** (старше) и **menor** (младше), их вы уже знаете: *Mi hermano es mayor que yo.*
+
+    Остальные прилагательные сравнивают через *más … que* (тема «Город и дорога»): *más barato que, más caro que*.
+comparison:
+  ru: |
+    Как по-русски «хороший — лучше», а не «более хороший»: *mejor*, не «más bueno». А «старше / младше» — *mayor / menor*, а не «más viejo» (так говорят редко).
+examples:
+- text: "La conozco bien."
+  translation: "Я хорошо её знаю."
+  source: "tatoeba:1237155"
+- text: "Me gusta este abrigo. ¿Puedo probármelo?"
+  translation: "Мне нравится это пальто. Можно его померить?"
+  source: "tatoeba:1364584"
+- text: "Eres mejor que yo."
+  translation: "Ты лучше меня."
+  source: "tatoeba:722462"
+- text: "La más barata es la mejor."
+  translation: "Самая дешёвая — самая лучшая."
+  source: "tatoeba:2828929"
+- text: "Soy mayor que tú."
+  translation: "Я старше тебя."
+  source: "tatoeba:1950211"
+exercises:
+- type: "cloze"
+  text: "¿El jersey? ___ compro."
+  answer: "Lo"
+  hint: "его (м. р.)"
+  translation: "Свитер? Я его покупаю."
+- type: "cloze"
+  text: "¿La camiseta? No ___ quiero."
+  answer: "la"
+  hint: "её (ж. р.)"
+  translation: "Футболку? Я её не хочу."
+- type: "cloze"
+  text: "¿Los pantalones? ___ tengo en negro."
+  answer: "Los"
+  hint: "их (м. р.)"
+  translation: "Брюки? Есть такие в чёрном цвете."
+- type: "cloze"
+  text: "¿Tiene las botas en marrón? — Sí, ___ tengo."
+  answer: "las"
+  hint: "их (ж. р.)"
+  translation: "У вас есть эти сапоги в коричневом? — Да, есть."
+- type: "cloze"
+  text: "Esta falda es ___ que esa."
+  answer: "mejor"
+  hint: "лучше (bueno)"
+  translation: "Эта юбка лучше той."
+- type: "cloze"
+  text: "Este abrigo es barato, pero es ___ que ese."
+  answer: "peor"
+  hint: "хуже (malo)"
+  translation: "Это пальто дешёвое, но хуже того."
+- type: "cloze"
+  text: "Es la ___ tienda de la ciudad."
+  answer: "mejor"
+  hint: "самый лучший"
+  translation: "Это лучший магазин в городе."
+- type: "cloze"
+  text: "Mi hermana tiene veinte años, es ___ que yo."
+  answer: "menor"
+  hint: "младше"
+  translation: "Моей сестре двадцать лет, она младше меня."
+- type: "cloze"
+  text: "___"
+  answer: "¿Dónde están mis llaves? No las veo."
+  translation: "Где мои ключи? Я их не вижу."
+- type: "cloze"
+  text: "___"
+  answer: "Este restaurante es mejor que ese."
+  also:
+  - "Este restaurante es mejor que aquel."
+  translation: "Этот ресторан лучше, чем тот."

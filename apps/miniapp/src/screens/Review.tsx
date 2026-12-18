@@ -3,6 +3,10 @@ import { useState } from "react";
 import { flushReviews, getQueue, recordReview, type QueueCard, type Rating } from "../api";
 import { Play } from "../Audio";
 import { ClozeReview } from "../features/Grammar";
+import { ConjReview } from "./ConjReview";
+import { CtxReview } from "./CtxReview";
+import { DictReview } from "./DictReview";
+import { ExampleLine, exampleIndex } from "../Examples";
 import { FixReview } from "./FixReview";
 import { FLAG } from "../flags";
 import { Picture } from "../Picture";
@@ -67,10 +71,23 @@ export function Review({ initial, onDone }: { initial: QueueCard[]; onDone: () =
     return <ClozeReview key={`${card.cardId}-${answered}`} card={card} position={position} progress={index / cards.length} onAnswer={(r) => void answer(r)} />;
   }
 
+  if (card.kind === "dict") {
+    return <DictReview key={`${card.cardId}-${answered}`} card={card} position={`${index + 1} / ${cards.length}`} progress={index / cards.length} onAnswer={(r) => void answer(r)} />;
+  }
+
+  if (card.kind === "ctx") {
+    return <CtxReview key={`${card.cardId}-${answered}`} card={card} position={`${index + 1} / ${cards.length}`} progress={index / cards.length} onAnswer={(r) => void answer(r)} />;
+  }
+
+  if (card.kind.startsWith("conj-")) {
+    return <ConjReview key={`${card.cardId}-${answered}`} card={card} position={`${index + 1} / ${cards.length}`} progress={index / cards.length} onAnswer={(r) => void answer(r)} />;
+  }
+
   const { item } = card;
   const meaning = item.meaning.ru ?? item.meaning.en;
   const note = item.note?.ru ?? item.note?.en;
-  const example = item.examples[0];
+  const exIndex = exampleIndex(item, `${card.cardId}-${answered}`); // a different sentence each review (ES-PLAN P1)
+  const example = item.examples[exIndex];
   const grammar = grammarLabel(item);
   const head = item.stress ?? item.text;
   const forms = item.forms && `${head} — ${item.forms.pres} — ${item.forms.past}`;
@@ -85,6 +102,7 @@ export function Review({ initial, onDone }: { initial: QueueCard[]; onDone: () =
       <p className="hint small top-line">
         <span>
           {FLAG[card.lang]} {index + 1} / {cards.length}
+          {"check" in card && card.check && " · 🎯 Проверка: ты отметил это слово как знакомое"}
         </span>
         {revealed && <ReportButton key={card.cardId} itemId={item.id} cardId={card.cardId} />}
       </p>
@@ -93,18 +111,14 @@ export function Review({ initial, onDone }: { initial: QueueCard[]; onDone: () =
           <span className="badge">Обратная · {FLAG[card.lang]}</span>
           <span className="word">{meaning}</span>
           {grammar && <span className="hint small">{grammar}</span>}
+          {/* the picture is a cue for recalling the word, so it comes before the answer (ES-PLAN E5) */}
+          <Picture id={item.id} />
           {revealed ? (
             <span className="answer">
               <span className="meaning">{forms ?? (item.gen ? `${head}, ${item.gen}` : head)}</span>
-              <Play id={item.id} kind="word" />
-              <Picture id={item.id} />
+              <Play id={item.id} kind="word" text={item.text} />
               {note && <span className="note">💡 {note}</span>}
-              {example && (
-                <span className="example">
-                  <i>{example.text} <Play id={item.id} kind="ex" /></i>
-                  <span className="hint">{example.translation}</span>
-                </span>
-              )}
+              <ExampleLine item={item} index={exIndex} />
             </span>
           ) : (
             <span className="hint tap">Вспомни слово (с формами) и нажми</span>
@@ -116,19 +130,14 @@ export function Review({ initial, onDone }: { initial: QueueCard[]; onDone: () =
         <span className="word">{head}</span>
         {!isForms && item.gen && <span className="gen">{item.gen}</span>}
         {!isForms && grammar && <span className="hint small">{grammar}</span>}
-        {(revealed || !item.forms) && <Play id={item.id} kind="word" />}
+        {(revealed || !item.forms) && <Play id={item.id} kind="word" text={item.text} />}
         {revealed ? (
           <span className="answer">
             {isForms ? <span className="forms big">{forms}</span> : <span className="meaning">{meaning}</span>}
             {isForms ? <span className="hint">{meaning}</span> : forms && <span className="forms">{forms}</span>}
             <Picture id={item.id} />
             {note && <span className="note">💡 {note}</span>}
-            {example && (
-              <span className="example">
-                <i>{example.text} <Play id={item.id} kind="ex" /></i>
-                <span className="hint">{example.translation}</span>
-              </span>
-            )}
+            <ExampleLine item={item} index={exIndex} />
           </span>
         ) : (
           <span className="hint tap">

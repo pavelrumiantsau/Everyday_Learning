@@ -30,6 +30,7 @@ import { z } from "zod";
 import { ITEM_BY_ID, ITEMS, TEXT_BY_ID, TEXTS } from "../content";
 import { cardIdFor, cardsForItem } from "../daily";
 import { Db } from "../db";
+import { hiddenEsTexts } from "../es-course";
 import type { BotContext, Feature } from "../feature";
 import { getPrefs } from "../prefs";
 import { llmRouter, PROMPTS } from "./ai/llm";
@@ -38,6 +39,11 @@ import { aiProfile, currentProfile, learnerItems as courseItems, timezone } from
 
 /** Course texts this learner can get (foundation texts only on that course). */
 const texts = () => visibleTo(TEXTS, currentProfile());
+/** Texts to list and pick from: Spanish course texts only once their unit is reached (es-course.ts). */
+async function offeredTexts(d1: D1Database) {
+  const hidden = await hiddenEsTexts(new Db(d1), d1);
+  return hidden.size ? texts().filter((t) => !hidden.has(t.id)) : texts();
+}
 /** The language of «Текст дня» and /read: Lithuanian in the original plan, else the main language. */
 const mainLang = (): Lang => currentProfile()?.main ?? "lt";
 
@@ -162,7 +168,7 @@ async function targetLevel(d1: D1Database, lang: Lang) {
 }
 
 async function nextText(d1: D1Database, lang: Lang) {
-  return pickText(texts(), await readIds(d1), lang, await targetLevel(d1, lang));
+  return pickText(await offeredTexts(d1), await readIds(d1), lang, await targetLevel(d1, lang));
 }
 
 const summary = (t: Pick<ReadingText, "id" | "title" | "topic" | "text"> & { cefr: string | null }, read: Set<string>) => ({
@@ -190,12 +196,13 @@ const api = new Hono<{ Bindings: Env }>();
 api.get("/reading", async (c) => {
   const read = await readIds(c.env.DB);
   const p = currentProfile();
-  const list = texts().filter((t) => !p || chosenLangs(p).includes(t.id.slice(0, 2) as Lang)).sort((a, b) => LANGS.indexOf(a.id.slice(0, 2) as Lang) - LANGS.indexOf(b.id.slice(0, 2) as Lang) || a.id.localeCompare(b.id));
+  const offered = await offeredTexts(c.env.DB);
+  const list = offered.filter((t) => !p || chosenLangs(p).includes(t.id.slice(0, 2) as Lang)).sort((a, b) => LANGS.indexOf(a.id.slice(0, 2) as Lang) - LANGS.indexOf(b.id.slice(0, 2) as Lang) || a.id.localeCompare(b.id));
   const { results } = await c.env.DB.prepare("SELECT n, lang, title, text, source_url, NULL AS questions, created_at FROM own_text ORDER BY n DESC").all<OwnRow>();
   const own = results.map((r) => ({ ...summary(ownText(r), read), lang: r.lang, own: true }));
   // The level the next "Текст дня" will have, and that text (so the list can start with it).
   const level = await targetLevel(c.env.DB, mainLang());
-  const next = pickText(texts(), read, mainLang(), level);
+  const next = pickText(offered, read, mainLang(), level);
   return c.json({ texts: list.map((t) => summary(t, read)), own, level, nextId: next?.id ?? null });
 });
 
@@ -348,7 +355,7 @@ export const reading: Feature = {
       name: "read",
       description: "Текст для чтения",
       run: async (c) => {
-        const t = (await nextText(c.env.DB, mainLang())) ?? pickText(texts(), await readIds(c.env.DB));
+        const t = (await nextText(c.env.DB, mainLang())) ?? pickText(await offeredTexts(c.env.DB), await readIds(c.env.DB));
         return t ? sendText(c, t) : c.tg.sendMessage(c.ownerId, "📖 Все тексты прочитаны — новые придут со следующей партией.");
       },
     },

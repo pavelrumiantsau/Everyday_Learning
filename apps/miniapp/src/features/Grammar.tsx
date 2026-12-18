@@ -1,7 +1,7 @@
 // Grammar: rule of the day (explanation → examples → exercises → "Готово"), cloze cards in reviews, and
 // «📚 Пройденные правила» — every rule seen so far, to read again and redo its exercises.
 import { lessonAudioId } from "@el/core/audio";
-import { checkAnswer, clozeParts, exerciseCardId, parseExerciseCardId, type AnswerResult } from "@el/core/grammar";
+import { checkAnswer, clozeParts, exerciseCardId, isWholeSentence, parseExerciseCardId, type AnswerResult } from "@el/core/grammar";
 import type { Exercise, Lesson } from "@el/core";
 import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import {
@@ -102,10 +102,19 @@ function exerciseAudio(lessonId: string, index: number) {
 export function ClozeBody({ ex, value, setValue, result, check, audioId, audioFirst }: { ex: Exercise; audioId?: string; audioFirst?: boolean } & ReturnType<typeof useClozeInput>) {
   const input = useRef<HTMLInputElement>(null);
   useEffect(() => input.current?.focus(), []);
+  const whole = isWholeSentence(ex); // «Переведи»: the translation is the task (docs/ES-PLAN.md, sentence building)
   return (
     <div className="card cloze">
-      {audioId && (audioFirst || result) && <Play id={audioId} kind="word" />}
-      <Sentence ex={ex} filled={result ? ex.answer : undefined} result={result ?? undefined} />
+      {audioId && (audioFirst || result) && <Play id={audioId} kind="word" text={ex.text.replace("___", ex.answer)} />}
+      {whole ? (
+        <>
+          <span className="badge">Переведи</span>
+          <p className="cloze-sentence">{ex.translation}</p>
+          {result && <p className={`cloze-sentence blank ${result}`}>{ex.answer}</p>}
+        </>
+      ) : (
+        <Sentence ex={ex} filled={result ? ex.answer : undefined} result={result ?? undefined} />
+      )}
       {ex.hint && <span className="hint small">({ex.hint})</span>}
       {!result ? (
         <input
@@ -114,7 +123,7 @@ export function ClozeBody({ ex, value, setValue, result, check, audioId, audioFi
           value={value}
           onChange={(e) => setValue(e.target.value)}
           onKeyDown={(e) => e.key === "Enter" && check()}
-          placeholder="Впиши пропущенное"
+          placeholder={whole ? "Напиши всё предложение" : "Впиши пропущенное"}
           autoCapitalize="off"
           autoCorrect="off"
           autoComplete="off"
@@ -134,7 +143,7 @@ export function ClozeBody({ ex, value, setValue, result, check, audioId, audioFi
               Твой ответ: <s>{value.trim()}</s> · правильно: <b>{ex.answer}</b>
             </span>
           )}
-          <span className="hint">{ex.translation}</span>
+          {!whole && <span className="hint">{ex.translation}</span>}
         </div>
       )}
     </div>
@@ -143,13 +152,13 @@ export function ClozeBody({ ex, value, setValue, result, check, audioId, audioFi
 
 // --- review queue: cloze card with the 4 ratings ---
 
-const RATINGS: { rating: Rating; label: string; cls: string }[] = [
+export const RATINGS: { rating: Rating; label: string; cls: string }[] = [
   { rating: 1, label: "Снова", cls: "again" },
   { rating: 2, label: "Трудно", cls: "hard" },
   { rating: 3, label: "Хорошо", cls: "good" },
   { rating: 4, label: "Легко", cls: "easy" },
 ];
-const SUGGESTED: Record<AnswerResult, Rating> = { correct: 3, almost: 2, wrong: 1 };
+export const SUGGESTED: Record<AnswerResult, Rating> = { correct: 3, almost: 2, wrong: 1 };
 
 export function ClozeReview({ card, position, progress, onAnswer }: { card: ClozeCard; position: string; progress: number; onAnswer: (r: Rating) => void }) {
   const state = useClozeInput(card.exercise);
@@ -483,8 +492,9 @@ function Screen({ close, startWithList = false }: { close: () => void; startWith
   }
 
   const lang = langOf(lesson);
-  const explanation = lang === "lt" ? lesson.explanation.ru : lesson.explanation.en;
-  const comparison = lang === "lt" ? lesson.comparison?.ru : lesson.comparison?.en;
+  // Russian first: Lithuanian lessons and the Spanish course lessons (es-g-2001+, docs/ES-PLAN.md) are in Russian.
+  const explanation = lesson.explanation.ru ?? lesson.explanation.en;
+  const comparison = lesson.comparison?.ru ?? lesson.comparison?.en;
   const label = today.repeat ? "повторение" : today.extra ? "дополнительное правило" : "правило дня";
   return (
     <main className="screen lesson">
@@ -505,7 +515,7 @@ function Screen({ close, startWithList = false }: { close: () => void; startWith
         {lesson.examples.map((e, i) => (
           <li key={i}>
             <span>
-              <i>{e.text}</i> <Play id={lessonAudioId(lesson.id, "e", i)} kind="word" small />
+              <i>{e.text}</i> <Play id={lessonAudioId(lesson.id, "e", i)} kind="word" small text={e.text} />
             </span>
             <span className="hint">{e.translation}</span>
           </li>

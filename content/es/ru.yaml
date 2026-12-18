@@ -1,0 +1,769 @@
+# Russian meanings (and notes) for Spanish words of the course «Испанский с нуля» (docs/ES-PLAN.md §2).
+# id → "meaning" or { meaning, note }. Merged at build (scripts/build-content.ts); the English meaning stays in the
+# batch files. Every word in content/es/course/basics.yaml needs an entry (or its own meaning.ru, ids es-*-6001+).
+
+# --- es-u01 Привет! Знакомство ---
+es-p-0007: "Не понимаю."
+es-p-0008: "Повторите, пожалуйста."
+es-p-1152: "привет, здравствуйте"
+es-p-2298: { meaning: "до свидания, пока", note: "попрощаться = decir adiós; проще: hasta luego, chao" }
+es-p-1151: { meaning: "спасибо", note: "muchas gracias = большое спасибо" }
+es-p-2299: "пожалуйста (просьба)"
+es-p-2300: "не за что, пожалуйста (в ответ на «спасибо»)"
+es-p-2301: { meaning: "мне жаль; извините", note: "от sentir; за мелочь чаще: perdón, perdone" }
+es-p-2295: { meaning: "доброе утро; добрый день", note: "до обеда (в Испании примерно до 14:00); так здороваются и в магазине" }
+es-p-2296: { meaning: "добрый день; добрый вечер", note: "с обеда до темноты" }
+es-p-2297: { meaning: "добрый вечер; спокойной ночи", note: "когда уже темно — и при встрече, и при прощании" }
+es-p-2302: { meaning: "хорошо, ладно, окей", note: "очень частое слово в Испании" }
+es-w-1129: { meaning: "я", note: "часто опускается: soy = я (есть)" }
+es-w-1130: { meaning: "ты", note: "tú с ударением = ты; tu без ударения = твой" }
+es-w-1133: { meaning: "он; его, ним (после предлога)", note: "él с ударением = он; el без ударения = артикль" }
+es-w-1134: { meaning: "она; её, ней (после предлога)", note: "de ella = её (принадлежит ей)" }
+es-w-1135: { meaning: "вы (вежливо, одному человеку)", note: "глагол как с él: usted es; сокращение Ud." }
+es-w-1136: { meaning: "мы; нас (после предлога)", note: "nosotras = мы (только женщины)" }
+es-w-1137: { meaning: "они; их (после предлога)", note: "ellas = они (только женщины)" }
+es-w-1131: { meaning: "быть (кто, что, откуда, какой по сути)", note: "soy, eres, es, somos, sois, son" }
+es-w-1233: { meaning: "имя; существительное" }
+es-w-0552: { meaning: "фамилия", note: "у испанцев две: отца и матери" }
+es-w-2070: { meaning: "мужчина, господин; сеньор", note: "о нём — с артиклем: el señor García; сокращение Sr." }
+es-w-2071: { meaning: "женщина, госпожа; сеньора", note: "сокращение Sra.; mi señora — моя жена" }
+es-w-1184: "мужчина; человек"
+es-w-1180: "женщина; жена"
+es-w-1187: "мальчик, парень"
+es-w-1188: "девочка, девушка"
+es-w-0048: { meaning: "друг", note: "подруга — amiga" }
+es-w-1214: { meaning: "хорошо", note: "está bien = ладно, всё в порядке" }
+es-w-1215: "плохо; неправильно"
+es-w-1191: { meaning: "очень", note: "перед прилагательным и наречием: muy bien; с глаголом «очень» = mucho: me gusta mucho" }
+es-w-1147: { meaning: "и", note: "перед i-/hi- становится e: padres e hijos" }
+es-w-1138: { meaning: "что; какой", note: "в вопросе с ударением: ¿qué?; que без ударения = что (союз), который" }
+es-w-1142: { meaning: "как", note: "¿Cómo estás? = Как ты? Как дела?" }
+es-w-1139: { meaning: "кто", note: "¿de quién es? = чьё это?; мн. ч. quiénes" }
+es-w-2119: { meaning: "извините, простите; прощение", note: "¡Perdón! = извините!; pedir perdón = просить прощения" }
+
+# --- es-u02 Страны, языки, профессии ---
+es-w-1206: { meaning: "с", note: "со мной — conmigo, с тобой — contigo" }
+es-w-1273: "больница"
+es-w-0084: "школа"
+es-w-0126: "магазин"
+es-w-0204: "ресторан"
+es-w-1275: "университет"
+es-w-1196: { meaning: "много; очень (с глаголом)", note: "mucho trabajo — много работы; me gusta mucho — очень нравится. «Очень» перед словом — muy" }
+es-w-0069: { meaning: "большой", note: "одна форма для мужского и женского рода: una casa grande" }
+es-w-0065: "маленький"
+es-w-2090: "страна"
+es-w-0042: "город"
+es-w-1140: { meaning: "где", note: "¿adónde? = куда; ¿de dónde? = откуда" }
+es-w-0063: { meaning: "жить", note: "vivo, vives, vive — я живу, ты живёшь, он живёт" }
+es-w-0038: { meaning: "говорить, разговаривать", note: "hablo, hablas, habla; hablo español = я говорю по-испански" }
+es-w-0074: { meaning: "работать", note: "trabajo, trabajas, trabaja" }
+es-w-0266: { meaning: "учиться, изучать", note: "estudio, estudias, estudia" }
+es-w-0018: "работа"
+es-w-0781: { meaning: "язык (русский, испанский…)", note: "мужской род, хотя на -a: el idioma; язык во рту — la lengua" }
+es-w-0529: { meaning: "испанский язык; испанец", note: "испанка — española; ещё говорят castellano" }
+es-w-0201: { meaning: "английский язык; англичанин", note: "языки — мужского рода и с маленькой буквы: el inglés" }
+es-w-0343: { meaning: "французский язык; француз", note: "француженка — francesa" }
+es-w-0391: { meaning: "немецкий язык; немец", note: "немка — alemana" }
+es-w-1290: { meaning: "учитель, преподаватель", note: "учительница — la profesora" }
+es-w-0134: { meaning: "врач", note: "о профессии без артикля: soy médico; женщина — médica" }
+es-w-0354: { meaning: "студент, студентка", note: "одна форма: el / la estudiante" }
+es-w-0792: { meaning: "инженер", note: "женщина — ingeniera" }
+es-w-0734: { meaning: "официант", note: "так в Испании; в Мексике — el mesero" }
+es-w-1292: { meaning: "адвокат, юрист", note: "женщина — la abogada" }
+es-w-1291: { meaning: "медбрат", note: "медсестра — la enfermera" }
+es-w-1293: { meaning: "полицейский; (la policía) полиция", note: "el / la policía — полицейский; la policía — ещё и полиция" }
+es-w-1113: { meaning: "повар", note: "женщина — la cocinera" }
+es-w-0561: { meaning: "журналист, журналистка", note: "одна форма: el / la periodista" }
+es-w-0105: "офис"
+es-w-0202: "компания, фирма"
+es-w-0111: "улица"
+es-w-0012: { meaning: "дом; жильё (и квартира, где живёшь)", note: "a casa = домой; en casa = дома; сама квартира — el piso, el apartamento" }
+es-w-0141: "писать"
+es-w-0140: "читать"
+es-w-1221: "здесь, тут"
+es-w-1192: { meaning: "тоже, также", note: "yo también = я тоже" }
+es-w-1149: "но"
+
+# --- es-u03 Числа, возраст, телефон ---
+es-w-1144: { meaning: "какой? который?", note: "выбор из нескольких: ¿Cuál es tu número? Перед существительным обычно qué" }
+es-w-1141: "когда?"
+es-p-1145: { meaning: "почему?", note: "два слова с ударением; ответ: porque…" }
+es-w-1146: { meaning: "потому что", note: "одно слово без ударения" }
+es-w-0068: { meaning: "машина, автомобиль", note: "мужской род: el coche. В Латинской Америке — el carro, el auto" }
+es-w-0024: { meaning: "день", note: "мужской род, хотя на -a: el día, buenos días" }
+es-w-1153: { meaning: "один", note: "перед существительным м. р. — un (un libro), ж. р. — una (una casa)" }
+es-w-1154: "два"
+es-w-1155: { meaning: "три", note: "son las tres = сейчас три часа" }
+es-w-1156: "четыре"
+es-w-1157: "пять"
+es-w-1158: "шесть"
+es-w-1159: "семь"
+es-w-1160: "восемь"
+es-w-1161: "девять"
+es-w-1162: "десять"
+es-w-1163: "одиннадцать"
+es-w-1164: { meaning: "двенадцать", note: "tengo doce años = мне двенадцать лет" }
+es-w-1601: "тринадцать"
+es-w-1743: "четырнадцать"
+es-w-1165: "пятнадцать"
+es-w-1166: { meaning: "двадцать", note: "дальше одним словом: veintiuno, veintidós…" }
+es-w-0532: { meaning: "тридцать", note: "с 31 — через y: treinta y uno" }
+es-w-2305: { meaning: "сорок", note: "cuarenta y uno, cuarenta y dos…" }
+es-w-0679: "пятьдесят"
+es-w-2306: "шестьдесят"
+es-w-2307: "семьдесят"
+es-w-2308: { meaning: "восемьдесят", note: "los años ochenta = восьмидесятые" }
+es-w-2309: { meaning: "девяносто", note: "noventa y un años — uno перед существительным становится un" }
+es-w-0315: { meaning: "сто", note: "cien — отдельно и перед существительным (cien euros, cien mil); в составе — ciento: ciento dos (102)" }
+es-w-0014: { meaning: "иметь; у меня есть = tengo", note: "tengo, tienes, tiene; возраст: tengo 30 años = мне 30 лет; tener que + инфинитив = должен" }
+es-w-0033: { meaning: "год", note: "cada año = каждый год" }
+es-w-0124: { meaning: "возраст", note: "¿Qué edad tienes? = Сколько тебе лет?" }
+es-w-0102: "номер; число"
+es-w-0081: "телефон"
+es-w-0353: { meaning: "мобильный телефон", note: "в Латинской Америке el celular" }
+es-w-0321: { meaning: "почта", note: "correo electrónico = электронная почта" }
+es-w-0125: "адрес; направление"
+es-w-0129: { meaning: "день рождения", note: "одна форма для ед. и мн. ч.: el / los cumpleaños" }
+es-w-1143: { meaning: "сколько", note: "¿Cuánto cuesta? = Сколько стоит?; с существительным: ¿cuántos años?, ¿cuántas personas?" }
+
+# --- es-u04 Семья ---
+es-w-0045: "семья"
+es-w-1171: { meaning: "мать", note: "мама — mamá" }
+es-w-0096: { meaning: "отец", note: "папа — papá; los padres = родители" }
+es-w-1172: { meaning: "родители", note: "мн. ч. от padre: отец + мать" }
+es-w-1173: { meaning: "брат", note: "hermanos = братья; братья и сёстры" }
+es-w-0099: "сестра"
+es-w-0093: { meaning: "сын", note: "los hijos = сыновья; дети (сыновья и дочери)" }
+es-w-1174: "дочь"
+es-w-1175: { meaning: "дедушка", note: "abuelos = бабушка и дедушка" }
+es-w-1176: "бабушка"
+es-w-1177: { meaning: "дядя", note: "в Испании в разговоре ещё «чувак, приятель»" }
+es-w-1178: "тётя"
+es-w-0328: { meaning: "двоюродный брат", note: "двоюродная сестра — la prima" }
+es-w-1179: { meaning: "муж", note: "то же: el esposo" }
+es-w-2072: { meaning: "муж, супруг", note: "la esposa = жена" }
+es-w-1181: "жена, супруга"
+es-w-1182: "парень (в отношениях); жених"
+es-w-1183: "девушка (в отношениях); невеста"
+es-w-1186: { meaning: "ребёнок, мальчик", note: "niña = девочка; niños = дети" }
+es-w-2073: "младенец, малыш"
+es-w-0242: { meaning: "женатый, замужняя", note: "estar casado (con) = быть женатым (на)" }
+es-w-0648: "холостой, незамужняя"
+es-w-0761: { meaning: "внук", note: "los nietos = внуки" }
+es-w-0575: { meaning: "племянник", note: "племянница — la sobrina" }
+es-w-2034: { meaning: "старший; больший; пожилой", note: "mi hermano mayor = мой старший брат" }
+es-w-2035: { meaning: "младший; меньший", note: "mi hermana menor = моя младшая сестра; menor de edad = несовершеннолетний" }
+es-w-0079: "молодой"
+es-w-0082: "старый"
+es-w-0117: "собака"
+es-w-0209: "кот, кошка"
+es-w-2359: "домашнее животное; талисман"
+es-w-1185: { meaning: "человек", note: "всегда женского рода, даже о мужчине: es buena persona" }
+
+# --- es-u05 Какой он? Люди, внешность, характер ---
+es-w-1132: { meaning: "быть, находиться (где); быть (в каком состоянии)", note: "estoy, estás, está, estamos, estáis, están. Где? Как себя чувствует? — estar: Estoy en casa. Estoy cansado." }
+es-w-2002: { meaning: "высокий; громкий", note: "Es alto. — Он высокий. en voz alta = вслух, громко" }
+es-w-2003: { meaning: "низкий, невысокий (о человеке); тихий (о звуке)", note: "Es bajo. — Он невысокого роста. Ещё предлог «под»: bajo la lluvia = под дождём" }
+es-w-0306: { meaning: "толстый", note: "о человеке звучит резко, как и по-русски" }
+es-w-1100: "худой, стройный"
+es-w-0258: { meaning: "красивый (о человеке)", note: "о женщине — guapa; о вещах и местах — bonito" }
+es-w-0411: { meaning: "некрасивый, страшный", note: "ещё о погоде, ситуации: «скверный, неприятный»" }
+es-w-0091: { meaning: "красивый, симпатичный (о вещах, местах)", note: "¡Qué bonito! — Как красиво! О человеке чаще guapo" }
+es-w-0596: { meaning: "светловолосый, блондин", note: "rubia — блондинка; темноволосый — moreno" }
+es-w-2348: { meaning: "темноволосый, брюнет; смуглый", note: "estar moreno = быть загорелым (после отпуска); светловолосый — rubio" }
+es-w-1252: { meaning: "волосы", note: "в испанском — ед. ч.: Tengo el pelo largo. — У меня длинные волосы." }
+es-w-0070: { meaning: "глаз", note: "los ojos = глаза: Tiene los ojos verdes. — У неё зелёные глаза. ¡Ojo! — Осторожно!" }
+es-w-2012: { meaning: "приятный, милый, дружелюбный (о человеке)", note: "это о характере, а не о внешности (красивый — guapo); противоположность — antipático" }
+es-w-2015: { meaning: "умный", note: "одна форма для м. и ж. р.: Él es inteligente. Ella es inteligente." }
+es-w-0897: { meaning: "любезный, добрый, вежливый", note: "одна форма для м. и ж. р.; Es usted muy amable. — Вы очень любезны." }
+es-w-2017: { meaning: "весёлый, забавный; интересный (о занятии)", note: "Es divertido. — Это весело. / Он забавный." }
+es-w-0261: { meaning: "скучный; скучающий", note: "es aburrido = он скучный (такой человек); está aburrido = ему скучно (сейчас)" }
+es-w-1189: { meaning: "хороший; добрый", note: "перед существительным м. р. — buen: un buen amigo. Es buena persona. — Он хороший человек." }
+es-w-1190: { meaning: "плохой", note: "перед существительным м. р. — mal: un mal día. estar malo = болеть" }
+es-w-0241: { meaning: "уставший", note: "Estoy cansado / cansada. — Я устал / устала. Состояние — estar" }
+es-w-0252: { meaning: "довольный, радостный", note: "состояние — estar: Estoy contento. — Я доволен." }
+es-w-0106: { meaning: "грустный", note: "одна форма для м. и ж. р.; Estoy triste. — Мне грустно." }
+es-w-0239: { meaning: "больной", note: "Estoy enfermo / enferma. — Я болею. Состояние — estar" }
+es-w-1260: { meaning: "нервный; взволнованный", note: "estoy nervioso = я волнуюсь (сейчас); soy nervioso = я нервный (по характеру)" }
+es-w-0240: { meaning: "занятый; занято (о месте)", note: "Estoy ocupado. — Я занят." }
+es-w-0182: { meaning: "цвет", note: "мужского рода: el color. ¿De qué color es? — Какого цвета?" }
+es-w-0244: "красный"
+es-w-0243: { meaning: "синий; голубой", note: "одно слово для обоих; одна форма для м. и ж. р.: el coche azul, la casa azul; мн. ч. azules" }
+es-w-0245: { meaning: "зелёный", note: "одна форма для м. и ж. р.; мн. ч. verdes" }
+es-w-0617: "жёлтый"
+es-w-2025: "белый"
+es-w-2026: "чёрный"
+es-w-0635: { meaning: "серый", note: "одна форма для м. и ж. р.; мн. ч. grises" }
+es-w-1074: { meaning: "коричневый", note: "одна форма для м. и ж. р.; мн. ч. marrones (без ´). Каштановые волосы — el pelo castaño" }
+
+# --- es-u06 Дом и квартира ---
+es-p-0006: { meaning: "Где туалет?", note: "дословно «Где ванная?»; так спрашивают и в кафе. Где что находится — всегда estar" }
+es-p-2242: { meaning: "рядом с", note: "al lado de la ventana — рядом с окном; de + el = del: al lado del sofá" }
+es-w-1267: { meaning: "квартира (в Испании); этаж", note: "в Испании этажи считают от planta baja (наш первый): el primer piso — это наш второй этаж" }
+es-w-0090: { meaning: "комната; спальня; номер (в гостинице)", note: "un piso de tres habitaciones — квартира с тремя спальнями" }
+es-w-0553: { meaning: "спальня", note: "не «общежитие» (это residencia de estudiantes)" }
+es-w-1269: "гостиная"
+es-w-0133: { meaning: "кухня; плита", note: "и комната, и кулинария: la cocina española; cocinar = готовить" }
+es-w-1268: { meaning: "ванная; туалет", note: "¿Dónde está el baño? — Где туалет?" }
+es-w-0253: "сад (у дома)"
+es-w-1531: "балкон"
+es-w-0177: "окно"
+es-w-1270: "дверь"
+es-w-0215: { meaning: "стена", note: "женского рода: la pared; en la pared = на стене" }
+es-w-1271: { meaning: "пол; земля (под ногами)", note: "en el suelo = на полу" }
+es-w-2360: { meaning: "растение; этаж", note: "planta baja = первый (нижний) этаж; la primera planta = наш второй этаж" }
+es-w-0378: { meaning: "лестница", note: "и в доме, и приставная" }
+es-w-0562: "лифт"
+es-w-2153: "здание"
+es-w-0374: { meaning: "сосед", note: "соседка — la vecina" }
+es-w-0127: "стол"
+es-w-0214: "стул"
+es-w-0108: { meaning: "кровать", note: "ir a la cama = идти спать" }
+es-w-0466: { meaning: "диван", note: "мужского рода: el sofá" }
+es-w-0380: "шкаф"
+es-w-2195: { meaning: "стеллаж, полки", note: "одна полка — el estante" }
+es-w-0886: "лампа"
+es-w-0383: "зеркало"
+es-w-1334: { meaning: "холодильник", note: "то же: el frigorífico; в Латинской Америке — el refrigerador" }
+es-w-0471: { meaning: "душ", note: "женского рода: la ducha" }
+es-w-0176: { meaning: "ключ", note: "женского рода: la llave" }
+es-w-1284: { meaning: "сверху; encima de = на, над", note: "encima de la mesa = на столе" }
+es-w-1285: { meaning: "внизу; debajo de = под", note: "debajo de la cama = под кроватью" }
+es-w-1282: { meaning: "впереди; delante de = перед", note: "delante de la casa = перед домом" }
+es-w-1283: { meaning: "сзади; detrás de = за, позади", note: "detrás de la puerta = за дверью" }
+es-w-1213: { meaning: "между; среди", note: "entre la mesa y la ventana = между столом и окном; entre tú y yo (не ti)" }
+es-w-0034: { meaning: "близко, рядом; cerca de = около, недалеко от", note: "Vivo cerca. — Я живу рядом. cerca del centro — недалеко от центра" }
+es-w-0088: { meaning: "далеко; lejos de = далеко от", note: "¿Está lejos? — Это далеко?" }
+es-w-1222: { meaning: "там", note: "aquí — здесь; ahí — там (рядом с тобой); allí — там (далеко от нас обоих)" }
+es-w-1168: { meaning: "первый", note: "перед существительным м. р. — primer: el primer piso; ж. р. — primera: la primera planta" }
+es-w-1169: { meaning: "второй; секунда", note: "el segundo piso, la segunda planta; un segundo = секунда" }
+es-w-1170: { meaning: "третий", note: "перед существительным м. р. — tercer: el tercer piso; ж. р. — tercera" }
+es-w-2311: { meaning: "четвёртый; четверть; комната", note: "el cuarto piso = четвёртый этаж; cuarto de baño = ванная" }
+es-w-2312: "пятый"
+# --- es-u07 Еда и кафе ---
+es-p-0005: "Счёт, пожалуйста."
+es-p-0009: { meaning: "Я бы хотел кофе с молоком.", note: "quisiera — вежливое «я бы хотел» (от querer); проще: Quiero un café con leche, por favor." }
+es-w-0067: { meaning: "есть; обедать", note: "глагол на -er: como, comes, come, comemos, coméis, comen. В Испании comer — это и «обедать»" }
+es-w-0139: { meaning: "пить", note: "в кафе чаще говорят tomar: ¿Qué vas a tomar?" }
+es-w-0061: { meaning: "брать; (о еде и напитках) есть, пить", note: "Tomo un café. — Я пью (беру) кофе. В кафе: ¿Qué va a tomar? — Что будете заказывать?" }
+es-w-0011: { meaning: "хотеть; любить (человека)", note: "e → ie: quiero, quieres, quiere, queremos, queréis, quieren. Te quiero. — Я тебя люблю." }
+es-w-0035: { meaning: "нравиться", note: "как русское «мне нравится»: me gusta el café (одно), me gustan las manzanas (много), me gusta leer" }
+es-w-0142: { meaning: "учить, учиться (узнавать новое)", note: "aprender a + инфинитив: aprender a nadar — учиться плавать" }
+es-w-0256: { meaning: "завтрак", note: "desayunar = завтракать" }
+es-w-2184: "завтракать"
+es-w-0078: { meaning: "еда; обед", note: "la comida — и еда вообще, и обед (главный приём пищи, в Испании около 14–15 ч)" }
+es-w-0128: { meaning: "ужин", note: "в Испании ужинают поздно, часто в 21–22 ч" }
+es-w-0156: "ужинать"
+es-w-0115: { meaning: "кофе; кафе", note: "мужской род: el café; café con leche — кофе с молоком; café solo — чёрный кофе" }
+es-w-0175: { meaning: "чай", note: "té с ударением = чай; te без ударения = тебя, тебе" }
+es-w-0039: { meaning: "вода", note: "женский род, но el agua (перед ударным a-): el agua fría; agua con gas / sin gas — с газом / без газа" }
+es-w-0203: { meaning: "молоко", note: "женский род: la leche" }
+es-w-1573: { meaning: "сок", note: "в Испании; в Латинской Америке — el jugo. zumo de naranja — апельсиновый сок" }
+es-w-0169: "пиво"
+es-w-1262: { meaning: "вино", note: "vino tinto — красное вино, vino blanco — белое" }
+es-w-0211: "хлеб"
+es-w-0222: "яйцо"
+es-w-0265: "сыр"
+es-w-0863: { meaning: "ветчина; хамон", note: "jamón serrano — испанский вяленый окорок" }
+es-w-1263: { meaning: "мясо", note: "женский род: la carne" }
+es-w-0262: { meaning: "курица (мясо)", note: "живая курица — la gallina" }
+es-w-0268: { meaning: "рыба (как еда)", note: "живая рыба — el pez" }
+es-w-0681: { meaning: "картофель, картошка", note: "в Испании; в Латинской Америке — la papa. patatas fritas — картофель фри; чипсы" }
+es-w-0719: "салат (блюдо)"
+es-w-0274: "суп"
+es-w-1265: { meaning: "овощи, зелень", note: "обычно во мн. ч.: las verduras" }
+es-w-0782: { meaning: "фрукты; фрукт", note: "о фруктах вообще — ед. ч.: la fruta" }
+es-w-0555: { meaning: "яблоко", note: "ещё — квартал (в городе)" }
+es-w-0283: "сахар"
+es-w-0753: { meaning: "десерт", note: "de postre — на десерт" }
+es-w-2186: { meaning: "бутерброд (из багета или булки)", note: "в Испании; из нарезного хлеба — un sándwich" }
+es-w-0876: { meaning: "меню; комплексный обед", note: "el menú del día — комплексный обед; меню со списком блюд в ресторане чаще называют la carta" }
+es-w-0295: { meaning: "тарелка; блюдо", note: "el primer plato — первое блюдо" }
+es-w-1288: { meaning: "счёт (в кафе, в банке)", note: "La cuenta, por favor. — Счёт, пожалуйста." }
+es-w-0137: { meaning: "голод", note: "tener hambre — быть голодным: Tengo hambre. — Я голоден. Женский род, но el hambre" }
+es-w-0556: { meaning: "жажда", note: "tener sed — хотеть пить: Tengo sed. — Я хочу пить." }
+es-w-2006: { meaning: "вкусный; богатый", note: "о еде — с estar: ¡Qué rico! / Está muy rico. — Очень вкусно. Ser rico — быть богатым" }
+es-w-1193: { meaning: "тоже не, также не", note: "после отрицания вместо también: — No como carne. — Yo tampoco. (Я тоже не ем.)" }
+es-w-1200: { meaning: "что-то, что-нибудь", note: "¿Algo más? — Что-нибудь ещё?" }
+
+# --- es-u08 Мой день и время ---
+es-p-2283: { meaning: "утром, по утрам", note: "с точным временем — de: a las ocho de la mañana — в восемь утра" }
+es-p-2280: { meaning: "выходные", note: "el fin de semana — на выходных; los fines de semana — по выходным" }
+es-w-0036: { meaning: "час; время (по часам)", note: "¿Qué hora es? — Который час? ¿A qué hora? — Во сколько?" }
+es-w-1247: "минута"
+es-w-0208: "часы (наручные, настенные)"
+es-w-0016: { meaning: "завтра; утро", note: "mañana — завтра; la mañana — утро: por la mañana — утром; mañana por la mañana — завтра утром" }
+es-w-0031: { meaning: "поздно; день, вечер (после обеда)", note: "tarde — поздно; la tarde — время с обеда до темноты: por la tarde, buenas tardes" }
+es-w-0027: { meaning: "ночь; вечер (когда темно)", note: "por la noche — вечером, ночью; esta noche — сегодня вечером" }
+es-w-0706: { meaning: "полдень", note: "a mediodía — в полдень, в 12 часов дня" }
+es-w-0013: "сегодня"
+es-w-0019: "сейчас, теперь"
+es-w-0333: { meaning: "понедельник", note: "дни недели — с маленькой буквы, мужского рода: el lunes — в понедельник, los lunes — по понедельникам" }
+es-w-0484: "вторник"
+es-w-0570: "среда"
+es-w-0479: "четверг"
+es-w-0224: "пятница"
+es-w-0332: { meaning: "суббота", note: "los sábados — по субботам (с lunes … viernes мн. ч. не меняется: los viernes)" }
+es-w-0331: { meaning: "воскресенье", note: "los domingos — по воскресеньям" }
+es-w-0030: { meaning: "неделя", note: "fin de semana — выходные" }
+es-w-2334: { meaning: "вставать (с постели); подниматься", note: "me levanto, te levantas, se levanta… Без -se: levantar — поднимать" }
+es-w-2068: { meaning: "принимать душ", note: "me ducho, te duchas, se ducha…" }
+es-w-1037: { meaning: "ложиться спать", note: "o → ue: me acuesto, te acuestas, se acuesta, nos acostamos" }
+es-w-0095: { meaning: "начинать; начинаться", note: "e → ie: empiezo, empiezas, empieza, empezamos. empezar a + инфинитив — начинать что-то делать" }
+es-w-0116: { meaning: "заканчивать; заканчиваться", note: "правильный глагол: termino, terminas, termina…" }
+es-w-0062: { meaning: "приходить, приезжать, прибывать", note: "куда — a: llego a casa — прихожу домой; llegar tarde — опаздывать" }
+es-w-0056: { meaning: "возвращаться", note: "o → ue: vuelvo, vuelves, vuelve, volvemos. volver a casa — возвращаться домой" }
+es-w-0071: { meaning: "спать", note: "o → ue: duermo, duermes, duerme, dormimos" }
+es-w-0017: { meaning: "мочь", note: "o → ue: puedo, puedes, puede, podemos. + инфинитив: No puedo dormir. — Я не могу спать." }
+es-w-1989: { meaning: "предпочитать", note: "e → ie: prefiero, prefieres, prefiere, preferimos" }
+es-w-0098: { meaning: "играть", note: "u → ue: juego, juegas, juega, jugamos. Во что — с a: jugar al fútbol. На инструменте — tocar" }
+es-w-0249: "рано"
+es-w-0311: "обычно"
+es-w-1940: { meaning: "после, потом", note: "después de + существительное или инфинитив: después de comer — после еды" }
+es-w-1939: { meaning: "потом, затем; позже", note: "hasta luego — до встречи" }
+
+# --- es-u09 Свободное время ---
+es-p-1978: "иногда"
+es-p-2287: "часто"
+es-p-2286: "время от времени, иногда"
+es-w-0044: { meaning: "делать", note: "в yo — hago: hago, haces, hace, hacemos… hacer deporte — заниматься спортом" }
+es-w-0053: { meaning: "выходить; уходить; ходить куда-нибудь (развлекаться)", note: "в yo — salgo: salgo, sales, sale… salir de casa — выходить из дома; salir con amigos — встречаться с друзьями, гулять" }
+es-w-0104: { meaning: "класть, ставить; включать (телевизор, музыку)", note: "в yo — pongo: pongo, pones, pone… poner la tele — включить телевизор" }
+es-w-0149: { meaning: "приносить; привозить", note: "в yo — traigo: traigo, traes, trae… — сюда, к говорящему" }
+es-w-0047: { meaning: "видеть; смотреть (телевизор, фильм)", note: "в yo — veo: veo, ves, ve, vemos, veis, ven. ver la tele — смотреть телевизор" }
+es-w-0023: { meaning: "знать (факт); уметь", note: "в yo — sé: sé, sabes, sabe, sabemos… уметь = saber + инфинитив: Sé nadar. — Я умею плавать." }
+es-w-0089: { meaning: "знать (человека, место), быть знакомым; знакомиться", note: "в yo — conozco: conozco, conoces, conoce… людей — с a: ¿Conoces a Tom? Факт — saber: Sé dónde vive." }
+es-w-0424: "плавать"
+es-w-0151: "танцевать"
+es-w-0152: "петь"
+es-w-0153: "бегать, бежать"
+es-w-0161: { meaning: "играть (на инструменте); трогать", note: "без предлога: tocar la guitarra — играть на гитаре. В игру, в спорт — jugar: jugar al fútbol" }
+es-w-0118: { meaning: "слушать", note: "без предлога: escuchar música — слушать музыку" }
+es-w-0421: "готовить (еду)"
+es-w-0670: { meaning: "гулять (пешком), прогуливаться", note: "pasear por el parque — гулять по парку; «пойти погулять с друзьями» — salir" }
+es-w-1979: "путешествовать; ездить (в поездки)"
+es-w-1987: { meaning: "очень нравиться, обожать", note: "как gustar: Me encanta bailar. — Обожаю танцевать. Me encantan los libros. muy с ним не ставят" }
+es-w-0735: { meaning: "спорт; вид спорта", note: "hacer deporte — заниматься спортом" }
+es-w-0338: { meaning: "футбол", note: "jugar al fútbol — играть в футбол" }
+es-w-0853: { meaning: "теннис", note: "jugar al tenis — играть в теннис" }
+es-w-0138: "музыка"
+es-w-0199: { meaning: "кино, кинотеатр", note: "ir al cine — ходить в кино" }
+es-w-0121: { meaning: "фильм", note: "женский род: una película; ver una película — смотреть фильм" }
+es-w-0213: { meaning: "телевидение; телевизор", note: "разговорно — la tele: ver la tele — смотреть телевизор" }
+es-w-0113: "книга"
+es-w-0584: "гитара"
+es-w-0514: "пианино, фортепиано"
+es-w-0567: { meaning: "спортзал, фитнес-клуб", note: "не «гимназия»: ir al gimnasio — ходить в спортзал" }
+es-w-0400: "бассейн"
+es-w-0087: { meaning: "вечеринка; праздник", note: "ir a una fiesta — пойти на вечеринку" }
+es-w-0462: "концерт"
+es-w-2084: { meaning: "фото, фотография", note: "женский род: la foto (сокращение от la fotografía); hacer fotos — фотографировать" }
+es-w-0022: "всегда"
+es-w-0025: { meaning: "никогда", note: "перед глаголом — без no: Nunca veo la tele. После глагола — с no: No veo nunca la tele." }
+es-w-1230: { meaning: "раз", note: "мн. ч. veces: una vez, dos veces; a veces — иногда" }
+es-w-0097: { meaning: "свободный", note: "tiempo libre — свободное время; ¿Estás libre? — Ты свободен?" }
+es-w-0015: { meaning: "время; погода", note: "время вообще (по часам — la hora): No tengo tiempo. — У меня нет времени. О погоде: hace buen tiempo" }
+es-w-0103: "интересный"
+es-w-1054: { meaning: "любимый", note: "mi deporte favorito — мой любимый вид спорта; mi película favorita — мой любимый фильм" }
+
+# --- es-u10 Город и дорога ---
+es-p-2240: { meaning: "прямо (никуда не сворачивая)", note: "Siga todo recto. — Идите прямо." }
+es-w-0041: { meaning: "идти, ехать; ходить, ездить", note: "неправильный: voy, vas, va, vamos, vais, van. Куда — с a: voy a Madrid, voy al centro (a + el = al). На чём — en: en autobús; но пешком — a pie" }
+es-w-2120: { meaning: "центр; центр города", note: "ir al centro — идти (ехать) в центр" }
+es-w-0559: { meaning: "площадь", note: "ещё — место (свободное, в автобусе или на курсе): plazas libres" }
+es-w-0172: { meaning: "банк; скамейка", note: "в обоих значениях мужской род: el banco" }
+es-w-1274: "аптека"
+es-w-0513: "музей"
+es-w-0179: { meaning: "вокзал, станция; время года", note: "la estación de tren — вокзал; la estación de metro — станция метро" }
+es-w-0867: "супермаркет"
+es-w-0250: "рынок"
+es-w-1276: "церковь"
+es-w-1277: "гостиница, отель"
+es-w-0217: "парк"
+es-w-0490: { meaning: "библиотека", note: "книжный магазин — la librería" }
+es-w-0358: "район, квартал (города)"
+es-w-2235: "булочная, пекарня"
+es-w-0345: { meaning: "угол (улицы)", note: "en la esquina — на углу" }
+es-w-2160: "светофор"
+es-w-1779: "река"
+es-w-2229: { meaning: "остановка", note: "la parada de autobús — автобусная остановка" }
+es-w-0221: { meaning: "автобус", note: "en autobús — на автобусе; так же en metro, en taxi, en coche, en bicicleta. Но пешком — a pie" }
+es-w-0527: { meaning: "метро; метр", note: "en metro — на метро" }
+es-w-0205: "такси"
+es-w-0542: { meaning: "велосипед", note: "разговорно — la bici; en bicicleta — на велосипеде" }
+es-w-1280: { meaning: "правая сторона; право", note: "a la derecha — направо, справа; a la derecha de — справа от: a la derecha del banco" }
+es-w-0165: { meaning: "левая сторона", note: "a la izquierda — налево, слева; a la izquierda de — слева от" }
+es-w-1240: { meaning: "продолжать; следовать, идти дальше", note: "e → i: sigo, sigues, sigue, seguimos, seguís, siguen. Siga todo recto. — Идите прямо." }
+es-w-0948: { meaning: "поворачивать; вращать(ся)", note: "Gire a la derecha. — Поверните направо (вежливо, usted); на «ты» — gira" }
+es-w-0430: { meaning: "переходить, пересекать", note: "cruzar la calle — перейти улицу. Cruce la calle. — Перейдите улицу (usted)" }
+es-w-2241: { meaning: "напротив", note: "enfrente de — напротив чего-то: enfrente del banco" }
+es-w-1194: { meaning: "больше; более", note: "más … que — более …, чем: más grande que — больше, чем. el más grande — самый большой" }
+es-w-1195: { meaning: "меньше; менее", note: "menos … que — менее …, чем. О времени: las tres menos cuarto" }
+es-w-1220: { meaning: "так, такой", note: "tan … como — такой же …, как: tan grande como — такой же большой, как" }
+es-w-1229: { meaning: "место", note: "мужской род: un lugar bonito — красивое место" }
+es-w-0043: { meaning: "новый", note: "nueva, nuevos, nuevas" }
+es-w-0297: { meaning: "старинный, древний; бывший", note: "о зданиях и городах — antiguo, о людях — viejo, mayor" }
+es-w-0961: "современный"
+es-w-0279: "известный, знаменитый"
+es-w-0100: { meaning: "тихий, спокойный", note: "un barrio tranquilo — тихий район" }
+es-w-0228: { meaning: "люди", note: "единственное число, женский род: la gente es simpática; hay mucha gente — много народу" }
+
+# --- es-u11 Покупки и одежда ---
+es-p-0004: { meaning: "Сколько стоит?", note: "о нескольких вещах — ¿Cuánto cuestan? (costar: o → ue)" }
+es-w-0120: { meaning: "одежда", note: "единственное число, как по-русски: la ropa es bonita" }
+es-w-0307: "рубашка"
+es-w-0636: "футболка"
+es-w-0200: { meaning: "брюки, штаны", note: "обычно во мн. ч.: los pantalones, unos pantalones" }
+es-w-0890: "юбка"
+es-w-0724: { meaning: "платье", note: "мужской род: el vestido" }
+es-w-0181: { meaning: "туфля, ботинок", note: "обычно мн. ч.: los zapatos — туфли, обувь. Размер обуви — el número, а не la talla" }
+es-w-2221: { meaning: "сапог", note: "обычно мн. ч.: las botas" }
+es-w-0888: { meaning: "носок", note: "мн. ч. calcetines" }
+es-w-0304: "пальто"
+es-w-0301: { meaning: "куртка; пиджак, жакет", note: "женский род: la chaqueta" }
+es-w-2220: { meaning: "свитер, джемпер", note: "так говорят в Испании; мн. ч. jerséis" }
+es-w-2223: { meaning: "шапка (вязаная)", note: "кепка — la gorra, шляпа — el sombrero" }
+es-w-2222: "шарф"
+es-w-0077: { meaning: "покупать", note: "правильный: compro, compras, compra…" }
+es-w-0302: { meaning: "стоить", note: "o → ue: cuesta, cuestan. ¿Cuánto cuesta? — Сколько стоит? ¿Cuánto cuestan? — Сколько стоят?" }
+es-w-0185: { meaning: "цена", note: "мужской род: el precio" }
+es-w-0247: { meaning: "дорогой (по цене)", note: "Es muy caro. — Это очень дорого. «Дорогой» о человеке — querido" }
+es-w-0246: "дешёвый"
+es-w-1287: { meaning: "евро", note: "мужской род, есть мн. ч.: un euro, dos euros" }
+es-w-0021: { meaning: "деньги", note: "единственное число: el dinero; mucho dinero — много денег" }
+es-w-0080: { meaning: "платить", note: "pagar con tarjeta — картой; pagar en efectivo — наличными" }
+es-w-0190: { meaning: "карта, карточка", note: "банковская карта — la tarjeta (de crédito): pagar con tarjeta" }
+es-w-1286: { meaning: "наличные (деньги)", note: "pagar en efectivo — платить наличными" }
+es-w-2225: { meaning: "размер (одежды)", note: "размер обуви — el número: ¿Qué número tiene?" }
+es-w-0159: { meaning: "пробовать; примерять", note: "o → ue: pruebo, pruebas, prueba… Примерить одежду — probarse: ¿Puedo probármelo?" }
+es-w-0101: { meaning: "носить (одежду); нести, везти; брать с собой", note: "Llevo un abrigo negro. — Я в чёрном пальто. llevarse — забрать себе: Me lo llevo. — Беру." }
+es-w-2247: { meaning: "продавец (в магазине)", note: "продавщица — la dependienta" }
+es-w-2004: { meaning: "длинный; долгий", note: "ложный друг: не «большой» (это grande). una falda larga — длинная юбка" }
+es-w-0303: { meaning: "короткий", note: "о росте человека — bajo" }
+es-w-0040: { meaning: "лучше; лучший", note: "от bueno и bien: mejor que — лучше, чем; el mejor, la mejor — самый лучший. Не «más bueno»" }
+es-w-1302: { meaning: "хуже; худший", note: "от malo и mal: peor que — хуже, чем; el peor, la peor — самый плохой" }
+es-w-1167: { meaning: "тысяча", note: "без un: mil euros. dos mil, tres mil — mil не меняется. 1500 — mil quinientos" }
+
+# --- es-u12 Погода, месяцы, даты ---
+es-w-0136: { meaning: "холод; холодный", note: "о погоде — hace frío (холодно); мне холодно — tengo frío; о предмете — estar frío: el agua está fría. Очень холодно — hace mucho frío (не muy)" }
+es-w-0196: { meaning: "жара, тепло", note: "мужской род: el calor. hace calor — жарко (о погоде); мне жарко — tengo calor. Очень жарко — hace mucho calor" }
+es-w-0229: { meaning: "солнце", note: "hace sol — солнечно" }
+es-w-0219: { meaning: "ветер", note: "hace viento — ветрено" }
+es-w-0402: { meaning: "прохладный; свежий", note: "hace fresco — прохладно; pan fresco — свежий хлеб" }
+es-w-0230: { meaning: "дождь", note: "это существительное; «идёт дождь» — llueve (llover)" }
+es-w-1325: { meaning: "идти (о дожде)", note: "o → ue, только в 3-м лице: llueve — идёт дождь; llueve mucho — часто идут дожди" }
+es-w-0355: { meaning: "снег", note: "«идёт снег» — nieva (nevar)" }
+es-w-1326: { meaning: "идти (о снеге)", note: "e → ie, только в 3-м лице: nieva — идёт снег" }
+es-w-0689: { meaning: "облако, туча", note: "женский род: la nube" }
+es-w-2259: { meaning: "облачный, пасмурный", note: "está nublado — облачно, пасмурно (с estar, не с hace)" }
+es-w-0953: { meaning: "туман", note: "hay niebla — туман (с hay, не с hace)" }
+es-w-2150: { meaning: "небо", note: "el cielo está nublado — небо затянуто облаками" }
+es-w-1294: "температура"
+es-w-1698: { meaning: "зонт", note: "мужской род, во мн. ч. то же: el paraguas, los paraguas" }
+es-w-0483: { meaning: "весна", note: "en primavera — весной" }
+es-w-0189: { meaning: "лето", note: "мужской род: el verano; en verano — летом" }
+es-w-0827: { meaning: "осень", note: "мужской род: el otoño; en otoño — осенью" }
+es-w-0382: { meaning: "зима", note: "мужской род: el invierno; en invierno — зимой" }
+es-w-0857: { meaning: "январь", note: "месяцы пишутся с маленькой буквы и мужского рода; в январе — en enero" }
+es-w-0859: "февраль"
+es-w-0800: "март"
+es-w-0801: "апрель"
+es-w-1249: "май"
+es-w-0738: "июнь"
+es-w-0494: "июль"
+es-w-0799: "август"
+es-w-0723: "сентябрь"
+es-w-0760: "октябрь"
+es-w-0802: "ноябрь"
+es-w-0803: "декабрь"
+es-w-1248: { meaning: "месяц", note: "мн. ч. meses; cada mes — каждый месяц" }
+es-w-0356: { meaning: "дата, число", note: "¿Cuál es la fecha de hoy? — Какое сегодня число? «Свидание» — не fecha, а una cita" }
+
+# --- es-u13 Планы и приглашения ---
+es-p-2281: { meaning: "послезавтра", note: "без предлога: Pasado mañana voy a Madrid. Завтра — mañana" }
+es-p-2304: { meaning: "поздравляю!; с днём рождения!", note: "всегда мн. ч.; ¡Felicidades por…! — поздравляю с… В Испании за успех ещё: ¡Enhorabuena!" }
+es-w-2037: { meaning: "следующий; ближайший", note: "без предлога: el próximo lunes — в следующий понедельник; la próxima semana = la semana que viene; la próxima vez — в следующий раз" }
+es-w-2001: { meaning: "хотеться (мне хочется…)", note: "устроен как gustar: me apetece un café — мне хочется кофе; ¿Te apetece ir al cine? — Хочешь пойти в кино? Много вещей — apetecen. Говорят в основном в Испании" }
+es-w-1234: { meaning: "встречаться (по договорённости), договориться о встрече", note: "Quedamos a las ocho. — Встречаемся в восемь. quedar con Ana — договориться встретиться с Аной. Другие значения: оставаться (в наличии) — No queda leche. — Молока не осталось; находиться — ¿Dónde queda…? Остаться где-то — quedarse: Me quedo en casa" }
+es-w-0901: { meaning: "приглашать; угощать", note: "invitar a + куда / что делать: Te invito a cenar. — Приглашаю тебя на ужин (часто значит «я плачу»). Invito yo. — Я угощаю" }
+es-w-0565: { meaning: "приглашение", note: "aceptar una invitación — принять приглашение" }
+es-w-0340: { meaning: "гость (приглашённый)", note: "ж. р. — invitada; estar invitado — быть приглашённым: Estás invitado. — Ты приглашён" }
+es-w-2117: { meaning: "план", note: "мн. ч. planes: ¿Tienes planes para el fin de semana? — Есть планы на выходные?" }
+es-w-1236: { meaning: "идея, мысль", note: "женский род: una buena idea. No tengo ni idea. — Понятия не имею" }
+es-w-0059: { meaning: "приходить, приезжать (сюда, к говорящему)", note: "неправильный: vengo, vienes, viene, venimos, venís, vienen. venir — сюда, ir — туда: ¿Vienes a mi casa? — Придёшь ко мне? Voy a tu casa. — Я иду к тебе. ¿Vienes conmigo? — Пойдёшь со мной?" }
+es-w-0092: { meaning: "думать; собираться (+ инфинитив)", note: "e → ie: pienso, piensas, piensa, pensamos, pensáis, piensan. Pienso ir a Madrid. — Собираюсь поехать в Мадрид. pensar en — думать о: Pienso en ti" }
+es-w-0032: { meaning: "ждать; надеяться", note: "кого-то — с a: Espero a Ana. Te espero a las ocho. — Жду тебя в восемь. Что-то — без предлога: Espero el autobús. Espero que sí. — Надеюсь, что да" }
+es-w-0028: { meaning: "скоро; рано", note: "¡Hasta pronto! — До скорого! В Испании ещё и «рано»: Es pronto. — Ещё рано" }
+es-w-0037: { meaning: "вместе", note: "согласуется: juntos, juntas (о женщинах): Vamos juntos. — Пойдём вместе" }
+es-w-1949: { meaning: "может быть, возможно", note: "то же — quizá, tal vez. Короткий ответ: — ¿Vienes? — Quizás. — Придёшь? — Может быть" }
+es-w-0123: { meaning: "назначенная встреча; приём (у врача); свидание", note: "Tengo una cita con el médico. — Я записан к врачу. Встреча с друзьями — обычно quedar: Hoy quedo con amigos" }
+es-w-2144: { meaning: "билет (в кино, театр, на концерт); вход", note: "билет на поезд, автобус, самолёт — billete. Выход — salida" }
+es-w-0322: { meaning: "театр", note: "ir al teatro — пойти в театр" }
+es-w-0216: { meaning: "пляж; море (куда поехать)", note: "ir a la playa — пойти на пляж, поехать на море" }
+es-w-1656: { meaning: "экскурсия; поездка (за город), поход", note: "ir de excursión — поехать на экскурсию, в поход" }
+es-w-0404: { meaning: "праздновать, отмечать", note: "celebrar el cumpleaños — отмечать день рождения" }
+es-w-0131: { meaning: "подарок", note: "hacer un regalo — сделать подарок; дарить — regalar" }
+es-w-1297: { meaning: "уверенный; надёжный, безопасный", note: "estar seguro — быть уверенным: No estoy seguro. — Не уверен. ¿Seguro? — Точно? ser seguro — быть безопасным" }
+es-w-0109: { meaning: "идеальный, отличный; отлично!", note: "ответ на предложение: — ¿Quedamos a las ocho? — ¡Perfecto! — Отлично!" }
+es-w-0223: { meaning: "прогулка", note: "dar un paseo — прогуляться; ir de paseo — пойти погулять" }
+es-w-1995: { meaning: "бронировать, заказывать (заранее)", note: "reservar una mesa — заказать столик; reservar las entradas — забронировать билеты" }
+es-w-0198: { meaning: "отпуск; каникулы", note: "всегда мн. ч., женский род: las vacaciones. estar de vacaciones — быть в отпуске; ir de vacaciones — поехать в отпуск" }
+es-w-0676: { meaning: "свадьба", note: "ir a una boda — пойти на свадьбу" }
+es-w-1404: { meaning: "матч, игра; партия (политическая)", note: "un partido de fútbol — футбольный матч; ver el partido — смотреть матч" }
+es-w-0413: { meaning: "навещать; посещать (город, музей)", note: "человека — с a: visitar a mis padres; место — без a: visitar Madrid, visitar el museo" }
+es-w-2185: { meaning: "готовить (еду); подготавливать", note: "preparar la cena — готовить ужин; prepararse para el examen — готовиться к экзамену" }
+es-w-1204: { meaning: "другой; ещё один", note: "без un: otro café — ещё (один) кофе, otra vez — ещё раз; otro día — в другой раз (в другой день)" }
+
+# --- es-u14 Работа и учёба сейчас ---
+es-p-2284: { meaning: "прямо сейчас", note: "То же — en este momento. Ahora mismo estoy trabajando. — Прямо сейчас я работаю" }
+es-w-0064: { meaning: "начальник, шеф", note: "о женщине — la jefa" }
+es-w-0171: { meaning: "коллега; одноклассник, однокурсник; сосед (по квартире)", note: "compañero de trabajo — коллега; compañero de clase — одноклассник; compañero de piso — сосед по квартире. Ж. р. — compañera" }
+es-w-2264: { meaning: "коллега", note: "форма одна: el colega, la colega. В разговоре в Испании — ещё и «приятель»" }
+es-w-0130: { meaning: "совещание, собрание; встреча", note: "estar en una reunión — быть на совещании; Tengo una reunión. — У меня совещание (встреча)" }
+es-w-0174: { meaning: "клиент; покупатель", note: "о женщине — la cliente или la clienta" }
+es-w-1385: { meaning: "проект; план", note: "мн. ч. proyectos" }
+es-w-0525: { meaning: "компьютер", note: "в Испании — el ordenador, в Латинской Америке — la computadora. Ноутбук — el portátil" }
+es-w-0749: { meaning: "расписание; рабочие часы, часы работы", note: "horario de trabajo — рабочий график; ¿Qué horario tiene la tienda? — Какие часы работы у магазина?" }
+es-w-0075: { meaning: "урок, занятие; класс", note: "ir a clase — идти на занятия; una clase de español — урок испанского; compañeros de clase — одноклассники" }
+es-w-0336: { meaning: "экзамен; контрольная", note: "мн. ч. exámenes. Сдавать (в процессе) — hacer un examen; сдать — aprobar; не сдать — suspender" }
+es-w-2268: { meaning: "оценка; записка, заметка", note: "sacar buenas notas — получать хорошие оценки" }
+es-w-0974: { meaning: "предмет (учебный)", note: "¿Cuál es tu asignatura favorita? — Какой у тебя любимый предмет?" }
+es-w-2269: { meaning: "домашнее задание, уроки", note: "всегда мн. ч.: hacer los deberes — делать уроки (так говорят в Испании)" }
+es-w-2074: { meaning: "вопрос", note: "задать вопрос — hacer una pregunta (не «preguntar una pregunta»)" }
+es-w-2075: { meaning: "ответ" }
+es-w-2092: { meaning: "ошибка", note: "мужской род: un error; por error — по ошибке" }
+es-w-0649: { meaning: "практиковать(ся), тренировать(ся); заниматься (спортом)", note: "practicar el español — практиковаться в испанском; practicar deporte — заниматься спортом" }
+es-w-0263: { meaning: "объяснять", note: "explicar algo a alguien — объяснять что-то кому-то" }
+es-w-0147: { meaning: "спрашивать", note: "спросить кого-то — preguntar a: Pregunta al profesor. Задать вопрос — hacer una pregunta. Просить (что-то дать, сделать) — pedir, не preguntar" }
+es-w-1703: { meaning: "отвечать", note: "contestar a una pregunta — ответить на вопрос; contestar al teléfono — ответить на звонок. То же — responder" }
+es-w-1664: { meaning: "сдать (экзамен); одобрить", note: "o → ue: apruebo, apruebas, aprueba, aprobamos, aprobáis, aprueban. aprobar el examen — сдать экзамен (успешно); сдавать (в процессе) — hacer un examen" }
+es-w-1720: { meaning: "не сдать, провалить (экзамен); отменить", note: "в Испании: suspender un examen — провалить экзамен; противоположное — aprobar" }
+es-w-0029: { meaning: "понимать", note: "e → ie: entiendo, entiendes, entiende, entendemos, entendéis, entienden. ¿Me entiendes? — Ты меня понимаешь?" }
+es-w-0050: { meaning: "говорить, сказать", note: "неправильный: digo, dices, dice, decimos, decís, dicen; герундий — diciendo. decir — сказать что-то (кому-то), hablar — говорить, разговаривать: ¿Qué dice? — Что он говорит? Hablo ruso" }
+es-w-0086: { meaning: "звонить; звать", note: "позвонить кому-то — llamar a: Llamo a mi madre. Te llamo luego. — Позвоню тебе позже. llamarse — называться, зваться" }
+es-w-2115: { meaning: "звонок (телефонный)", note: "hacer una llamada — позвонить" }
+es-w-2081: { meaning: "сообщение", note: "dejar un mensaje — оставить сообщение; mandar (enviar) un mensaje — отправить сообщение" }
+es-w-1237: { meaning: "оставлять; позволять", note: "dejar un mensaje — оставить сообщение; dejar las llaves en casa — оставить ключи дома. Mis padres no me dejan salir. — Родители не разрешают мне гулять" }
+es-w-1227: { meaning: "момент, минута", note: "Un momento. — Минутку. en este momento — сейчас, в данный момент" }
+es-w-0076: { meaning: "трудный, сложный" }
+es-w-0073: { meaning: "лёгкий, простой", note: "только «несложный»; лёгкий по весу — ligero" }
+es-w-1981: { meaning: "отправлять, посылать", note: "ударение на í: envío, envías, envía, enviamos, enviáis, envían. То же — mandar: enviar un correo — отправить письмо (e-mail)" }
+es-w-0083: { meaning: "искать", note: "без предлога: buscar trabajo — искать работу. Estoy buscando mis llaves. — Я ищу свои ключи" }
+
+# --- es-u15 Здоровье и тело ---
+es-w-2088: "тело"
+es-w-1250: { meaning: "голова", note: "Me duele la cabeza. — У меня болит голова (с частями тела — la, а не mi)" }
+es-w-0194: { meaning: "рука (вся, от плеча)", note: "кисть руки — la mano. Me duele el brazo. — У меня болит рука" }
+es-w-0066: { meaning: "рука (кисть)", note: "женский род, хотя на -o: la mano, las manos. Вся рука от плеча — el brazo" }
+es-w-0195: { meaning: "нога (вся, от бедра)", note: "ступня — el pie" }
+es-w-1253: { meaning: "нога (ступня), стопа", note: "мн. ч. pies: Me duelen los pies. — У меня болят ноги. a pie — пешком" }
+es-w-1254: { meaning: "спина", note: "Me duele la espalda. — У меня болит спина" }
+es-w-1256: { meaning: "желудок; живот", note: "Me duele el estómago. — У меня болит живот" }
+es-w-0482: { meaning: "горло", note: "Me duele la garganta. — У меня болит горло" }
+es-w-0207: { meaning: "зуб", note: "мн. ч. dientes: lavarse los dientes — чистить зубы. Коренной зуб — la muela" }
+es-w-1251: "рот"
+es-w-0220: { meaning: "нос", note: "женский род: la nariz; мн. ч. narices" }
+es-w-0813: { meaning: "ухо (снаружи)", note: "внутреннее ухо, слух — el oído: Me duele el oído. — У меня болит ухо" }
+es-w-0225: { meaning: "палец (руки или ноги)", note: "палец ноги — dedo del pie" }
+es-w-0072: "лицо"
+es-w-1255: { meaning: "сердце", note: "мн. ч. corazones (без знака ударения)" }
+es-w-1257: { meaning: "шея; воротник" }
+es-w-0539: "плечо"
+es-w-0465: "колено"
+es-w-1999: { meaning: "болеть (о части тела)", note: "устроен как gustar: у кого болит — me, te, le…, а что болит — подлежащее. Me duele la cabeza. Болит много — duelen: Me duelen los pies. o → ue. Быть больным — estar enfermo" }
+es-w-1289: { meaning: "боль", note: "мужской род: el dolor. dolor de cabeza — головная боль; Tengo dolor de estómago. — У меня болит живот" }
+es-w-0135: { meaning: "здоровье", note: "женский род: la salud. ¡Salud! — Будь здоров! (когда чихают) и «За здоровье!» (тост)" }
+es-w-0509: { meaning: "(высокая) температура, жар", note: "женский род: la fiebre. Tengo fiebre. — У меня температура. Температура воздуха — la temperatura" }
+es-w-1874: { meaning: "кашель", note: "женский род: la tos. Tengo tos. — Я кашляю, у меня кашель" }
+es-w-0982: { meaning: "грипп", note: "женский род: la gripe. Tengo gripe. — У меня грипп" }
+es-w-1592: { meaning: "простуда; простуженный", note: "tener un resfriado — простудиться, быть простуженным; то же — estar resfriado (resfriada)" }
+es-w-0522: { meaning: "таблетка", note: "tomar una pastilla — принять таблетку" }
+es-w-0774: { meaning: "рецепт (врача и кулинарный)", note: "con receta — по рецепту" }
+es-w-2257: { meaning: "лекарство", note: "tomar un medicamento — принимать лекарство. То же — la medicina (ещё и «медицина»)" }
+es-w-0878: { meaning: "зубной врач, стоматолог", note: "форма одна: el dentista, la dentista. ir al dentista — пойти к зубному" }
+es-w-2253: { meaning: "неотложная помощь, приёмный покой (в больнице)", note: "всегда мн. ч.: ir a urgencias — поехать в больницу (в приёмный покой). Машина скорой помощи — la ambulancia" }
+es-w-0599: { meaning: "здоровый", note: "comer sano — правильно питаться. Здоровье — la salud" }
+es-w-1990: { meaning: "отдыхать", note: "Descansa. — Отдохни. descansar — отдыхать от усталости, работы; быть в отпуске — estar de vacaciones" }
+es-w-0398: { meaning: "заботиться, ухаживать, присматривать", note: "за человеком — с a: cuidar a los niños. cuidarse — беречь себя: ¡Cuídate! — Береги себя!" }
+es-w-2338: { meaning: "чувствовать себя", note: "e → ie: me siento, te sientes, se siente, nos sentimos, os sentís, se sienten. Me siento mal. — Мне плохо. В Испании часто и Me encuentro mal. Не путать: me siento — ещё и «я сажусь» (sentarse)" }
+es-w-1225: { meaning: "происходить, случаться; проходить; проводить (время)", note: "¿Qué te pasa? — Что с тобой? ¿Qué pasa? — Что случилось? pasar las vacaciones en la playa — проводить отпуск на море" }
+es-w-0740: { meaning: "совет", note: "dar un consejo — дать совет; мн. ч. consejos" }
+es-w-0564: { meaning: "упражнение; физические упражнения", note: "hacer ejercicio — заниматься спортом, двигаться" }
+es-w-1203: { meaning: "каждый", note: "не меняется: cada día, cada semana; cada ocho horas — каждые восемь часов" }
+
+# --- es-u16 Путешествия ---
+es-p-2239: { meaning: "туда и обратно (о билете)", note: "un billete de ida y vuelta — билет туда и обратно; в одну сторону — de ida, solo ida" }
+es-w-0119: { meaning: "поездка, путешествие", note: "мужской род: el viaje. ir de viaje — поехать в путешествие; hacer un viaje — съездить куда-то. ¡Buen viaje! — Счастливого пути!" }
+es-w-0675: { meaning: "билет (на поезд, автобус, самолёт); банкнота", note: "в кино, театр, на концерт — entrada. sacar (comprar) un billete — купить билет; un billete de 20 euros — купюра в 20 евро" }
+es-w-1278: { meaning: "самолёт", note: "en avión — на самолёте; мн. ч. aviones (без знака ударения)" }
+es-w-0132: { meaning: "поезд", note: "en tren — на поезде" }
+es-w-0341: "аэропорт"
+es-w-0188: { meaning: "рейс; полёт", note: "¿A qué hora sale el vuelo? — Во сколько вылет?" }
+es-w-0639: { meaning: "багаж, вещи", note: "только ед. ч.: el equipaje — весь багаж (одна вещь — una maleta)" }
+es-w-0526: { meaning: "чемодан", note: "hacer la maleta — собирать чемодан" }
+es-w-0703: "паспорт"
+es-w-2230: { meaning: "платформа (на вокзале, в метро)", note: "мн. ч. andenes. ¿De qué andén sale? — С какой платформы отправляется?" }
+es-w-1279: { meaning: "корабль; лодка", note: "en barco — на корабле, на лодке" }
+es-w-2145: { meaning: "выход; отправление (поезда, самолёта)", note: "на табло: salidas — отправление, llegadas — прибытие. Вход — entrada" }
+es-w-0606: { meaning: "прибытие, приезд", note: "от llegar; отправление — salida" }
+es-w-0811: { meaning: "опоздание, задержка", note: "con retraso — с опозданием: El tren llega con retraso. — Поезд опаздывает" }
+es-w-0759: { meaning: "место (сидячее), сиденье", note: "¿Está libre este asiento? — Это место свободно?" }
+es-w-1439: { meaning: "бронь, бронирование", note: "hacer una reserva — забронировать; Tengo una reserva. — У меня бронь" }
+es-w-1464: { meaning: "турист, туристка", note: "форма одна: el turista, la turista" }
+es-w-0517: { meaning: "гид, экскурсовод; путеводитель", note: "el guía, la guía — гид (мужчина, женщина); la guía — ещё и путеводитель" }
+es-w-0298: { meaning: "карта (географическая), план города", note: "мужской род, хотя на -a: el mapa" }
+es-w-0337: { meaning: "гора; горы (куда поехать)", note: "ir a la montaña — поехать в горы" }
+es-w-0231: { meaning: "море", note: "мужской род: el mar. ir a la playa — поехать на море (на пляж)" }
+es-w-0192: "остров"
+es-w-0956: { meaning: "иностранный; иностранец; заграница", note: "en el extranjero — за границей: ¿Has estado en el extranjero? — Ты был за границей?" }
+es-w-1226: { meaning: "мир (Земля, все страны)", note: "todo el mundo — все (люди): Todo el mundo lo sabe. — Все это знают. Мир (не война) — la paz" }
+es-w-1216: { meaning: "уже", note: "Ya he comido. — Я уже поел. ya no — уже не, больше не: Ya no trabajo aquí. — Я здесь больше не работаю" }
+es-w-0055: { meaning: "ещё; всё ещё", note: "todavía no — ещё не: Todavía no he comido. — Я ещё не ел. Todavía estoy aquí. — Я всё ещё здесь. «Ещё один» — otro, не todavía" }
+es-w-0187: { meaning: "письмо; меню (в ресторане)", note: "escribir una carta — написать письмо; e-mail — un correo. В ресторане: ¿Me trae la carta? — Принесите меню" }
+es-w-0574: { meaning: "объятие", note: "в конце письма другу: Un abrazo. — Обнимаю. Близким — Besos (целую)" }
+es-w-0143: { meaning: "открывать; открываться", note: "причастие неправильное — abierto: He abierto la ventana. — Я открыл окно. Закрывать — cerrar" }
+es-w-0299: { meaning: "ломать, разбивать", note: "причастие неправильное — roto: He roto el vaso. — Я разбил стакан. roto — ещё и «сломанный»: Está roto" }
+es-w-0110: { meaning: "терять; опаздывать (на поезд, самолёт)", note: "e → ie: pierdo, pierdes, pierde, perdemos, perdéis, pierden. He perdido el pasaporte. — Я потерял паспорт. perder el tren — опоздать на поезд" }
+es-w-0162: { meaning: "вынимать, доставать; получать", note: "sacar fotos — фотографировать; sacar un billete — купить билет; sacar dinero — снять деньги" }
+es-w-2336: { meaning: "оставаться; останавливаться (в гостинице)", note: "me quedo, te quedas, se queda… Me quedo en casa. — Я остаюсь дома. quedarse en un hotel — остановиться в гостинице. Без -se, quedar — договориться о встрече" }
+
+# --- es-u17 Прошлые выходные ---
+es-w-0085: { meaning: "вчера", note: "с ayer — прошедшее pretérito indefinido: Ayer trabajé. — Вчера я работал (не «he trabajado»). ayer por la tarde — вчера днём, вечером" }
+es-w-1951: { meaning: "вчера вечером; прошлой ночью", note: "одно слово: Anoche cené en casa. — Вчера вечером я ужинал дома" }
+es-w-2282: { meaning: "позавчера", note: "то же — antes de ayer" }
+es-w-2036: { meaning: "последний", note: "la última vez — в последний раз. «Прошлый» (о неделе, годе) — pasado: la semana pasada" }
+es-w-2064: { meaning: "веселиться, развлекаться, хорошо проводить время", note: "e → ie: me divierto, te diviertes, se divierte, nos divertimos, os divertís, se divierten. ¡Que te diviertas! — Повеселись! В прошедшем: me divertí, но он — se divirtió" }
+es-w-2065: { meaning: "скучать (когда неинтересно)", note: "me aburro, te aburres… Скучать по кому-то — echar de menos, не aburrirse. Скучный — aburrido" }
+es-w-0260: { meaning: "убирать, чистить", note: "limpiar la casa — убирать квартиру (дом)" }
+es-w-0655: { meaning: "мыть; стирать", note: "lavar la ropa — стирать; lavar el coche — мыть машину. Мыться самому — lavarse: me lavo las manos" }
+es-w-1991: { meaning: "наводить порядок, убирать (раскладывать по местам)", note: "ordenar la habitación — прибраться в комнате. Ещё и «приказывать»" }
+es-w-2205: { meaning: "мыть (посуду, пол)", note: "e → ie: friego, friegas, friega, fregamos, fregáis, friegan. fregar los platos — мыть посуду (так говорят в Испании). В прошедшем: fregué" }
+es-w-2208: "гладить (утюгом)"
+es-w-1313: { meaning: "выигрывать; зарабатывать", note: "ganar un partido — выиграть матч; ganar dinero — зарабатывать деньги. Проиграть — perder" }
+es-w-1329: { meaning: "команда; оборудование", note: "¿Qué equipo ganó? — Какая команда выиграла?" }
+es-w-2158: { meaning: "деревня, сельская местность, природа (за городом); поле", note: "ir al campo — поехать за город, на природу; vivir en el campo — жить в деревне. Деревня как населённый пункт — pueblo" }
+es-w-1632: { meaning: "барбекю, шашлыки; мангал, гриль", note: "hacer una barbacoa — жарить мясо на гриле, устроить барбекю" }
+es-w-0854: { meaning: "сиеста, дневной сон", note: "dormir la siesta (echarse una siesta) — поспать днём, после обеда" }
+es-w-2164: { meaning: "бокал; (алкогольный) напиток; кубок", note: "una copa de vino — бокал вина; tomar una copa — выпить (вечером, в баре). Стакан для воды — vaso" }
+es-w-2109: { meaning: "(недолгое) время, некоторое время", note: "un rato — немного, какое-то время: Descansé un rato. — Я немного отдохнул. hace un rato — только что, недавно" }
+es-w-1217: { meaning: "тогда; значит, итак", note: "в разговоре: Entonces, ¿vienes o no? — Так ты идёшь или нет? В рассказе — «и тогда», «и тут»" }
+es-w-1963: { meaning: "наконец, в конце концов", note: "в рассказе о прошлом: Finalmente volvimos a casa. — В конце концов мы вернулись домой. То же — al final" }
+es-w-1199: { meaning: "ничего", note: "после глагола нужно no: No hice nada. — Я ничего не делал. De nada. — Не за что" }
+es-w-1202: { meaning: "никто", note: "после глагола нужно no: No vi a nadie. — Я никого не видел (a — как перед человеком). В начале — без no: Nadie vino. — Никто не пришёл" }
+es-w-1201: { meaning: "кто-то, кто-нибудь", note: "¿Hay alguien? — Есть кто-нибудь? Vi a alguien. — Я кого-то видел (a — как перед человеком)" }
+es-w-2030: { meaning: "особенный, особый, специальный", note: "одна форма для обоих родов: un día especial, una cena especial. nada especial — ничего особенного" }
+es-w-1611: { meaning: "очень красивый, чудесный; драгоценный", note: "в Испании очень частое слово: Es precioso. — Это очень красиво" }
+es-w-0058: { meaning: "довольно; достаточно", note: "bastante bien — довольно хорошо. Перед существительным во мн. ч. — bastantes: bastantes amigos — довольно много друзей" }
+es-w-0052: { meaning: "слишком; слишком много", note: "Comí demasiado. — Я слишком много съел. demasiado caro — слишком дорого" }
+es-w-0238: { meaning: "полный, заполненный", note: "El bar está lleno. — Бар полон (народу). Estoy lleno. — Я наелся" }
+es-w-0154: { meaning: "ходить пешком; гулять", note: "Caminamos dos horas. — Мы два часа шли пешком (гуляли). То же — andar; прогуляться — dar un paseo" }
+es-w-0666: { meaning: "тратить (деньги); расходовать", note: "Gasté mucho dinero. — Я потратил много денег. Проводить время — pasar, не gastar" }
+es-w-0251: { meaning: "получать; принимать (гостей)", note: "recibir un mensaje — получить сообщение; recibir un regalo — получить подарок" }
+es-w-1219: { meaning: "один (без других); только", note: "Fui solo al cine. — Я ходил в кино один (женщина — sola). «Только» — тоже solo (раньше часто писали sólo): Solo tengo diez euros" }
+
+# --- es-u18 История жизни ---
+es-w-0946: { meaning: "родиться", note: "обычный глагол: «я родился» — nací (не «был рождён»): nací, naciste, nació… Nací en 1990. — Я родился в 1990 году. Настоящее: nazco (-zco)" }
+es-w-0419: { meaning: "расти; вырасти", note: "Crecí en un pueblo. — Я вырос в деревне. Настоящее: crezco, creces, crece…" }
+es-w-2060: { meaning: "жениться; выйти замуж; пожениться", note: "одно слово для мужчин и женщин: Me casé en 2010. — Я женился (вышла замуж) в 2010 году. На ком — con: Se casó con Ana. — Он женился на Ане. Быть женатым — estar casado" }
+es-w-2061: { meaning: "развестись", note: "Se divorciaron hace dos años. — Они развелись два года назад. С кем — de. Быть разведённым — estar divorciado" }
+es-w-1713: { meaning: "переехать (в другую квартиру, город)", note: "куда — a: Me mudé a Madrid en 2015. — Я переехал в Мадрид в 2015 году" }
+es-w-2266: { meaning: "выйти на пенсию", note: "Mi padre se jubiló a los 65 años. — Мой отец вышел на пенсию в 65 лет. Пенсионер, на пенсии — jubilado" }
+es-w-1314: { meaning: "умереть, умирать", note: "o → ue: muero, mueres… В прошедшем у él и ellos o → u: murió, murieron (yo morí). Murió en 1960. — Он умер в 1960 году. Причастие — muerto" }
+es-w-1223: { meaning: "жизнь", note: "женский род: la vida. toda mi vida — всю жизнь" }
+es-w-1242: { meaning: "история (рассказ; прошлое и наука)", note: "женский род: la historia. contar una historia — рассказать историю; la historia de España — история Испании" }
+es-w-0704: { meaning: "детство", note: "en mi infancia — в детстве. Проще: cuando era niño (niña) — когда я был ребёнком" }
+es-w-0581: { meaning: "молодость, юность; молодёжь", note: "женский род: la juventud. en mi juventud — в молодости" }
+es-w-0210: { meaning: "школа", note: "в Испании школа — обычно el colegio: ir al colegio — ходить в школу. Ложный друг: не «колледж»; университет — la universidad" }
+es-w-2149: { meaning: "деревня, посёлок, городок; народ", note: "mi pueblo — моя родная деревня (городок): Nací en un pueblo pequeño. Сельская местность, природа — el campo" }
+es-w-1211: { meaning: "с, от (о времени и месте)", note: "desde 2015 — с 2015 года; desde aquí — отсюда; desde… hasta… — с … до …. С настоящим: Vivo aquí desde hace diez años. — Я живу здесь уже десять лет" }
+es-w-1961: { meaning: "во время; в течение", note: "durante la cena — во время ужина; Viví en Madrid durante dos años. — Я жил в Мадриде два года" }
+es-w-1210: { meaning: "до (о времени и месте)", note: "hasta las ocho — до восьми; desde las nueve hasta las cinco — с девяти до пяти; hasta mañana — до завтра" }
+es-w-1941: { meaning: "раньше, прежде", note: "antes de + инфинитив или существительное — перед: antes de comer — перед едой. «Раньше — теперь» (antes / ahora) — в теме «Когда я был ребёнком»" }
+es-w-0357: { meaning: "век, столетие", note: "века пишут римскими цифрами: el siglo XXI (veintiuno) — двадцать первый век; en el siglo XIX (diecinueve) — в девятнадцатом веке" }
+es-w-0571: { meaning: "писатель", note: "женщина — escritora" }
+es-w-1457: { meaning: "художник; маляр", note: "женщина — pintora. pintar — рисовать (красками); красить" }
+es-w-0107: { meaning: "давать; дарить", note: "настоящее: doy, das, da, damos, dais, dan. Прошедшее: di, diste, dio, dimos, disteis, dieron (без знаков ударения). dar un paseo — прогуляться" }
+es-w-0146: { meaning: "просить; заказывать (в кафе)", note: "e → i: pido, pides, pide, pedimos, pedís, piden. В прошедшем у él и ellos тоже i: pidió, pidieron (yo pedí). Спросить, задать вопрос — preguntar, не pedir" }
+es-w-0523: { meaning: "рождение", note: "fecha de nacimiento — дата рождения; lugar de nacimiento — место рождения (в анкетах)" }
+es-w-0744: { meaning: "пара; партнёр, партнёрша (в паре)", note: "всегда женского рода, даже о мужчине: mi pareja — мой партнёр (моя партнёрша)" }
+es-w-2322: { meaning: "влюбиться", note: "в кого — de (не con): Me enamoré de ella. — Я в неё влюбился. Быть влюблённым — estar enamorado" }
+es-w-0112: { meaning: "менять; меняться", note: "cambiar de trabajo — сменить работу. Mi vida cambió. — Моя жизнь изменилась" }
+es-w-0060: { meaning: "находить, найти", note: "o → ue: encuentro, encuentras, encuentra, encontramos, encontráis, encuentran. Encontré trabajo. — Я нашёл работу" }
+es-w-0158: { meaning: "помнить; вспоминать", note: "o → ue: recuerdo, recuerdas… No recuerdo. — Не помню" }
+es-w-0257: { meaning: "забывать, забыть", note: "No lo olvidé. — Я этого не забыл. Часто olvidarse de: Me olvidé de llamar. — Я забыл позвонить" }
+es-w-0160: { meaning: "рассказывать; считать", note: "o → ue: cuento, cuentas… Cuéntame. — Расскажи мне. contar una historia — рассказать историю. contar con — рассчитывать на: Cuento contigo. — Я на тебя рассчитываю" }
+es-w-1303: { meaning: "случаться, происходить", note: "Ocurrió hace dos años. — Это случилось два года назад. В разговоре чаще pasar: ¿Qué pasó? — Что случилось?" }
+es-w-1942: { meaning: "пока, в то время как", note: "Mientras como, veo la tele. — Пока я ем, смотрю телевизор. mientras tanto — тем временем" }
+
+# --- es-u19 Когда я был ребёнком ---
+es-w-2315: { meaning: "обычно (делать что-то), иметь обыкновение", note: "o → ue: suelo, sueles, suele, solemos, soléis, suelen + инфинитив: Suelo levantarme a las siete. — Обычно я встаю в семь. В прошлом — solía: Solía ir al colegio a pie. — Обычно я ходил в школу пешком" }
+es-w-0741: { meaning: "игрушка", note: "мужской род: el juguete" }
+es-w-0469: { meaning: "кукла; запястье", note: "jugar con muñecas — играть в куклы" }
+es-w-0372: { meaning: "мяч", note: "jugar a la pelota — играть в мяч. Футбольный мяч — также el balón" }
+es-w-2082: { meaning: "игра", note: "jugar al escondite — играть в прятки; el videojuego — видеоигра. Ещё juego — «я играю» (от jugar)" }
+es-w-0206: { meaning: "дерево (растение)", note: "мужской род: el árbol. Древесина — la madera. subir a un árbol — залезть на дерево" }
+es-w-2138: { meaning: "учитель (в начальной школе)", note: "женщина — maestra. В средней школе и в вузе — profesor, profesora" }
+es-w-0812: { meaning: "ученик", note: "девочка — alumna. Студент вуза — estudiante" }
+es-w-1258: { meaning: "счастливый", note: "одна форма для м. и ж. р., мн. ч. felices: Era un niño feliz. — Я был счастливым ребёнком. ¡Feliz cumpleaños! — С днём рождения!" }
+es-w-1070: { meaning: "застенчивый, робкий", note: "о девочке — tímida" }
+es-w-1245: { meaning: "страх", note: "tener miedo de — бояться: De niño tenía miedo de los perros. — В детстве я боялся собак. dar miedo — пугать: Me da miedo. — Мне страшно" }
+es-w-1298: { meaning: "серьёзный", note: "en serio — серьёзно, всерьёз: ¿En serio? — Правда? Серьёзно?" }
+es-w-0163: { meaning: "подниматься; садиться (в транспорт); залезать", note: "subir al autobús — сесть в автобус; subir a un árbol — залезть на дерево; subir la escalera — подняться по лестнице" }
+es-w-0197: { meaning: "лес" }
+es-w-0226: { meaning: "животное", note: "мужской род: el animal, мн. ч. animales" }
+es-w-0227: { meaning: "лошадь, конь", note: "montar a caballo — ездить верхом" }
+es-w-0551: { meaning: "корова" }
+es-w-0359: { meaning: "ферма" }
+es-w-0470: { meaning: "птица (небольшая)", note: "мужской род: el pájaro" }
+es-w-2063: { meaning: "смеяться", note: "me río, te ríes, se ríe, nos reímos, os reís, se ríen. Над кем — de: No te rías de mí. — Не смейся надо мной" }
+es-w-2313: { meaning: "плакать" }
+es-w-0287: { meaning: "прыгать" }
+es-w-0433: { meaning: "учить (кого-то), преподавать; показывать", note: "научить кого-то что-то делать — enseñar a + инфинитив: Mi abuelo me enseñó a nadar. — Дедушка научил меня плавать. Учиться самому — aprender" }
+es-w-0446: { meaning: "весёлый, радостный", note: "одна форма для м. и ж. р." }
+es-w-0573: { meaning: "очки", note: "всегда мн. ч.: las gafas. llevar gafas — носить очки" }
+es-w-1643: { meaning: "рисовать (карандашом, ручкой)", note: "рисунок — el dibujo. Красками — pintar" }
+es-w-0668: { meaning: "рисовать красками; красить", note: "художник — pintor" }
+es-w-0869: { meaning: "рюкзак; школьный ранец" }
+es-w-0872: { meaning: "карандаш", note: "мн. ч. lápices" }
+es-w-0349: { meaning: "озеро" }
+es-w-2277: { meaning: "Рождество", note: "¡Feliz Navidad! — С Рождеством! 24 декабря — la Nochebuena. Подарки детям в Испании часто дарят 6 января — el Día de Reyes" }
+es-w-0438: { meaning: "рыба (живая)", note: "мн. ч. peces. Рыба как еда — el pescado" }
+
+# --- es-u20 Услуги, звонки, проблемы ---
+es-w-0114: { meaning: "помогать, помочь", note: "¿Me puede ayudar? — Вы можете мне помочь? Помочь сделать — ayudar a + инфинитив: Te ayudo a limpiar. — Я помогу тебе убраться" }
+es-w-0054: { meaning: "помощь", note: "женский род: la ayuda. pedir ayuda — просить о помощи. Крик «Помогите!» — ¡Socorro! или ¡Ayuda!" }
+es-w-0051: { meaning: "проблема", note: "мужской род, хотя на -a: el problema, un problema. No hay problema. — Без проблем" }
+es-w-2326: { meaning: "работать (о технике), действовать", note: "No funciona. — Не работает. О человеке «работать» — trabajar" }
+es-w-2345: { meaning: "сломанный; разбитый; порванный", note: "причастие от romper: estar roto: La ventana está rota. — Окно разбито. Сломалось (только что) — Se ha roto" }
+es-w-1984: { meaning: "чинить, починить; улаживать; приводить в порядок", note: "¿Puede arreglar la ducha? — Вы можете починить душ? arreglarse — собираться, приводить себя в порядок" }
+es-w-1121: { meaning: "техник, мастер (по ремонту)", note: "женщина — técnica. el servicio técnico — сервисный центр, ремонт техники" }
+es-w-2103: { meaning: "услуга; обслуживание; туалет (в общественном месте)", note: "el servicio técnico — сервис, ремонт; ¿Dónde están los servicios? — Где туалет?" }
+es-w-0293: { meaning: "красть, украсть; грабить", note: "у кого — le / a: Le robaron la cartera a Ana. — У Аны украли кошелёк" }
+es-w-0335: { meaning: "вор", note: "женщина — ladrona, мн. ч. ladrones" }
+es-w-0560: { meaning: "бумажник, кошелёк; портфель", note: "Me han robado la cartera. — У меня украли кошелёк. Женская сумка — el bolso" }
+es-w-0362: { meaning: "сумка (женская)", note: "мужской род: el bolso. Пакет — la bolsa" }
+es-w-2101: { meaning: "авария; несчастный случай", note: "мужской род: el accidente. tener un accidente — попасть в аварию" }
+es-w-2086: { meaning: "свет; электричество", note: "женский род: la luz, мн. ч. luces. No hay luz. — Нет света. la factura de la luz — счёт за электричество" }
+es-w-2201: { meaning: "отопление", note: "женский род: la calefacción. La calefacción no funciona. — Отопление не работает" }
+es-w-2166: { meaning: "кран (водопроводный)", note: "abrir / cerrar el grifo — открыть / закрыть кран" }
+es-w-2010: { meaning: "горячий", note: "одна форма для м. и ж. р.: el agua caliente — горячая вода. О погоде — hace calor, не caliente" }
+es-w-0264: { meaning: "грязный" }
+es-w-0248: { meaning: "закрытый", note: "estar cerrado: El banco está cerrado. — Банк закрыт" }
+es-w-2008: { meaning: "открытый", note: "estar abierto: ¿Está abierto? — Открыто?" }
+es-w-1437: { meaning: "шум", note: "hacer ruido — шуметь. Hay mucho ruido. — Очень шумно" }
+es-w-0713: { meaning: "стойка регистрации, ресепшен (в гостинице); приём", note: "en recepción — на ресепшене. Администратор — el / la recepcionista" }
+es-w-0697: { meaning: "батарея, аккумулятор (телефона, машины); ударная установка", note: "Me he quedado sin batería. — У меня сел телефон" }
+es-w-1026: { meaning: "пароль", note: "женский род: la contraseña. ¿Cuál es la contraseña del wifi? — Какой пароль от вайфая?" }
+es-w-0365: { meaning: "посылка; пакет, пачка", note: "mandar un paquete — отправить посылку" }
+es-w-1716: { meaning: "бланк, анкета", note: "rellenar un formulario — заполнить бланк" }
+es-w-0395: { meaning: "подписывать, подписать", note: "Firme aquí, por favor. — Подпишите здесь, пожалуйста. Подпись — la firma" }
+es-w-0444: { meaning: "документ", note: "мужской род: el documento. Документ, удостоверяющий личность в Испании, — el DNI" }
+es-w-1862: { meaning: "кассир; банкомат", note: "женщина — cajera. Банкомат — el cajero (automático): El cajero no funciona. — Банкомат не работает" }
+es-w-1008: { meaning: "счёт (за услуги), счёт-фактура", note: "la factura de la luz — счёт за электричество. Счёт в кафе — la cuenta" }
+es-w-0881: { meaning: "брать деньги (за что-то); получать (зарплату)", note: "¿Me cobra, por favor? — Рассчитайте меня, пожалуйста (в кафе, магазине). Me han cobrado dos veces. — С меня взяли деньги два раза" }
+es-w-0586: { meaning: "возвращать, вернуть (вещь, деньги)", note: "o → ue: devuelvo, devuelves, devuelve, devolvemos, devolvéis, devuelven. ¿Me devuelve el dinero? — Вы вернёте мне деньги? Самому вернуться — volver" }
+es-w-2062: { meaning: "жаловаться", note: "me quejo, te quejas… На что — de: Se queja de todo. — Он на всё жалуется. Официальная жалоба — la reclamación" }
+es-w-0457: { meaning: "срочный", note: "одна форма для м. и ж. р.: Es urgente. — Это срочно" }
+es-w-1041: { meaning: "ошибаться, ошибиться", note: "me equivoco, te equivocas… Ошибиться номером — equivocarse de número: Se ha equivocado de número. — Вы ошиблись номером" }
+es-w-1043: { meaning: "волноваться, беспокоиться", note: "о ком, о чём — por: No te preocupes. — Не волнуйся. На «вы» — No se preocupe" }
+es-w-1997: { meaning: "быть важным; возражать (быть против); импортировать", note: "как gustar: No me importa. — Мне всё равно. ¿Le importa + инфинитив? — Вы не против…?: ¿Le importa cerrar la ventana? — Вам не трудно закрыть окно?" }

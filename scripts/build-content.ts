@@ -1,11 +1,11 @@
 // Validates content/**/*.yaml and config/{schedule,milestones,sources}.yaml, then writes the JSON the Worker bundles.
 // Usage: pnpm build:content        (validate + write)
 //        pnpm content:validate     (validate only; used in CI)
-import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, relative as relativePath } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parse } from "yaml";
-import { Course, Exam, ItemFile, Lesson, ListeningFile, Milestones, ReadingText, Schedule, Sources, TaskFile, UkBlock, UkCheatSheet, type Exam as ExamT, type Item, type Listening, type Task, type UkCheatSheet as UkCheatSheetT } from "../packages/core/src/index.ts";
+import { Contrast, ContrastFile, Course, CONJ_TENSES, courseItemIds, esStressed, Exam, ItemFile, Lesson, ListeningFile, Milestones, ReadingText, Schedule, Sources, TaskFile, UkBlock, UkCheatSheet, type Exam as ExamT, type Item, type Listening, type Task, type UkCheatSheet as UkCheatSheetT } from "../packages/core/src/index.ts";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const checkOnly = process.argv.includes("--check");
@@ -44,10 +44,15 @@ const isExam = (rel: string) => /^content\/[a-z]{2}\/exams\//.test(rel);
 /** Ukrainian grammar section (docs/UK-GRAMMAR-PLAN.md): its own format, never part of the vocabulary or lessons. */
 const isUk = (rel: string) => rel.startsWith("content/uk/");
 const STRESS_FILE = "content/lt/stress.yaml";
+/** Russian meanings and notes for Spanish course words (docs/ES-PLAN.md §2), merged like the stress marks. */
+const ES_RU_FILE = "content/es/ru.yaml";
+const ES_CONJ_FILE = "content/es/conjugations.yaml";
+const ES_EXAMPLES_FILE = "content/es/examples-ru.yaml";
+const ES_CONTRASTS_FILE = "content/es/course/contrasts.yaml";
 
 for (const file of yamlFiles(join(root, "content")).sort()) {
   const rel = relative(root, file);
-  if (isGrammar(rel) || isReading(rel) || isCourse(rel) || isTasks(rel) || isListening(rel) || isExam(rel) || isUk(rel) || rel === STRESS_FILE) continue; // see below
+  if (isGrammar(rel) || isReading(rel) || isCourse(rel) || isTasks(rel) || isListening(rel) || isExam(rel) || isUk(rel) || rel === STRESS_FILE || rel === ES_RU_FILE || rel === ES_CONJ_FILE || rel === ES_EXAMPLES_FILE) continue; // see below
   const result = ItemFile.safeParse(parse(readFileSync(file, "utf8")));
   if (!result.success) {
     for (const issue of result.error.issues) errors.push(`${rel}: [${issue.path.join(".")}] ${issue.message}`);
@@ -80,6 +85,30 @@ for (const file of yamlFiles(join(root, "content")).sort()) {
       const item = ltByText.get(word);
       if (!item) errors.push(`${STRESS_FILE}: "${word}" is not a Lithuanian course word`);
       else item.stress ??= stressed.normalize("NFC");
+    }
+  }
+}
+
+// Russian meanings of Spanish words (content/es/ru.yaml: id → "meaning" or {meaning, note}). Kept apart from the batch
+// files so regenerating a batch doesn't lose them; the English meaning stays. Spanish course words need one.
+{
+  let ru: Record<string, unknown> = {};
+  try {
+    ru = (parse(readFileSync(join(root, ES_RU_FILE), "utf8")) ?? {}) as Record<string, unknown>;
+  } catch {
+    ru = {}; // no file yet
+  }
+  const byId = new Map(items.map((i) => [i.id, i]));
+  const cyrillic = /[а-яё]/i;
+  for (const [id, v] of Object.entries(ru)) {
+    const entry = typeof v === "string" ? { meaning: v } : (v as { meaning?: unknown; note?: unknown } | null);
+    const item = byId.get(id);
+    if (!item || !id.startsWith("es-")) errors.push(`${ES_RU_FILE}: ${id} is not a Spanish item`);
+    else if (typeof entry?.meaning !== "string" || !cyrillic.test(entry.meaning)) errors.push(`${ES_RU_FILE}: ${id} needs a Russian meaning`);
+    else if (entry.note !== undefined && (typeof entry.note !== "string" || !entry.note.trim())) errors.push(`${ES_RU_FILE}: ${id}: the note must be text`); // may be only Spanish forms
+    else {
+      item.meaning = { ...item.meaning, ru: entry.meaning.trim() };
+      if (typeof entry.note === "string") item.note = { ...item.note, ru: entry.note.trim() };
     }
   }
 }
@@ -217,42 +246,126 @@ for (const item of items) {
   else byText.set(key, item.id);
 }
 
-// Lithuanian foundation course map (docs/EXTENSION-PLAN.md §6.7): every id must exist and be of the right kind.
-const COURSE_FILE = "content/lt/course/foundation.yaml";
-let course: Course | null = null;
+// Course maps (Lithuanian foundation: docs/EXTENSION-PLAN.md §6.7; Spanish from the basics: docs/ES-PLAN.md §3): every id
+// must exist and be of the right kind.
 let courseNote = "";
-try {
-  const raw = readFileSync(join(root, COURSE_FILE), "utf8");
+function loadCourse(file: string, expectedId: Course["id"]): Course | null {
+  let raw: string;
+  try {
+    raw = readFileSync(join(root, file), "utf8");
+  } catch (e) {
+    if ((e as NodeJS.ErrnoException).code === "ENOENT") return null;
+    throw e;
+  }
   const result = Course.safeParse(parse(raw));
   if (!result.success) {
-    for (const issue of result.error.issues) errors.push(`${COURSE_FILE}: [${issue.path.join(".")}] ${issue.message}`);
-  } else {
-    course = result.data;
-    const itemById = new Map(items.map((i) => [i.id, i]));
-    const lessonIds = new Set(lessons.map((l) => l.id));
-    const textIds = new Set(texts.map((t) => t.id));
-    let noStress = 0;
-    for (const u of course.units) {
-      for (const id of u.words) {
-        const it = itemById.get(id);
-        if (!it) errors.push(`${COURSE_FILE}: ${u.id}: unknown word ${id}`);
-        else if (it.type !== "word") errors.push(`${COURSE_FILE}: ${u.id}: ${id} is not a word`);
-        else if (!it.stress) noStress++;
-      }
-      for (const id of u.phrases) if (itemById.get(id)?.type !== "phrase") errors.push(`${COURSE_FILE}: ${u.id}: unknown phrase ${id}`);
-      for (const id of u.lessons) if (!lessonIds.has(id)) errors.push(`${COURSE_FILE}: ${u.id}: unknown lesson ${id}`);
-      for (const id of u.texts) if (!textIds.has(id)) errors.push(`${COURSE_FILE}: ${u.id}: unknown text ${id}`);
-      for (const id of u.tasks) if (!tasks.some((t) => t.id === id)) errors.push(`${COURSE_FILE}: ${u.id}: unknown task ${id}`);
-      for (const id of u.listening) if (!listening.some((l) => l.id === id)) errors.push(`${COURSE_FILE}: ${u.id}: unknown listening ${id}`);
-      for (const id of u.exams) if (!exams.some((e) => e.id === id)) errors.push(`${COURSE_FILE}: ${u.id}: unknown exam ${id}`);
-      for (const id of u.tasks) if (examTaskUse.has(id)) errors.push(`${COURSE_FILE}: ${u.id}: ${id} belongs to the mock exam ${examTaskUse.get(id)}`);
-    }
-    const words = course.units.reduce((n, u) => n + u.words.length, 0);
-    // Stress marks are required for every course word once phase E is done (EXTENSION-PLAN §6.6); until then: a count.
-    courseNote = `, course: ${course.units.length} units, ${words} words${noStress ? ` (${noStress} without stress marks)` : ""}`;
+    for (const issue of result.error.issues) errors.push(`${file}: [${issue.path.join(".")}] ${issue.message}`);
+    return null;
   }
-} catch (e) {
-  if ((e as NodeJS.ErrnoException).code !== "ENOENT") throw e;
+  const course = result.data;
+  if (course.id !== expectedId) errors.push(`${file}: id must be ${expectedId}`);
+  const itemById = new Map(items.map((i) => [i.id, i]));
+  const lessonIds = new Set(lessons.map((l) => l.id));
+  const textIds = new Set(texts.map((t) => t.id));
+  let noStress = 0;
+  for (const u of course.units) {
+    for (const id of u.words) {
+      const it = itemById.get(id);
+      if (!it) errors.push(`${file}: ${u.id}: unknown word ${id}`);
+      else if (it.type !== "word") errors.push(`${file}: ${u.id}: ${id} is not a word`);
+      else if (!it.stress && id.startsWith("lt-")) noStress++;
+    }
+    for (const id of u.phrases) if (itemById.get(id)?.type !== "phrase") errors.push(`${file}: ${u.id}: unknown phrase ${id}`);
+    for (const id of u.lessons) if (!lessonIds.has(id)) errors.push(`${file}: ${u.id}: unknown lesson ${id}`);
+    for (const id of u.texts) if (!textIds.has(id)) errors.push(`${file}: ${u.id}: unknown text ${id}`);
+    for (const id of u.tasks) if (!tasks.some((t) => t.id === id)) errors.push(`${file}: ${u.id}: unknown task ${id}`);
+    for (const id of u.listening) if (!listening.some((l) => l.id === id)) errors.push(`${file}: ${u.id}: unknown listening ${id}`);
+    for (const id of u.exams) if (!exams.some((e) => e.id === id)) errors.push(`${file}: ${u.id}: unknown exam ${id}`);
+    for (const id of u.tasks) if (examTaskUse.has(id)) errors.push(`${file}: ${u.id}: ${id} belongs to the mock exam ${examTaskUse.get(id)}`);
+  }
+  // Spanish course words are shown with Russian meanings (ES-PLAN §2): an English-only item would break the unit check.
+  if (course.id === "es-basics") {
+    for (const u of course.units) {
+      for (const id of [...u.phrases, ...u.words]) if (itemById.get(id) && !itemById.get(id)!.meaning.ru) errors.push(`${file}: ${u.id}: ${id} has no Russian meaning`);
+    }
+  }
+  const words = course.units.reduce((n, u) => n + u.words.length, 0);
+  // Stress marks are required for every LT course word once phase E is done (EXTENSION-PLAN §6.6); until then: a count.
+  courseNote += `, ${course.id}: ${course.units.length} units, ${words} words${noStress ? ` (${noStress} without stress marks)` : ""}`;
+  return course;
+}
+const course = loadCourse("content/lt/course/foundation.yaml", "lt-foundation");
+const esCourse = loadCourse("content/es/course/basics.yaml", "es-basics");
+// Conjugation tables of Spanish course verbs (content/es/conjugations.yaml, from Wiktionary via scripts/es-conj.py).
+if (esCourse) {
+  const byId = new Map(items.map((i) => [i.id, i]));
+  const inCourse = new Set(courseItemIds(esCourse));
+  const tables = (parse(readFileSync(join(root, ES_CONJ_FILE), "utf8")) ?? {}) as Record<string, Record<string, unknown>>;
+  for (const [id, tenses] of Object.entries(tables)) {
+    const item = byId.get(id);
+    if (!item || item.pos !== "verb" || !inCourse.has(id)) {
+      errors.push(`${ES_CONJ_FILE}: ${id} is not a verb of the Spanish course`);
+      continue;
+    }
+    for (const [tense, forms] of Object.entries(tenses ?? {})) {
+      if (!(tense in CONJ_TENSES)) errors.push(`${ES_CONJ_FILE}: ${id}: unknown tense "${tense}" (${Object.keys(CONJ_TENSES).join(", ")})`);
+      else if (!Array.isArray(forms) || forms.length !== 6 || !forms.every((f) => typeof f === "string" && f.trim())) errors.push(`${ES_CONJ_FILE}: ${id}.${tense} needs 6 forms`);
+      else (item.conj ??= {})[tense] = forms.map((f: string) => f.normalize("NFC"));
+    }
+  }
+}
+
+// «⚖️ Трудные пары» (content/es/course/contrasts.yaml): unique ids, unlocking unit in the Spanish course.
+let esContrasts: Contrast[] = [];
+if (esCourse && existsSync(join(root, ES_CONTRASTS_FILE))) {
+  const r = ContrastFile.safeParse(parse(readFileSync(join(root, ES_CONTRASTS_FILE), "utf8")) ?? []);
+  if (!r.success) errors.push(...r.error.issues.map((i) => `${ES_CONTRASTS_FILE}: ${i.path.join(".")}: ${i.message}`));
+  else {
+    esContrasts = r.data;
+    const units = new Set(esCourse.units.map((u) => u.id));
+    const seen = new Set<string>();
+    for (const c of esContrasts) {
+      if (seen.has(c.id)) errors.push(`${ES_CONTRASTS_FILE}: duplicate id ${c.id}`);
+      seen.add(c.id);
+      if (!units.has(c.unit)) errors.push(`${ES_CONTRASTS_FILE}: ${c.id}: unit ${c.unit} is not in the Spanish course`);
+    }
+    courseNote += `, ${esContrasts.length} contrasts (${esContrasts.reduce((n, c) => n + c.items.length, 0)} sentences)`;
+  }
+}
+
+// More examples for Spanish course words, translated into Russian (content/es/examples-ru.yaml, scripts/es-examples.py):
+// they come first, then the item's own Russian-translated ones; English-translated examples are dropped for these words.
+if (esCourse) {
+  const byId = new Map(items.map((i) => [i.id, i]));
+  const inCourse = new Set(courseItemIds(esCourse));
+  const cyr = /[а-яё]/i;
+  const extra = (parse(readFileSync(join(root, ES_EXAMPLES_FILE), "utf8")) ?? {}) as Record<string, unknown>;
+  for (const [id, list] of Object.entries(extra)) {
+    const item = byId.get(id);
+    if (!item || !inCourse.has(id)) {
+      errors.push(`${ES_EXAMPLES_FILE}: ${id} is not a word of the Spanish course`);
+      continue;
+    }
+    const ok = Array.isArray(list) && list.every((e) => e && typeof e.text === "string" && e.text.trim() && typeof e.translation === "string" && cyr.test(e.translation) && /^tatoeba:\d+$/.test(e.source ?? ""));
+    if (!ok) {
+      errors.push(`${ES_EXAMPLES_FILE}: ${id}: each example needs text, a Russian translation and source: tatoeba:<id>`);
+      continue;
+    }
+    const seen = new Set<string>();
+    const first = item.examples[0]?.text;
+    item.examples = [...(list as Item["examples"]), ...item.examples.filter((e) => cyr.test(e.translation))].filter((e) => !seen.has(e.source ?? e.text) && !!seen.add(e.source ?? e.text));
+    if (first !== undefined && item.examples[0]?.text !== first) item.ex_audio = false; // the "ex" mp3 says the old sentence
+  }
+}
+
+// Spanish course words show their stress (underlined vowel, packages/core/src/es-stress.ts) — the learner is a beginner.
+if (esCourse) {
+  const byId = new Map(items.map((i) => [i.id, i]));
+  for (const id of courseItemIds(esCourse)) {
+    const item = byId.get(id);
+    const marked = item && esStressed(item.text);
+    if (item && marked !== item.text) item.stress ??= marked;
+  }
 }
 
 // Ukrainian grammar blocks: content/uk/blocks/<part>/<id>-<slug>.yaml, one block per file (docs/UK-GRAMMAR-PLAN.md §5).
@@ -339,10 +452,12 @@ if (!checkOnly) {
   writeFileSync(join(out, "reading.json"), JSON.stringify(texts));
   writeFileSync(join(out, "sources.json"), JSON.stringify(sources.data));
   writeFileSync(join(out, "course.json"), JSON.stringify(course));
+  writeFileSync(join(out, "es-course.json"), JSON.stringify(esCourse));
+  writeFileSync(join(out, "es-contrasts.json"), JSON.stringify(esContrasts));
   writeFileSync(join(out, "tasks.json"), JSON.stringify(tasks));
   writeFileSync(join(out, "listening.json"), JSON.stringify(listening));
   writeFileSync(join(out, "exams.json"), JSON.stringify(exams));
   writeFileSync(join(out, "uk.json"), JSON.stringify(ukBlocks));
   writeFileSync(join(out, "uk-cheatsheet.json"), JSON.stringify(ukCheatSheet));
-  console.log(`→ ${relative(root, out)}/{content,schedule,milestones,grammar,reading,sources,course,tasks,listening,exams,uk,uk-cheatsheet}.json`);
+  console.log(`→ ${relative(root, out)}/{content,schedule,milestones,grammar,reading,sources,course,es-course,tasks,listening,exams,uk,uk-cheatsheet}.json`);
 }

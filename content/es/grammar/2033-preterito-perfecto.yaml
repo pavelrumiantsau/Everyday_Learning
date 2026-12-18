@@ -1,0 +1,105 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2033"
+cefr: "A2"
+order: 2033
+title: "He visitado Madrid: pretérito perfecto"
+explanation:
+  ru: |
+    **Pretérito perfecto** = **haber** + причастие.
+    - *haber*: **he, has, ha, hemos, habéis, han**
+    - *He visitado Madrid.* — Я побывал в Мадриде. *¿Has comido?* — Ты поел? *Ana ha llegado.* — Ана пришла.
+
+    **Причастие:**
+    - **-ar → -ado**: visitar → visit**ado**, trabajar → trabaj**ado**, estar → est**ado**
+    - **-er, -ir → -ido**: comer → com**ido**, vivir → viv**ido**, ir → **ido**
+    - причастие не меняется: *Ana ha llegado. Mis padres han llegado.*
+
+    **Неправильные причастия** (их надо запомнить):
+    - hacer → **hecho**, ver → **visto**, escribir → **escrito**, decir → **dicho**
+    - poner → **puesto**, volver → **vuelto**, abrir → **abierto**, romper → **roto**
+
+    **Когда так говорят (в Испании):**
+    1. **опыт, «бывал / видел когда-нибудь»**: *He estado en París.* — Я был в Париже. *¿Has visto el mar?* — Ты видел море?
+    2. **сегодня, на этой неделе, в этом году** — время ещё не закончилось: *Hoy he trabajado mucho.* — Сегодня я много работал. *Esta semana he visitado a mis padres.* — На этой неделе я навестил родителей.
+
+    Про «вчера», «в прошлом году» в Испании говорят другим прошедшим временем — оно будет в теме «Прошлые выходные».
+
+    *haber* и причастие не разделяются: *no*, *me / te / se* ставят перед *haber*: *No he comido. Me he levantado tarde.*
+comparison:
+  ru: |
+    По-русски «я был», «я видел» — одно прошедшее время. В испанском (в Испании) о сегодняшнем дне, этой неделе и о жизненном опыте — *he visto, he estado*: *Hoy he visto a Ana.* — Сегодня я видел Ану.
+    «Бывать где-то» — *estar en*, не *ser*: *¿Has estado en España?* — Ты был в Испании?
+    *haber* — только вспомогательный глагол; «иметь» — *tener*: *He tenido un problema.* — У меня была проблема.
+examples:
+- text: "He estado en Kioto."
+  translation: "Я бывал в Киото."
+  source: "tatoeba:2099809"
+- text: "¿Ya has comido?"
+  translation: "Ты уже поел?"
+  source: "tatoeba:524309"
+- text: "He hecho mis deberes."
+  translation: "Я сделал уроки."
+  source: "tatoeba:6945495"
+- text: "He visto la película."
+  translation: "Фильм я видел."
+  source: "tatoeba:2351511"
+- text: "Nunca he ido a Alemania."
+  translation: "Я никогда не был в Германии."
+  source: "tatoeba:1766403"
+exercises:
+- type: "cloze"
+  text: "Esta semana ___ visitado a mis abuelos."
+  answer: "he"
+  hint: "haber, yo"
+  translation: "На этой неделе я навестил бабушку и дедушку."
+- type: "cloze"
+  text: "Ana, ¿___ estado en España?"
+  answer: "has"
+  hint: "haber, tú"
+  translation: "Ана, ты была в Испании?"
+- type: "cloze"
+  text: "Mis padres ___ llegado."
+  answer: "han"
+  hint: "haber, ellos"
+  translation: "Мои родители приехали."
+- type: "cloze"
+  text: "Hoy hemos ___ mucho."
+  answer: "trabajado"
+  hint: "trabajar"
+  translation: "Сегодня мы много работали."
+- type: "cloze"
+  text: "¿Has ___ la película?"
+  answer: "visto"
+  hint: "ver"
+  translation: "Ты видел этот фильм?"
+- type: "cloze"
+  text: "¿Qué has ___ hoy?"
+  answer: "hecho"
+  hint: "hacer"
+  translation: "Что ты сегодня делал?"
+- type: "cloze"
+  text: "Hoy he ___ un correo a mi jefe."
+  answer: "escrito"
+  hint: "escribir"
+  translation: "Сегодня я написал письмо начальнику."
+- type: "cloze"
+  text: "He ___ la ventana."
+  answer: "abierto"
+  hint: "abrir"
+  translation: "Я открыл окно."
+- type: "cloze"
+  text: "___"
+  answer: "Hoy me he levantado temprano."
+  also:
+  - "Me he levantado temprano hoy."
+  - "Hoy me he levantado pronto."
+  translation: "Сегодня я встал рано."
+- type: "cloze"
+  text: "___"
+  answer: "Hemos estado en Madrid tres veces."
+  also:
+  - "Nosotros hemos estado en Madrid tres veces."
+  translation: "Мы были в Мадриде три раза."

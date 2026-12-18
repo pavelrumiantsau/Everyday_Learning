@@ -1,0 +1,193 @@
+# Spanish from the basics (docs/ES-PLAN.md): words and phrases for units es-u15 «Здоровье и тело» and es-u16
+# «Путешествия» that the frequency batches never had. Ids es-w-/es-p-6600+ are explained in Russian
+# (packages/core/src/schema.ts → explanationLangOf). Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and
+# Russian translation copied verbatim by sentence id (scripts/tatoeba.py es-ru); items without a fitting Tatoeba pair have
+# none. Meanings and notes: written with Claude Code.
+
+# --- es-u15 Здоровье и тело ---
+- id: es-p-6600
+  type: phrase
+  cefr: A2
+  text: "Me duele la cabeza."
+  pos: phrase
+  meaning: { ru: "У меня болит голова." }
+  note: { ru: "doler устроен как gustar: болит одно — me duele, болит много — me duelen: Me duelen los pies. — У меня болят ноги. С частями тела — артикль, не mi: me duele la cabeza (не «mi cabeza»)" }
+  examples:
+    - { text: "Me duele la cabeza.", translation: "У меня болит голова.", source: "tatoeba:339837" }
+    - { text: "¿Te duele la cabeza?", translation: "У тебя болит голова?", source: "tatoeba:1057240" }
+    - { text: "Me duelen las piernas.", translation: "У меня болят ноги.", source: "tatoeba:4718889" }
+- id: es-p-6601
+  type: phrase
+  cefr: A2
+  text: "¿Dónde te duele?"
+  pos: phrase
+  meaning: { ru: "Где у тебя болит?" }
+  note: { ru: "на «вы» (врач пациенту): ¿Dónde le duele? Ответ: Me duele aquí. — Болит здесь. Что с тобой? — ¿Qué te pasa?" }
+  examples:
+    - { text: "¿Dónde te duele?", translation: "Где болит?", source: "tatoeba:345728" }
+    - { text: "¿Dónde le duele?", translation: "Где у Вас болит?", source: "tatoeba:1749154" }
+    - { text: "Me duele aquí.", translation: "У меня болит тут.", source: "tatoeba:456098" }
+- id: es-p-6602
+  type: phrase
+  cefr: A2
+  text: "Tengo fiebre."
+  pos: phrase
+  meaning: { ru: "У меня температура." }
+  note: { ru: "с tener, как и возраст: tener fiebre — иметь (повышенную) температуру; так же tener tos — кашлять, tener gripe — болеть гриппом" }
+  examples:
+    - { text: "Tienes fiebre.", translation: "У тебя температура.", source: "tatoeba:3562609" }
+    - { text: "¿Tienes fiebre?", translation: "У тебя температура?", source: "tatoeba:977643" }
+    - { text: "Tengo fiebre alta.", translation: "У меня высокая температура.", source: "tatoeba:979185" }
+- id: es-p-6603
+  type: phrase
+  cefr: A2
+  text: "Estoy resfriado."
+  pos: phrase
+  meaning: { ru: "Я простужен. Я простыл." }
+  note: { ru: "состояние — с estar; женщина говорит Estoy resfriada. То же — Tengo un resfriado" }
+  examples:
+    - { text: "Hoy estoy un poco resfriado.", translation: "Сегодня я немного простужен.", source: "tatoeba:1239461" }
+- id: es-p-6604
+  type: phrase
+  cefr: A2
+  text: "tener que…"
+  pos: phrase
+  meaning: { ru: "надо, нужно; должен (+ инфинитив)" }
+  note: { ru: "кому надо — видно по форме tener: tengo que, tienes que, tiene que, tenemos que, tenéis que, tienen que + инфинитив. Tengo que trabajar. — Мне надо работать. que обязательно (не «tengo trabajar»). Надо вообще, всем — hay que" }
+  examples:
+    - { text: "Tengo que trabajar.", translation: "Мне надо работать.", source: "tatoeba:1786356" }
+    - { text: "Tienes que comer.", translation: "Тебе надо есть.", source: "tatoeba:4594540" }
+    - { text: "Tienes que esperar.", translation: "Тебе надо подождать.", source: "tatoeba:10696373" }
+- id: es-p-6605
+  type: phrase
+  cefr: A2
+  text: "hay que…"
+  pos: phrase
+  meaning: { ru: "надо, нужно (вообще, всем) (+ инфинитив)" }
+  note: { ru: "безличное: лица нет, форма одна — hay que. Hay que beber mucha agua. — Надо пить много воды. Надо конкретному человеку — tener que: Tienes que beber agua" }
+  examples:
+    - { text: "Hay que ir a correos.", translation: "Надо пойти на почту.", source: "tatoeba:1105774" }
+    - { text: "Hay que estudiar para aprobar el examen.", translation: "Чтобы сдать экзамен, нужно заниматься.", source: "tatoeba:6583226" }
+    - { text: "Hay que trabajar, no pensar.", translation: "Работать надо, а не думать.", source: "tatoeba:1136045" }
+- id: es-p-6606
+  type: phrase
+  cefr: A2
+  text: "¿Tiene algo para…?"
+  pos: phrase
+  meaning: { ru: "У вас есть что-нибудь от…? (в аптеке)" }
+  note: { ru: "«от» здесь — para: ¿Tiene algo para la tos? — У вас есть что-нибудь от кашля? ¿Tiene algo para el dolor de cabeza? — …от головной боли?" }
+  examples:
+    - { text: "¿Tiene algo para el resfriado?", translation: "У Вас есть что-нибудь от простуды?", source: "tatoeba:6695383" }
+- id: es-p-6607
+  type: phrase
+  cefr: A2
+  text: "¡Que te mejores!"
+  pos: phrase
+  meaning: { ru: "Поправляйся! Выздоравливай!" }
+  note: { ru: "готовая фраза (форма mejores — сослагательное наклонение, его пока не разбираем). На «вы» — ¡Que se mejore!" }
+  examples:
+    - { text: "Que te mejores.", translation: "Поправляйся.", source: "tatoeba:10888674" }
+    - { text: "Espero que te mejores pronto.", translation: "Надеюсь, ты скоро поправишься.", source: "tatoeba:798182" }
+
+# --- es-u16 Путешествия ---
+- id: es-w-6650
+  type: word
+  cefr: A2
+  text: "haber"
+  pos: verb
+  meaning: { ru: "вспомогательный глагол прошедшего времени (he, has, ha… + причастие)" }
+  note: { ru: "сам не переводится: he visto — я видел, ha llegado — он пришёл. Формы: he, has, ha, hemos, habéis, han. Безличная форма — hay (есть, имеется)" }
+  examples:
+    - { text: "He visto la película.", translation: "Фильм я видел.", source: "tatoeba:2351511" }
+    - { text: "¿Ya has comido?", translation: "Ты уже поел?", source: "tatoeba:524309" }
+    - { text: "Todavía no ha venido.", translation: "Он ещё не пришёл.", source: "tatoeba:863813" }
+- id: es-w-6651
+  type: word
+  cefr: A2
+  text: "postal"
+  pos: noun
+  gender: f
+  meaning: { ru: "открытка" }
+  note: { ru: "женский род: una postal (полностью — una tarjeta postal). mandar una postal — отправить открытку. código postal — почтовый индекс" }
+  examples:
+    - { text: "Envíame una postal.", translation: "Отправь мне открытку.", source: "tatoeba:683424" }
+    - { text: "Mis padres me mandaron una postal.", translation: "Родители прислали мне открытку.", source: "tatoeba:1334139" }
+- id: es-w-6652
+  type: word
+  cefr: A2
+  text: "querido"
+  pos: adj
+  meaning: { ru: "дорогой, милый (о человеке; в обращении)" }
+  note: { ru: "начало письма: Querido Pablo: / Querida Ana: / Queridos amigos: — после имени двоеточие, а не запятая. Дорогой (о цене) — caro" }
+  examples:
+    - { text: "¡Querido amigo mío!", translation: "Мой дорогой друг!", source: "tatoeba:1473833" }
+- id: es-w-6653
+  type: word
+  cefr: A2
+  text: "beso"
+  pos: noun
+  gender: m
+  meaning: { ru: "поцелуй" }
+  note: { ru: "в конце письма близким: Besos. / Un beso. — Целую. Другу: Un abrazo. — Обнимаю" }
+  examples:
+    - { text: "Dame un beso.", translation: "Поцелуй меня.", source: "tatoeba:2351638" }
+    - { text: "¿Me das un beso?", translation: "Поцелуешь меня?", source: "tatoeba:12297646" }
+- id: es-p-6654
+  type: phrase
+  cefr: A2
+  text: "¿Has estado en…?"
+  pos: phrase
+  meaning: { ru: "Ты был(а) в…? Ты бывал(а) в…?" }
+  note: { ru: "«бывать где-то» — estar en в pretérito perfecto: He estado en Madrid. — Я был в Мадриде. No he estado nunca en Italia. — Я никогда не был в Италии. На «вы» — ¿Ha estado en…?" }
+  examples:
+    - { text: "¿Has estado en Australia?", translation: "Ты был в Австралии?", source: "tatoeba:5755720" }
+    - { text: "¿Has estado en el extranjero?", translation: "Ты был за границей?", source: "tatoeba:776431" }
+    - { text: "¿Has estado alguna vez en Asia?", translation: "Ты когда-нибудь бывал в Азии?", source: "tatoeba:11857931" }
+- id: es-p-6655
+  type: phrase
+  cefr: A2
+  text: "alguna vez"
+  pos: phrase
+  meaning: { ru: "когда-нибудь, хоть раз (в вопросе об опыте)" }
+  note: { ru: "¿Has estado alguna vez en España? — Ты когда-нибудь был в Испании? Ответ: Sí, una vez. / Sí, dos veces. / No, nunca" }
+  examples:
+    - { text: "¿Has volado alguna vez?", translation: "Ты когда-нибудь летал?", source: "tatoeba:2694085" }
+    - { text: "¿Alguna vez has tomado ron?", translation: "Ты когда-нибудь пил ром?", source: "tatoeba:12296470" }
+- id: es-p-6656
+  type: phrase
+  cefr: A2
+  text: "Un billete de ida y vuelta para…, por favor."
+  pos: phrase
+  meaning: { ru: "Билет туда и обратно до…, пожалуйста." }
+  note: { ru: "«до» города — para: para Madrid. В одну сторону — un billete de ida (solo ida). Билет на транспорт — billete, в кино и театр — entrada" }
+  examples:
+    - { text: "Un billete de ida y vuelta para León, por favor.", translation: "Один билет туда и обратно до Леона, пожалуйста.", source: "tatoeba:434145" }
+    - { text: "Compré un billete de ida y vuelta.", translation: "Я купила билет туда-обратно.", source: "tatoeba:1591613" }
+- id: es-p-6657
+  type: phrase
+  cefr: A2
+  text: "¿A qué hora sale el tren?"
+  pos: phrase
+  meaning: { ru: "Во сколько отправляется поезд?" }
+  note: { ru: "salir — отправляться (о поезде, автобусе, самолёте); прибывать — llegar: ¿A qué hora llega el tren? — Во сколько прибывает поезд?" }
+  examples:
+    - { text: "¿A qué hora sale el tren?", translation: "Во сколько поезд отходит?", source: "tatoeba:970951" }
+    - { text: "¿A qué hora sale mi vuelo?", translation: "Во сколько вылетает мой рейс?", source: "tatoeba:687419" }
+    - { text: "¿A qué hora sale el último tren?", translation: "Во сколько отправляется последний поезд?", source: "tatoeba:508606" }
+- id: es-p-6658
+  type: phrase
+  cefr: A2
+  text: "¿De qué andén sale?"
+  pos: phrase
+  meaning: { ru: "С какой платформы отправляется (поезд)?" }
+  note: { ru: "el andén — платформа на вокзале. Ответ: Sale del andén tres. — Отправляется с третьей платформы (de + el = del)" }
+  examples: []
+- id: es-p-6659
+  type: phrase
+  cefr: A2
+  text: "¡Buen viaje!"
+  pos: phrase
+  meaning: { ru: "Счастливого пути! Хорошей поездки!" }
+  note: { ru: "buen — так bueno звучит перед существительным мужского рода: un buen viaje, un buen día" }
+  examples:
+    - { text: "¿Cómo estás? ¿Has tenido un buen viaje?", translation: "Как дела? Как съездил?", source: "tatoeba:2882" }

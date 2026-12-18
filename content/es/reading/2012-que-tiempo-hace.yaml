@@ -1,0 +1,47 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u12: hace / está / hay, llueve / nieva, dates and years.
+# Written with Claude Code (source: generated), checked line by line; glossary and notes in Russian.
+id: es-r-2012
+cefr: A1
+kind: sms
+title: "¿Qué tiempo hace en Vilna?"
+topic: "сообщения о погоде"
+source: generated
+text: |
+  Hola, Pablo. ¿Qué tal en Vilna? ¿Qué tiempo hace? En Sevilla hace sol y mucho calor: hoy hace treinta y un grados. ¡Y estamos a doce de mayo! Ana
+
+  Hola, Ana. Aquí hace mal tiempo: está nublado, hace viento y llueve. Hace doce grados. En Lituania la primavera es fresca y el invierno es muy largo. En enero y febrero nieva mucho y hace mucho frío: a veces hace veinte grados bajo cero. Pablo
+
+  ¡Veinte grados bajo cero! Yo prefiero el calor. ¿Cuándo es tu cumpleaños? Ana
+
+  Es el veintiocho de agosto. En verano el tiempo en Vilna es muy bueno: no hace mucho calor y los días son largos. Pablo
+glossary:
+  - { word: "hace", lemma: "hacer", meaning: "делать", note: "о погоде: hace sol — солнечно, hace calor — жарко, hace frío — холодно, hace viento — ветрено" }
+  - { word: "sol", lemma: "sol", meaning: "солнце", pos: noun, gender: m, item: es-w-0229 }
+  - { word: "calor", lemma: "calor", meaning: "жара, тепло", pos: noun, gender: m, note: "сущ., поэтому mucho calor (не «muy»)", item: es-w-0196 }
+  - { word: "un", lemma: "uno", meaning: "один", note: "treinta y un grados: uno → un перед сущ. м. р." }
+  - { word: "grados", lemma: "grado", meaning: "градус", pos: noun, gender: m, item: es-w-6430 }
+  - { word: "estamos", lemma: "estar", meaning: "быть, находиться", note: "Estamos a doce de mayo. — Сегодня двенадцатое мая." }
+  - { word: "mayo", lemma: "mayo", meaning: "май", pos: noun, gender: m, item: es-w-1249 }
+  - { word: "nublado", lemma: "nublado", meaning: "облачный, пасмурный", pos: adj, note: "está nublado — облачно", item: es-w-2259 }
+  - { word: "viento", lemma: "viento", meaning: "ветер", pos: noun, gender: m, item: es-w-0219 }
+  - { word: "llueve", lemma: "llover", meaning: "идти (о дожде)", note: "только 3-е лицо: llueve — идёт дождь (o → ue)", item: es-w-1325 }
+  - { word: "primavera", lemma: "primavera", meaning: "весна", pos: noun, gender: f, item: es-w-0483 }
+  - { word: "fresca", lemma: "fresco", meaning: "прохладный; свежий", pos: adj, note: "ж. р. (la primavera)", item: es-w-0402 }
+  - { word: "invierno", lemma: "invierno", meaning: "зима", pos: noun, gender: m, item: es-w-0382 }
+  - { word: "nieva", lemma: "nevar", meaning: "идти (о снеге)", note: "только 3-е лицо: nieva — идёт снег (e → ie)", item: es-w-1326 }
+  - { word: "frío", lemma: "frío", meaning: "холод; холодный", note: "hace mucho frío — очень холодно", item: es-w-0136 }
+  - { word: "bajo", lemma: "bajo cero", meaning: "ниже нуля", pos: phrase, note: "veinte grados bajo cero — минус двадцать" }
+  - { word: "prefiero", lemma: "preferir", meaning: "предпочитать", note: "наст. вр., я: e → ie", item: es-w-1989 }
+  - { word: "agosto", lemma: "agosto", meaning: "август", pos: noun, gender: m, item: es-w-0799 }
+  - { word: "verano", lemma: "verano", meaning: "лето", pos: noun, gender: m, note: "en verano — летом", item: es-w-0189 }
+questions:
+  - q: "¿Qué tiempo hace hoy en Sevilla?"
+    options: ["Llueve", "Hace sol y calor", "Nieva"]
+    answer: 1
+  - q: "¿Cuándo hace mucho frío en Lituania?"
+    options: ["En enero y febrero", "En mayo", "En agosto"]
+    answer: 0
+  - q: "¿Cuándo es el cumpleaños de Pablo?"
+    options: ["El doce de mayo", "El veinte de enero", "El veintiocho de agosto"]
+    answer: 2

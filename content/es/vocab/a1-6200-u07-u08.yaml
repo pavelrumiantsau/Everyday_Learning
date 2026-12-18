@@ -1,0 +1,130 @@
+# Spanish from the basics (docs/ES-PLAN.md): phrases for units es-u07 «Еда и кафе» and es-u08 «Мой день и время»
+# that the frequency batches never had. Ids es-w-/es-p-6200+ are explained in Russian (packages/core/src/schema.ts →
+# explanationLangOf). Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim
+# by sentence id (scripts/tatoeba.py es-ru). Meanings and notes: written with Claude Code.
+
+# --- es-u07 Еда и кафе ---
+- id: es-p-6200
+  type: phrase
+  cefr: A1
+  text: "¿Qué quieres tomar?"
+  pos: phrase
+  meaning: { ru: "Что ты будешь (есть или пить)?" }
+  note: { ru: "tomar — «брать», а о еде и напитках — «есть, пить»; официант на «вы»: ¿Qué va a tomar?" }
+  examples:
+    - { text: "¿Qué quieres tomar para desayunar?", translation: "Что хочешь пить на завтрак?", source: "tatoeba:508146" }
+- id: es-p-6201
+  type: phrase
+  cefr: A1
+  text: "¿Algo más?"
+  pos: phrase
+  meaning: { ru: "Что-нибудь ещё?" }
+  note: { ru: "так спрашивает официант или продавец; ответ: Nada más, gracias." }
+  examples:
+    - { text: "¿Quiere algo más?", translation: "Хотите чего-нибудь ещё?", source: "tatoeba:1330597" }
+- id: es-p-6202
+  type: phrase
+  cefr: A1
+  text: "Nada más, gracias."
+  pos: phrase
+  meaning: { ru: "Больше ничего, спасибо." }
+  examples:
+    - { text: "Nada más, gracias.", translation: "Больше ничего не надо, спасибо.", source: "tatoeba:456530" }
+- id: es-p-6203
+  type: phrase
+  cefr: A1
+  text: "A mí también."
+  pos: phrase
+  meaning: { ru: "Мне тоже." }
+  note: { ru: "в ответ на me gusta…: — Me gusta el café. — A mí también. Если глагол обычный — Yo también: — Hablo ruso. — Yo también." }
+  examples:
+    - { text: "A mí también me gusta nadar.", translation: "Мне тоже нравится плавать.", source: "tatoeba:3083623" }
+    - { text: "A mí también me gusta el inglés.", translation: "Мне тоже английский нравится.", source: "tatoeba:1009842" }
+- id: es-p-6204
+  type: phrase
+  cefr: A1
+  text: "A mí tampoco."
+  pos: phrase
+  meaning: { ru: "Мне тоже нет (тоже не нравится)." }
+  note: { ru: "в ответ на отрицание: — No me gusta la cerveza. — A mí tampoco. На no me gusta нельзя ответить «también»" }
+  examples:
+    - { text: "A mí tampoco me gusta él.", translation: "Мне он тоже не нравится.", source: "tatoeba:2170541" }
+- id: es-p-6205
+  type: phrase
+  cefr: A1
+  text: "¡Buen provecho!"
+  pos: phrase
+  meaning: { ru: "Приятного аппетита!" }
+  examples:
+    - { text: "¡Buen provecho!", translation: "Приятного аппетита!", source: "tatoeba:449794" }
+
+# --- es-u08 Мой день и время ---
+- id: es-p-6206
+  type: phrase
+  cefr: A1
+  text: "¿Qué hora es?"
+  pos: phrase
+  meaning: { ru: "Который час?" }
+  note: { ru: "ответ: Es la una. (час) / Son las dos, las tres… (два, три…)" }
+  examples:
+    - { text: "¿Qué hora es?", translation: "Который час?", source: "tatoeba:2830" }
+    - { text: "¿Qué hora es ahora?", translation: "Сколько сейчас времени?", source: "tatoeba:455666" }
+- id: es-p-6207
+  type: phrase
+  cefr: A1
+  text: "¿A qué hora…?"
+  pos: phrase
+  meaning: { ru: "Во сколько…? В котором часу…?" }
+  note: { ru: "ответ с a: a la una, a las ocho — в час, в восемь" }
+  examples:
+    - { text: "¿A qué hora cenas?", translation: "Во сколько ты ужинаешь?", source: "tatoeba:1697748" }
+    - { text: "¿A qué hora cierra?", translation: "Когда закрывается?", source: "tatoeba:434285" }
+- id: es-p-6208
+  type: phrase
+  cefr: A1
+  text: "por la tarde"
+  pos: phrase
+  meaning: { ru: "днём, после обеда; вечером (пока светло)" }
+  note: { ru: "la tarde — от обеда (примерно 14:00) до темноты; поэтому buenas tardes = «добрый день» и «добрый вечер»" }
+  examples:
+    - { text: "¿Estás libre por la tarde?", translation: "Ты свободен днём?", source: "tatoeba:2194105" }
+    - { text: "Vendré el domingo por la tarde.", translation: "Я приду в воскресенье вечером.", source: "tatoeba:1476977" }
+- id: es-p-6209
+  type: phrase
+  cefr: A1
+  text: "por la noche"
+  pos: phrase
+  meaning: { ru: "вечером (когда темно); ночью" }
+  examples:
+    - { text: "No trabajo por la noche.", translation: "Я не работаю ночью.", source: "tatoeba:7586084" }
+    - { text: "Duermes por la noche.", translation: "Ночью ты спишь.", source: "tatoeba:5244832" }
+- id: es-p-6210
+  type: phrase
+  cefr: A1
+  text: "y media"
+  pos: phrase
+  meaning: { ru: "и половина, …тридцать (о времени)" }
+  note: { ru: "часы называют уже прошедшие: las tres y media = три тридцать, половина четвёртого" }
+  examples:
+    - { text: "Son las tres y media.", translation: "Сейчас три тридцать.", source: "tatoeba:456176" }
+    - { text: "Es la una y media.", translation: "Сейчас половина второго.", source: "tatoeba:8803545" }
+- id: es-p-6211
+  type: phrase
+  cefr: A1
+  text: "y cuarto"
+  pos: phrase
+  meaning: { ru: "и четверть, …пятнадцать (о времени)" }
+  note: { ru: "las dos y cuarto = два пятнадцать, четверть третьего" }
+  examples:
+    - { text: "Son las dos y cuarto.", translation: "Сейчас четверть третьего.", source: "tatoeba:13045684" }
+    - { text: "Ceno a las siete y cuarto.", translation: "Я ужинаю в семь пятнадцать.", source: "tatoeba:3419160" }
+- id: es-p-6212
+  type: phrase
+  cefr: A1
+  text: "menos cuarto"
+  pos: phrase
+  meaning: { ru: "без четверти, без пятнадцати (о времени)" }
+  note: { ru: "называют следующий час, как по-русски: las tres menos cuarto = без четверти три" }
+  examples:
+    - { text: "Son las tres menos cuarto.", translation: "Сейчас без четверти три.", source: "tatoeba:1013260" }
+    - { text: "Son las ocho menos cuarto.", translation: "Сейчас без четверти восемь.", source: "tatoeba:1136000" }

@@ -8,7 +8,8 @@ Usage:
   python3 scripts/tatoeba.py lt 'regex' [max_words] [count]      # sentences matching a regex, shortest first
   python3 scripts/tatoeba.py lt --words priimti pavojus …          # 2 short examples per word stem (auto-pick for review)
 
-Languages: lt (translations in Russian), es and fr (translations in English).
+Languages: lt (translations in Russian), es and fr (translations in English), es-ru (Spanish with Russian translations,
+for the Spanish course, docs/ES-PLAN.md).
 """
 from __future__ import annotations
 
@@ -20,7 +21,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, ".cache", "sources")
-CFG = {"lt": ("lit", "rus"), "es": ("spa", "eng"), "fr": ("fra", "eng")}
+CFG = {"lt": ("lit", "rus"), "es": ("spa", "eng"), "fr": ("fra", "eng"), "es-ru": ("spa", "rus")}
 
 
 def load(lang: str) -> dict[int, tuple[str, str]]:

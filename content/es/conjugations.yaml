@@ -1,0 +1,260 @@
+# Conjugation tables for the course drill «Спряжение» (docs/ES-PLAN.md P3). Format: verb id → tense → 6 forms
+# [yo, tú, él/ella/usted, nosotros, vosotros, ellos/ellas/ustedes]. Only course verbs; a tense is drilled once the
+# unit that teaches it is reached (presente: with the verb itself).
+# Source: English Wiktionary (https://en.wiktionary.org), CC BY-SA 4.0, collected by scripts/es-conj.py — never typed by hand.
+es-w-1131:  # ser
+  presente: [soy, eres, es, somos, sois, son]
+es-w-6006:  # llamarse
+  presente: [me llamo, te llamas, se llama, nos llamamos, os llamáis, se llaman]
+es-w-0038:  # hablar
+  presente: [hablo, hablas, habla, hablamos, habláis, hablan]
+es-w-0074:  # trabajar
+  presente: [trabajo, trabajas, trabaja, trabajamos, trabajáis, trabajan]
+es-w-0266:  # estudiar
+  presente: [estudio, estudias, estudia, estudiamos, estudiáis, estudian]
+es-w-0063:  # vivir
+  presente: [vivo, vives, vive, vivimos, vivís, viven]
+es-w-0141:  # escribir
+  presente: [escribo, escribes, escribe, escribimos, escribís, escriben]
+es-w-0140:  # leer
+  presente: [leo, lees, lee, leemos, leéis, leen]
+es-w-0014:  # tener
+  presente: [tengo, tienes, tiene, tenemos, tenéis, tienen]
+es-w-1132:  # estar
+  presente: [estoy, estás, está, estamos, estáis, están]
+es-w-0067:  # comer
+  presente: [como, comes, come, comemos, coméis, comen]
+es-w-0139:  # beber
+  presente: [bebo, bebes, bebe, bebemos, bebéis, beben]
+es-w-0061:  # tomar
+  presente: [tomo, tomas, toma, tomamos, tomáis, toman]
+es-w-0011:  # querer
+  presente: [quiero, quieres, quiere, queremos, queréis, quieren]
+es-w-0142:  # aprender
+  presente: [aprendo, aprendes, aprende, aprendemos, aprendéis, aprenden]
+es-w-2184:  # desayunar
+  presente: [desayuno, desayunas, desayuna, desayunamos, desayunáis, desayunan]
+es-w-0156:  # cenar
+  presente: [ceno, cenas, cena, cenamos, cenáis, cenan]
+es-w-2334:  # levantarse (Wiktionary table of levantar + me/te/se/nos/os/se)
+  presente: [me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan]
+es-w-2068:  # ducharse (Wiktionary table of duchar + me/te/se/nos/os/se)
+  presente: [me ducho, te duchas, se ducha, nos duchamos, os ducháis, se duchan]
+es-w-1037:  # acostarse (Wiktionary table of acostar + me/te/se/nos/os/se)
+  presente: [me acuesto, te acuestas, se acuesta, nos acostamos, os acostáis, se acuestan]
+es-w-0095:  # empezar
+  presente: [empiezo, empiezas, empieza, empezamos, empezáis, empiezan]
+es-w-0116:  # terminar
+  presente: [termino, terminas, termina, terminamos, termináis, terminan]
+es-w-0062:  # llegar
+  presente: [llego, llegas, llega, llegamos, llegáis, llegan]
+es-w-0056:  # volver
+  presente: [vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven]
+es-w-0071:  # dormir
+  presente: [duermo, duermes, duerme, dormimos, dormís, duermen]
+es-w-0017:  # poder
+  presente: [puedo, puedes, puede, podemos, podéis, pueden]
+es-w-1989:  # preferir
+  presente: [prefiero, prefieres, prefiere, preferimos, preferís, prefieren]
+es-w-0098:  # jugar
+  presente: [juego, juegas, juega, jugamos, jugáis, juegan]
+es-w-0044:  # hacer
+  presente: [hago, haces, hace, hacemos, hacéis, hacen]
+es-w-0053:  # salir
+  presente: [salgo, sales, sale, salimos, salís, salen]
+es-w-0047:  # ver
+  presente: [veo, ves, ve, vemos, veis, ven]
+es-w-0104:  # poner
+  presente: [pongo, pones, pone, ponemos, ponéis, ponen]
+es-w-0149:  # traer
+  presente: [traigo, traes, trae, traemos, traéis, traen]
+es-w-0023:  # saber
+  presente: [sé, sabes, sabe, sabemos, sabéis, saben]
+es-w-0089:  # conocer
+  presente: [conozco, conoces, conoce, conocemos, conocéis, conocen]
+es-w-0424:  # nadar
+  presente: [nado, nadas, nada, nadamos, nadáis, nadan]
+es-w-0151:  # bailar
+  presente: [bailo, bailas, baila, bailamos, bailáis, bailan]
+es-w-0152:  # cantar
+  presente: [canto, cantas, canta, cantamos, cantáis, cantan]
+es-w-0153:  # correr
+  presente: [corro, corres, corre, corremos, corréis, corren]
+es-w-0161:  # tocar
+  presente: [toco, tocas, toca, tocamos, tocáis, tocan]
+es-w-0118:  # escuchar
+  presente: [escucho, escuchas, escucha, escuchamos, escucháis, escuchan]
+es-w-0421:  # cocinar
+  presente: [cocino, cocinas, cocina, cocinamos, cocináis, cocinan]
+es-w-0670:  # pasear
+  presente: [paseo, paseas, pasea, paseamos, paseáis, pasean]
+es-w-1979:  # viajar
+  presente: [viajo, viajas, viaja, viajamos, viajáis, viajan]
+es-w-0041:  # ir
+  presente: [voy, vas, va, vamos, vais, van]
+es-w-1240:  # seguir
+  presente: [sigo, sigues, sigue, seguimos, seguís, siguen]
+es-w-0948:  # girar
+  presente: [giro, giras, gira, giramos, giráis, giran]
+es-w-0430:  # cruzar
+  presente: [cruzo, cruzas, cruza, cruzamos, cruzáis, cruzan]
+es-w-0077:  # comprar
+  presente: [compro, compras, compra, compramos, compráis, compran]
+es-w-0302:  # costar
+  presente: [cuesto, cuestas, cuesta, costamos, costáis, cuestan]
+es-w-0080:  # pagar
+  presente: [pago, pagas, paga, pagamos, pagáis, pagan]
+es-w-0159:  # probar
+  presente: [pruebo, pruebas, prueba, probamos, probáis, prueban]
+es-w-0101:  # llevar
+  presente: [llevo, llevas, lleva, llevamos, lleváis, llevan]
+es-w-0092:  # pensar
+  presente: [pienso, piensas, piensa, pensamos, pensáis, piensan]
+es-w-0059:  # venir
+  presente: [vengo, vienes, viene, venimos, venís, vienen]
+es-w-0901:  # invitar
+  presente: [invito, invitas, invita, invitamos, invitáis, invitan]
+es-w-1234:  # quedar
+  presente: [quedo, quedas, queda, quedamos, quedáis, quedan]
+es-w-0032:  # esperar
+  presente: [espero, esperas, espera, esperamos, esperáis, esperan]
+es-w-1995:  # reservar
+  presente: [reservo, reservas, reserva, reservamos, reserváis, reservan]
+es-w-0413:  # visitar
+  presente: [visito, visitas, visita, visitamos, visitáis, visitan]
+es-w-0404:  # celebrar
+  presente: [celebro, celebras, celebra, celebramos, celebráis, celebran]
+es-w-2185:  # preparar
+  presente: [preparo, preparas, prepara, preparamos, preparáis, preparan]
+es-w-0083:  # buscar
+  presente: [busco, buscas, busca, buscamos, buscáis, buscan]
+es-w-0050:  # decir
+  presente: [digo, dices, dice, decimos, decís, dicen]
+es-w-0649:  # practicar
+  presente: [practico, practicas, practica, practicamos, practicáis, practican]
+es-w-0263:  # explicar
+  presente: [explico, explicas, explica, explicamos, explicáis, explican]
+es-w-0147:  # preguntar
+  presente: [pregunto, preguntas, pregunta, preguntamos, preguntáis, preguntan]
+es-w-1703:  # contestar
+  presente: [contesto, contestas, contesta, contestamos, contestáis, contestan]
+es-w-0029:  # entender
+  presente: [entiendo, entiendes, entiende, entendemos, entendéis, entienden]
+es-w-1664:  # aprobar
+  presente: [apruebo, apruebas, aprueba, aprobamos, aprobáis, aprueban]
+es-w-1720:  # suspender
+  presente: [suspendo, suspendes, suspende, suspendemos, suspendéis, suspenden]
+es-w-0086:  # llamar
+  presente: [llamo, llamas, llama, llamamos, llamáis, llaman]
+es-w-1237:  # dejar
+  presente: [dejo, dejas, deja, dejamos, dejáis, dejan]
+es-w-1981:  # enviar
+  presente: [envío, envías, envía, enviamos, enviáis, envían]
+es-w-1990:  # descansar
+  presente: [descanso, descansas, descansa, descansamos, descansáis, descansan]
+es-w-0398:  # cuidar
+  presente: [cuido, cuidas, cuida, cuidamos, cuidáis, cuidan]
+es-w-2338:  # sentirse (Wiktionary table of sentir + me/te/se/nos/os/se)
+  presente: [me siento, te sientes, se siente, nos sentimos, os sentís, se sienten]
+es-w-1225:  # pasar
+  presente: [paso, pasas, pasa, pasamos, pasáis, pasan]
+es-w-6650:  # haber (auxiliary of pretérito perfecto; Wiktionary gives "ha, hay" for the 3rd person — the impersonal hay is left out)
+  presente: [he, has, ha, hemos, habéis, han]
+es-w-0143:  # abrir
+  presente: [abro, abres, abre, abrimos, abrís, abren]
+es-w-0299:  # romper
+  presente: [rompo, rompes, rompe, rompemos, rompéis, rompen]
+es-w-0110:  # perder
+  presente: [pierdo, pierdes, pierde, perdemos, perdéis, pierden]
+es-w-0162:  # sacar
+  presente: [saco, sacas, saca, sacamos, sacáis, sacan]
+es-w-2336:  # quedarse (Wiktionary table of quedar + me/te/se/nos/os/se)
+  presente: [me quedo, te quedas, se queda, nos quedamos, os quedáis, se quedan]
+es-w-2064:  # divertirse (Wiktionary table of divertir + me/te/se/nos/os/se)
+  presente: [me divierto, te diviertes, se divierte, nos divertimos, os divertís, se divierten]
+es-w-2065:  # aburrirse (Wiktionary table of aburrir + me/te/se/nos/os/se)
+  presente: [me aburro, te aburres, se aburre, nos aburrimos, os aburrís, se aburren]
+es-w-0260:  # limpiar
+  presente: [limpio, limpias, limpia, limpiamos, limpiáis, limpian]
+es-w-0655:  # lavar
+  presente: [lavo, lavas, lava, lavamos, laváis, lavan]
+es-w-1991:  # ordenar
+  presente: [ordeno, ordenas, ordena, ordenamos, ordenáis, ordenan]
+es-w-2205:  # fregar
+  presente: [friego, friegas, friega, fregamos, fregáis, friegan]
+es-w-2208:  # planchar
+  presente: [plancho, planchas, plancha, planchamos, plancháis, planchan]
+es-w-1313:  # ganar
+  presente: [gano, ganas, gana, ganamos, ganáis, ganan]
+es-w-0154:  # caminar
+  presente: [camino, caminas, camina, caminamos, camináis, caminan]
+es-w-0666:  # gastar
+  presente: [gasto, gastas, gasta, gastamos, gastáis, gastan]
+es-w-0251:  # recibir
+  presente: [recibo, recibes, recibe, recibimos, recibís, reciben]
+es-w-0946:  # nacer
+  presente: [nazco, naces, nace, nacemos, nacéis, nacen]
+es-w-0419:  # crecer
+  presente: [crezco, creces, crece, crecemos, crecéis, crecen]
+es-w-2060:  # casarse (Wiktionary table of casar + me/te/se/nos/os/se)
+  presente: [me caso, te casas, se casa, nos casamos, os casáis, se casan]
+es-w-2061:  # divorciarse (Wiktionary table of divorciar + me/te/se/nos/os/se)
+  presente: [me divorcio, te divorcias, se divorcia, nos divorciamos, os divorciáis, se divorcian]
+es-w-1713:  # mudarse (Wiktionary table of mudar + me/te/se/nos/os/se)
+  presente: [me mudo, te mudas, se muda, nos mudamos, os mudáis, se mudan]
+es-w-2266:  # jubilarse (Wiktionary table of jubilar + me/te/se/nos/os/se)
+  presente: [me jubilo, te jubilas, se jubila, nos jubilamos, os jubiláis, se jubilan]
+es-w-1314:  # morir
+  presente: [muero, mueres, muere, morimos, morís, mueren]
+es-w-2322:  # enamorarse (Wiktionary table of enamorar + me/te/se/nos/os/se)
+  presente: [me enamoro, te enamoras, se enamora, nos enamoramos, os enamoráis, se enamoran]
+es-w-0107:  # dar
+  presente: [doy, das, da, damos, dais, dan]
+es-w-0146:  # pedir
+  presente: [pido, pides, pide, pedimos, pedís, piden]
+es-w-0112:  # cambiar
+  presente: [cambio, cambias, cambia, cambiamos, cambiáis, cambian]
+es-w-0060:  # encontrar
+  presente: [encuentro, encuentras, encuentra, encontramos, encontráis, encuentran]
+es-w-0158:  # recordar
+  presente: [recuerdo, recuerdas, recuerda, recordamos, recordáis, recuerdan]
+es-w-0257:  # olvidar
+  presente: [olvido, olvidas, olvida, olvidamos, olvidáis, olvidan]
+es-w-0160:  # contar
+  presente: [cuento, cuentas, cuenta, contamos, contáis, cuentan]
+es-w-2315:  # soler
+  presente: [suelo, sueles, suele, solemos, soléis, suelen]
+es-w-2063:  # reírse (Wiktionary table of reír + me/te/se/nos/os/se)
+  presente: [me río, te ríes, se ríe, nos reímos, os reís, se ríen]
+es-w-2313:  # llorar
+  presente: [lloro, lloras, llora, lloramos, lloráis, lloran]
+es-w-0287:  # saltar
+  presente: [salto, saltas, salta, saltamos, saltáis, saltan]
+es-w-0163:  # subir
+  presente: [subo, subes, sube, subimos, subís, suben]
+es-w-0433:  # enseñar
+  presente: [enseño, enseñas, enseña, enseñamos, enseñáis, enseñan]
+es-w-1643:  # dibujar
+  presente: [dibujo, dibujas, dibuja, dibujamos, dibujáis, dibujan]
+es-w-0668:  # pintar
+  presente: [pinto, pintas, pinta, pintamos, pintáis, pintan]
+es-w-0114:  # ayudar
+  presente: [ayudo, ayudas, ayuda, ayudamos, ayudáis, ayudan]
+es-w-2326:  # funcionar
+  presente: [funciono, funcionas, funciona, funcionamos, funcionáis, funcionan]
+es-w-1984:  # arreglar
+  presente: [arreglo, arreglas, arregla, arreglamos, arregláis, arreglan]
+es-w-0293:  # robar
+  presente: [robo, robas, roba, robamos, robáis, roban]
+es-w-0395:  # firmar
+  presente: [firmo, firmas, firma, firmamos, firmáis, firman]
+es-w-0881:  # cobrar
+  presente: [cobro, cobras, cobra, cobramos, cobráis, cobran]
+es-w-0586:  # devolver
+  presente: [devuelvo, devuelves, devuelve, devolvemos, devolvéis, devuelven]
+es-w-2062:  # quejarse
+  presente: [me quejo, te quejas, se queja, nos quejamos, os quejáis, se quejan]
+es-w-1041:  # equivocarse
+  presente: [me equivoco, te equivocas, se equivoca, nos equivocamos, os equivocáis, se equivocan]
+es-w-1043:  # preocuparse (Wiktionary table of preocupar + me/te/se/nos/os/se)
+  presente: [me preocupo, te preocupas, se preocupa, nos preocupamos, os preocupáis, se preocupan]

@@ -1,0 +1,103 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2036"
+cefr: "A2"
+order: 2036
+title: "Fui, hice, estuve, tuve; hoy he comido — ayer comí"
+explanation:
+  ru: |
+    **Самые частые неправильные формы indefinido:**
+    - *ir* и *ser* — формы **одинаковые**: **fui, fuiste, fue, fuimos, fuisteis, fueron**. *Fui al cine.* — Я ходил в кино. *Fue genial.* — Было здорово. Какой это глагол — видно по смыслу: «куда» (*a* + место) — это *ir*.
+    - *hacer*: **hice, hiciste, hizo, hicimos, hicisteis, hicieron** (*hizo* — с *z*). *¿Qué hiciste ayer?* — Что ты делал вчера?
+    - *estar*: **estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron**. *Estuve en casa.* — Я был дома.
+    - *tener*: **tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron**. *Tuve que trabajar.* — Мне пришлось работать.
+
+    У этих форм **нет знака ударения**: *hice, estuve, hizo, fue* (не «hicé», «estuvó»).
+
+    **В Испании: hoy he comido — ayer comí**
+    - время **ещё не закончилось** (*hoy, esta mañana, esta semana, este año*) или **опыт** (*nunca, alguna vez, ya*) → pretérito perfecto: *Hoy he comido en casa.* — Сегодня я обедал дома.
+    - время **закончилось** (*ayer, anoche, el sábado, la semana pasada, el año pasado, en 2010*) → indefinido: *Ayer comí en un restaurante.* — Вчера я обедал в ресторане.
+    - *Esta semana he ido al cine dos veces.* — На этой неделе я два раза ходил в кино. *El sábado fui al cine.* — В субботу я ходил в кино.
+
+    В Латинской Америке и о сегодняшнем дне обычно говорят indefinido (*hoy comí*) — это тоже правильно, но в Испании (и в этом курсе) — *hoy he comido*.
+
+    **Рассказ о выходных:**
+    — *¿Qué tal el fin de semana?*
+    — *¡Genial! El sábado fui a la playa con unos amigos. Por la noche hicimos una barbacoa. El domingo estuve en casa y no hice nada especial. Lo pasé muy bien.*
+comparison:
+  ru: |
+    Русское «я был» по-испански — разные глаголы:
+    - где был, в каком состоянии — *estar*: *Estuve en Madrid.* — Я был в Мадриде. *Estuve enfermo.* — Я болел.
+    - каким было что-то, кем был — *ser*: *Fue un buen día.* — Это был хороший день.
+    - «ходил, ездил» — *ir*: *Fui a Madrid.* — Я ездил в Мадрид. Но не «fui en Madrid»: если «в Мадриде» — *estuve en Madrid*.
+examples:
+- text: "Fui al cine."
+  translation: "Я пошёл в кино."
+  source: "tatoeba:13713742"
+- text: "Fue un buen día."
+  translation: "Хороший был день."
+  source: "tatoeba:4861635"
+- text: "Ayer estuve ocupado."
+  translation: "Вчера я был занят."
+  source: "tatoeba:721921"
+- text: "Tuve que trabajar."
+  translation: "Я должен был работать."
+  source: "tatoeba:2972803"
+- text: "Hice la cena."
+  translation: "Я приготовил ужин."
+  source: "tatoeba:2002697"
+exercises:
+- type: "cloze"
+  text: "El sábado ___ a la playa con mis amigos."
+  answer: "fui"
+  hint: "ir, yo"
+  translation: "В субботу я ездил на пляж с друзьями."
+- type: "cloze"
+  text: "¿Qué ___ ayer?"
+  answer: "hiciste"
+  hint: "hacer, tú"
+  translation: "Что ты делал вчера?"
+- type: "cloze"
+  text: "Ayer ___ en casa todo el día."
+  answer: "estuve"
+  hint: "estar, yo"
+  translation: "Вчера я весь день был дома."
+- type: "cloze"
+  text: "El domingo ___ que trabajar."
+  answer: "tuve"
+  hint: "tener, yo"
+  translation: "В воскресенье мне пришлось работать."
+- type: "cloze"
+  text: "La fiesta ___ genial."
+  answer: "fue"
+  hint: "ser, ella"
+  translation: "Вечеринка была классная."
+- type: "cloze"
+  text: "¿Qué ___ Ana el fin de semana pasado?"
+  answer: "hizo"
+  hint: "hacer, ella"
+  translation: "Что Ана делала в прошлые выходные?"
+- type: "cloze"
+  text: "Hoy ___ comido en casa."
+  answer: "he"
+  hint: "сегодня → pretérito perfecto"
+  translation: "Сегодня я обедал дома."
+- type: "cloze"
+  text: "Ayer ___ en un restaurante."
+  answer: "comí"
+  hint: "comer, yo; вчера → indefinido"
+  translation: "Вчера я обедал в ресторане."
+- type: "cloze"
+  text: "___"
+  answer: "El fin de semana pasado fui a Madrid."
+  also:
+  - "Fui a Madrid el fin de semana pasado."
+  translation: "В прошлые выходные я ездил в Мадрид."
+- type: "cloze"
+  text: "___"
+  answer: "Hoy no he hecho nada."
+  also:
+  - "No he hecho nada hoy."
+  translation: "Сегодня я ничего не делал."

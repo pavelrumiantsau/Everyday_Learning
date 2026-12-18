@@ -14,6 +14,7 @@ import {
   getText,
   lookupWord,
   markTextRead,
+  readAloud,
   type Lang,
   type ReadingList,
   type ReadingRating,
@@ -23,7 +24,7 @@ import {
 } from "../api";
 import type { MiniFeature } from "../features";
 import { FLAG } from "../flags";
-import { haptic } from "../telegram";
+import { haptic, tg } from "../telegram";
 
 function HomeEntry({ open }: { open: () => void }) {
   const [list, setList] = useState<ReadingList | null>(null);
@@ -186,7 +187,8 @@ function AddOwn({ onCancel, onSaved }: { onCancel: () => void; onSaved: (id: str
 
 interface Selected { word: string; sentence: string; key: string }
 
-function Reader({ id, lang, onDone }: { id: string; lang: Lang; onDone: () => void }) {
+/** One text: tap a word for its meaning, then the quiz. `back` adds a «‹ Назад» link (used from a course unit). */
+export function Reader({ id, lang, onDone, back }: { id: string; lang: Lang; onDone: () => void; back?: () => void }) {
   const [text, setText] = useState<ReadingTextFull | null>(null);
   const [selected, setSelected] = useState<Selected | null>(null);
   const [quiz, setQuiz] = useState(false);
@@ -200,6 +202,11 @@ function Reader({ id, lang, onDone }: { id: string; lang: Lang; onDone: () => vo
 
   return (
     <main className="screen">
+      {back && (
+        <div className="top-line">
+          <button className="link" onClick={back}>‹ Назад</button>
+        </div>
+      )}
       <h1>{text.title}</h1>
       <p className="hint small">
         {FLAG[lang]} {text.cefr ? `${text.cefr} · ` : ""}
@@ -231,6 +238,18 @@ function Reader({ id, lang, onDone }: { id: string; lang: Lang; onDone: () => vo
       <button className="button big" onClick={() => setQuiz(true)}>
         {text.questions.length ? "Проверить понимание" : "Дочитал(а)"}
       </button>
+      {/^es-r-2\d{3}$/.test(text.id) && (
+        <button
+          className="secondary center-text"
+          onClick={() => {
+            haptic("tap");
+            void readAloud(text.id).then(() => tg?.close?.(), () => window.alert("Не получилось отправить текст в чат — попробуй позже."));
+          }}
+        >
+          🗣 Прочитать вслух
+          <span className="hint small">текст придёт в чат — ответь голосовым, я скажу, какие слова не распознались</span>
+        </button>
+      )}
       {text.own && (
         <button
           className="secondary center-text"

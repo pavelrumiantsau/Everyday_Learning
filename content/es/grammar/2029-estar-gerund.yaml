@@ -1,0 +1,96 @@
+# Grammar lesson (one per file). Format: packages/core/src/schema.ts → Lesson; see docs/PLAN.md §6.5.
+# Spanish from the basics (docs/ES-PLAN.md): explained in Russian (ids es-g-2001+).
+# Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and Russian translation copied verbatim by sentence id.
+# Explanation and exercises: written with Claude Code; exercises are append-only (card ids use their position).
+id: "es-g-2029"
+cefr: "A2"
+order: 2029
+title: "Estoy trabajando: estar + герундий"
+explanation:
+  ru: |
+    Что происходит **прямо сейчас** — **estar + герундий**:
+    - *Estoy trabajando.* — Я (сейчас) работаю.
+    - *¿Qué estás haciendo?* — Что ты делаешь?
+
+    Меняется только *estar*: **estoy, estás, está, estamos, estáis, están**. Герундий не меняется ни по лицам, ни по роду: *Ella está comiendo. Ellos están comiendo.*
+
+    **Как образовать герундий:**
+    - **-ar → -ando**: trabajar → trabaj**ando**, hablar → habl**ando**, estudiar → estudi**ando**
+    - **-er, -ir → -iendo**: comer → com**iendo**, hacer → hac**iendo**, escribir → escrib**iendo**
+    - основа кончается на гласную (le-er, tra-er) → **-yendo**: leer → **leyendo**, traer → **trayendo**
+    - несколько глаголов на -ir меняют гласную корня: dormir → **durmiendo**, decir → **diciendo**
+
+    Возвратные *me, te, se…* ставят перед *estar*: *Me estoy duchando.* — Я принимаю душ. (Можно и слитно: *Estoy duchándome.*)
+comparison:
+  ru: |
+    По-русски «я читаю» — и «читаю прямо сейчас», и «читаю вообще, люблю читать». По-испански для «прямо сейчас» обычно *estar* + герундий: *Estoy leyendo.* — Я (сейчас) читаю. А *Leo mucho.* — Я много читаю (вообще).
+examples:
+- text: "Estoy trabajando."
+  translation: "Я работаю."
+  source: "tatoeba:2150085"
+- text: "Ahora estamos estudiando."
+  translation: "Сейчас мы занимаемся."
+  source: "tatoeba:2423909"
+- text: "Estoy leyendo."
+  translation: "Я читаю."
+  source: "tatoeba:1433802"
+- text: "¿Qué estás diciendo?"
+  translation: "Что ты говоришь?"
+  source: "tatoeba:1033586"
+- text: "Está lloviendo."
+  translation: "Идёт дождь."
+  source: "tatoeba:456238"
+exercises:
+- type: "cloze"
+  text: "Ahora estoy ___ en la oficina."
+  answer: "trabajando"
+  hint: "trabajar"
+  translation: "Сейчас я работаю в офисе."
+- type: "cloze"
+  text: "¿Qué ___ haciendo?"
+  answer: "estás"
+  hint: "estar, tú"
+  translation: "Что ты (сейчас) делаешь?"
+- type: "cloze"
+  text: "Nosotros ___ comiendo."
+  answer: "estamos"
+  hint: "estar, nosotros"
+  translation: "Мы (сейчас) едим."
+- type: "cloze"
+  text: "Mi hermano está ___ un libro."
+  answer: "leyendo"
+  hint: "leer"
+  translation: "Мой брат читает книгу."
+- type: "cloze"
+  text: "El bebé está ___."
+  answer: "durmiendo"
+  hint: "dormir"
+  translation: "Ребёнок спит."
+- type: "cloze"
+  text: "Los niños están ___ en el jardín."
+  answer: "jugando"
+  hint: "jugar"
+  translation: "Дети играют в саду."
+- type: "cloze"
+  text: "Ana está ___ un mensaje."
+  answer: "escribiendo"
+  hint: "escribir"
+  translation: "Ана пишет сообщение."
+- type: "cloze"
+  text: "¿Qué está ___ el profesor?"
+  answer: "diciendo"
+  hint: "decir"
+  translation: "Что говорит учитель?"
+- type: "cloze"
+  text: "___"
+  answer: "Estamos viendo una película."
+  also:
+  - "Nosotros estamos viendo una película."
+  translation: "Мы (сейчас) смотрим фильм."
+- type: "cloze"
+  text: "___"
+  answer: "Mis padres están cenando ahora."
+  also:
+  - "Ahora mis padres están cenando."
+  - "Mis padres ahora están cenando."
+  translation: "Мои родители сейчас ужинают."

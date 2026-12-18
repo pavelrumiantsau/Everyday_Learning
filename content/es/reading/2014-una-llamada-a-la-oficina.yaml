@@ -1,0 +1,63 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u14: estar + gerund; work and studies; phone phrases.
+# Written with Claude Code (source: generated), checked line by line; glossary and notes in Russian.
+id: es-r-2014
+cefr: A2
+kind: dialogue
+title: "Una llamada a la oficina"
+topic: "звонок в офис"
+source: generated
+text: |
+  Son las once de la mañana. En la oficina todos están trabajando. Marta está escribiendo un correo, Luis está hablando con un cliente y el jefe está en una reunión. Suena el teléfono.
+
+  — ¿Diga?
+  — Hola, buenos días. ¿Está Pablo Gómez?
+  — ¿De parte de quién?
+  — De parte de Ana, su hermana.
+  — Un momento, por favor… Lo siento, ahora no puede ponerse. Está en la reunión con el jefe. ¿Quiere dejar un mensaje?
+  — No, gracias. Llamo más tarde.
+
+  Por la tarde Pablo llama a su hermana.
+
+  — Hola, Ana. ¿Qué estás haciendo?
+  — Estoy estudiando. Mañana tengo un examen de inglés y es muy difícil.
+  — ¿Y qué tal el curso?
+  — Bien, pero hay muchos deberes. ¿Y tú? ¿Estás trabajando?
+  — Sí, ahora mismo estoy terminando un proyecto para un cliente.
+  — Vale. Te llamo esta noche.
+  — Hasta luego.
+glossary:
+  - { word: "trabajando", lemma: "trabajar", meaning: "работать", note: "герундий: están trabajando — (сейчас) работают" }
+  - { word: "escribiendo", lemma: "escribir", meaning: "писать", note: "герундий (-ir → -iendo): está escribiendo — пишет" }
+  - { word: "correo", lemma: "correo", meaning: "почта; электронное письмо", pos: noun, gender: m, note: "здесь: e-mail", item: es-w-0321 }
+  - { word: "hablando", lemma: "hablar", meaning: "говорить", note: "герундий (-ar → -ando)" }
+  - { word: "cliente", lemma: "cliente", meaning: "клиент", pos: noun, gender: mf, item: es-w-0174 }
+  - { word: "jefe", lemma: "jefe", meaning: "начальник", pos: noun, gender: m, item: es-w-0064 }
+  - { word: "reunión", lemma: "reunión", meaning: "совещание, собрание", pos: noun, gender: f, item: es-w-0130 }
+  - { word: "Suena", lemma: "sonar", meaning: "звонить, звучать (о телефоне)", pos: verb, note: "наст. вр., он: o → ue" }
+  - { word: "Diga", lemma: "¿Diga?", meaning: "алло? (от decir — говорить)", note: "¿Diga? — Алло? (так отвечают на звонок)", item: es-p-6553 }
+  - { word: "parte", lemma: "¿De parte de quién?", meaning: "кто (его) спрашивает?", pos: phrase, note: "¿De parte de quién? — Кто его спрашивает?", item: es-p-6554 }
+  - { word: "momento", lemma: "momento", meaning: "момент, минута", pos: noun, gender: m, note: "Un momento, por favor. — Минутку.", item: es-w-1227 }
+  - { word: "ponerse", lemma: "Ahora no puede ponerse.", meaning: "сейчас он не может подойти (к телефону)", note: "Ahora no puede ponerse. — Сейчас он не может подойти.", item: es-p-6556 }
+  - { word: "dejar", lemma: "dejar", meaning: "оставлять", pos: verb, item: es-w-1237 }
+  - { word: "mensaje", lemma: "mensaje", meaning: "сообщение", pos: noun, gender: m, note: "¿Quiere dejar un mensaje? — Хотите что-нибудь передать?", item: es-w-2081 }
+  - { word: "llama", lemma: "llamar", meaning: "звонить; звать", note: "наст. вр., он; llamar a alguien — звонить кому-то", item: es-w-0086 }
+  - { word: "haciendo", lemma: "hacer", meaning: "делать", note: "¿Qué estás haciendo? — Что ты (сейчас) делаешь?" }
+  - { word: "estudiando", lemma: "estudiar", meaning: "заниматься, учиться", note: "герундий: estoy estudiando — я (сейчас) занимаюсь" }
+  - { word: "examen", lemma: "examen", meaning: "экзамен", pos: noun, gender: m, item: es-w-0336 }
+  - { word: "difícil", lemma: "difícil", meaning: "трудный", pos: adj, item: es-w-0076 }
+  - { word: "curso", lemma: "curso", meaning: "курс (занятий)", pos: noun, gender: m, item: es-w-6550 }
+  - { word: "deberes", lemma: "deberes", meaning: "домашнее задание", pos: noun, gender: m, item: es-w-2269 }
+  - { word: "mismo", lemma: "ahora mismo", meaning: "прямо сейчас", pos: phrase, item: es-p-2284 }
+  - { word: "terminando", lemma: "terminar", meaning: "заканчивать", note: "герундий: estoy terminando — заканчиваю" }
+  - { word: "proyecto", lemma: "proyecto", meaning: "проект", pos: noun, gender: m, item: es-w-1385 }
+questions:
+  - q: "¿Qué está haciendo Marta?"
+    options: ["Está hablando por teléfono", "Está escribiendo un correo", "Está en una reunión"]
+    answer: 1
+  - q: "¿Por qué no puede ponerse Pablo?"
+    options: ["Está en una reunión", "Está en casa", "Está comiendo"]
+    answer: 0
+  - q: "¿Qué tiene Ana mañana?"
+    options: ["Una reunión", "Un proyecto", "Un examen de inglés"]
+    answer: 2

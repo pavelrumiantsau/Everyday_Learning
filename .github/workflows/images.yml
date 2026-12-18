@@ -36,7 +36,21 @@ jobs:
           git config user.email "p.rumiantsau@gmail.com"
           if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
             git checkout -B "$BRANCH" "origin/$BRANCH"
-            git merge --no-edit origin/main
+            if ! git merge --no-edit origin/main; then
+              # Both sides add entries to the manifest (main: hand-drawn SVGs, this branch: drawn WebPs). Take the union;
+              # the Draw step below rebuilds it from the files and prompts anyway. Any other conflict still fails.
+              conflicts=$(git diff --name-only --diff-filter=U)
+              if [ "$conflicts" != "apps/miniapp/public/img/manifest.json" ]; then echo "Conflicts: $conflicts"; exit 1; fi
+              python3 - <<'EOF'
+          import json, subprocess
+          p = "apps/miniapp/public/img/manifest.json"
+          side = lambda n: json.loads(subprocess.run(["git", "show", f":{n}:{p}"], capture_output=True, text=True, check=True).stdout)
+          m = side(2) | side(3)
+          open(p, "w", encoding="utf-8").write(json.dumps({i: m[i] for i in sorted(m)}, separators=(",", ":")) + "\n")
+          EOF
+              git add apps/miniapp/public/img/manifest.json
+              git commit --no-edit
+            fi
           else
             git checkout -b "$BRANCH"
           fi

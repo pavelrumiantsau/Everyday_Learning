@@ -1,0 +1,54 @@
+# Reading text (one per file). Format: packages/core/src/schema.ts → ReadingText; see docs/PLAN.md §6.6.
+# Spanish course «Испанский с нуля» (docs/ES-PLAN.md P7), unit es-u05: glossary and topic in Russian.
+# Written with Claude Code (source: generated), only grammar and words taught up to this unit.
+id: es-r-2005
+cefr: A1
+kind: sms
+title: "¿Cómo es tu profesor?"
+topic: "переписка: какой он?"
+source: generated
+text: |
+  Lucía: Hola, Marta. ¿Cómo es tu profesor de inglés?
+
+  Marta: Es un hombre joven, alto y delgado. Tiene el pelo negro y los ojos verdes. Es muy simpático y muy inteligente. Las clases son divertidas. ¿Y tu profesora de francés?
+
+  Lucía: Es una señora mayor, baja y un poco gorda. Es rubia y tiene los ojos azules. Es amable, pero las clases son un poco aburridas.
+
+  Marta: ¿Y cómo estás tú? ¿Estás bien?
+
+  Lucía: No muy bien. Trabajo mucho y estoy muy cansada. Y mi hermano está enfermo.
+
+  Marta: ¡Ay! Lo siento. ¡Ánimo!
+glossary:
+  - { word: hombre, lemma: hombre, pos: noun, gender: m, meaning: "мужчина", item: es-w-1184 }
+  - { word: alto, lemma: alto, pos: adj, meaning: "высокий", item: es-w-2002 }
+  - { word: delgado, lemma: delgado, pos: adj, meaning: "худой, стройный", item: es-w-1100 }
+  - { word: pelo, lemma: pelo, pos: noun, gender: m, meaning: "волосы", item: es-w-1252, note: "ед. ч.: tiene el pelo negro — у него чёрные волосы" }
+  - { word: negro, lemma: negro, pos: adj, meaning: "чёрный", item: es-w-2026 }
+  - { word: ojos, lemma: ojo, pos: noun, gender: m, meaning: "глаза", item: es-w-0070, note: "мн. ч." }
+  - { word: verdes, lemma: verde, pos: adj, meaning: "зелёные", item: es-w-0245, note: "мн. ч.: verde → verdes" }
+  - { word: simpático, lemma: simpático, pos: adj, meaning: "приятный, дружелюбный", item: es-w-2012 }
+  - { word: clases, lemma: clase, pos: noun, gender: f, meaning: "урок, занятие", item: es-w-0075, note: "мн. ч.; la clase" }
+  - { word: divertidas, lemma: divertido, pos: adj, meaning: "весёлые, интересные", item: es-w-2017, note: "ж. р. мн. ч. — к las clases" }
+  - { word: señora, lemma: señora, pos: noun, gender: f, meaning: "женщина, госпожа", item: es-w-2071 }
+  - { word: baja, lemma: bajo, pos: adj, meaning: "невысокая", item: es-w-2003, note: "ж. р. от bajo" }
+  - { word: gorda, lemma: gordo, pos: adj, meaning: "полная, толстая", item: es-w-0306, note: "ж. р. от gordo" }
+  - { word: rubia, lemma: rubio, pos: adj, meaning: "светловолосая, блондинка", item: es-w-0596, note: "ж. р. от rubio" }
+  - { word: azules, lemma: azul, pos: adj, meaning: "голубые, синие", item: es-w-0243, note: "мн. ч.: azul → azules" }
+  - { word: amable, lemma: amable, pos: adj, meaning: "любезный, добрый", item: es-w-0897, note: "одна форма для м. р. и ж. р." }
+  - { word: aburridas, lemma: aburrido, pos: adj, meaning: "скучные", item: es-w-0261, note: "ж. р. мн. ч.; ser aburrido — быть скучным" }
+  - { word: estás, lemma: estar, pos: verb, meaning: "быть (как себя чувствуешь)", item: es-w-1132, note: "наст. вр., ты" }
+  - { word: cansada, lemma: cansado, pos: adj, meaning: "уставшая", item: es-w-0241, note: "ж. р.; estar cansado — состояние сейчас" }
+  - { word: enfermo, lemma: enfermo, pos: adj, meaning: "больной", item: es-w-0239, note: "estar enfermo — болеть (сейчас)" }
+  - { word: ay, lemma: ay, meaning: "ой! ах!" }
+  - { word: ánimo, lemma: ánimo, meaning: "держись! не унывай!" }
+questions:
+  - q: "¿Cómo es el profesor de inglés?"
+    options: ["Es bajo y rubio", "Es joven, alto y delgado", "Es mayor y un poco gordo"]
+    answer: 1
+  - q: "¿Cómo son las clases de francés?"
+    options: ["Un poco aburridas", "Muy divertidas", "Muy inteligentes"]
+    answer: 0
+  - q: "¿Quién está enfermo?"
+    options: ["Lucía", "El profesor de inglés", "El hermano de Lucía"]
+    answer: 2

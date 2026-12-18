@@ -1,0 +1,249 @@
+# Spanish from the basics (docs/ES-PLAN.md): words and phrases for units es-u11 «Покупки и одежда» and es-u12 «Погода,
+# месяцы, даты» that the frequency batches never had. Ids es-w-/es-p-6400+ are explained in Russian
+# (packages/core/src/schema.ts → explanationLangOf). Examples: Tatoeba (tatoeba.org), CC-BY 2.0 FR — Spanish text and
+# Russian translation copied verbatim by sentence id (scripts/tatoeba.py es-ru); items without a fitting Tatoeba pair have
+# none. Meanings and notes: written with Claude Code.
+
+# --- es-u11 Покупки и одежда ---
+- id: es-w-6400
+  type: word
+  cefr: A1
+  text: "este"
+  pos: adj
+  meaning: { ru: "этот (рядом со мной)" }
+  note: { ru: "esta, estos, estas: este jersey, esta falda, estos zapatos, estas botas. Без существительного — то же: Este es mi hermano." }
+  examples:
+    - { text: "Esta cámara es barata.", translation: "Этот фотоаппарат дешёвый.", source: "tatoeba:463261" }
+    - { text: "¿Cuánto cuestan estos pantalones?", translation: "Сколько стоят эти брюки?", source: "tatoeba:436170" }
+    - { text: "Esta es mi casa.", translation: "Это мой дом.", source: "tatoeba:955676" }
+- id: es-w-6401
+  type: word
+  cefr: A1
+  text: "ese"
+  pos: adj
+  meaning: { ru: "этот, тот (рядом с тобой или чуть дальше)" }
+  note: { ru: "esa, esos, esas: ese abrigo, esa camisa, esos zapatos. Как esto / eso: este — у меня, ese — у тебя, там" }
+  examples:
+    - { text: "Esa falda es larga.", translation: "Эта юбка длинная.", source: "tatoeba:3789598" }
+    - { text: "Ese libro es mío.", translation: "Та книга моя.", source: "tatoeba:4721952" }
+    - { text: "Esos son mis zapatos.", translation: "Это мои ботинки.", source: "tatoeba:2874601" }
+- id: es-w-6402
+  type: word
+  cefr: A1
+  text: "ciento"
+  pos: num
+  meaning: { ru: "сто (в составных числах 101–199)" }
+  note: { ru: "ciento uno (101), ciento veinte (120) — без y после сотни. Ровно сто — cien: cien euros" }
+  examples:
+    - { text: "Dos horas son ciento veinte minutos.", translation: "Два часа — это сто двадцать минут.", source: "tatoeba:1431507" }
+- id: es-w-6403
+  type: word
+  cefr: A1
+  text: "doscientos"
+  pos: num
+  meaning: { ru: "двести" }
+  note: { ru: "согласуется в роде: doscientos euros, doscientas personas. Так же все сотни 200–900" }
+  examples:
+    - { text: "Esa falda cuesta doscientos dólares.", translation: "Эта юбка стоит двести долларов.", source: "tatoeba:7251979" }
+    - { text: "Nadie puede vivir doscientos años.", translation: "Никто не может жить двести лет.", source: "tatoeba:949167" }
+- id: es-w-6404
+  type: word
+  cefr: A1
+  text: "trescientos"
+  pos: num
+  meaning: { ru: "триста" }
+  note: { ru: "ж. р. — trescientas: trescientas personas" }
+  examples:
+    - { text: "Me debes trescientos dólares.", translation: "Ты должен мне триста долларов.", source: "tatoeba:8279661" }
+    - { text: "Tiene por lo menos trescientos libros.", translation: "У неё не меньше трёхсот книг.", source: "tatoeba:13230692" }
+- id: es-w-6405
+  type: word
+  cefr: A1
+  text: "cuatrocientos"
+  pos: num
+  meaning: { ru: "четыреста" }
+  note: { ru: "ж. р. — cuatrocientas" }
+  examples:
+    - { text: "Cien, doscientos, trescientos, cuatrocientos, quinientos, seiscientos, setecientos, ochocientos, novecientos, mil.", translation: "Сто, двести, триста, четыреста, пятьсот, шестьсот, семьсот, восемьсот, девятьсот, тысяча.", source: "tatoeba:661627" }
+- id: es-w-6406
+  type: word
+  cefr: A1
+  text: "quinientos"
+  pos: num
+  meaning: { ru: "пятьсот" }
+  note: { ru: "неправильная форма: quinientos, а не «cincocientos»; ж. р. — quinientas" }
+  examples:
+    - { text: "Esas casas tienen quinientos años.", translation: "Этим домам по пятьсот лет.", source: "tatoeba:2224844" }
+    - { text: "Este puzzle tiene quinientas piezas.", translation: "В этом пазле пятьсот деталей.", source: "tatoeba:898453" }
+- id: es-w-6407
+  type: word
+  cefr: A1
+  text: "seiscientos"
+  pos: num
+  meaning: { ru: "шестьсот" }
+  note: { ru: "ж. р. — seiscientas" }
+  examples:
+    - { text: "Cien, doscientas, trescientas, cuatrocientas, quinientas, seiscientas, setecientas, ochocientas, novecientas, mil.", translation: "Сто, двести, триста, четыреста, пятьсот, шестьсот, семьсот, восемьсот, девятьсот, тысяча.", source: "tatoeba:661628" }
+- id: es-w-6408
+  type: word
+  cefr: A1
+  text: "setecientos"
+  pos: num
+  meaning: { ru: "семьсот" }
+  note: { ru: "неправильная форма: sete-, а не «siete-»; ж. р. — setecientas" }
+  examples:
+    - { text: "Cien, doscientos, trescientos, cuatrocientos, quinientos, seiscientos, setecientos, ochocientos, novecientos, mil.", translation: "Сто, двести, триста, четыреста, пятьсот, шестьсот, семьсот, восемьсот, девятьсот, тысяча.", source: "tatoeba:661627" }
+- id: es-w-6409
+  type: word
+  cefr: A1
+  text: "ochocientos"
+  pos: num
+  meaning: { ru: "восемьсот" }
+  note: { ru: "ж. р. — ochocientas" }
+  examples:
+    - { text: "Cien, doscientas, trescientas, cuatrocientas, quinientas, seiscientas, setecientas, ochocientas, novecientas, mil.", translation: "Сто, двести, триста, четыреста, пятьсот, шестьсот, семьсот, восемьсот, девятьсот, тысяча.", source: "tatoeba:661628" }
+- id: es-w-6410
+  type: word
+  cefr: A1
+  text: "novecientos"
+  pos: num
+  meaning: { ru: "девятьсот" }
+  note: { ru: "неправильная форма: nove-, а не «nueve-»; ж. р. — novecientas. 1990 — mil novecientos noventa" }
+  examples:
+    - { text: "Nací en mil novecientos setenta y siete.", translation: "Я родился в тысяча девятьсот семьдесят седьмом.", source: "tatoeba:1834212" }
+- id: es-p-6411
+  type: phrase
+  cefr: A1
+  text: "¿Cuánto es?"
+  pos: phrase
+  meaning: { ru: "Сколько с меня? (сколько всего к оплате)" }
+  note: { ru: "у кассы или в кафе, когда платишь за всё сразу; о цене одной вещи — ¿Cuánto cuesta?" }
+- id: es-p-6412
+  type: phrase
+  cefr: A1
+  text: "¿Qué talla tiene?"
+  pos: phrase
+  meaning: { ru: "Какой у вас размер?" }
+  note: { ru: "вежливо, на usted; на «ты» — ¿Qué talla tienes? Размер обуви — el número: ¿Qué número tiene?" }
+  examples:
+    - { text: "¿Hay tallas más grandes?", translation: "Есть размеры побольше?", source: "tatoeba:5433904" }
+    - { text: "Busco una chaqueta de mi talla.", translation: "Я ищу куртку своего размера.", source: "tatoeba:1947674" }
+- id: es-p-6413
+  type: phrase
+  cefr: A1
+  text: "¿Puedo probármelo?"
+  pos: phrase
+  meaning: { ru: "Можно (его) примерить?" }
+  note: { ru: "готовая фраза: probar + me + lo. О вещи ж. р. — ¿Puedo probármela? (la falda, la camisa)" }
+  examples:
+    - { text: "Me gusta este abrigo. ¿Puedo probármelo?", translation: "Мне нравится это пальто. Можно его померить?", source: "tatoeba:1364584" }
+    - { text: "Me gusta esta falda, ¿puedo probármela?", translation: "Мне нравится эта юбка. Можно померить?", source: "tatoeba:521057" }
+    - { text: "¿Puedo probarme este jersey?", translation: "Могу я примерить этот свитер?", source: "tatoeba:797217" }
+- id: es-p-6414
+  type: phrase
+  cefr: A1
+  text: "¿Lo tiene en azul?"
+  pos: phrase
+  meaning: { ru: "У вас есть такой же синего цвета?" }
+  note: { ru: "lo — «его» (вещь м. р.); о вещи ж. р. — ¿La tiene en azul? Цвет — en + цвет: en negro, en rojo" }
+  examples:
+    - { text: "¿Tiene esta camisa en negro?", translation: "У вас есть эта рубашка в черном цвете?", source: "tatoeba:434595" }
+    - { text: "¿Está disponible en otro color?", translation: "А другого цвета есть?", source: "tatoeba:3691485" }
+- id: es-p-6415
+  type: phrase
+  cefr: A1
+  text: "Me lo llevo."
+  pos: phrase
+  meaning: { ru: "Я это беру. (Беру!)" }
+  note: { ru: "готовая фраза в магазине: llevarse — «забрать себе». О вещи ж. р. — Me la llevo, о нескольких — Me los llevo / Me las llevo" }
+- id: es-p-6416
+  type: phrase
+  cefr: A1
+  text: "¿Puedo pagar con tarjeta?"
+  pos: phrase
+  meaning: { ru: "Можно заплатить картой?" }
+  note: { ru: "картой — con tarjeta; наличными — en efectivo" }
+  examples:
+    - { text: "Prefiero pagar con tarjeta.", translation: "Я предпочитаю расплатиться картой.", source: "tatoeba:7134894" }
+    - { text: "¿Puedo pagar con tarjeta de crédito?", translation: "Могу ли я расплатиться кредиткой?", source: "tatoeba:590039" }
+- id: es-p-6417
+  type: phrase
+  cefr: A1
+  text: "Solo estoy mirando, gracias."
+  pos: phrase
+  meaning: { ru: "Я просто смотрю, спасибо." }
+  note: { ru: "ответ продавцу на ¿Le puedo ayudar? В старых текстах — sólo (с ударением), сейчас пишут solo" }
+  examples:
+    - { text: "Sólo estoy mirando, gracias.", translation: "Я просто смотрю, спасибо.", source: "tatoeba:726497" }
+    - { text: "No, gracias. Sólo estoy mirando.", translation: "Нет, спасибо, я просто смотрю.", source: "tatoeba:561856" }
+
+# --- es-u12 Погода, месяцы, даты ---
+- id: es-w-6430
+  type: word
+  cefr: A1
+  text: "grado"
+  pos: noun
+  gender: m
+  meaning: { ru: "градус" }
+  note: { ru: "¿Cuántos grados hace? — Сколько градусов? Hace veinte grados. Ниже нуля — bajo cero" }
+  examples:
+    - { text: "¿Cuántos grados hace hoy?", translation: "Сколько сегодня градусов?", source: "tatoeba:1710871" }
+    - { text: "Hay diez grados bajo cero.", translation: "Сейчас десять градусов ниже нуля.", source: "tatoeba:1449666" }
+- id: es-p-6440
+  type: phrase
+  cefr: A1
+  text: "¿Qué tiempo hace?"
+  pos: phrase
+  meaning: { ru: "Какая погода?" }
+  note: { ru: "дословно «какое время делает»: о погоде — hacer. Ответ: Hace frío. Hace sol. Llueve." }
+  examples:
+    - { text: "¿Qué tiempo hace hoy?", translation: "Какая сегодня погода?", source: "tatoeba:687357" }
+    - { text: "¿Qué tiempo hace en tu país ahora?", translation: "Какая сейчас погода в твоей стране?", source: "tatoeba:687483" }
+- id: es-p-6441
+  type: phrase
+  cefr: A1
+  text: "Hace buen tiempo."
+  pos: phrase
+  meaning: { ru: "Хорошая погода." }
+  note: { ru: "buen — bueno перед существительным м. р.; плохая погода — Hace mal tiempo." }
+  examples:
+    - { text: "Hace buen tiempo.", translation: "Погода хорошая.", source: "tatoeba:1215730" }
+- id: es-p-6442
+  type: phrase
+  cefr: A1
+  text: "Hace mal tiempo."
+  pos: phrase
+  meaning: { ru: "Плохая погода." }
+  note: { ru: "mal — malo перед существительным м. р." }
+  examples:
+    - { text: "Hace mal tiempo.", translation: "Погода плохая.", source: "tatoeba:456104" }
+- id: es-p-6443
+  type: phrase
+  cefr: A1
+  text: "¿Qué día es hoy?"
+  pos: phrase
+  meaning: { ru: "Какой сегодня день?" }
+  note: { ru: "ответ — день недели или дата: Hoy es lunes. Hoy es el cinco de mayo." }
+  examples:
+    - { text: "\"¿Qué día es hoy?\" \"Miércoles\".", translation: "\"Какой сегодня день?\" - \"Среда\".", source: "tatoeba:4633281" }
+    - { text: "Hoy es el cinco de marzo.", translation: "Сегодня пятое марта.", source: "tatoeba:1684374" }
+- id: es-p-6444
+  type: phrase
+  cefr: A1
+  text: "¿A qué fecha estamos?"
+  pos: phrase
+  meaning: { ru: "Какое сегодня число?" }
+  note: { ru: "ответ: Estamos a 28 de mayo (без el). То же — ¿Cuál es la fecha de hoy?" }
+  examples:
+    - { text: "Estamos a 28 de mayo.", translation: "Сегодня у нас 28 мая.", source: "tatoeba:456246" }
+    - { text: "¿Cuál es la fecha de hoy?", translation: "Какое сегодня число?", source: "tatoeba:332137" }
+- id: es-p-6445
+  type: phrase
+  cefr: A1
+  text: "¿Cuándo es tu cumpleaños?"
+  pos: phrase
+  meaning: { ru: "Когда у тебя день рождения?" }
+  note: { ru: "ответ: Mi cumpleaños es el 22 de marzo. — У меня день рождения 22 марта (без предлога, с el)" }
+  examples:
+    - { text: "¿Cuándo es tu cumpleaños?", translation: "Когда твой день рождения?", source: "tatoeba:476055" }
+    - { text: "Mi cumpleaños es el 22 de marzo.", translation: "У меня день рождения двадцать второго марта.", source: "tatoeba:1534391" }
